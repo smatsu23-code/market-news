@@ -1,0 +1,82 @@
+name: ニュース更新
+
+on:
+  # 日本時間 6:30 / 9:30 / 12:30 / 16:30 / 21:30 / 23:30（GitHub の混雑で数分〜数十分遅れることがあります）
+  schedule:
+    - cron: "30 21 * * *"
+    - cron: "30 0 * * *"
+    - cron: "30 3 * * *"
+    - cron: "30 7 * * *"
+    - cron: "30 12 * * *"
+    - cron: "30 14 * * *"
+  # サイトの「今すぐ更新」ボタン、または Actions 画面の「Run workflow」から実行
+  workflow_dispatch:
+  # 画面やスクリプトを直したとき（data/ の自動コミットでは動かない）
+  push:
+    branches: [main]
+    paths-ignore:
+      - "data/**"
+      - "README.md"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: ニュース収集と邦訳
+        env:
+          DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
+          GOOGLE_TRANSLATE_API_KEY: ${{ secrets.GOOGLE_TRANSLATE_API_KEY }}
+          RUNS_PER_DAY: "8"
+          SUMMARY_CHARS: "110"
+          SUMMARY_MIN_PRIORITY: "3"
+        run: python3 scripts/update.py
+
+      - name: データを保存
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "変更なし"
+          else
+            git commit -m "ニュース更新 $(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M')"
+            for i in 1 2 3; do
+              git pull --rebase -X theirs origin main && git push && break
+              sleep 5
+            done
+          fi
+
+      - name: 公開用ファイルをまとめる
+        run: |
+          mkdir -p _site/data
+          cp index.html robots.txt _site/
+          cp -r assets _site/
+          cp data/news.json data/meta.json _site/data/
+          [ -f data/calendar.json ] && cp data/calendar.json _site/data/ || echo '{"events":[]}' > _site/data/calendar.json
+          touch _site/.nojekyll
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,372 @@
+/* Market News — 個人用トレーディングニュース */
+(() => {
+  "use strict";
+
+  const TABS = [
+    ["top", "トップ"], ["stocks", "株"], ["crypto", "暗号資産"], ["private", "民間企業"],
+    ["options", "オプション"], ["sectors", "セクター"], ["bonds", "国債"], ["forex", "通貨"],
+    ["world", "世界指数"], ["commodities", "商品"], ["etf", "ETF"], ["funds", "投資信託"],
+  ];
+  const LABEL = Object.fromEntries(TABS);
+  const SUB = {
+    top: "海外の主要マーケットニュース",
+    stocks: "米国株を中心とした株式市場", crypto: "ビットコインなど暗号資産", private: "IPO・M&A・未上場企業",
+    options: "オプション・ボラティリティ", sectors: "業種別の動き", bonds: "米国債・金利・中央銀行",
+    forex: "為替・ドル円", world: "日欧アジアの株価指数", commodities: "原油・金・農産物など",
+    etf: "ETFの資金フロー・新商品", funds: "投資信託・運用会社",
+  };
+  const WORKFLOW = "update.yml";
+  const PAGE = 50;
+  const $ = (s, r = document) => r.querySelector(s);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem("mn." + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
+    set(k, v) { try { localStorage.setItem("mn." + k, JSON.stringify(v)); } catch { /* 保存できない環境 */ } },
+  };
+
+  const state = {
+    news: [], cal: null, meta: null,
+    tab: (location.hash.slice(1) in LABEL) ? location.hash.slice(1) : "top",
+    q: "", shown: PAGE, calMode: store.get("calMode", "high"),
+    lastVisit: store.get("lastVisit", null),
+  };
+
+  // ---------- 時刻 ----------
+  const fmt = (d, opt) => new Intl.DateTimeFormat("ja-JP", { timeZone: "Asia/Tokyo", ...opt }).format(d);
+  const jstParts = (d) => {
+    const p = Object.fromEntries(new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tokyo", year: "numeric", month: "2-digit", day: "2-digit", weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(d).map((x) => [x.type, x.value]));
+    return { ymd: `${p.year}-${p.month}-${p.day}`, wd: p.weekday, hm: `${p.hour}:${p.minute}` };
+  };
+  const WD = { Sun: "日", Mon: "月", Tue: "火", Wed: "水", Thu: "木", Fri: "金", Sat: "土" };
+  const ago = (d) => {
+    const m = Math.round((Date.now() - d) / 60000);
+    if (m < 1) return "たった今";
+    if (m < 60) return `${m}分前`;
+    const h = Math.floor(m / 60);
+    if (h < 24) return `${h}時間前`;
+    return `${Math.floor(h / 24)}日前`;
+  };
+
+  function clocks() {
+    const now = new Date();
+    const zone = (tz, label, open) => {
+      const t = new Intl.DateTimeFormat("ja-JP", { timeZone: tz, hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(now);
+      return `<span class="${open ? "open" : ""}">${label}<b>${t}</b></span>`;
+    };
+    const ny = new Date(now.toLocaleString("en-US", { timeZone: "America/New_York" }));
+    const nyMin = ny.getHours() * 60 + ny.getMinutes();
+    const nyOpen = ny.getDay() >= 1 && ny.getDay() <= 5 && nyMin >= 570 && nyMin < 960;
+    const tk = new Date(now.toLocaleString("en-US", { timeZone: "Asia/Tokyo" }));
+    const tkMin = tk.getHours() * 60 + tk.getMinutes();
+    const tkOpen = tk.getDay() >= 1 && tk.getDay() <= 5 && ((tkMin >= 540 && tkMin < 690) || (tkMin >= 750 && tkMin < 930));
+    const ld = new Date(now.toLocaleString("en-US", { timeZone: "Europe/London" }));
+    const ldMin = ld.getHours() * 60 + ld.getMinutes();
+    const ldOpen = ld.getDay() >= 1 && ld.getDay() <= 5 && ldMin >= 480 && ldMin < 990;
+    $("#clocks").innerHTML = zone("Asia/Tokyo", "東京", tkOpen) + zone("Europe/London", "ロンドン", ldOpen) + zone("America/New_York", "NY", nyOpen);
+  }
+
+  // ---------- データ ----------
+  async function getJSON(path) {
+    const r = await fetch(`${path}?t=${Date.now()}`, { cache: "no-store" });
+    if (!r.ok) throw new Error(`${path}: ${r.status}`);
+    return r.json();
+  }
+
+  async function loadAll() {
+    const [n, c, m] = await Promise.allSettled([getJSON("data/news.json"), getJSON("data/calendar.json"), getJSON("data/meta.json")]);
+    if (n.status === "fulfilled") state.news = (n.value.items || []).filter((x) => x.title);
+    if (c.status === "fulfilled") state.cal = c.value;
+    if (m.status === "fulfilled") state.meta = m.value;
+    renderTabs(); renderNews(); renderCalendar(); renderHealth(); renderStatus();
+  }
+
+  // ---------- タブ ----------
+  function counts() {
+    const c = { top: state.news.length };
+    for (const it of state.news) for (const k of it.cats || []) c[k] = (c[k] || 0) + 1;
+    return c;
+  }
+  function renderTabs() {
+    const c = counts();
+    $("#tabs").innerHTML = TABS.map(([k, v]) => `<button data-tab="${k}" class="${k === state.tab ? "on" : ""}">${v}<span class="n">${c[k] || 0}</span></button>`).join("");
+  }
+
+  // ---------- ニュース ----------
+  function filtered() {
+    let list = state.news;
+    if (state.tab !== "top") list = list.filter((x) => (x.cats || []).includes(state.tab));
+    if (state.q) {
+      const q = state.q.toLowerCase();
+      list = list.filter((x) => `${x.title} ${x.summary} ${x.title_en} ${x.summary_en} ${x.source}`.toLowerCase().includes(q));
+    }
+    return list;
+  }
+  const isNew = (it) => state.lastVisit && it.published > state.lastVisit;
+
+  function metaLine(it, withTime) {
+    const d = new Date(it.published);
+    const chips = (it.cats || []).filter((k) => k !== state.tab && LABEL[k]).slice(0, 3).map((k) => `<button class="chip" data-tab="${k}">${LABEL[k]}</button>`).join("");
+    return `<div class="meta">${isNew(it) ? '<span class="new">NEW</span>' : ""}<span class="src">${esc(it.source)}</span>${withTime ? `<span>${ago(d)}</span>` : ""}${chips}<button class="orig" data-en>原文</button><a class="orig" href="${esc(it.link)}" target="_blank" rel="noopener noreferrer">元記事 ↗</a></div><div class="en">${esc(it.title_en)}${it.summary_en ? "<br>" + esc(it.summary_en) : ""}</div>`;
+  }
+
+  function renderNews() {
+    const list = filtered();
+    const el = $("#news");
+    const head = `<div class="sec-head"><h1>${state.q ? `「${esc(state.q)}」の検索結果` : LABEL[state.tab]}</h1><span class="sub">${state.q ? `${list.length}件` : `${SUB[state.tab]} ・ ${list.length}件`}</span></div>`;
+    if (!list.length) {
+      el.innerHTML = head + `<div class="list"><div class="empty">${state.news.length ? "該当するニュースはまだありません。" : "まだニュースがありません。右上の「今すぐ更新」を押すか、次の自動更新をお待ちください。"}</div></div>`;
+      return;
+    }
+    let html = head;
+    let rest = list;
+    if (!state.q && list.length >= 5) {
+      const [a, ...b] = list;
+      const side = b.slice(0, 4);
+      rest = b.slice(4);
+      html += `<div class="hero">
+        <article class="hero-main"><a href="${esc(a.link)}" target="_blank" rel="noopener noreferrer"><h3>${esc(a.title)}</h3></a>${a.summary ? `<p>${esc(a.summary)}</p>` : ""}${metaLine(a, true)}</article>
+        <div class="hero-side">${side.map((x) => `<a href="${esc(x.link)}" target="_blank" rel="noopener noreferrer"><div class="meta" style="margin:0">${isNew(x) ? '<span class="new">NEW</span>' : ""}<span class="src">${esc(x.source)}</span><span>${ago(new Date(x.published))}</span></div><h4>${esc(x.title)}</h4></a>`).join("")}</div>
+      </div>`;
+    }
+    const today = jstParts(new Date()).ymd;
+    const page = rest.slice(0, state.shown);
+    html += `<div class="list">${page.map((it) => {
+      const d = new Date(it.published); const p = jstParts(d);
+      const t = p.ymd === today ? `<b>${p.hm}</b>${ago(d)}` : `<b>${Number(p.ymd.slice(5, 7))}/${Number(p.ymd.slice(8))}</b>${p.hm}`;
+      return `<article class="item"><div class="time">${t}</div><div><a class="t" href="${esc(it.link)}" target="_blank" rel="noopener noreferrer">${esc(it.title)}</a>${it.summary ? `<p>${esc(it.summary)}</p>` : ""}${metaLine(it, false)}</div></article>`;
+    }).join("")}</div>`;
+    if (rest.length > state.shown) html += `<button class="more" id="more">さらに表示（残り ${rest.length - state.shown}件）</button>`;
+    el.innerHTML = html;
+  }
+
+  // ---------- 今週の主な予定 ----------
+  function calWindow() {
+    const now = new Date();
+    const p = jstParts(now);
+    const base = new Date(`${p.ymd}T00:00:00+09:00`);
+    const dow = new Date(`${p.ymd}T12:00:00+09:00`).getUTCDay(); // 0=日
+    let start, end, label;
+    if (dow === 0 || dow === 6) { // 週末は来週分を出す
+      start = base;
+      end = new Date(base.getTime() + ((dow === 6 ? 8 : 7) * 86400000));
+      label = "来週の主な予定";
+    } else {
+      start = new Date(base.getTime() - (dow - 1) * 86400000);
+      end = new Date(start.getTime() + 7 * 86400000);
+      label = "今週の主な予定";
+    }
+    return { start, end, label };
+  }
+
+  function renderCalendar() {
+    const box = $("#calendar");
+    document.querySelectorAll("#calFilter button").forEach((b) => b.classList.toggle("on", b.dataset.v === state.calMode));
+    if (!state.cal || !state.cal.events) { box.innerHTML = '<div class="empty small">予定データがまだありません。</div>'; return; }
+    const { start, end, label } = calWindow();
+    const s = jstParts(start), e = jstParts(new Date(end.getTime() - 1));
+    $("#calTitle").innerHTML = `${label}<small>${Number(s.ymd.slice(5, 7))}/${Number(s.ymd.slice(8))}〜${Number(e.ymd.slice(5, 7))}/${Number(e.ymd.slice(8))}・日本時間</small>`;
+    let evs = state.cal.events.filter((x) => { const t = new Date(x.time); return t >= start && t < end; });
+    if (state.calMode === "high") evs = evs.filter((x) => x.impact === "high" || (x.impact === "holiday" && x.country === "USD"));
+    if (!evs.length) { box.innerHTML = '<div class="empty small">この期間の予定はありません。</div>'; return; }
+    const now = Date.now();
+    const nextIdx = evs.findIndex((x) => new Date(x.time).getTime() > now);
+    const today = jstParts(new Date()).ymd;
+    const byDay = new Map();
+    evs.forEach((x, i) => { const p = jstParts(new Date(x.time)); if (!byDay.has(p.ymd)) byDay.set(p.ymd, { wd: p.wd, list: [] }); byDay.get(p.ymd).list.push({ ...x, hm: p.hm, i }); });
+    box.innerHTML = [...byDay].map(([ymd, d]) => `
+      <div class="day ${ymd === today ? "today" : ""}">
+        <h3><span>${Number(ymd.slice(5, 7))}/${Number(ymd.slice(8))}（${WD[d.wd]}）</span><span>${ymd === today ? "今日" : ""}</span></h3>
+        ${d.list.map((x) => {
+          const past = new Date(x.time).getTime() < now;
+          const fc = [x.actual && `結果 ${esc(x.actual)}`, x.forecast && `予想 ${esc(x.forecast)}`, x.previous && `前回 ${esc(x.previous)}`].filter(Boolean).join("　");
+          return `<div class="ev ${past ? "past" : ""} ${x.i === nextIdx ? "next" : ""}" title="${esc(x.title_en)}">
+            <span class="tm">${x.impact === "holiday" ? "終日" : x.hm}</span><i class="imp ${x.impact}"></i>
+            <span class="nm">${x.flag} ${esc(x.title)}${fc ? `<small>${fc}</small>` : ""}</span></div>`;
+        }).join("")}
+      </div>`).join("");
+  }
+
+  // ---------- 状態表示 ----------
+  function renderStatus() {
+    const m = state.meta;
+    if (!m) { $("#status").innerHTML = ""; return; }
+    const d = new Date(m.updated);
+    $("#status").innerHTML = `最終更新 <b>${fmt(d, { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" })}</b><br>${ago(d)}`;
+  }
+
+  function renderHealth() {
+    const m = state.meta;
+    if (!m) { $("#health").innerHTML = '<div class="empty small">まだ一度も更新されていません。</div>'; return; }
+    const pct = (a, b) => Math.min(100, Math.round((a / Math.max(1, b)) * 100));
+    const fr = pct(m.feeds_ok, m.feeds_total);
+    let html = `<div>取得元 ${m.feeds_ok}/${m.feeds_total} 件が正常</div><div class="bar"><i class="${fr < 60 ? "bad" : fr < 85 ? "warn" : ""}" style="width:${fr}%"></i></div>`;
+    if (m.deepl_usage) {
+      const u = pct(m.deepl_usage.used, m.deepl_usage.limit);
+      html += `<div>DeepL 今月の使用量 ${m.deepl_usage.used.toLocaleString()} / ${m.deepl_usage.limit.toLocaleString()} 文字（${u}%）</div><div class="bar"><i class="${u > 90 ? "bad" : u > 75 ? "warn" : ""}" style="width:${u}%"></i></div>`;
+    }
+    if (m.google_usage) {
+      const u = pct(m.google_usage.used, m.google_usage.limit);
+      html += `<div>Google翻訳 今月 ${m.google_usage.used.toLocaleString()} 文字（${u}%）</div><div class="bar"><i style="width:${u}%"></i></div>`;
+    }
+    html += `<div>前回の更新で新たに邦訳 <b>${m.new_translated}</b>件・掲載 ${m.total}件・翻訳待ち ${m.pending}件</div>`;
+    if (m.translate_error) html += `<div style="color:var(--down)">翻訳エラー：${esc(m.translate_error)}</div>`;
+    if (m.calendar_ok === false) html += `<div style="color:var(--down)">予定データの取得に失敗（前回分を表示中）</div>`;
+    const ng = (m.feeds || []).filter((f) => !f.ok);
+    if (ng.length) html += `<details><summary>取得できなかった取得元（${ng.length}）</summary><ul>${ng.map((f) => `<li class="ng">${esc(f.name)}［${esc(LABEL[f.category] || f.category)}］${esc(f.error || "")}</li>`).join("")}</ul></details>`;
+    $("#health").innerHTML = html;
+  }
+
+  // ---------- TradingView ----------
+  function tv(container, file, cfg) {
+    const c = $(container);
+    if (!c) return;
+    c.innerHTML = '<div class="tradingview-widget-container__widget"></div>';
+    const s = document.createElement("script");
+    s.src = `https://s3.tradingview.com/external-embedding/${file}`;
+    s.async = true;
+    s.text = JSON.stringify(cfg);
+    c.appendChild(s);
+  }
+  function widgets() {
+    const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+    const theme = dark ? "dark" : "light";
+    tv("#tv-ticker", "embed-widget-ticker-tape.js", {
+      symbols: [
+        { proName: "FOREXCOM:SPXUSD", title: "S&P 500" }, { proName: "FOREXCOM:NSXUSD", title: "ナスダック100" },
+        { proName: "FOREXCOM:DJI", title: "NYダウ" }, { proName: "INDEX:NKY", title: "日経平均" },
+        { proName: "FX_IDC:USDJPY", title: "ドル円" }, { proName: "FX:EURUSD", title: "ユーロドル" },
+        { proName: "TVC:US10Y", title: "米10年債利回り" }, { proName: "TVC:GOLD", title: "金" },
+        { proName: "TVC:USOIL", title: "WTI原油" }, { proName: "BITSTAMP:BTCUSD", title: "ビットコイン" },
+        { proName: "CAPITALCOM:VIX", title: "VIX" },
+      ],
+      showSymbolLogo: true, isTransparent: true, displayMode: "adaptive", colorTheme: theme, locale: "ja",
+    });
+    tv("#tv-overview", "embed-widget-market-overview.js", {
+      colorTheme: theme, dateRange: "1D", showChart: true, locale: "ja", width: "100%", height: 470,
+      isTransparent: true, showSymbolLogo: true, showFloatingTooltip: true,
+      tabs: [
+        { title: "指数", symbols: [{ s: "FOREXCOM:SPXUSD", d: "S&P 500" }, { s: "FOREXCOM:NSXUSD", d: "ナスダック100" }, { s: "FOREXCOM:DJI", d: "NYダウ" }, { s: "INDEX:NKY", d: "日経平均" }, { s: "INDEX:DEU40", d: "DAX" }, { s: "FOREXCOM:UKXGBP", d: "FTSE100" }] },
+        { title: "為替", symbols: [{ s: "FX_IDC:USDJPY", d: "ドル円" }, { s: "FX:EURUSD", d: "ユーロドル" }, { s: "FX_IDC:EURJPY", d: "ユーロ円" }, { s: "FX:GBPUSD", d: "ポンドドル" }, { s: "TVC:DXY", d: "ドル指数" }] },
+        { title: "債券", symbols: [{ s: "TVC:US02Y", d: "米2年債" }, { s: "TVC:US10Y", d: "米10年債" }, { s: "TVC:US30Y", d: "米30年債" }, { s: "TVC:JP10Y", d: "日本10年債" }, { s: "TVC:DE10Y", d: "独10年債" }] },
+        { title: "商品", symbols: [{ s: "TVC:USOIL", d: "WTI原油" }, { s: "TVC:UKOIL", d: "ブレント原油" }, { s: "TVC:GOLD", d: "金" }, { s: "TVC:SILVER", d: "銀" }, { s: "COMEX:HG1!", d: "銅" }] },
+        { title: "暗号資産", symbols: [{ s: "BITSTAMP:BTCUSD", d: "ビットコイン" }, { s: "BITSTAMP:ETHUSD", d: "イーサリアム" }, { s: "BINANCE:SOLUSDT", d: "ソラナ" }, { s: "BITSTAMP:XRPUSD", d: "XRP" }] },
+      ],
+    });
+  }
+
+  // ---------- 更新ボタン ----------
+  function cfg() {
+    const host = location.hostname;
+    const defOwner = host.endsWith(".github.io") ? host.split(".")[0] : "";
+    const defRepo = host.endsWith(".github.io") ? (location.pathname.split("/").filter(Boolean)[0] || "") : "";
+    return {
+      owner: store.get("owner", "") || defOwner, repo: store.get("repo", "") || defRepo,
+      token: store.get("token", ""), auto: store.get("auto", true), autoMin: store.get("autoMin", 60),
+    };
+  }
+
+  let toastTimer;
+  function toast(msg, ms = 4000) {
+    const t = $("#toast"); t.textContent = msg; t.classList.add("show");
+    clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("show"), ms);
+  }
+
+  let busy = false;
+  async function triggerUpdate(auto = false) {
+    if (busy) return;
+    const c = cfg();
+    if (!c.token || !c.owner || !c.repo) {
+      if (!auto) { toast("最初に設定（歯車）でトークンを登録してください"); openSettings(); }
+      return;
+    }
+    busy = true;
+    const btn = $("#refresh"), label = btn.querySelector("span");
+    btn.disabled = true; btn.classList.add("spin");
+    const before = state.meta ? state.meta.updated : "";
+    const started = Date.now();
+    const api = `https://api.github.com/repos/${encodeURIComponent(c.owner)}/${encodeURIComponent(c.repo)}/actions/workflows/${WORKFLOW}`;
+    const headers = { Authorization: `Bearer ${c.token}`, Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28" };
+    const done = (msg) => { busy = false; btn.disabled = false; btn.classList.remove("spin"); label.textContent = "今すぐ更新"; if (msg) toast(msg, 6000); };
+    try {
+      store.set("lastDispatch", Date.now());
+      const r = await fetch(`${api}/dispatches`, { method: "POST", headers, body: JSON.stringify({ ref: "main" }) });
+      if (r.status !== 204) {
+        const why = r.status === 401 ? "トークンが無効か期限切れです" : r.status === 404 ? "ユーザー名・リポジトリ名、またはトークンの権限（Actions: 読み書き）を確認してください" : r.status === 403 ? "トークンに Actions の書き込み権限がありません" : `GitHub エラー ${r.status}`;
+        return done(`更新を開始できませんでした：${why}`);
+      }
+      toast(auto ? "前回から時間がたっているので、自動で最新ニュースを集めています（1〜3分）" : "最新ニュースを集めて邦訳しています（1〜3分）");
+      for (let i = 0; i < 60; i++) {
+        await new Promise((res) => setTimeout(res, 8000));
+        label.textContent = `更新中 ${Math.round((Date.now() - started) / 1000)}秒`;
+        try {
+          const m = await getJSON("data/meta.json");
+          if (m.updated && m.updated !== before) {
+            await loadAll();
+            return done(`更新しました：新たに ${m.new_translated}件を邦訳`);
+          }
+        } catch { /* 公開の反映待ち */ }
+        if (i % 3 === 2) {
+          try {
+            const rr = await fetch(`${api}/runs?per_page=1&event=workflow_dispatch`, { headers });
+            const run = (await rr.json()).workflow_runs?.[0];
+            if (run && new Date(run.created_at).getTime() > started - 60000 && run.status === "completed" && run.conclusion !== "success") {
+              return done(`更新に失敗しました（${run.conclusion}）。GitHub の Actions 画面で詳細を確認できます`);
+            }
+          } catch { /* 無視 */ }
+        }
+      }
+      done("時間内に反映されませんでした。少したってからページを開き直してください");
+    } catch (e) {
+      done(`通信エラー：${e.message}`);
+    }
+  }
+
+  function maybeAutoUpdate() {
+    const c = cfg();
+    if (!c.auto || !c.token || !state.meta) return;
+    const age = (Date.now() - new Date(state.meta.updated)) / 60000;
+    const sinceDispatch = (Date.now() - store.get("lastDispatch", 0)) / 60000;
+    if (age >= c.autoMin && sinceDispatch >= 10) triggerUpdate(true);
+  }
+
+  // ---------- 設定 ----------
+  function openSettings() {
+    const c = cfg();
+    $("#s-owner").value = c.owner; $("#s-repo").value = c.repo; $("#s-token").value = c.token;
+    $("#s-auto").checked = c.auto; $("#s-autoMin").value = c.autoMin;
+    $("#settings").showModal();
+  }
+  $("#settings").addEventListener("close", () => {
+    if ($("#settings").returnValue !== "save") return;
+    store.set("owner", $("#s-owner").value.trim()); store.set("repo", $("#s-repo").value.trim());
+    store.set("token", $("#s-token").value.trim()); store.set("auto", $("#s-auto").checked);
+    store.set("autoMin", Math.max(15, Number($("#s-autoMin").value) || 60));
+    toast("保存しました");
+  });
+
+  // ---------- イベント ----------
+  document.addEventListener("click", (e) => {
+    const t = e.target.closest("[data-tab]");
+    if (t) { e.preventDefault(); state.tab = t.dataset.tab; state.shown = PAGE; state.q = ""; $("#q").value = ""; history.replaceState(null, "", `#${state.tab}`); renderTabs(); renderNews(); scrollTo({ top: 0 }); return; }
+    if (e.target.closest("[data-en]")) { e.target.closest("article, .hero-main").classList.toggle("show-en"); return; }
+    if (e.target.id === "more") { state.shown += PAGE; renderNews(); return; }
+    const cf = e.target.closest("#calFilter button");
+    if (cf) { state.calMode = cf.dataset.v; store.set("calMode", state.calMode); renderCalendar(); }
+  });
+  let qTimer;
+  $("#q").addEventListener("input", (e) => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.q = e.target.value.trim(); state.shown = PAGE; renderNews(); }, 200); });
+  $("#refresh").addEventListener("click", () => triggerUpdate(false));
+  $("#openSettings").addEventListener("click", openSettings);
+  addEventListener("hashchange", () => { const h = location.hash.slice(1); if (h in LABEL) { state.tab = h; renderTabs(); renderNews(); } });
+  // タブに戻ってきた時、表示が古ければ最新データを読み直す
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && !busy) loadAll().then(maybeAutoUpdate); });
+
+  // ---------- 起動 ----------
+  clocks(); setInterval(clocks, 30000); setInterval(renderStatus, 60000);
+  widgets();
+  loadAll().then(() => {
+    maybeAutoUpdate();
+    setTimeout(() => store.set("lastVisit", new Date().toISOString().replace(/\.\d+Z$/, "Z")), 4000);
+  });
+})();
