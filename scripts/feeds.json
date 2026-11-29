@@ -8,7 +8,7 @@
     {"name": "MarketWatch", "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories", "category": "top", "priority": 3},
     {"name": "MarketWatch", "url": "https://feeds.content.dowjones.io/public/rss/mw_marketpulse", "category": "stocks", "priority": 3},
     {"name": "WSJ", "url": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain", "category": "stocks", "priority": 3},
-    {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/news/rssindex", "category": "stocks", "priority": 2},
+    {"name": "Yahoo Finance", "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=%5EGSPC,%5EDJI,%5EIXIC,NVDA,AAPL,MSFT,TSLA&region=US&lang=en-US", "category": "stocks", "priority": 2},
     {"name": "Financial Times", "url": "https://www.ft.com/markets?format=rss", "category": "top", "priority": 3},
     {"name": "Seeking Alpha", "url": "https://seekingalpha.com/market_currents.xml", "category": "stocks", "priority": 1},
     {"name": "Investing.com", "url": "https://www.investing.com/rss/news_25.rss", "category": "stocks", "priority": 1},
