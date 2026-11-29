@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-29T16:02:25Z",
+ "updated": "2026-11-29T16:03:05Z",
  "new_translated": 0,
- "pending": 756,
+ "pending": 948,
  "total": 0,
  "feeds": [
   {
@@ -58,7 +58,7 @@
    "category": "stocks",
    "ok": false,
    "count": 0,
-   "error": "HTTP 404"
+   "error": "HTTP 429"
   },
   {
    "name": "Financial Times",
@@ -155,42 +155,42 @@
    "name": "Google News",
    "category": "options",
    "ok": true,
-   "count": 63,
+   "count": 25,
    "error": null
   },
   {
    "name": "Google News",
    "category": "sectors",
    "ok": true,
-   "count": 27,
+   "count": 61,
    "error": null
   },
   {
    "name": "Google News",
    "category": "bonds",
    "ok": true,
-   "count": 25,
+   "count": 49,
    "error": null
   },
   {
    "name": "Google News",
    "category": "forex",
    "ok": true,
-   "count": 44,
+   "count": 24,
    "error": null
   },
   {
    "name": "Google News",
    "category": "world",
    "ok": true,
-   "count": 47,
+   "count": 29,
    "error": null
   },
   {
    "name": "Google News",
    "category": "commodities",
    "ok": true,
-   "count": 64,
+   "count": 100,
    "error": null
   },
   {
@@ -204,7 +204,7 @@
    "name": "Google News",
    "category": "funds",
    "ok": true,
-   "count": 98,
+   "count": 100,
    "error": null
   }
  ],
