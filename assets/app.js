@@ -236,7 +236,7 @@
         { proName: "FOREXCOM:SPXUSD", title: "S&P 500" }, { proName: "FOREXCOM:NSXUSD", title: "ナスダック100" },
         { proName: "FOREXCOM:DJI", title: "NYダウ" }, { proName: "INDEX:NKY", title: "日経平均" },
         { proName: "FX_IDC:USDJPY", title: "ドル円" }, { proName: "FX:EURUSD", title: "ユーロドル" },
-        { proName: "TVC:US10Y", title: "米10年債利回り" }, { proName: "TVC:GOLD", title: "金" },
+        { proName: "TVC:GOLD", title: "金" },
         { proName: "TVC:USOIL", title: "WTI原油" }, { proName: "BITSTAMP:BTCUSD", title: "ビットコイン" },
         { proName: "CAPITALCOM:VIX", title: "VIX" },
       ],

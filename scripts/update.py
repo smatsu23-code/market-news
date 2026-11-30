@@ -73,6 +73,8 @@ KEYWORDS = {
     "funds": r"mutual funds?|fund managers?|asset managers?|vanguard|fidelity|blackrock|inflows|outflows|401\(k\)|hedge funds?|pension funds?|money market funds?",
     "stocks": r"stocks?|shares|equit(y|ies)|s&p 500|s&p|nasdaq|dow jones|the dow|wall street|earnings|profit|revenue|guidance|rally|sell-?off|russell 2000|buybacks?|dividends?",
 }
+# 記事ではない株価ページ等（Google News 経由で混ざる）を除く
+JUNK_RE = re.compile(r"interactive stock chart|stock price (&|and) (latest )?news|stock price,? (quote|news|history)|historical (prices|data)|\| (quote|stock quote)|\([A-Z0-9]{1,8}\.[A-Z]{1,3}\)\s*(\||$)|^[A-Z]{3,6}\d{6}[CP]\d{8}", re.I)
 KEYWORD_RE = {k: re.compile(r"(?<![\w$])(" + v + r")(?![\w])", re.I) for k, v in KEYWORDS.items()}
 
 
@@ -261,7 +263,7 @@ def collect():
             if norm_title(desc).startswith(norm_title(title)[:40]):
                 desc = desc[len(title):].strip(" -–:")
         title = title.strip()
-        if len(title) < 12:
+        if len(title) < 12 or JUNK_RE.search(title):
             continue
         key = norm_title(title)
         iid = hashlib.sha1(key.encode()).hexdigest()[:12]
@@ -657,7 +659,7 @@ def main():
         pending.pop(it["id"], None)
 
     keep_cut = iso(NOW - dt.timedelta(days=KEEP_DAYS))
-    items = sorted((it for it in known.values() if it["published"] >= keep_cut), key=lambda x: x["published"], reverse=True)[:KEEP_MAX]
+    items = sorted((it for it in known.values() if it["published"] >= keep_cut and not JUNK_RE.search(it["title_en"])), key=lambda x: x["published"], reverse=True)[:KEEP_MAX]
     save_json(NEWS_FILE, {"updated": iso(NOW), "items": items}, compact=True)
     state["pending"] = list(pending.values())
 
