@@ -220,15 +220,16 @@
     const when = dg ? fmt(new Date(dg.generated), { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" }) : "";
     let html = `<div class="sec-head"><h1>トップニュース</h1><span class="sub">${fresh ? `Claude が厳選・要約（${when} 時点）` : "重要度の高い順（自動選択）"}</span></div>`;
     if (fresh && dg.overview) html += `<div class="overview"><b>今日の要点</b><p>${hl(dg.overview, [])}</p></div>`;
-    const top = fresh && dg.top?.length ? dg.top : autoPick(null, 6);
+    const newest = (arr) => [...arr].sort((a, b) => String(b.time || "").localeCompare(String(a.time || "")));
+    const top = newest(fresh && dg.top?.length ? dg.top : autoPick(null, 6));
     html += `<div class="dg-top">${top.map((x, i) => digestCard(x, i === 0)).join("")}</div>`;
     if (fresh) {
-      const later = state.news.filter((x) => x.published > dg.generated && (x.major || (x.nsrc || 1) >= 3)).sort(byScore).slice(0, 5);
+      const later = state.news.filter((x) => x.published > dg.generated && (x.major || (x.nsrc || 1) >= 3)).sort(byScore).slice(0, 5).sort((a, b) => b.published.localeCompare(a.published));
       if (later.length) html += `<div class="later"><h2>まとめ以降の注目（自動）</h2>${later.map((x) => `<a href="${esc(x.link)}" target="_blank" rel="noopener noreferrer"><span class="lt-meta">${ago(new Date(x.published))}・${esc(x.source)}</span>${hl(x.title, x.tickers)}</a>`).join("")}</div>`;
     }
     for (const [k, label] of TABS) {
       if (k === "top") continue;
-      const items = fresh && dg.sections?.[k]?.length ? dg.sections[k] : autoPick(k, 3);
+      const items = newest(fresh && dg.sections?.[k]?.length ? dg.sections[k] : autoPick(k, 3));
       if (!items.length) continue;
       html += `<section class="dg-sec"><div class="dg-sec-head"><h2>${label}</h2><button class="chip" data-tab="${k}">${label}の記事一覧 ${c[k] || 0}件 ›</button></div>
         <div class="dg-list">${items.map((x) => digestCard(x, false)).join("")}</div></section>`;

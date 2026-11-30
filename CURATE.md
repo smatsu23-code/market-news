@@ -9,7 +9,7 @@
    - `data/pool.json`：直近36時間の話題（同じ話題は1件にまとめ済み）を重要度順に並べた英語の素材。`nsrc` は報じた媒体の数、`related` は同じ話題を報じた別媒体
    - `data/calendar.json`：今週の経済指標の予定（要点を書くときの参考）
 3. 選ぶ
-   - **top**：市場全体を動かす、または投資判断に効く話題を **6件**。1件目が最重要
+   - **top**：市場全体を動かす、または投資判断に効く話題を **6件**（サイトでは新しい順に並ぶ）
    - **sections**：次の11カテゴリそれぞれ **3件**（素材が足りなければ少なくてよい）。top と重複させない
      `stocks`(株) `crypto`(暗号資産) `private`(民間企業：IPO・M&A・未上場) `options`(オプション・ボラティリティ) `sectors`(セクター) `bonds`(国債・金利・中央銀行) `forex`(通貨) `world`(世界指数：日欧アジア) `commodities`(商品) `etf`(ETF) `funds`(投資信託・運用会社)
    - 優先：複数の大手媒体（Reuters、Bloomberg、WSJ、FT、CNBC、MarketWatch、Nikkei Asia、CoinDesk など）が報じた話題、数字の動きがはっきりしている話題、今後の予定に関わる話題
