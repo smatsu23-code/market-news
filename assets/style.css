@@ -164,7 +164,7 @@ button.chip:hover { background: var(--accent); color: #fff; }
 .later h2 { font-size: 13px; margin: 0 0 4px; color: var(--muted); }
 .later a { display: block; padding: 5px 0; font-weight: 600; font-size: 14.5px; border-top: 1px solid var(--line); }
 .later a:first-of-type { border-top: 0; }
-.later a span { display: block; font-size: 11.5px; color: var(--muted); font-weight: 400; }
+.later a > .lt-meta { display: block; font-size: 11.5px; color: var(--muted); font-weight: 400; }
 .later a:hover { color: var(--link); }
 .dg-sec { margin-top: 22px; }
 .dg-sec-head { display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid var(--ink); padding-bottom: 6px; margin-bottom: 10px; }

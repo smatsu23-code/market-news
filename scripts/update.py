@@ -776,6 +776,7 @@ def main():
     keep_cut = iso(NOW - dt.timedelta(days=KEEP_DAYS))
     items = sorted((it for it in known.values() if it["published"] >= keep_cut and not JUNK_RE.search(it["title_en"])), key=lambda x: x["published"], reverse=True)[:KEEP_MAX]
     for it in items:
+        it["major"] = is_major(it["source"])
         it["tickers"] = find_tickers(f"{it['title_en']} {it.get('summary_en', '')}")
     # 代表記事でない訳済み記事は、同じ話題の代表がある場合は一覧から外す
     leads_shown = {it["cluster"] for it in items if it.get("lead")}
