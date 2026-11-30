@@ -20,9 +20,10 @@
    - `why`：top のみ。投資家にとっての注目点を60字以内（任意）
    - `sources`：素材の `link` と `related` から最大3件（http で始まる URL だけ） `{"name": 媒体名, "url": URL}`。大手媒体を先に
    - `time`：素材の `published` をそのまま
+   - `tickers`：その記事の主役になっている銘柄・指数・通貨・商品・暗号資産を、重要な順に最大4つ。TradingView の銘柄コードで書く（例 `NASDAQ:NVDA`、`TSE:7203`、`TVC:USOIL`、`BITSTAMP:BTCUSD`）。まず `scripts/tickers.json` にあるコードを使う（素材の `tickers` は自動で付けた候補なので、合っていなければ直す）。辞書にない銘柄は正しいコードが確かな時だけ書き、必要なら `scripts/tickers.json` に追記してよい（`ja` に本文で使った日本語名を入れると本文が色付けされる）。本文（title / summary）では、`ja` にある日本語名で銘柄を書く
    - `overview`：今日の相場の要点を2〜3文、200字以内。予定（雇用統計・CPI・FOMC など）が近ければ触れる
 5. `data/digest.json` に下の形で保存し、`python3 scripts/check_digest.py` で検査する（エラーが出たら直す）
-6. `git add data/digest.json && git commit -m "Claude 厳選まとめ" && git push origin main`（push に失敗したら `git pull --rebase origin main` してからもう一度）
+6. `git add data/digest.json scripts/tickers.json && git commit -m "Claude 厳選まとめ" && git push origin main`（push に失敗したら `git pull --rebase origin main` してからもう一度）
 
 ## digest.json の形
 
@@ -31,7 +32,7 @@
   "generated": "2026-11-30T03:00:00Z",
   "by": "Claude",
   "overview": "…",
-  "top": [{"title": "…", "summary": "…", "why": "…", "time": "…", "sources": [{"name": "Reuters", "url": "https://…"}]}],
+  "top": [{"title": "…", "summary": "…", "why": "…", "time": "…", "tickers": ["NASDAQ:NVDA", "SP:SPX"], "sources": [{"name": "Reuters", "url": "https://…"}]}],
   "sections": {"stocks": [{"title": "…", "summary": "…", "time": "…", "sources": [{"name": "…", "url": "…"}]}], "crypto": [], "…": []}
 }
 ```

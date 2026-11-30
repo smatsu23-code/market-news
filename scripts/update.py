@@ -75,6 +75,32 @@ KEYWORDS = {
 }
 # 記事ではない株価ページ等（Google News 経由で混ざる）を除く
 JUNK_RE = re.compile(r"interactive stock chart|profile and biography|returns chart|seasonal returns|stock forecast|price prediction|stock price (&|and) (latest )?news|stock price,? (quote|news|history)|historical (prices|data)|\| (quote|stock quote)|\([A-Z0-9]{1,8}\.[A-Z]{1,3}\)\s*(\||$)|^[A-Z]{3,6}\d{6}[CP]\d{8}", re.I)
+# 銘柄タグ（scripts/tickers.json）
+TICKERS = None
+TYPE_ORDER = {"stock": 0, "crypto": 1, "etf": 2, "commodity": 3, "forex": 4, "index": 5, "bond": 6}
+
+
+def ticker_rules():
+    global TICKERS
+    if TICKERS is None:
+        try:
+            raw = json.loads((ROOT / "scripts" / "tickers.json").read_text("utf-8"))["tickers"]
+        except Exception:  # noqa: BLE001
+            raw = []
+        TICKERS = [(t["sym"], t["type"], re.compile(r"(?<![\w$])(?:" + t["en"] + r")", re.I)) for t in raw if t.get("en")]
+    return TICKERS
+
+
+def find_tickers(text: str, limit: int = 4):
+    hits = []
+    for sym, typ, rx in ticker_rules():
+        m = rx.search(text)
+        if m:
+            hits.append((TYPE_ORDER.get(typ, 9), m.start(), sym))
+    hits.sort()
+    return [h[2] for h in hits[:limit]]
+
+
 KEYWORD_RE = {k: re.compile(r"(?<![\w$])(" + v + r")(?![\w])", re.I) for k, v in KEYWORDS.items()}
 
 
@@ -749,6 +775,8 @@ def main():
 
     keep_cut = iso(NOW - dt.timedelta(days=KEEP_DAYS))
     items = sorted((it for it in known.values() if it["published"] >= keep_cut and not JUNK_RE.search(it["title_en"])), key=lambda x: x["published"], reverse=True)[:KEEP_MAX]
+    for it in items:
+        it["tickers"] = find_tickers(f"{it['title_en']} {it.get('summary_en', '')}")
     # 代表記事でない訳済み記事は、同じ話題の代表がある場合は一覧から外す
     leads_shown = {it["cluster"] for it in items if it.get("lead")}
     items = [it for it in items if it.get("lead", True) or it.get("cluster") not in leads_shown]
@@ -774,7 +802,8 @@ def main():
     save_json(DATA / "pool.json", {"updated": iso(NOW), "note": "CURATE.md の手順で Claude が digest.json を作るための素材", "topics": [
         {"id": t["id"], "score": t.get("score"), "nsrc": t.get("nsrc"), "published": t["published"], "source": t["source"],
          "title_en": t["title_en"], "summary_en": t.get("summary_en", ""), "title_ja": t.get("title", ""),
-         "cats": t.get("cats", []), "link": t["link"], "related": t.get("related", [])} for t in cand]})
+         "cats": t.get("cats", []), "tickers": find_tickers(f"{t['title_en']} {t.get('summary_en', '')}"),
+         "link": t["link"], "related": t.get("related", [])} for t in cand]})
 
     log("経済指標カレンダー取得中…")
     cal = build_calendar(state, [e for e in engines(state) if not getattr(e, "dead", False)])

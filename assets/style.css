@@ -173,6 +173,26 @@ button.chip:hover { background: var(--accent); color: #fff; }
 @media (max-width: 1100px) { .dg-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 760px) { .dg-top, .dg-list { grid-template-columns: 1fr; } .dg.big h3 { font-size: 19px; } }
 
+/* ---------- ticker tags (TradingView 風) ---------- */
+:root { --c-stock: #2962ff; --c-index: #7e57c2; --c-forex: #089981; --c-commodity: #e08600; --c-bond: #0097a7; --c-crypto: #f7931a; --c-etf: #d81b60; }
+@media (prefers-color-scheme: dark) { :root { --c-stock: #5b8cff; --c-index: #a98ae0; --c-forex: #22c39a; --c-commodity: #ffb13b; --c-bond: #33c1d1; --c-crypto: #ffaa3d; --c-etf: #ff5c95; } }
+.tks { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+.tk { --c: var(--c-stock); display: inline-flex; align-items: center; gap: 5px; border: 1px solid color-mix(in srgb, var(--c) 35%, transparent); background: color-mix(in srgb, var(--c) 10%, transparent); color: var(--c); border-radius: 999px; padding: 1px 9px 1px 6px; font-size: 12px; line-height: 1.6; font-weight: 700; cursor: pointer; white-space: nowrap; }
+.tk i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); flex: none; }
+.tk b { font-weight: 800; letter-spacing: .02em; }
+.tk small { font-weight: 600; font-size: 11px; color: var(--ink-2); }
+.tk:hover { background: color-mix(in srgb, var(--c) 20%, transparent); }
+.tk-stock { --c: var(--c-stock); } .tk-index { --c: var(--c-index); } .tk-forex { --c: var(--c-forex); } .tk-commodity { --c: var(--c-commodity); }
+.tk-bond { --c: var(--c-bond); } .tk-crypto { --c: var(--c-crypto); } .tk-etf { --c: var(--c-etf); }
+.hl { --c: var(--c-stock); color: var(--c); font-weight: 700; background: color-mix(in srgb, var(--c) 9%, transparent); border-radius: 3px; padding: 0 2px; }
+.hl-index { --c: var(--c-index); } .hl-forex { --c: var(--c-forex); } .hl-commodity { --c: var(--c-commodity); } .hl-bond { --c: var(--c-bond); } .hl-crypto { --c: var(--c-crypto); } .hl-etf { --c: var(--c-etf); }
+.tkpop { position: fixed; z-index: 40; display: none; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 12px 40px rgba(0,0,0,.25); padding: 10px 12px; }
+.tkpop.show { display: block; }
+.tkpop-head { display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--muted); margin-bottom: 4px; }
+.tkpop-head .x { margin-left: auto; border: 0; background: none; color: var(--muted); font-size: 18px; line-height: 1; padding: 0 2px; }
+.tkpop .tradingview-widget-container { min-height: 200px; }
+.tkpop a.orig { display: inline-block; margin-top: 6px; }
+
 /* ---------- calendar ---------- */
 .seg { display: inline-flex; background: var(--chip); border-radius: 6px; padding: 2px; }
 .seg { flex-shrink: 0; }

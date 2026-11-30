@@ -74,8 +74,9 @@
   }
 
   async function loadAll() {
-    const [n, c, m, d] = await Promise.allSettled([getJSON("data/news.json"), getJSON("data/calendar.json"), getJSON("data/meta.json"), getJSON("data/digest.json")]);
+    const [n, c, m, d, tk] = await Promise.allSettled([getJSON("data/news.json"), getJSON("data/calendar.json"), getJSON("data/meta.json"), getJSON("data/digest.json"), state.tmap ? Promise.resolve(null) : getJSON("data/tickers.json")]);
     if (d.status === "fulfilled" && d.value && d.value.generated) state.digest = d.value;
+    if (tk.status === "fulfilled" && tk.value) buildTickers(tk.value.tickers || []);
     if (n.status === "fulfilled") state.news = (n.value.items || []).filter((x) => x.title);
     if (c.status === "fulfilled") state.cal = c.value;
     if (m.status === "fulfilled") state.meta = m.value;
@@ -99,7 +100,7 @@
     if (state.tab !== "top") list = list.filter((x) => (x.cats || []).includes(state.tab));
     if (state.q) {
       const q = state.q.toLowerCase();
-      list = list.filter((x) => `${x.title} ${x.summary} ${x.title_en} ${x.summary_en} ${x.source}`.toLowerCase().includes(q));
+      list = list.filter((x) => `${x.title} ${x.summary} ${x.title_en} ${x.summary_en} ${x.source} ${(x.tickers || []).join(" ")}`.toLowerCase().includes(q));
     }
     return list;
   }
@@ -111,13 +112,67 @@
     return `<div class="meta">${isNew(it) ? '<span class="new">NEW</span>' : ""}<span class="src">${esc(it.source)}</span>${withTime ? `<span>${ago(d)}</span>` : ""}${chips}<button class="orig" data-en>原文</button><a class="orig" href="${esc(it.link)}" target="_blank" rel="noopener noreferrer">元記事 ↗</a></div><div class="en">${esc(it.title_en)}${it.summary_en ? "<br>" + esc(it.summary_en) : ""}</div>`;
   }
 
+
+  // ---------- 銘柄タグ ----------
+  const TYPE_JA = { stock: "株", index: "指数", forex: "為替", commodity: "商品", bond: "債券", crypto: "暗号資産", etf: "ETF" };
+  function buildTickers(list) {
+    state.tmap = {};
+    for (const t of list) state.tmap[t.sym] = t;
+  }
+  const tinfo = (sym) => (state.tmap && state.tmap[sym]) || { sym, type: "stock", label: sym.split(":").pop(), ja: [] };
+  function tagRow(syms) {
+    if (!syms || !syms.length) return "";
+    return `<div class="tks">${syms.slice(0, 5).map((s) => {
+      const t = tinfo(s);
+      const name = (t.ja && t.ja[0] && t.ja[0] !== t.label) ? `<small>${esc(t.ja[0])}</small>` : "";
+      return `<button class="tk tk-${t.type}" data-sym="${esc(s)}" title="${esc(TYPE_JA[t.type] || "")}：${esc(s)}"><i></i><b>${esc(t.label)}</b>${name}</button>`;
+    }).join("")}</div>`;
+  }
+  const reEsc = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  function hl(text, syms) {
+    let h = esc(text);
+    if (!syms || !syms.length || !state.tmap) return h;
+    const words = [];
+    for (const s of syms) {
+      const t = tinfo(s);
+      for (const w of [...(t.ja || []), t.label]) if (w && w.length >= 2) words.push([esc(w), t.type]);
+    }
+    if (!words.length) return h;
+    words.sort((a, b) => b[0].length - a[0].length);
+    const type = Object.fromEntries(words);
+    const rx = new RegExp(words.map((w) => reEsc(w[0])).join("|"), "g");
+    return h.replace(rx, (m) => `<span class="hl hl-${type[m]}">${m}</span>`);
+  }
+  function tvUrl(sym) {
+    const [ex, code] = sym.includes(":") ? sym.split(":") : ["", sym];
+    return `https://jp.tradingview.com/symbols/${encodeURIComponent(ex ? `${ex}-${code}` : code)}/`;
+  }
+  function openTicker(btn) {
+    const sym = btn.dataset.sym, t = tinfo(sym);
+    let pop = $("#tkpop");
+    if (!pop) { pop = document.createElement("div"); pop.id = "tkpop"; pop.className = "tkpop"; document.body.appendChild(pop); }
+    if (pop.dataset.sym === sym && pop.classList.contains("show")) { pop.classList.remove("show"); return; }
+    pop.dataset.sym = sym;
+    pop.innerHTML = `<div class="tkpop-head"><span class="tk tk-${t.type}"><i></i><b>${esc(t.label)}</b></span><span>${esc((t.ja || [])[0] || "")}・${esc(TYPE_JA[t.type] || "")}</span><button class="x" aria-label="閉じる">×</button></div>
+      <div class="tradingview-widget-container" id="tkpop-w"></div>
+      <a class="orig" href="${tvUrl(sym)}" target="_blank" rel="noopener noreferrer">TradingView でチャートを開く ↗</a>`;
+    const r = btn.getBoundingClientRect();
+    const w = Math.min(340, innerWidth - 24);
+    pop.style.width = w + "px";
+    pop.style.left = Math.max(12, Math.min(r.left, innerWidth - w - 12)) + "px";
+    pop.style.top = (r.bottom + 6 + 300 > innerHeight ? Math.max(12, r.top - 306) : r.bottom + 6) + "px";
+    pop.classList.add("show");
+    tv("#tkpop-w", "embed-widget-mini-symbol-overview.js", { symbol: sym, width: "100%", height: 200, locale: "ja", dateRange: "1M", colorTheme: matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light", isTransparent: true, autosize: false, largeChartUrl: "" });
+  }
+
   // ---------- トップ（厳選まとめ） ----------
   const srcLinks = (arr) => (arr || []).slice(0, 4).map((x) => `<a class="orig" href="${esc(x.url || x.link)}" target="_blank" rel="noopener noreferrer">${esc(x.name || x.source)} ↗</a>`).join("");
   function digestCard(x, big) {
     const t = x.time ? new Date(x.time) : null;
     return `<article class="dg ${big ? "big" : ""}">
-      <h3>${esc(x.title)}</h3>
-      ${x.summary ? `<p>${esc(x.summary)}</p>` : ""}
+      ${tagRow(x.tickers)}
+      <h3>${hl(x.title, x.tickers)}</h3>
+      ${x.summary ? `<p>${hl(x.summary, x.tickers)}</p>` : ""}
       ${x.why ? `<p class="why"><b>注目点</b>${esc(x.why)}</p>` : ""}
       <div class="meta">${t ? `<span>${ago(t)}</span>` : ""}${srcLinks(x.sources)}</div>
     </article>`;
@@ -127,7 +182,7 @@
     const cut = new Date(Date.now() - 30 * 3600e3).toISOString();
     let l = state.news.filter((x) => x.published >= cut && (!cat || (x.cats || []).includes(cat)));
     if (l.length < n) l = state.news.filter((x) => !cat || (x.cats || []).includes(cat));
-    return [...l].sort(byScore).slice(0, n).map((x) => ({ title: x.title, summary: x.summary, time: x.published, sources: [{ name: x.source, url: x.link }, ...(x.related || []).slice(0, 2).map((r) => ({ name: r.source, url: r.link }))] }));
+    return [...l].sort(byScore).slice(0, n).map((x) => ({ title: x.title, summary: x.summary, time: x.published, tickers: x.tickers, sources: [{ name: x.source, url: x.link }, ...(x.related || []).slice(0, 2).map((r) => ({ name: r.source, url: r.link }))] }));
   }
   function renderTop() {
     const el = $("#news");
@@ -141,7 +196,7 @@
     html += `<div class="dg-top">${top.map((x, i) => digestCard(x, i === 0)).join("")}</div>`;
     if (fresh) {
       const later = state.news.filter((x) => x.published > dg.generated && (x.nsrc || 1) >= 2).sort(byScore).slice(0, 4);
-      if (later.length) html += `<div class="later"><h2>まとめ以降の注目（自動）</h2>${later.map((x) => `<a href="${esc(x.link)}" target="_blank" rel="noopener noreferrer"><span>${ago(new Date(x.published))}・${esc(x.source)}</span>${esc(x.title)}</a>`).join("")}</div>`;
+      if (later.length) html += `<div class="later"><h2>まとめ以降の注目（自動）</h2>${later.map((x) => `<a href="${esc(x.link)}" target="_blank" rel="noopener noreferrer"><span>${ago(new Date(x.published))}・${esc(x.source)}</span>${hl(x.title, x.tickers)}</a>`).join("")}</div>`;
     }
     for (const [k, label] of TABS) {
       if (k === "top") continue;
@@ -169,8 +224,8 @@
       const side = b.slice(0, 4);
       rest = b.slice(4);
       html += `<div class="hero">
-        <article class="hero-main"><a href="${esc(a.link)}" target="_blank" rel="noopener noreferrer"><h3>${esc(a.title)}</h3></a>${a.summary ? `<p>${esc(a.summary)}</p>` : ""}${metaLine(a, true)}</article>
-        <div class="hero-side">${side.map((x) => `<a href="${esc(x.link)}" target="_blank" rel="noopener noreferrer"><div class="meta" style="margin:0">${isNew(x) ? '<span class="new">NEW</span>' : ""}<span class="src">${esc(x.source)}</span><span>${ago(new Date(x.published))}</span></div><h4>${esc(x.title)}</h4></a>`).join("")}</div>
+        <article class="hero-main">${tagRow(a.tickers)}<a href="${esc(a.link)}" target="_blank" rel="noopener noreferrer"><h3>${hl(a.title, a.tickers)}</h3></a>${a.summary ? `<p>${hl(a.summary, a.tickers)}</p>` : ""}${metaLine(a, true)}</article>
+        <div class="hero-side">${side.map((x) => `<a href="${esc(x.link)}" target="_blank" rel="noopener noreferrer"><div class="meta" style="margin:0">${isNew(x) ? '<span class="new">NEW</span>' : ""}<span class="src">${esc(x.source)}</span><span>${ago(new Date(x.published))}</span></div><h4>${hl(x.title, x.tickers)}</h4></a>`).join("")}</div>
       </div>`;
     }
     const today = jstParts(new Date()).ymd;
@@ -178,7 +233,7 @@
     html += `<div class="list">${page.map((it) => {
       const d = new Date(it.published); const p = jstParts(d);
       const t = p.ymd === today ? `<b>${p.hm}</b>${ago(d)}` : `<b>${Number(p.ymd.slice(5, 7))}/${Number(p.ymd.slice(8))}</b>${p.hm}`;
-      return `<article class="item"><div class="time">${t}</div><div><a class="t" href="${esc(it.link)}" target="_blank" rel="noopener noreferrer">${esc(it.title)}</a>${it.summary ? `<p>${esc(it.summary)}</p>` : ""}${metaLine(it, false)}</div></article>`;
+      return `<article class="item"><div class="time">${t}</div><div>${tagRow(it.tickers)}<a class="t" href="${esc(it.link)}" target="_blank" rel="noopener noreferrer">${hl(it.title, it.tickers)}</a>${it.summary ? `<p>${hl(it.summary, it.tickers)}</p>` : ""}${metaLine(it, false)}</div></article>`;
     }).join("")}</div>`;
     if (rest.length > state.shown) html += `<button class="more" id="more">さらに表示（残り ${rest.length - state.shown}件）</button>`;
     el.innerHTML = html;
@@ -391,8 +446,11 @@
 
   // ---------- イベント ----------
   document.addEventListener("click", (e) => {
+    const tkb = e.target.closest("button.tk");
+    if (tkb) { e.preventDefault(); openTicker(tkb); return; }
+    if (e.target.closest("#tkpop .x") || (!e.target.closest("#tkpop") && $("#tkpop"))) $("#tkpop")?.classList.remove("show");
     const t = e.target.closest("[data-tab]");
-    if (t) { e.preventDefault(); state.tab = t.dataset.tab; state.shown = PAGE; state.q = ""; $("#q").value = ""; history.replaceState(null, "", `#${state.tab}`); renderTabs(); renderNews(); scrollTo({ top: 0 }); return; }
+    if (t) { $("#tkpop")?.classList.remove("show"); e.preventDefault(); state.tab = t.dataset.tab; state.shown = PAGE; state.q = ""; $("#q").value = ""; history.replaceState(null, "", `#${state.tab}`); renderTabs(); renderNews(); scrollTo({ top: 0 }); return; }
     if (e.target.closest("[data-en]")) { e.target.closest("article, .hero-main").classList.toggle("show-en"); return; }
     if (e.target.id === "more") { state.shown += PAGE; renderNews(); return; }
     const cf = e.target.closest("#calFilter button");

@@ -1,0 +1,1129 @@
+{
+"_comment": "銘柄タグの辞書。sym は TradingView の銘柄コード、ja は本文で色付けする日本語名、en は英語見出しから見つける正規表現。type: stock/index/forex/commodity/bond/crypto/etf",
+"tickers": [
+{
+"sym": "NASDAQ:NVDA",
+"type": "stock",
+"label": "NVDA",
+"ja": [
+"エヌビディア",
+"NVIDIA",
+"Nvidia"
+],
+"en": "nvidia"
+},
+{
+"sym": "NASDAQ:AAPL",
+"type": "stock",
+"label": "AAPL",
+"ja": [
+"アップル",
+"Apple"
+],
+"en": "apple(?! ?tv)"
+},
+{
+"sym": "NASDAQ:MSFT",
+"type": "stock",
+"label": "MSFT",
+"ja": [
+"マイクロソフト",
+"Microsoft"
+],
+"en": "microsoft"
+},
+{
+"sym": "NASDAQ:AMZN",
+"type": "stock",
+"label": "AMZN",
+"ja": [
+"アマゾン",
+"Amazon"
+],
+"en": "amazon"
+},
+{
+"sym": "NASDAQ:GOOGL",
+"type": "stock",
+"label": "GOOGL",
+"ja": [
+"アルファベット",
+"グーグル",
+"Google",
+"Alphabet"
+],
+"en": "alphabet|google"
+},
+{
+"sym": "NASDAQ:META",
+"type": "stock",
+"label": "META",
+"ja": [
+"メタ・プラットフォームズ",
+"Meta"
+],
+"en": "meta platforms|\\bmeta\\b(?=.{0,40}(stock|share|ai|zuckerberg|facebook|instagram))|facebook|zuckerberg"
+},
+{
+"sym": "NASDAQ:TSLA",
+"type": "stock",
+"label": "TSLA",
+"ja": [
+"テスラ",
+"Tesla"
+],
+"en": "tesla"
+},
+{
+"sym": "NASDAQ:AVGO",
+"type": "stock",
+"label": "AVGO",
+"ja": [
+"ブロードコム",
+"Broadcom"
+],
+"en": "broadcom"
+},
+{
+"sym": "NASDAQ:AMD",
+"type": "stock",
+"label": "AMD",
+"ja": [
+"AMD",
+"アドバンスト・マイクロ・デバイセズ"
+],
+"en": "\\bamd\\b|advanced micro devices"
+},
+{
+"sym": "NASDAQ:INTC",
+"type": "stock",
+"label": "INTC",
+"ja": [
+"インテル",
+"Intel"
+],
+"en": "\\bintel\\b"
+},
+{
+"sym": "NASDAQ:MU",
+"type": "stock",
+"label": "MU",
+"ja": [
+"マイクロン",
+"Micron"
+],
+"en": "micron"
+},
+{
+"sym": "NASDAQ:MRVL",
+"type": "stock",
+"label": "MRVL",
+"ja": [
+"マーベル・テクノロジー",
+"マーベル",
+"Marvell"
+],
+"en": "marvell"
+},
+{
+"sym": "NASDAQ:MCHP",
+"type": "stock",
+"label": "MCHP",
+"ja": [
+"マイクロチップ・テクノロジー",
+"マイクロチップ",
+"Microchip"
+],
+"en": "microchip"
+},
+{
+"sym": "NASDAQ:LITE",
+"type": "stock",
+"label": "LITE",
+"ja": [
+"ルメンタム",
+"Lumentum"
+],
+"en": "lumentum"
+},
+{
+"sym": "NASDAQ:QCOM",
+"type": "stock",
+"label": "QCOM",
+"ja": [
+"クアルコム",
+"Qualcomm"
+],
+"en": "qualcomm"
+},
+{
+"sym": "NYSE:TSM",
+"type": "stock",
+"label": "TSM",
+"ja": [
+"TSMC",
+"台湾積体電路製造"
+],
+"en": "\\btsmc\\b|taiwan semiconductor"
+},
+{
+"sym": "NASDAQ:ASML",
+"type": "stock",
+"label": "ASML",
+"ja": [
+"ASML"
+],
+"en": "\\basml\\b"
+},
+{
+"sym": "NYSE:ORCL",
+"type": "stock",
+"label": "ORCL",
+"ja": [
+"オラクル",
+"Oracle"
+],
+"en": "oracle"
+},
+{
+"sym": "NYSE:CRM",
+"type": "stock",
+"label": "CRM",
+"ja": [
+"セールスフォース",
+"Salesforce"
+],
+"en": "salesforce"
+},
+{
+"sym": "NASDAQ:ADBE",
+"type": "stock",
+"label": "ADBE",
+"ja": [
+"アドビ",
+"Adobe"
+],
+"en": "adobe"
+},
+{
+"sym": "NASDAQ:NFLX",
+"type": "stock",
+"label": "NFLX",
+"ja": [
+"ネットフリックス",
+"Netflix"
+],
+"en": "netflix"
+},
+{
+"sym": "NYSE:PLTR",
+"type": "stock",
+"label": "PLTR",
+"ja": [
+"パランティア",
+"Palantir"
+],
+"en": "palantir"
+},
+{
+"sym": "NASDAQ:COIN",
+"type": "stock",
+"label": "COIN",
+"ja": [
+"コインベース",
+"Coinbase"
+],
+"en": "coinbase"
+},
+{
+"sym": "NASDAQ:MSTR",
+"type": "stock",
+"label": "MSTR",
+"ja": [
+"ストラテジー",
+"マイクロストラテジー",
+"MicroStrategy"
+],
+"en": "microstrategy|strategy inc|\\bmstr\\b"
+},
+{
+"sym": "NASDAQ:HOOD",
+"type": "stock",
+"label": "HOOD",
+"ja": [
+"ロビンフッド",
+"Robinhood"
+],
+"en": "robinhood"
+},
+{
+"sym": "NYSE:JPM",
+"type": "stock",
+"label": "JPM",
+"ja": [
+"JPモルガン",
+"JPMorgan"
+],
+"en": "jpmorgan|jp morgan"
+},
+{
+"sym": "NYSE:GS",
+"type": "stock",
+"label": "GS",
+"ja": [
+"ゴールドマン・サックス",
+"ゴールドマン",
+"Goldman"
+],
+"en": "goldman"
+},
+{
+"sym": "NYSE:MS",
+"type": "stock",
+"label": "MS",
+"ja": [
+"モルガン・スタンレー",
+"Morgan Stanley"
+],
+"en": "morgan stanley"
+},
+{
+"sym": "NYSE:BAC",
+"type": "stock",
+"label": "BAC",
+"ja": [
+"バンク・オブ・アメリカ",
+"Bank of America"
+],
+"en": "bank of america|bofa"
+},
+{
+"sym": "NYSE:WFC",
+"type": "stock",
+"label": "WFC",
+"ja": [
+"ウェルズ・ファーゴ",
+"Wells Fargo"
+],
+"en": "wells fargo"
+},
+{
+"sym": "NYSE:C",
+"type": "stock",
+"label": "C",
+"ja": [
+"シティグループ",
+"Citigroup"
+],
+"en": "citigroup|citi\\b"
+},
+{
+"sym": "NYSE:BLK",
+"type": "stock",
+"label": "BLK",
+"ja": [
+"ブラックロック",
+"BlackRock"
+],
+"en": "blackrock"
+},
+{
+"sym": "NYSE:BRK.B",
+"type": "stock",
+"label": "BRK.B",
+"ja": [
+"バークシャー・ハサウェイ",
+"バークシャー",
+"Berkshire"
+],
+"en": "berkshire"
+},
+{
+"sym": "NYSE:V",
+"type": "stock",
+"label": "V",
+"ja": [
+"ビザ",
+"Visa"
+],
+"en": "\\bvisa\\b(?! (rules|program|holders|applic))"
+},
+{
+"sym": "NYSE:MA",
+"type": "stock",
+"label": "MA",
+"ja": [
+"マスターカード",
+"Mastercard"
+],
+"en": "mastercard"
+},
+{
+"sym": "NYSE:WMT",
+"type": "stock",
+"label": "WMT",
+"ja": [
+"ウォルマート",
+"Walmart"
+],
+"en": "walmart"
+},
+{
+"sym": "NASDAQ:COST",
+"type": "stock",
+"label": "COST",
+"ja": [
+"コストコ",
+"Costco"
+],
+"en": "costco"
+},
+{
+"sym": "NYSE:LLY",
+"type": "stock",
+"label": "LLY",
+"ja": [
+"イーライリリー",
+"Eli Lilly"
+],
+"en": "eli lilly|\\blilly\\b"
+},
+{
+"sym": "NYSE:NVO",
+"type": "stock",
+"label": "NVO",
+"ja": [
+"ノボ・ノルディスク",
+"Novo Nordisk"
+],
+"en": "novo nordisk"
+},
+{
+"sym": "NYSE:UNH",
+"type": "stock",
+"label": "UNH",
+"ja": [
+"ユナイテッドヘルス",
+"UnitedHealth"
+],
+"en": "unitedhealth"
+},
+{
+"sym": "NYSE:PFE",
+"type": "stock",
+"label": "PFE",
+"ja": [
+"ファイザー",
+"Pfizer"
+],
+"en": "pfizer"
+},
+{
+"sym": "NYSE:XOM",
+"type": "stock",
+"label": "XOM",
+"ja": [
+"エクソンモービル",
+"Exxon"
+],
+"en": "exxon"
+},
+{
+"sym": "NYSE:CVX",
+"type": "stock",
+"label": "CVX",
+"ja": [
+"シェブロン",
+"Chevron"
+],
+"en": "chevron"
+},
+{
+"sym": "NYSE:BA",
+"type": "stock",
+"label": "BA",
+"ja": [
+"ボーイング",
+"Boeing"
+],
+"en": "boeing"
+},
+{
+"sym": "NYSE:DIS",
+"type": "stock",
+"label": "DIS",
+"ja": [
+"ディズニー",
+"Disney"
+],
+"en": "disney"
+},
+{
+"sym": "NYSE:NKE",
+"type": "stock",
+"label": "NKE",
+"ja": [
+"ナイキ",
+"Nike"
+],
+"en": "\\bnike\\b"
+},
+{
+"sym": "NASDAQ:SBUX",
+"type": "stock",
+"label": "SBUX",
+"ja": [
+"スターバックス",
+"Starbucks"
+],
+"en": "starbucks"
+},
+{
+"sym": "NYSE:UBER",
+"type": "stock",
+"label": "UBER",
+"ja": [
+"ウーバー",
+"Uber"
+],
+"en": "\\buber\\b"
+},
+{
+"sym": "NYSE:F",
+"type": "stock",
+"label": "F",
+"ja": [
+"フォード",
+"Ford"
+],
+"en": "\\bford\\b(?! foundation)"
+},
+{
+"sym": "NYSE:GM",
+"type": "stock",
+"label": "GM",
+"ja": [
+"ゼネラル・モーターズ",
+"GM"
+],
+"en": "general motors|\\bgm\\b"
+},
+{
+"sym": "NASDAQ:SMCI",
+"type": "stock",
+"label": "SMCI",
+"ja": [
+"スーパー・マイクロ",
+"Super Micro"
+],
+"en": "super micro|supermicro"
+},
+{
+"sym": "NYSE:DELL",
+"type": "stock",
+"label": "DELL",
+"ja": [
+"Dell"
+],
+"en": "\\bdell\\b"
+},
+{
+"sym": "NYSE:IBM",
+"type": "stock",
+"label": "IBM",
+"ja": [
+"IBM"
+],
+"en": "\\bibm\\b"
+},
+{
+"sym": "NASDAQ:PYPL",
+"type": "stock",
+"label": "PYPL",
+"ja": [
+"ペイパル",
+"PayPal"
+],
+"en": "paypal"
+},
+{
+"sym": "NYSE:BABA",
+"type": "stock",
+"label": "BABA",
+"ja": [
+"アリババ",
+"Alibaba"
+],
+"en": "alibaba"
+},
+{
+"sym": "HKEX:700",
+"type": "stock",
+"label": "0700",
+"ja": [
+"テンセント",
+"Tencent"
+],
+"en": "tencent"
+},
+{
+"sym": "NASDAQ:PDD",
+"type": "stock",
+"label": "PDD",
+"ja": [
+"PDD",
+"拼多多",
+"Temu"
+],
+"en": "\\bpdd\\b|pinduoduo|temu"
+},
+{
+"sym": "OTC:BYDDY",
+"type": "stock",
+"label": "BYD",
+"ja": [
+"BYD",
+"比亜迪"
+],
+"en": "\\bbyd\\b"
+},
+{
+"sym": "NYSE:SONY",
+"type": "stock",
+"label": "SONY",
+"ja": [
+"ソニー",
+"Sony"
+],
+"en": "\\bsony\\b"
+},
+{
+"sym": "TSE:7203",
+"type": "stock",
+"label": "7203",
+"ja": [
+"トヨタ自動車",
+"トヨタ",
+"Toyota"
+],
+"en": "toyota"
+},
+{
+"sym": "TSE:9984",
+"type": "stock",
+"label": "9984",
+"ja": [
+"ソフトバンクグループ",
+"ソフトバンク",
+"SoftBank"
+],
+"en": "softbank"
+},
+{
+"sym": "TSE:8035",
+"type": "stock",
+"label": "8035",
+"ja": [
+"東京エレクトロン",
+"Tokyo Electron"
+],
+"en": "tokyo electron"
+},
+{
+"sym": "TSE:6857",
+"type": "stock",
+"label": "6857",
+"ja": [
+"アドバンテスト",
+"Advantest"
+],
+"en": "advantest"
+},
+{
+"sym": "TSE:6501",
+"type": "stock",
+"label": "6501",
+"ja": [
+"日立製作所",
+"日立",
+"Hitachi"
+],
+"en": "hitachi"
+},
+{
+"sym": "TSE:8306",
+"type": "stock",
+"label": "8306",
+"ja": [
+"三菱UFJ",
+"MUFG"
+],
+"en": "\\bmufg\\b|mitsubishi ufj"
+},
+{
+"sym": "TSE:8058",
+"type": "stock",
+"label": "8058",
+"ja": [
+"三菱商事",
+"Mitsubishi Corp"
+],
+"en": "mitsubishi corp"
+},
+{
+"sym": "TSE:8001",
+"type": "stock",
+"label": "8001",
+"ja": [
+"伊藤忠商事",
+"伊藤忠",
+"Itochu"
+],
+"en": "itochu"
+},
+{
+"sym": "TSE:9983",
+"type": "stock",
+"label": "9983",
+"ja": [
+"ファーストリテイリング",
+"ユニクロ"
+],
+"en": "fast retailing|uniqlo"
+},
+{
+"sym": "TSE:7974",
+"type": "stock",
+"label": "7974",
+"ja": [
+"任天堂",
+"Nintendo"
+],
+"en": "nintendo"
+},
+{
+"sym": "KRX:005930",
+"type": "stock",
+"label": "005930",
+"ja": [
+"サムスン電子",
+"サムスン",
+"Samsung"
+],
+"en": "samsung"
+},
+{
+"sym": "KRX:000660",
+"type": "stock",
+"label": "000660",
+"ja": [
+"SKハイニックス",
+"SK Hynix"
+],
+"en": "sk hynix"
+},
+{
+"sym": "EURONEXT:MC",
+"type": "stock",
+"label": "MC",
+"ja": [
+"LVMH",
+"ルイ・ヴィトン"
+],
+"en": "lvmh|louis vuitton"
+},
+{
+"sym": "SP:SPX",
+"type": "index",
+"label": "S&P500",
+"ja": [
+"S&P500",
+"S&P 500",
+"S&P"
+],
+"en": "s&p 500|s&p500|\\bs&p\\b"
+},
+{
+"sym": "NASDAQ:NDX",
+"type": "index",
+"label": "NDX",
+"ja": [
+"ナスダック",
+"Nasdaq"
+],
+"en": "nasdaq"
+},
+{
+"sym": "DJ:DJI",
+"type": "index",
+"label": "DJI",
+"ja": [
+"ダウ平均",
+"ダウ",
+"NYダウ"
+],
+"en": "\\bdow\\b|dow jones"
+},
+{
+"sym": "TVC:NI225",
+"type": "index",
+"label": "日経225",
+"ja": [
+"日経平均",
+"日経225",
+"日本株"
+],
+"en": "nikkei"
+},
+{
+"sym": "TVC:TOPIX",
+"type": "index",
+"label": "TOPIX",
+"ja": [
+"TOPIX"
+],
+"en": "topix"
+},
+{
+"sym": "TVC:KOSPI",
+"type": "index",
+"label": "KOSPI",
+"ja": [
+"KOSPI",
+"韓国株",
+"韓国総合株価指数"
+],
+"en": "kospi|south korean (stocks|shares)|korea(n)? stock"
+},
+{
+"sym": "TVC:HSI",
+"type": "index",
+"label": "HSI",
+"ja": [
+"ハンセン指数",
+"香港株"
+],
+"en": "hang seng|hong kong stocks"
+},
+{
+"sym": "SSE:000001",
+"type": "index",
+"label": "上海総合",
+"ja": [
+"上海総合指数",
+"上海総合",
+"中国株"
+],
+"en": "shanghai composite|china stocks|chinese stocks"
+},
+{
+"sym": "BSE:SENSEX",
+"type": "index",
+"label": "SENSEX",
+"ja": [
+"インド株",
+"SENSEX",
+"センセックス"
+],
+"en": "sensex|nifty|indian (shares|stocks)|india stock"
+},
+{
+"sym": "XETR:DAX",
+"type": "index",
+"label": "DAX",
+"ja": [
+"DAX",
+"ドイツ株"
+],
+"en": "\\bdax\\b"
+},
+{
+"sym": "TVC:UKX",
+"type": "index",
+"label": "FTSE100",
+"ja": [
+"FTSE"
+],
+"en": "ftse"
+},
+{
+"sym": "TVC:SX5E",
+"type": "index",
+"label": "STOXX50",
+"ja": [
+"ユーロ・ストックス",
+"欧州株"
+],
+"en": "stoxx|european (stocks|shares)"
+},
+{
+"sym": "TVC:VIX",
+"type": "index",
+"label": "VIX",
+"ja": [
+"VIX",
+"恐怖指数"
+],
+"en": "\\bvix\\b"
+},
+{
+"sym": "FX_IDC:USDJPY",
+"type": "forex",
+"label": "USDJPY",
+"ja": [
+"ドル円",
+"円相場",
+"円安",
+"円高"
+],
+"en": "\\byen\\b|usd/jpy"
+},
+{
+"sym": "TVC:DXY",
+"type": "forex",
+"label": "DXY",
+"ja": [
+"ドル指数",
+"ドル高",
+"ドル安"
+],
+"en": "\\bdollar\\b"
+},
+{
+"sym": "FX:EURUSD",
+"type": "forex",
+"label": "EURUSD",
+"ja": [
+"ユーロ"
+],
+"en": "\\beuro\\b(?!pe)"
+},
+{
+"sym": "FX_IDC:USDINR",
+"type": "forex",
+"label": "USDINR",
+"ja": [
+"ルピー"
+],
+"en": "rupee"
+},
+{
+"sym": "FX_IDC:USDCNY",
+"type": "forex",
+"label": "USDCNY",
+"ja": [
+"人民元",
+"元相場"
+],
+"en": "yuan|renminbi"
+},
+{
+"sym": "FX:GBPUSD",
+"type": "forex",
+"label": "GBPUSD",
+"ja": [
+"ポンド"
+],
+"en": "sterling|\\bpound\\b"
+},
+{
+"sym": "TVC:USOIL",
+"type": "commodity",
+"label": "WTI",
+"ja": [
+"原油",
+"WTI",
+"石油"
+],
+"en": "\\boil\\b|crude|\\bwti\\b"
+},
+{
+"sym": "TVC:UKOIL",
+"type": "commodity",
+"label": "ブレント",
+"ja": [
+"ブレント"
+],
+"en": "brent"
+},
+{
+"sym": "TVC:GOLD",
+"type": "commodity",
+"label": "金",
+"ja": [
+"金価格",
+"金相場",
+"金ETF",
+"ゴールド"
+],
+"en": "\\bgold\\b(?!man)"
+},
+{
+"sym": "TVC:SILVER",
+"type": "commodity",
+"label": "銀",
+"ja": [
+"銀価格",
+"シルバー"
+],
+"en": "\\bsilver\\b"
+},
+{
+"sym": "COMEX:HG1!",
+"type": "commodity",
+"label": "銅",
+"ja": [
+"銅"
+],
+"en": "\\bcopper\\b"
+},
+{
+"sym": "NYMEX:NG1!",
+"type": "commodity",
+"label": "天然ガス",
+"ja": [
+"天然ガス",
+"LNG"
+],
+"en": "natural gas|\\blng\\b"
+},
+{
+"sym": "TVC:US10Y",
+"type": "bond",
+"label": "US10Y",
+"ja": [
+"米国債",
+"米10年債",
+"米金利"
+],
+"en": "treasur(y|ies)|u\\.s\\. yields?|10-year yield"
+},
+{
+"sym": "TVC:JP10Y",
+"type": "bond",
+"label": "JP10Y",
+"ja": [
+"日本国債",
+"国債利回り",
+"JGB"
+],
+"en": "\\bjgbs?\\b|japan(ese)? government bond|japan.{0,20}bond"
+},
+{
+"sym": "BITSTAMP:BTCUSD",
+"type": "crypto",
+"label": "BTC",
+"ja": [
+"ビットコイン",
+"Bitcoin"
+],
+"en": "bitcoin|\\bbtc\\b"
+},
+{
+"sym": "BITSTAMP:ETHUSD",
+"type": "crypto",
+"label": "ETH",
+"ja": [
+"イーサリアム",
+"イーサ",
+"Ethereum"
+],
+"en": "ethereum|\\bether\\b|\\beth\\b"
+},
+{
+"sym": "BINANCE:SOLUSDT",
+"type": "crypto",
+"label": "SOL",
+"ja": [
+"ソラナ",
+"Solana"
+],
+"en": "solana"
+},
+{
+"sym": "BITSTAMP:XRPUSD",
+"type": "crypto",
+"label": "XRP",
+"ja": [
+"XRP",
+"リップル"
+],
+"en": "\\bxrp\\b|ripple"
+},
+{
+"sym": "BINANCE:BNBUSDT",
+"type": "crypto",
+"label": "BNB",
+"ja": [
+"バイナンス",
+"BNB"
+],
+"en": "binance|\\bbnb\\b"
+},
+{
+"sym": "BINANCE:ZECUSDT",
+"type": "crypto",
+"label": "ZEC",
+"ja": [
+"ZEC",
+"ジーキャッシュ"
+],
+"en": "\\bzec\\b|zcash"
+},
+{
+"sym": "BYBIT:HYPEUSDT",
+"type": "crypto",
+"label": "HYPE",
+"ja": [
+"HYPE",
+"ハイパーリキッド"
+],
+"en": "\\bhype\\b|hyperliquid"
+},
+{
+"sym": "NASDAQ:QQQ",
+"type": "etf",
+"label": "QQQ",
+"ja": [
+"QQQ"
+],
+"en": "\\bqqq\\b"
+},
+{
+"sym": "AMEX:SPY",
+"type": "etf",
+"label": "SPY",
+"ja": [
+"SPY"
+],
+"en": "\\bspy\\b"
+},
+{
+"sym": "AMEX:GLD",
+"type": "etf",
+"label": "GLD",
+"ja": [
+"GLD"
+],
+"en": "\\bgld\\b"
+},
+{
+"sym": "NASDAQ:IBIT",
+"type": "etf",
+"label": "IBIT",
+"ja": [
+"IBIT"
+],
+"en": "\\bibit\\b"
+},
+{
+"sym": "AMEX:IHE",
+"type": "etf",
+"label": "IHE",
+"ja": [
+"IHE"
+],
+"en": "\\bihe\\b"
+}
+]
+}

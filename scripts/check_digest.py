@@ -30,6 +30,9 @@ def main():
             errs.append(f"{where}: title が長すぎます（{len(item['title'])}字）")
         if len(item.get("summary", "")) > 190:
             errs.append(f"{where}: summary が長すぎます（{len(item['summary'])}字）")
+        tk = item.get("tickers", [])
+        if not isinstance(tk, list) or any(not isinstance(x, str) or ":" not in x for x in tk):
+            errs.append(f"{where}: tickers は [\"NASDAQ:NVDA\"] の形で")
         for s in item.get("sources", []):
             if not str(s.get("url", "")).startswith("http") or not s.get("name"):
                 errs.append(f"{where}: sources の形が不正です")
