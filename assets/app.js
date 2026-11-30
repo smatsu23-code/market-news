@@ -224,7 +224,10 @@
     const top = newest(fresh && dg.top?.length ? dg.top : autoPick(null, 6));
     html += `<div class="dg-top">${top.map((x, i) => digestCard(x, i === 0)).join("")}</div>`;
     if (fresh) {
-      const later = state.news.filter((x) => x.published > dg.generated && (x.major || (x.nsrc || 1) >= 3)).sort(byScore).slice(0, 5).sort((a, b) => b.published.localeCompare(a.published));
+      const perSrc = {};
+      const later = state.news.filter((x) => x.published > dg.generated && ((x.major && (x.nsrc || 1) >= 2) || (x.nsrc || 1) >= 3))
+        .sort(byScore).filter((x) => (perSrc[x.source] = (perSrc[x.source] || 0) + 1) <= 2).slice(0, 5)
+        .sort((a, b) => b.published.localeCompare(a.published));
       if (later.length) html += `<div class="later"><h2>まとめ以降の注目（自動）</h2>${later.map((x) => `<a href="${esc(x.link)}" target="_blank" rel="noopener noreferrer"><span class="lt-meta">${ago(new Date(x.published))}・${esc(x.source)}</span>${hl(x.title, x.tickers)}</a>`).join("")}</div>`;
     }
     for (const [k, label] of TABS) {
