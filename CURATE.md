@@ -18,7 +18,7 @@
    - `title`：40字以内。何が起きたかが一目でわかる見出し
    - `summary`：2〜3文、150字以内。素材にある事実だけを書く。素材にない数字や理由を足さない
    - `why`：top のみ。投資家にとっての注目点を60字以内（任意）
-   - `sources`：素材の `link` と `related` から最大3件 `{"name": 媒体名, "url": URL}`。大手媒体を先に
+   - `sources`：素材の `link` と `related` から最大3件（http で始まる URL だけ） `{"name": 媒体名, "url": URL}`。大手媒体を先に
    - `time`：素材の `published` をそのまま
    - `overview`：今日の相場の要点を2〜3文、200字以内。予定（雇用統計・CPI・FOMC など）が近ければ触れる
 5. `data/digest.json` に下の形で保存し、`python3 scripts/check_digest.py` で検査する（エラーが出たら直す）

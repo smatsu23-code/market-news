@@ -173,14 +173,17 @@ def local(tag: str) -> str:
 
 
 def child_text(el, *names):
-    for c in el:
-        if local(c.tag) in names:
-            if local(c.tag) == "link" and c.get("href"):
+    """names の順に優先して子要素の文字列を返す（link は guid より優先）。"""
+    for name in names:
+        for c in el:
+            if local(c.tag) != name:
+                continue
+            if name == "link" and c.get("href"):
                 if c.get("rel", "alternate") == "alternate":
                     return c.get("href")
                 continue
             t = (c.text or "").strip()
-            if t:
+            if t and (name != "guid" or t.startswith("http")):
                 return t
     return ""
 
@@ -715,9 +718,11 @@ def main():
     log("ニュース取得中…")
     fresh, feed_status = collect()
 
-    # 既に訳したものはタブ情報だけ更新
+    # 既に訳したものはタブ情報（と壊れたリンク）だけ更新
     for iid, it in fresh.items():
         if iid in known:
+            if not known[iid].get("link", "").startswith("http"):
+                known[iid]["link"] = it["link"]
             for c in it["cats"]:
                 if c not in known[iid]["cats"]:
                     known[iid]["cats"].append(c)
@@ -759,7 +764,13 @@ def main():
         lead = topics.get(c)
         if it.get("lead") or lead is None:
             topics[c] = it
-    cand = sorted(topics.values(), key=lambda x: x.get("score", 0), reverse=True)[:350]
+    ranked = sorted((t for t in topics.values() if not JUNK_RE.search(t["title_en"])), key=lambda x: x.get("score", 0), reverse=True)
+    cand, seen_ids = ranked[:300], {t["id"] for t in ranked[:300]}
+    for c in CATEGORIES:  # 記事の少ないカテゴリも素材が足りるように各15件は入れる
+        for t in [t for t in ranked if c in t.get("cats", [])][:15]:
+            if t["id"] not in seen_ids:
+                cand.append(t)
+                seen_ids.add(t["id"])
     save_json(DATA / "pool.json", {"updated": iso(NOW), "note": "CURATE.md の手順で Claude が digest.json を作るための素材", "topics": [
         {"id": t["id"], "score": t.get("score"), "nsrc": t.get("nsrc"), "published": t["published"], "source": t["source"],
          "title_en": t["title_en"], "summary_en": t.get("summary_en", ""), "title_ja": t.get("title", ""),
