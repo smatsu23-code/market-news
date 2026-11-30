@@ -74,7 +74,7 @@ KEYWORDS = {
     "stocks": r"stocks?|shares|equit(y|ies)|s&p 500|s&p|nasdaq|dow jones|the dow|wall street|earnings|profit|revenue|guidance|rally|sell-?off|russell 2000|buybacks?|dividends?",
 }
 # 記事ではない株価ページ等（Google News 経由で混ざる）を除く
-JUNK_RE = re.compile(r"interactive stock chart|stock price (&|and) (latest )?news|stock price,? (quote|news|history)|historical (prices|data)|\| (quote|stock quote)|\([A-Z0-9]{1,8}\.[A-Z]{1,3}\)\s*(\||$)|^[A-Z]{3,6}\d{6}[CP]\d{8}", re.I)
+JUNK_RE = re.compile(r"interactive stock chart|profile and biography|returns chart|seasonal returns|stock forecast|price prediction|stock price (&|and) (latest )?news|stock price,? (quote|news|history)|historical (prices|data)|\| (quote|stock quote)|\([A-Z0-9]{1,8}\.[A-Z]{1,3}\)\s*(\||$)|^[A-Z]{3,6}\d{6}[CP]\d{8}", re.I)
 KEYWORD_RE = {k: re.compile(r"(?<![\w$])(" + v + r")(?![\w])", re.I) for k, v in KEYWORDS.items()}
 
 
@@ -214,6 +214,8 @@ def classify(text: str, base: str):
     cats = []
     if base in CATEGORIES:
         cats.append(base)
+    elif base == "top":
+        pass
     for k, rx in KEYWORD_RE.items():
         if k not in cats and rx.search(text):
             cats.append(k)
@@ -255,6 +257,7 @@ def collect():
             # 「見出し - 媒体名」の形
             if " - " in title:
                 title, source = title.rsplit(" - ", 1)
+                source = {"Bloomberg.com": "Bloomberg", "The Wall Street Journal": "WSJ", "Financial Times": "Financial Times", "AP News": "Associated Press"}.get(source.strip(), source.strip())
             elif e["src"]:
                 source = e["src"]
             desc = ""  # Google News の説明文は見出しの繰り返しなので使わない
@@ -286,6 +289,79 @@ def collect():
             "priority": feed.get("priority", 1),
         }
     return items, status
+
+
+# ---------------------------------------------------------------- 重複まとめと重要度
+STOP = set("""a an the and or of to in on for with at by from as is are was were be been its it this that after
+before over under amid into about than more most new says say said will would could may might up down out
+not no but has have had he she they we you their his her our your how why what when who which while
+vs per via just also now ahead first week year years day today report reports""".split())
+
+
+# 信頼度の高い媒体（重要度の計算で重く数える）
+MAJOR = {s.lower() for s in """Reuters|Bloomberg|Bloomberg.com|CNBC|WSJ|The Wall Street Journal|Financial Times|MarketWatch|Barron's|
+The Economist|Nikkei Asia|Associated Press|AP News|Yahoo Finance|Federal Reserve|Fortune|Axios|Business Insider|
+The New York Times|The Washington Post|CoinDesk|The Block|Cointelegraph|Investing.com|Morningstar|Seeking Alpha|BBC|
+The Guardian|Forbes|Kiplinger|ETF.com|ETF Trends|Benzinga|Politico|Semafor|Fox Business|CNN|NPR|Al Jazeera|
+South China Morning Post|The Japan Times|Kyodo News|Caixin Global|Handelsblatt|Le Monde|Investopedia|Decrypt""".replace("\n", "").split("|")}
+
+
+def is_major(src: str) -> bool:
+    return src.lower().strip() in MAJOR
+
+
+def tokens(t: str):
+    return {w for w in re.findall(r"[a-z0-9$%.]+", t.lower()) if len(w) > 2 and w not in STOP}
+
+
+def score_and_cluster(items):
+    """似た見出しを同じ話題としてまとめ、報じた媒体の数・優先度・新しさで重要度を付ける。"""
+    its = sorted(items, key=lambda x: x["published"], reverse=True)
+    clusters = []  # [tokens, [items]]
+    for it in its:
+        tk = tokens(it["title_en"])
+        if not tk:
+            continue
+        best, best_j = None, 0.0
+        for c in clusters:
+            inter = len(tk & c[0])
+            if inter < 3:
+                continue
+            j = inter / len(tk | c[0])
+            if j > best_j:
+                best, best_j = c, j
+        if best is not None and best_j >= 0.34:
+            best[1].append(it)
+            best[0] |= tk
+        else:
+            clusters.append([set(tk), [it]])
+    now_h = NOW.timestamp() / 3600
+    for _, members in clusters:
+        srcs = []
+        for m in members:
+            if m["source"] not in srcs:
+                srcs.append(m["source"])
+        lead = max(members, key=lambda m: (bool(m.get("title")), is_major(m["source"]), m.get("priority", 2), len(m.get("summary_en") or "")))
+        age = now_h - dt.datetime.fromisoformat(lead["published"].replace("Z", "+00:00")).timestamp() / 3600
+        weight = sum(1.0 if is_major(x) else 0.35 for x in srcs)
+        sc = 2.5 * min(weight, 6) + lead.get("priority", 2) + max(0.0, 4 - age / 6) - (0 if is_major(lead["source"]) else 2)
+        cats = []
+        for m in members:
+            for c in m.get("cats", []):
+                if c not in cats:
+                    cats.append(c)
+        rel = [{"source": m["source"], "link": m["link"]} for m in members if m is not lead][:6]
+        for m in members:
+            m["cluster"] = lead["id"]
+            m["score"] = round(sc, 2)
+            m["nsrc"] = len(srcs)
+        lead["lead"] = True
+        lead["related"] = rel
+        lead["cats"] = cats[:5]
+        for m in members:
+            if m is not lead:
+                m["lead"] = False
+    return clusters
 
 
 # ---------------------------------------------------------------- 翻訳
@@ -415,7 +491,7 @@ def pick_round_robin(pending, budget):
     order = ["top"] + CATEGORIES
     for c in order:
         q = [it for it in pending if (it["cats"][0] if it["cats"] else "top") == c]
-        q.sort(key=lambda x: (x["priority"], x["published"]), reverse=True)
+        q.sort(key=lambda x: (x.get("score", 0), x["published"]), reverse=True)
         queues[c] = q
     chosen, used, seen = [], 0, set()
     progress = True
@@ -651,8 +727,16 @@ def main():
     pending = {k: v for k, v in pending.items() if v["published"] >= pend_cut}
     log(f"新着（未翻訳）{len(pending)}件")
 
+    # 同じ話題をまとめ、各話題の代表記事だけを翻訳対象にする
+    recent_cut = iso(NOW - dt.timedelta(hours=PENDING_HOURS))
+    pool = [it for it in known.values() if it["published"] >= recent_cut] + list(pending.values())
+    score_and_cluster(pool)
+    translated_clusters = {it["cluster"] for it in known.values() if it.get("cluster") and it["published"] >= recent_cut}
+    to_translate = [it for it in pending.values() if it.get("lead") and it["cluster"] not in translated_clusters]
+    log(f"話題 {len({it.get('cluster') for it in pool})}件（翻訳候補 {len(to_translate)}件）")
+
     stats = {}
-    done = translate_items(list(pending.values()), state, stats)
+    done = translate_items(to_translate, state, stats)
     for it in done:
         it.pop("priority", None)
         known[it["id"]] = it
@@ -660,8 +744,26 @@ def main():
 
     keep_cut = iso(NOW - dt.timedelta(days=KEEP_DAYS))
     items = sorted((it for it in known.values() if it["published"] >= keep_cut and not JUNK_RE.search(it["title_en"])), key=lambda x: x["published"], reverse=True)[:KEEP_MAX]
+    # 代表記事でない訳済み記事は、同じ話題の代表がある場合は一覧から外す
+    leads_shown = {it["cluster"] for it in items if it.get("lead")}
+    items = [it for it in items if it.get("lead", True) or it.get("cluster") not in leads_shown]
     save_json(NEWS_FILE, {"updated": iso(NOW), "items": items}, compact=True)
     state["pending"] = list(pending.values())
+
+    # Claude が厳選・要約するための素材（英語原文、話題ごと、重要度順）
+    topics = {}
+    for it in pool:
+        c = it.get("cluster")
+        if not c:
+            continue
+        lead = topics.get(c)
+        if it.get("lead") or lead is None:
+            topics[c] = it
+    cand = sorted(topics.values(), key=lambda x: x.get("score", 0), reverse=True)[:350]
+    save_json(DATA / "pool.json", {"updated": iso(NOW), "note": "CURATE.md の手順で Claude が digest.json を作るための素材", "topics": [
+        {"id": t["id"], "score": t.get("score"), "nsrc": t.get("nsrc"), "published": t["published"], "source": t["source"],
+         "title_en": t["title_en"], "summary_en": t.get("summary_en", ""), "title_ja": t.get("title", ""),
+         "cats": t.get("cats", []), "link": t["link"], "related": t.get("related", [])} for t in cand]})
 
     log("経済指標カレンダー取得中…")
     cal = build_calendar(state, [e for e in engines(state) if not getattr(e, "dead", False)])

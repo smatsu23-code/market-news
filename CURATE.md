@@ -1,0 +1,37 @@
+# Claude による厳選まとめの作り方
+
+定期実行される Claude のセッションが、この手順でトップページの「トップニュース」と各カテゴリの厳選要約（`data/digest.json`）を作る。
+
+## 手順
+
+1. `git pull origin main` で最新にする
+2. 次を読む
+   - `data/pool.json`：直近36時間の話題（同じ話題は1件にまとめ済み）を重要度順に並べた英語の素材。`nsrc` は報じた媒体の数、`related` は同じ話題を報じた別媒体
+   - `data/calendar.json`：今週の経済指標の予定（要点を書くときの参考）
+3. 選ぶ
+   - **top**：市場全体を動かす、または投資判断に効く話題を **6件**。1件目が最重要
+   - **sections**：次の11カテゴリそれぞれ **3件**（素材が足りなければ少なくてよい）。top と重複させない
+     `stocks`(株) `crypto`(暗号資産) `private`(民間企業：IPO・M&A・未上場) `options`(オプション・ボラティリティ) `sectors`(セクター) `bonds`(国債・金利・中央銀行) `forex`(通貨) `world`(世界指数：日欧アジア) `commodities`(商品) `etf`(ETF) `funds`(投資信託・運用会社)
+   - 優先：複数の大手媒体（Reuters、Bloomberg、WSJ、FT、CNBC、MarketWatch、Nikkei Asia、CoinDesk など）が報じた話題、数字の動きがはっきりしている話題、今後の予定に関わる話題
+   - 除外：株価ページ・人物紹介ページ・PR記事・個人向けの節約記事・市場と関係の薄い政治や芸能の話題・小さな地方媒体だけが報じた話題・同じ話の言い換え
+4. 書く（すべて日本語、自分の言葉で。原文の文章をそのまま訳し写さない）
+   - `title`：40字以内。何が起きたかが一目でわかる見出し
+   - `summary`：2〜3文、150字以内。素材にある事実だけを書く。素材にない数字や理由を足さない
+   - `why`：top のみ。投資家にとっての注目点を60字以内（任意）
+   - `sources`：素材の `link` と `related` から最大3件 `{"name": 媒体名, "url": URL}`。大手媒体を先に
+   - `time`：素材の `published` をそのまま
+   - `overview`：今日の相場の要点を2〜3文、200字以内。予定（雇用統計・CPI・FOMC など）が近ければ触れる
+5. `data/digest.json` に下の形で保存し、`python3 scripts/check_digest.py` で検査する（エラーが出たら直す）
+6. `git add data/digest.json && git commit -m "Claude 厳選まとめ" && git push origin main`（push に失敗したら `git pull --rebase origin main` してからもう一度）
+
+## digest.json の形
+
+```json
+{
+  "generated": "2026-11-30T03:00:00Z",
+  "by": "Claude",
+  "overview": "…",
+  "top": [{"title": "…", "summary": "…", "why": "…", "time": "…", "sources": [{"name": "Reuters", "url": "https://…"}]}],
+  "sections": {"stocks": [{"title": "…", "summary": "…", "time": "…", "sources": [{"name": "…", "url": "…"}]}], "crypto": [], "…": []}
+}
+```

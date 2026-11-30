@@ -14,9 +14,13 @@ on:
   # 画面やスクリプトを直したとき（data/ の自動コミットでは動かない）
   push:
     branches: [main]
-    paths-ignore:
-      - "data/**"
-      - "README.md"
+    # data/ の自動コミットでは動かさない。ただし Claude の厳選まとめ（digest.json）が届いたら公開し直す
+    paths:
+      - "index.html"
+      - "assets/**"
+      - "scripts/**"
+      - ".github/workflows/**"
+      - "data/digest.json"
 
 permissions:
   contents: write
@@ -55,6 +59,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
+          git reset -q data/digest.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "変更なし"
           else
@@ -71,6 +76,7 @@ jobs:
           cp index.html robots.txt _site/
           cp -r assets _site/
           cp data/news.json data/meta.json _site/data/
+          [ -f data/digest.json ] && cp data/digest.json _site/data/ || true
           [ -f data/calendar.json ] && cp data/calendar.json _site/data/ || echo '{"events":[]}' > _site/data/calendar.json
           touch _site/.nojekyll
 

@@ -3,7 +3,7 @@
   "use strict";
 
   const TABS = [
-    ["top", "トップ"], ["stocks", "株"], ["crypto", "暗号資産"], ["private", "民間企業"],
+    ["top", "トップニュース"], ["stocks", "株"], ["crypto", "暗号資産"], ["private", "民間企業"],
     ["options", "オプション"], ["sectors", "セクター"], ["bonds", "国債"], ["forex", "通貨"],
     ["world", "世界指数"], ["commodities", "商品"], ["etf", "ETF"], ["funds", "投資信託"],
   ];
@@ -74,7 +74,8 @@
   }
 
   async function loadAll() {
-    const [n, c, m] = await Promise.allSettled([getJSON("data/news.json"), getJSON("data/calendar.json"), getJSON("data/meta.json")]);
+    const [n, c, m, d] = await Promise.allSettled([getJSON("data/news.json"), getJSON("data/calendar.json"), getJSON("data/meta.json"), getJSON("data/digest.json")]);
+    if (d.status === "fulfilled" && d.value && d.value.generated) state.digest = d.value;
     if (n.status === "fulfilled") state.news = (n.value.items || []).filter((x) => x.title);
     if (c.status === "fulfilled") state.cal = c.value;
     if (m.status === "fulfilled") state.meta = m.value;
@@ -110,7 +111,50 @@
     return `<div class="meta">${isNew(it) ? '<span class="new">NEW</span>' : ""}<span class="src">${esc(it.source)}</span>${withTime ? `<span>${ago(d)}</span>` : ""}${chips}<button class="orig" data-en>原文</button><a class="orig" href="${esc(it.link)}" target="_blank" rel="noopener noreferrer">元記事 ↗</a></div><div class="en">${esc(it.title_en)}${it.summary_en ? "<br>" + esc(it.summary_en) : ""}</div>`;
   }
 
+  // ---------- トップ（厳選まとめ） ----------
+  const srcLinks = (arr) => (arr || []).slice(0, 4).map((x) => `<a class="orig" href="${esc(x.url || x.link)}" target="_blank" rel="noopener noreferrer">${esc(x.name || x.source)} ↗</a>`).join("");
+  function digestCard(x, big) {
+    const t = x.time ? new Date(x.time) : null;
+    return `<article class="dg ${big ? "big" : ""}">
+      <h3>${esc(x.title)}</h3>
+      ${x.summary ? `<p>${esc(x.summary)}</p>` : ""}
+      ${x.why ? `<p class="why"><b>注目点</b>${esc(x.why)}</p>` : ""}
+      <div class="meta">${t ? `<span>${ago(t)}</span>` : ""}${srcLinks(x.sources)}</div>
+    </article>`;
+  }
+  const byScore = (a, b) => (b.score || 0) - (a.score || 0) || (b.published > a.published ? 1 : -1);
+  function autoPick(cat, n) {
+    const cut = new Date(Date.now() - 30 * 3600e3).toISOString();
+    let l = state.news.filter((x) => x.published >= cut && (!cat || (x.cats || []).includes(cat)));
+    if (l.length < n) l = state.news.filter((x) => !cat || (x.cats || []).includes(cat));
+    return [...l].sort(byScore).slice(0, n).map((x) => ({ title: x.title, summary: x.summary, time: x.published, sources: [{ name: x.source, url: x.link }, ...(x.related || []).slice(0, 2).map((r) => ({ name: r.source, url: r.link }))] }));
+  }
+  function renderTop() {
+    const el = $("#news");
+    const dg = state.digest;
+    const c = counts();
+    const fresh = dg && (Date.now() - new Date(dg.generated)) < 36 * 3600e3;
+    const when = dg ? fmt(new Date(dg.generated), { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" }) : "";
+    let html = `<div class="sec-head"><h1>トップニュース</h1><span class="sub">${fresh ? `Claude が厳選・要約（${when} 時点）` : "重要度の高い順（自動選択）"}</span></div>`;
+    if (fresh && dg.overview) html += `<div class="overview"><b>今日の要点</b><p>${esc(dg.overview)}</p></div>`;
+    const top = fresh && dg.top?.length ? dg.top : autoPick(null, 6);
+    html += `<div class="dg-top">${top.map((x, i) => digestCard(x, i === 0)).join("")}</div>`;
+    if (fresh) {
+      const later = state.news.filter((x) => x.published > dg.generated && (x.nsrc || 1) >= 2).sort(byScore).slice(0, 4);
+      if (later.length) html += `<div class="later"><h2>まとめ以降の注目（自動）</h2>${later.map((x) => `<a href="${esc(x.link)}" target="_blank" rel="noopener noreferrer"><span>${ago(new Date(x.published))}・${esc(x.source)}</span>${esc(x.title)}</a>`).join("")}</div>`;
+    }
+    for (const [k, label] of TABS) {
+      if (k === "top") continue;
+      const items = fresh && dg.sections?.[k]?.length ? dg.sections[k] : autoPick(k, 3);
+      if (!items.length) continue;
+      html += `<section class="dg-sec"><div class="dg-sec-head"><h2>${label}</h2><button class="chip" data-tab="${k}">${label}の記事一覧 ${c[k] || 0}件 ›</button></div>
+        <div class="dg-list">${items.map((x) => digestCard(x, false)).join("")}</div></section>`;
+    }
+    el.innerHTML = html;
+  }
+
   function renderNews() {
+    if (state.tab === "top" && !state.q) return renderTop();
     const list = filtered();
     const el = $("#news");
     const head = `<div class="sec-head"><h1>${state.q ? `「${esc(state.q)}」の検索結果` : LABEL[state.tab]}</h1><span class="sub">${state.q ? `${list.length}件` : `${SUB[state.tab]} ・ ${list.length}件`}</span></div>`;
