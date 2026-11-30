@@ -28,8 +28,13 @@ def main():
                 errs.append(f"{where}: {k} がありません")
         if len(item.get("title", "")) > 50:
             errs.append(f"{where}: title が長すぎます（{len(item['title'])}字）")
-        if len(item.get("summary", "")) > 190:
-            errs.append(f"{where}: summary が長すぎます（{len(item['summary'])}字）")
+        summ = item.get("summary", "").replace("**", "")
+        if len(summ) > 190:
+            errs.append(f"{where}: summary が長すぎます（{len(summ)}字）")
+        if item.get("summary", "").count("**") % 2:
+            errs.append(f"{where}: ** の数が合いません")
+        if "**" in item.get("title", ""):
+            errs.append(f"{where}: title には ** を付けないでください")
         tk = item.get("tickers", [])
         if not isinstance(tk, list) or any(not isinstance(x, str) or ":" not in x for x in tk):
             errs.append(f"{where}: tickers は [\"NASDAQ:NVDA\"] の形で")

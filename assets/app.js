@@ -129,19 +129,47 @@
     }).join("")}</div>`;
   }
   const reEsc = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  // 数字・値動き・金融政策の色付け（上昇＝緑、下落＝赤、政策＝黄、数値＝太字）
+  const NUM = String.raw`[+＋\-−]?\d[\d,，]*(?:\.\d+)?\s*(?:％|%|ポイント|bp|ベーシスポイント|倍|兆|億|万|千)?(?:ドル|円|ユーロ|人|件|台|バレル|トン)?`;
+  const MOD = String.raw`(?:近く|超|強|弱|程度|あまり|ほど|以上)?(?:の|も|と)?`;
+  const MOVE = [
+    ["pol", String.raw`利上げ|利下げ|金利据え置き|据え置き|引き締め|金融緩和|追加緩和|量的緩和|タカ派|ハト派`],
+    ["up", `${NUM}${MOD}(?:高|上昇|上げ|増|上伸|急騰|反発|プラス|値上がり)`],
+    ["dn", `${NUM}${MOD}(?:安|下落|下げ|減|急落|マイナス|低下|値下がり)`],
+    ["up", String.raw`急騰|急伸|続伸|反発|上昇|回復|最高値|過去最高|高値|上回(?:った|る|り)|好調|上げた|上げ|増加|流入|上振れ|改善|好成績`],
+    ["dn", String.raw`急落|続落|反落|下落|縮小|減少|低迷|悪化|安値|割り込(?:み|んだ|む)|下回(?:った|る|り)|流出|下押し|売られ|下振れ|伸び悩|低下|下げ`],
+    ["num", NUM.replace(String.raw`(?:ドル|円|ユーロ|人|件|台|バレル|トン)?`, String.raw`(?:ドル|円|ユーロ|人|件|台|バレル|トン)?`)],
+  ];
   function hl(text, syms) {
-    let h = esc(text);
-    if (!syms || !syms.length || !state.tmap) return h;
-    const words = [];
-    for (const s of syms) {
-      const t = tinfo(s);
-      for (const w of [...(t.ja || []), t.label]) if (w && w.length >= 2) words.push([esc(w), t.type]);
+    return hlCore(text, syms).replace(/\*\*(.+?)\*\*/g, '<strong class="key">$1</strong>').replace(/\*\*/g, "");
+  }
+  const plain = (t) => String(t ?? "").replace(/\*\*/g, "");
+  function hlCore(text, syms) {
+    const h = esc(text);
+    const parts = [];  // [type, pattern]
+    MOVE.slice(0, 3).forEach((m) => parts.push(m));
+    if (syms && syms.length && state.tmap) {
+      const words = [];
+      for (const s of syms) {
+        const t = tinfo(s);
+        for (const w of [...(t.ja || []), t.label]) if (w && w.length >= 2) words.push([esc(w), t.type]);
+      }
+      words.sort((a, b) => b[0].length - a[0].length);
+      if (words.length) {
+        const tk = Object.fromEntries(words);
+        parts.push(["tk", words.map((w) => reEsc(w[0])).join("|"), tk]);
+      }
     }
-    if (!words.length) return h;
-    words.sort((a, b) => b[0].length - a[0].length);
-    const type = Object.fromEntries(words);
-    const rx = new RegExp(words.map((w) => reEsc(w[0])).join("|"), "g");
-    return h.replace(rx, (m) => `<span class="hl hl-${type[m]}">${m}</span>`);
+    MOVE.slice(3).forEach((m) => parts.push(m));
+    const rx = new RegExp(parts.map((p) => `(${p[1]})`).join("|"), "g");
+    return h.replace(rx, (m, ...g) => {
+      const i = g.findIndex((x, k) => k < parts.length && x !== undefined);
+      const [kind, , tk] = parts[i];
+      if (kind === "tk") return `<span class="hl hl-${tk[m]}">${m}</span>`;
+      if (kind === "num" && !/\d/.test(m)) return m;
+      if (kind === "num" && /^\d{1,4}$/.test(m.trim())) return m; // 日付などの小さな整数は色付けしない
+      return `<span class="mv mv-${kind}">${m}</span>`;
+    });
   }
   function tvUrl(sym) {
     const [ex, code] = sym.includes(":") ? sym.split(":") : ["", sym];
@@ -173,7 +201,7 @@
       ${tagRow(x.tickers)}
       <h3>${hl(x.title, x.tickers)}</h3>
       ${x.summary ? `<p>${hl(x.summary, x.tickers)}</p>` : ""}
-      ${x.why ? `<p class="why"><b>注目点</b>${esc(x.why)}</p>` : ""}
+      ${x.why ? `<p class="why"><b>注目点</b>${hl(x.why, x.tickers)}</p>` : ""}
       <div class="meta">${t ? `<span>${ago(t)}</span>` : ""}${srcLinks(x.sources)}</div>
     </article>`;
   }
@@ -191,7 +219,7 @@
     const fresh = dg && (Date.now() - new Date(dg.generated)) < 36 * 3600e3;
     const when = dg ? fmt(new Date(dg.generated), { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" }) : "";
     let html = `<div class="sec-head"><h1>トップニュース</h1><span class="sub">${fresh ? `Claude が厳選・要約（${when} 時点）` : "重要度の高い順（自動選択）"}</span></div>`;
-    if (fresh && dg.overview) html += `<div class="overview"><b>今日の要点</b><p>${esc(dg.overview)}</p></div>`;
+    if (fresh && dg.overview) html += `<div class="overview"><b>今日の要点</b><p>${hl(dg.overview, [])}</p></div>`;
     const top = fresh && dg.top?.length ? dg.top : autoPick(null, 6);
     html += `<div class="dg-top">${top.map((x, i) => digestCard(x, i === 0)).join("")}</div>`;
     if (fresh) {

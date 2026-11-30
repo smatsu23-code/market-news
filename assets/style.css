@@ -186,6 +186,13 @@ button.chip:hover { background: var(--accent); color: #fff; }
 .tk-bond { --c: var(--c-bond); } .tk-crypto { --c: var(--c-crypto); } .tk-etf { --c: var(--c-etf); }
 .hl { --c: var(--c-stock); color: var(--c); font-weight: 700; background: color-mix(in srgb, var(--c) 9%, transparent); border-radius: 3px; padding: 0 2px; }
 .hl-index { --c: var(--c-index); } .hl-forex { --c: var(--c-forex); } .hl-commodity { --c: var(--c-commodity); } .hl-bond { --c: var(--c-bond); } .hl-crypto { --c: var(--c-crypto); } .hl-etf { --c: var(--c-etf); }
+strong.key { font-weight: 800; color: var(--ink); background: linear-gradient(transparent 62%, color-mix(in srgb, var(--accent) 28%, transparent) 62%); }
+.mv { font-weight: 700; border-radius: 3px; padding: 0 2px; }
+.mv-up { color: var(--up); background: color-mix(in srgb, var(--up) 10%, transparent); }
+.mv-dn { color: var(--down); background: color-mix(in srgb, var(--down) 9%, transparent); }
+.mv-pol { color: #b26a00; background: color-mix(in srgb, #f5a524 16%, transparent); }
+.mv-num { font-weight: 700; color: var(--ink); padding: 0; }
+@media (prefers-color-scheme: dark) { :root { --up: #22c55e; --down: #f87171; } .mv-pol { color: #ffc14d; } }
 .tkpop { position: fixed; z-index: 40; display: none; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 12px 40px rgba(0,0,0,.25); padding: 10px 12px; }
 .tkpop.show { display: block; }
 .tkpop-head { display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--muted); margin-bottom: 4px; }
