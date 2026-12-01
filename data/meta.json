@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T21:50:28Z",
- "new_translated": 42,
- "pending": 1712,
- "total": 830,
+ "updated": "2026-12-01T02:55:20Z",
+ "new_translated": 45,
+ "pending": 1771,
+ "total": 873,
  "feeds": [
   {
    "name": "CNBC",
@@ -77,9 +77,9 @@
   {
    "name": "Investing.com",
    "category": "stocks",
-   "ok": true,
-   "count": 10,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "not well-formed (invalid token): line 78, column 0"
   },
   {
    "name": "Investing.com",
@@ -99,7 +99,7 @@
    "name": "BBC",
    "category": "top",
    "ok": true,
-   "count": 54,
+   "count": 56,
    "error": null
   },
   {
@@ -162,21 +162,21 @@
    "name": "Google News",
    "category": "sectors",
    "ok": true,
-   "count": 100,
+   "count": 69,
    "error": null
   },
   {
    "name": "Google News",
    "category": "bonds",
    "ok": true,
-   "count": 43,
+   "count": 39,
    "error": null
   },
   {
    "name": "Google News",
    "category": "forex",
    "ok": true,
-   "count": 42,
+   "count": 25,
    "error": null
   },
   {
@@ -204,18 +204,18 @@
    "name": "Google News",
    "category": "funds",
    "ok": true,
-   "count": 72,
+   "count": 100,
    "error": null
   }
  ],
- "feeds_ok": 28,
+ "feeds_ok": 27,
  "feeds_total": 29,
  "calendar_ok": true,
  "chars": {
-  "DeepL": 3809
+  "DeepL": 3774
  },
  "deepl_usage": {
-  "used": 79407,
+  "used": 83181,
   "limit": 1000000
  }
 }
