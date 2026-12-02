@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""PostPrime（高橋ダン）の「P1」などプライム投稿の新着を data/postprime.json に保存する。
+"""PostPrime（高橋ダン）の「P1」投稿の新着を data/postprime.json に保存する。
 
 ログインなしで見られるプロフィールページの HTML に埋め込まれた投稿一覧（__NEXT_DATA__）を読む。
 取得に失敗しても前回のファイルを残し、ニュース更新は止めない。
@@ -35,10 +35,10 @@ def main():
             posts += page["data"]["posts"]
     out = []
     for p in posts:
-        # type=paid がプライム投稿。サイト上の「P1」「P3」は無料で見られる分数
-        if p.get("type") != "paid" or p.get("status") != "activated":
-            continue
+        # type=paid がプライム投稿。サイト上の「P1」「P3」は無料で見られる分数。P1（1分）だけを対象にする
         mins = p.get("free_minutes") or 0
+        if p.get("type") != "paid" or p.get("status") != "activated" or mins != 1:
+            continue
         out.append({
             "id": p["id"],
             "title": (p.get("title") or "").strip(),
@@ -49,7 +49,7 @@ def main():
         })
     out.sort(key=lambda x: x["published"] or "", reverse=True)
     if not out:
-        raise RuntimeError("プライム投稿が0件")
+        raise RuntimeError("P1 投稿が0件")
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps({
         "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
