@@ -291,3 +291,16 @@ dialog::backdrop { background: rgba(0,0,0,.45); }
 .pp-more a { display: flex; align-items: baseline; gap: 4px; padding: 4px 0; border-top: 1px dashed var(--line); line-height: 1.4; }
 .pp-more a:hover { text-decoration: underline; }
 .pp-more .pp-lb { flex: none; }
+
+/* 恐怖と強欲指数 */
+.fg { padding: 10px 14px; }
+.fg .card-head { margin-bottom: 4px; }
+.fg-upd { font-size: 11px; color: var(--muted); }
+.fg-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.fg-one { display: flex; flex-direction: column; align-items: center; text-decoration: none; color: inherit; border-radius: 8px; padding: 4px 2px; }
+.fg-one:hover { background: var(--line); }
+.fg-name { font-size: 12px; font-weight: 700; color: var(--muted); }
+.fg-svg { width: 100%; max-width: 120px; color: var(--ink); }
+.fg-val { font-size: 22px; font-weight: 800; line-height: 1; margin-top: -2px; }
+.fg-rt { font-size: 12px; font-weight: 700; margin-top: 2px; }
+.fg-hist { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 8px; font-size: 10.5px; color: var(--muted); margin-top: 4px; }

@@ -76,6 +76,7 @@
   async function loadAll() {
     const [n, c, m, d, tk] = await Promise.allSettled([getJSON("data/news.json"), getJSON("data/calendar.json"), getJSON("data/meta.json"), getJSON("data/digest.json"), state.tmap ? Promise.resolve(null) : getJSON("data/tickers.json")]);
     getJSON("data/postprime.json").then(renderPP, () => {});
+    getJSON("data/feargreed.json").then(renderFG, () => {});
     if (d.status === "fulfilled" && d.value && d.value.generated) state.digest = d.value;
     if (tk.status === "fulfilled" && tk.value) buildTickers(tk.value.tickers || []);
     if (n.status === "fulfilled") state.news = (n.value.items || []).filter((x) => x.title);
@@ -100,6 +101,38 @@
       ${pp.posts.length > 1 ? `<details class="pp-more"><summary>前の投稿</summary>${pp.posts.slice(1).map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer"><span class="pp-lb">${esc(x.label)}</span>${esc(x.title)}<span class="pp-when">${esc(new Date(x.published).toLocaleDateString("ja-JP", { timeZone: "Asia/Tokyo", month: "numeric", day: "numeric" }))}</span></a>`).join("")}</details>` : ""}`;
     box.hidden = false;
     box.querySelector(".pp-main").addEventListener("click", () => { try { localStorage.setItem("ppSeen", String(p.id)); } catch (e) { /* 無視 */ } });
+  }
+
+  // ---------- 恐怖と強欲指数 ----------
+  function fgColor(v) {
+    return v < 25 ? "#d32f2f" : v < 45 ? "#f57c00" : v <= 55 ? "#9e9e9e" : v <= 75 ? "#7cb342" : "#2e7d32";
+  }
+  function gauge(v) {
+    // 半円メーター（左＝恐怖、右＝強欲）
+    const a = Math.PI * (1 - v / 100), cx = 50, cy = 50, r = 40;
+    const x = cx + r * Math.cos(a), y = cy - r * Math.sin(a);
+    const segs = [[0, 25, "#d32f2f"], [25, 45, "#f57c00"], [45, 55, "#bdbdbd"], [55, 75, "#9ccc65"], [75, 100, "#2e7d32"]].map(([s, e, c]) => {
+      const p = (t) => { const b = Math.PI * (1 - t / 100); return `${(cx + r * Math.cos(b)).toFixed(1)} ${(cy - r * Math.sin(b)).toFixed(1)}`; };
+      return `<path d="M ${p(s)} A ${r} ${r} 0 0 1 ${p(e)}" stroke="${c}" stroke-width="9" fill="none" opacity=".85"/>`;
+    }).join("");
+    return `<svg viewBox="0 0 100 56" class="fg-svg" aria-hidden="true">${segs}<line x1="${cx}" y1="${cy}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="3.5" fill="currentColor"/></svg>`;
+  }
+  function renderFG(fg) {
+    const box = $("#fg");
+    if (!box || !fg) return;
+    const one = (k, name) => {
+      const d = fg[k];
+      if (!d || d.score == null) return "";
+      const diff = (p, lb) => p == null ? "" : `<span>${lb} <b style="color:${fgColor(p)}">${p}</b></span>`;
+      return `<a class="fg-one" href="${esc(d.url)}" target="_blank" rel="noopener noreferrer" title="${esc(name)}の元ページを開く">
+        <span class="fg-name">${esc(name)}</span>${gauge(d.score)}
+        <span class="fg-val" style="color:${fgColor(d.score)}">${d.score}</span><span class="fg-rt" style="color:${fgColor(d.score)}">${esc(d.rating)}</span>
+        <span class="fg-hist">${diff(d.prev, "前日")}${diff(d.week, "1週前")}${diff(d.month, "1か月前")}</span></a>`;
+    };
+    const html = one("stocks", "株（CNN）") + one("crypto", "暗号資産");
+    if (!html) return;
+    box.innerHTML = `<div class="card-head"><h2>恐怖と強欲指数</h2><span class="fg-upd">${fg.updated ? esc(ago(new Date(fg.updated))) + "取得" : ""}</span></div><div class="fg-row">${html}</div>`;
+    box.hidden = false;
   }
 
   // ---------- タブ ----------

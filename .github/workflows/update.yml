@@ -81,6 +81,9 @@ jobs:
       - name: PostPrime の新着
         run: python3 scripts/postprime.py || true
 
+      - name: 恐怖と強欲指数
+        run: python3 scripts/feargreed.py || true
+
       - name: データを保存
         run: |
           git config user.name "github-actions[bot]"
@@ -106,6 +109,7 @@ jobs:
           cp scripts/tickers.json _site/data/tickers.json
           [ -f data/digest.json ] && cp data/digest.json _site/data/ || true
           [ -f data/postprime.json ] && cp data/postprime.json _site/data/ || true
+          [ -f data/feargreed.json ] && cp data/feargreed.json _site/data/ || true
           [ -f data/calendar.json ] && cp data/calendar.json _site/data/ || echo '{"events":[]}' > _site/data/calendar.json
           # ブラウザに古い画面が残らないよう、版番号を付ける
           sed -i "s#assets/app.js#assets/app.js?v=${GITHUB_SHA::7}#; s#assets/style.css#assets/style.css?v=${GITHUB_SHA::7}#" _site/index.html
