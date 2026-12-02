@@ -22,8 +22,16 @@ def main():
     ov = d.get("overview")
     if not ov:
         errs.append("overview が空です")
-    elif isinstance(ov, list) and not (3 <= len(ov) <= 6 and all(isinstance(x, str) and x for x in ov)):
-        errs.append("overview は3〜5個の文字列の配列にしてください")
+    elif isinstance(ov, list):
+        if not 3 <= len(ov) <= 6:
+            errs.append("overview は3〜5項目にしてください")
+        for i, x in enumerate(ov):
+            if isinstance(x, str):
+                continue
+            if not isinstance(x, dict) or not x.get("text"):
+                errs.append(f"overview[{i}] は {{\"text\": …, \"tickers\": […]}} の形で")
+            elif any(":" not in t for t in x.get("tickers", [])):
+                errs.append(f"overview[{i}].tickers は [\"NASDAQ:NVDA\"] の形で")
 
     def check(item, where, top=False):
         for k in ("title", "summary", "time", "sources"):

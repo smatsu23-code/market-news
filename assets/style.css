@@ -152,7 +152,10 @@ button.chip:hover { background: var(--accent); color: #fff; }
 .overview b { font-size: 13px; color: var(--accent); letter-spacing: .04em; }
 .overview p { margin: 4px 0 0; font-size: 15.5px; line-height: 1.75; }
 .overview ul { margin: 6px 0 0; padding-left: 1.2em; font-size: 15px; line-height: 1.7; }
-.overview li { margin: 3px 0; }
+.overview li { margin: 4px 0; }
+.overview li .tks { display: inline-flex; margin: 0 0 0 8px; vertical-align: 1px; gap: 4px; }
+.overview li .tk { font-size: 11px; padding: 0 7px 0 5px; }
+.overview li .tk small { display: none; }
 .overview li::marker { color: var(--accent); }
 .dg-top { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 18px; }
 .dg { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; box-shadow: var(--shadow); }

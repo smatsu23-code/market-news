@@ -223,7 +223,10 @@
       // 箇条書き：配列ならそのまま、文字列なら「。」で区切る
       const pts = Array.isArray(dg.overview) ? dg.overview
         : String(dg.overview).split(/(?<=。)/).map((x) => x.trim()).filter(Boolean);
-      html += `<div class="overview"><b>今日の要点</b><ul>${pts.map((x) => `<li>${hl(x.replace(/。$/, ""), [])}</li>`).join("")}</ul></div>`;
+      html += `<div class="overview"><b>今日の要点</b><ul>${pts.map((x) => {
+        const o = typeof x === "string" ? { text: x, tickers: [] } : x;
+        return `<li><span class="ov-t">${hl(String(o.text || "").replace(/。$/, ""), o.tickers)}</span>${tagRow(o.tickers)}</li>`;
+      }).join("")}</ul></div>`;
     }
     const newest = (arr) => [...arr].sort((a, b) => String(b.time || "").localeCompare(String(a.time || "")));
     const top = newest(fresh && dg.top?.length ? dg.top : autoPick(null, 6));
