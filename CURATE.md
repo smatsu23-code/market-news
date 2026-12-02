@@ -4,7 +4,7 @@
 
 ## 手順
 
-1. `git pull origin main` で最新にする
+1. `bash scripts/ensure_fresh.sh` で最新にする（`git pull` に加え、素材が60分より古ければニュース収集を起動して最大10分待つ。GitHub の定時実行は遅れたり飛ばされたりするため）
 2. 次を読む
    - `data/pool.json`：直近36時間の話題（同じ話題は1件にまとめ済み）を重要度順に並べた英語の素材。`nsrc` は報じた媒体の数、`related` は同じ話題を報じた別媒体
    - `data/calendar.json`：今週の経済指標の予定（要点を書くときの参考）
