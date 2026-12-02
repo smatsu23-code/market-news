@@ -75,12 +75,31 @@
 
   async function loadAll() {
     const [n, c, m, d, tk] = await Promise.allSettled([getJSON("data/news.json"), getJSON("data/calendar.json"), getJSON("data/meta.json"), getJSON("data/digest.json"), state.tmap ? Promise.resolve(null) : getJSON("data/tickers.json")]);
+    getJSON("data/postprime.json").then(renderPP, () => {});
     if (d.status === "fulfilled" && d.value && d.value.generated) state.digest = d.value;
     if (tk.status === "fulfilled" && tk.value) buildTickers(tk.value.tickers || []);
     if (n.status === "fulfilled") state.news = (n.value.items || []).filter((x) => x.title);
     if (c.status === "fulfilled") state.cal = c.value;
     if (m.status === "fulfilled") state.meta = m.value;
     renderTabs(); renderNews(); renderCalendar(); renderHealth(); renderStatus();
+  }
+
+  // ---------- PostPrime 新着（P1 など） ----------
+  function renderPP(pp) {
+    const box = $("#pp");
+    const p = pp && pp.posts && pp.posts[0];
+    if (!box || !p) return;
+    let seen = "";
+    try { seen = localStorage.getItem("ppSeen") || ""; } catch (e) { /* 保存できない環境 */ }
+    const d = new Date(p.published);
+    const fresh = Date.now() - d.getTime() < 48 * 3600e3 && String(p.id) !== seen;
+    const when = `${d.toLocaleString("ja-JP", { timeZone: "Asia/Tokyo", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" })}・${ago(d)}`;
+    box.innerHTML = `<a class="pp-main" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">
+      <span class="pp-head">${fresh ? '<span class="new">NEW</span>' : ""}<span class="pp-lb">${esc(p.label)}</span>PostPrime 新着<span class="pp-when">${esc(when)}</span></span>
+      <span class="pp-title">${esc(p.title)}</span></a>
+      ${pp.posts.length > 1 ? `<details class="pp-more"><summary>前の投稿</summary>${pp.posts.slice(1).map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer"><span class="pp-lb">${esc(x.label)}</span>${esc(x.title)}<span class="pp-when">${esc(new Date(x.published).toLocaleDateString("ja-JP", { timeZone: "Asia/Tokyo", month: "numeric", day: "numeric" }))}</span></a>`).join("")}</details>` : ""}`;
+    box.hidden = false;
+    box.querySelector(".pp-main").addEventListener("click", () => { try { localStorage.setItem("ppSeen", String(p.id)); } catch (e) { /* 無視 */ } });
   }
 
   // ---------- タブ ----------
