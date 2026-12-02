@@ -19,8 +19,11 @@ def main():
         return 1
     if not ISO.match(str(d.get("generated", ""))):
         errs.append("generated は 2026-11-30T03:00:00Z の形で")
-    if not d.get("overview"):
+    ov = d.get("overview")
+    if not ov:
         errs.append("overview が空です")
+    elif isinstance(ov, list) and not (3 <= len(ov) <= 6 and all(isinstance(x, str) and x for x in ov)):
+        errs.append("overview は3〜5個の文字列の配列にしてください")
 
     def check(item, where, top=False):
         for k in ("title", "summary", "time", "sources"):

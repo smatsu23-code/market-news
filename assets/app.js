@@ -219,7 +219,12 @@
     const fresh = dg && (Date.now() - new Date(dg.generated)) < 36 * 3600e3;
     const when = dg ? fmt(new Date(dg.generated), { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" }) : "";
     let html = `<div class="sec-head"><h1>トップニュース</h1><span class="sub">${fresh ? `Claude が厳選・要約（${when} 時点）` : "重要度の高い順（自動選択）"}</span></div>`;
-    if (fresh && dg.overview) html += `<div class="overview"><b>今日の要点</b><p>${hl(dg.overview, [])}</p></div>`;
+    if (fresh && dg.overview) {
+      // 箇条書き：配列ならそのまま、文字列なら「。」で区切る
+      const pts = Array.isArray(dg.overview) ? dg.overview
+        : String(dg.overview).split(/(?<=。)/).map((x) => x.trim()).filter(Boolean);
+      html += `<div class="overview"><b>今日の要点</b><ul>${pts.map((x) => `<li>${hl(x.replace(/。$/, ""), [])}</li>`).join("")}</ul></div>`;
+    }
     const newest = (arr) => [...arr].sort((a, b) => String(b.time || "").localeCompare(String(a.time || "")));
     const top = newest(fresh && dg.top?.length ? dg.top : autoPick(null, 6));
     html += `<div class="dg-top">${top.map((x, i) => digestCard(x, i === 0)).join("")}</div>`;
