@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-02T04:38:00Z",
+ "updated": "2026-12-02T04:48:34Z",
  "note": "CURATE.md の手順で Claude が digest.json を作るための素材",
  "topics": [
   {
    "id": "d1d1a3a60a6a",
-   "score": 13.02,
+   "score": 13.0,
    "nsrc": 3,
    "published": "2026-12-02T01:47:00Z",
    "source": "Bloomberg",
@@ -32,7 +32,7 @@
   },
   {
    "id": "551415d21caf",
-   "score": 12.75,
+   "score": 12.72,
    "nsrc": 4,
    "published": "2026-12-01T09:07:36Z",
    "source": "Bloomberg",
@@ -69,7 +69,7 @@
   },
   {
    "id": "343d69869d2f",
-   "score": 12.4,
+   "score": 12.37,
    "nsrc": 3,
    "published": "2026-12-01T22:03:00Z",
    "source": "MarketWatch",
@@ -91,33 +91,6 @@
     {
      "source": "Bloomberg",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVkg2bjZIWnRBRHhBR2dUWVNjUkY3a1BrWDN1WUx0V2pGUmhULWQyZUYxcjgzRVctR0lwN29Nc2NxX0xRcHllTlFXZjFIcjBqU3pxbHQ3SFRBZHA1TnVfWHdRNVVQbG5uNmo2MVJhVmZaZ1VTU3pndXJVLUgzV1Z6N3Jfb25aQzVIR2RRMXlObWRBWURPY3VRSjRGVlh5UFUtbERWeHBXUGVybzlBc2c?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "8aa5d8e643bb",
-   "score": 11.25,
-   "nsrc": 3,
-   "published": "2026-12-01T15:07:46Z",
-   "source": "CNBC",
-   "title_en": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
-   "summary_en": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two…",
-   "title_ja": "フォード、ドイツでの自動車生産を終了、最大22億ドルの費用を計上へ",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [
-    "NYSE:F"
-   ],
-   "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
-   "related": [
-    {
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/stock-market-news/ford-to-end-vehicle-production-in-germany-ntv-reports-5057814"
     }
    ]
   },
@@ -165,8 +138,35 @@
    ]
   },
   {
+   "id": "8aa5d8e643bb",
+   "score": 11.22,
+   "nsrc": 3,
+   "published": "2026-12-01T15:07:46Z",
+   "source": "CNBC",
+   "title_en": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+   "summary_en": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two…",
+   "title_ja": "フォード、ドイツでの自動車生産を終了、最大22億ドルの費用を計上へ",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [
+    "NYSE:F"
+   ],
+   "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+   "related": [
+    {
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Investing.com",
+     "link": "https://www.investing.com/news/stock-market-news/ford-to-end-vehicle-production-in-germany-ntv-reports-5057814"
+    }
+   ]
+  },
+  {
    "id": "c51dfe54fb83",
-   "score": 10.44,
+   "score": 10.41,
    "nsrc": 2,
    "published": "2026-12-02T01:15:17Z",
    "source": "CNBC",
@@ -188,7 +188,7 @@
   },
   {
    "id": "97688e648285",
-   "score": 10.44,
+   "score": 10.41,
    "nsrc": 2,
    "published": "2026-12-02T01:15:00Z",
    "source": "Bloomberg",
@@ -211,7 +211,7 @@
   },
   {
    "id": "16d81aeaa149",
-   "score": 10.42,
+   "score": 10.39,
    "nsrc": 2,
    "published": "2026-12-02T01:10:27Z",
    "source": "CNBC",
@@ -231,8 +231,41 @@
    ]
   },
   {
+   "id": "25c0ae4efa1d",
+   "score": 10.38,
+   "nsrc": 4,
+   "published": "2026-12-01T01:19:00Z",
+   "source": "Reuters",
+   "title_en": "Dollar rises for fourth day on data, oil prices jump",
+   "summary_en": "",
+   "title_ja": "経済指標を受けドルが4日連続で上昇、原油価格は急騰",
+   "cats": [
+    "commodities",
+    "forex"
+   ],
+   "tickers": [
+    "TVC:USOIL",
+    "TVC:DXY"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSUNCeUZnVGFuazVuRWhuVy02aC1rWXV4Q1FidmdQS1pWdTNTU3RqQ21xcEZVdFZST3pVWXctWFI5aTB0YkREbDl2aGtXdXpBb3FkQmxXRHNXSWhIRk9wOUJvTTBSa3NOUURjemlITmFhWnRhbktBa2tkWUVQR2NPcms5RmhxVEVDazdoTHBaUVpjTjhtRm9xSnBVZ2VGXy04MDR5TA?oc=5",
+   "related": [
+    {
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWTJfOFZvNy1tcXE4YjNzazg0dldtVXVIRnpwWUFyalotNWZ3Sk85Y0xndXo4LXAtTF9aVll6LVVqdHY0R1hwM1VEcDAwaUpKUENEWmJ3b3pXMzlwWDR4Q2g1aS01THREUkU4Z1A0V2kwbDRmMGZiRm02bDZPYTVJdmtVeVpid3lRUEhwRmFKUnNlQlZaaG5saU1jLTQxTmxmVXJfLWNEdXZvZzFCU3RzZ3NRdDJxRVkwd1ZSZXd0dzFuWUd4WGtkMktSSE83dFY1Vnc?oc=5"
+    },
+    {
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcktmNFVObjNjYVA3YVVFRnU4UlBOMFBwT2xVY0sybEtiSGJSeEtGX0tMc3lfY3pPdHd4a2R3Vzc1NkFaQUFoMjV5UF9FQjhtOG1WS1B2UVJoQ1l3N0VnbDluSmdibHZkc0dBYXByb3RRMnFfcmo2TnRCSDE1NUdybzRCWXN0Z3VaQ1FHblZKRUJPS0QxeXcyMXpkSTA?oc=5"
+    },
+    {
+     "source": "CNBC",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeld2LTNXNUtDZXYtTE1vWVhPdC10VkhSMUZSdWM5NlJRa1FsU2NqUE02d0Mta0ZSc0JPRVh3alBrcnlQWU83eWtVbjFXR1ZHOGV1cXBtUWlWOFZJUHVBSlAwOG5GdFlpNDIzbjg1STB2OEU2V3Q2WTJGOWhLdXZvbHd4N1bSAYoBQVVfeXFMUEFrZlZGRFJVZlpiMllCMTNtVnBsclZDVjEta0YycFVLZ2JiNVlWSGRhZVB6LXNoTjVaVjdnV29WUV9zLTZhLVN3RFRBZGg1MXR4M0hQMnJLX2ZYUmxndkw1VkVtdWxQQ2k0LWFsWkRfRkU4ZzFKTGZPY2VEWVZSNzZaZDhYcmZKNjNR?oc=5"
+    }
+   ]
+  },
+  {
    "id": "5d382afdcfd3",
-   "score": 10.24,
+   "score": 10.21,
    "nsrc": 2,
    "published": "2026-12-02T00:05:58Z",
    "source": "Financial Times",
@@ -249,18 +282,14 @@
    "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
    "related": [
     {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZDk1ZURGM3liWFZqNHJTU085TEttcEJoSTh6bmg4cHFjT0NXY2NYUS1WWkpRaW81ZGhYUmhjSk5xRUJrMWRIa3lTdVdfQlJKZnlOR2JnR3E2RE16RG11Nk15MXhtQ1pmeGhJVS1oNWhiNEZMWTlEQ2l0alV6Yk9oY0Q0QjBlVWY0RG1yZzQ4YlpNaG0t?oc=5"
-    },
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUm5NWmJHNmVJMUFyTjZDTGx2MjBManBsUTB0UG4zQkdrbVY1VklvYURLVGtwTEEyeUota3R6d0l3d2JDNHBDVnFuZVR6anQzdURMbTc0NzBsNGhMZ3FMUlI1aGdrX2FfdHo3eEdTeFJSQmxYcGxUWjZUdmgyaUliVlpZQ0VOUVk5bkVQejh1QUlaaUxvNURka2U4QW5BOTRUeS1tMU1FZDhmYUtLN3JqYzJRTjFLdw?oc=5"
+     "source": "Investing.com",
+     "link": "https://www.investing.com/news/stock-market-news/berkshire-hathaway-says-warren-buffett-has-passed-away-5059969"
     }
    ]
   },
   {
    "id": "8c9ab65ed3c4",
-   "score": 10.13,
+   "score": 10.1,
    "nsrc": 2,
    "published": "2026-12-01T23:23:33Z",
    "source": "Cointelegraph",
@@ -283,7 +312,7 @@
   },
   {
    "id": "cf5113cd6f28",
-   "score": 10.07,
+   "score": 10.04,
    "nsrc": 2,
    "published": "2026-12-01T23:04:20Z",
    "source": "CNBC",
@@ -309,7 +338,7 @@
   },
   {
    "id": "80a09dc50167",
-   "score": 10.03,
+   "score": 10.0,
    "nsrc": 5,
    "published": "2026-12-01T07:05:00Z",
    "source": "WSJ",
@@ -344,8 +373,39 @@
    ]
   },
   {
+   "id": "534dd83a6270",
+   "score": 9.86,
+   "nsrc": 3,
+   "published": "2026-12-02T02:27:58Z",
+   "source": "Investing.com",
+   "title_en": "Oil prices extend gains on shipping attacks in Strait of Hormuz By Reuters",
+   "summary_en": "",
+   "title_ja": "ホルムズ海峡での船舶襲撃を受け、原油価格は上昇幅を拡大　ロイター通信",
+   "cats": [
+    "commodities"
+   ],
+   "tickers": [
+    "TVC:USOIL"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSkl4dGtMU2lVMnRDcWtLdF9tdk93Z1RDLWcyeUlPajkzZ21pZkIyZXBaelc2UVAwM3AtcTh4UHU0aG1pQXpNdTlJc3UzRDlRSzl4WmV1LXhNRnZFWmkzOE9DLTh0SzhNY2ZEZzBGSlFwbWpVVHNtekdsYjJlZEpuNk9zbU9hcmZnOWxhQkEwZFJxcnYxalp1WEI2NnF0VHJsdXlvZVNXMXBjTVhjNTlfYlBuZm4yZjF4Yi04?oc=5",
+   "related": [
+    {
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZWp0RXhNZlZTQU56TlBCQV9tWVkxUFZYb054V0xLc3hnRjR6UUo3Z1ZuTktHZUp4cXVBVWtGOGoxNTZIQ2lDZHpMekNQN2hObGVxR3ZLOUwzbzNNVVpwTE5SOW9ueU5mYTRmdGVKYjBDSElVMFBzZ191ejVZUmlkQWtmY0FfYXJZcXFWaGhwRDhhV09oc1hfTnN3a0d6dEFWUU9uTDhRUjhnUnNlZVhnYw?oc=5"
+    },
+    {
+     "source": "Investing.com",
+     "link": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"
+    },
+    {
+     "source": "Oninvest",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeVVrUXprR1J2Y0RRRkw1RXhvaG5OZWlhandnVWxRSGYwVko5N3QtdllrNmR3anFQUmVmVzNSVUR6aUN5SnBIcVQ2aFNFSzZOR1dDbWJacmZaS3ozdGVyeEVLcHRQRWNfejdrb2xhY0R1aXNNdlNncXlVR1ZZeHE0cTF4a2F1Mm1kUEhiWVkyXzJid1lhSmtUbHZKR0VlQWwtZnBya2ZYLVVOdE1WYXFV?oc=5"
+    }
+   ]
+  },
+  {
    "id": "ce1fb507a939",
-   "score": 9.85,
+   "score": 9.82,
    "nsrc": 2,
    "published": "2026-12-01T21:43:29Z",
    "source": "Reuters",
@@ -368,7 +428,7 @@
   },
   {
    "id": "02e57fa95eb4",
-   "score": 9.8,
+   "score": 9.77,
    "nsrc": 2,
    "published": "2026-12-01T21:27:00Z",
    "source": "MarketWatch",
@@ -391,7 +451,7 @@
   },
   {
    "id": "7562ea8fb180",
-   "score": 9.73,
+   "score": 9.7,
    "nsrc": 4,
    "published": "2026-12-01T20:15:02Z",
    "source": "Yahoo Finance",
@@ -422,7 +482,7 @@
   },
   {
    "id": "4715fbe454a8",
-   "score": 9.72,
+   "score": 9.69,
    "nsrc": 3,
    "published": "2026-12-02T01:28:00Z",
    "source": "WSJ",
@@ -450,7 +510,7 @@
   },
   {
    "id": "096e89223469",
-   "score": 9.58,
+   "score": 9.55,
    "nsrc": 2,
    "published": "2026-12-01T20:06:18Z",
    "source": "Investing.com",
@@ -473,7 +533,7 @@
   },
   {
    "id": "fb4ee7f1d65d",
-   "score": 9.55,
+   "score": 9.53,
    "nsrc": 2,
    "published": "2026-12-01T19:57:38Z",
    "source": "CNBC",
@@ -492,7 +552,7 @@
   },
   {
    "id": "5b9e60e05698",
-   "score": 9.54,
+   "score": 9.51,
    "nsrc": 2,
    "published": "2026-12-01T19:51:17Z",
    "source": "CNBC",
@@ -509,39 +569,6 @@
     {
      "source": "Reuters",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTnRSUi1xaXZXS3IybDZiMTlDYW1Xb3I4MDE5S21JMHllSUhwRkg0aFpXNW5qTWcxNXJWQ01sVGtqazBoZ29hdkNSOXQ2UVJ2TG9ManIxUjE2UEZ4WW51blg3QTd2QVQ3ejd0RzhabUJmMG1DWUpFTGZqVno2eVRuUy1xT0ZjdGdGRTFoenJfaWJQbGJleUFZbk1sVDdSSEYtV1JUTkV4dzk1Y3FCUVNVYW9jNGwzd216?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "25c0ae4efa1d",
-   "score": 9.5,
-   "nsrc": 3,
-   "published": "2026-12-01T01:19:00Z",
-   "source": "Reuters",
-   "title_en": "Dollar rises for fourth day on data, oil prices jump",
-   "summary_en": "",
-   "title_ja": "経済指標を受けドルが4日連続で上昇、原油価格は急騰",
-   "cats": [
-    "commodities",
-    "forex"
-   ],
-   "tickers": [
-    "TVC:USOIL",
-    "TVC:DXY"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSUNCeUZnVGFuazVuRWhuVy02aC1rWXV4Q1FidmdQS1pWdTNTU3RqQ21xcEZVdFZST3pVWXctWFI5aTB0YkREbDl2aGtXdXpBb3FkQmxXRHNXSWhIRk9wOUJvTTBSa3NOUURjemlITmFhWnRhbktBa2tkWUVQR2NPcms5RmhxVEVDazdoTHBaUVpjTjhtRm9xSnBVZ2VGXy04MDR5TA?oc=5",
-   "related": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeGRWNENmOHhCNFI2aG9IRmx0V0gzLWxNZ29ySDdvaGVYR1lDckhqWDc4R201RWdkQ2NUM3UzT2pfMk45aGU2aWVYZ0tsVVFMNk1LTzVEbWo5NkZ1ZnkzbV9Pcy1HT1Atek9Ba2xFVUk5ZG5zZkhCSnVsR0duTktWUHNKLUIyUUpkLWZFc3FrUGdWa1FxVlJtNmxOOUNSaUR4VlhmTGZBX2tGUjBtQ1hF?oc=5"
-    },
-    {
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcktmNFVObjNjYVA3YVVFRnU4UlBOMFBwT2xVY0sybEtiSGJSeEtGX0tMc3lfY3pPdHd4a2R3Vzc1NkFaQUFoMjV5UF9FQjhtOG1WS1B2UVJoQ1l3N0VnbDluSmdibHZkc0dBYXByb3RRMnFfcmo2TnRCSDE1NUdybzRCWXN0Z3VaQ1FHblZKRUJPS0QxeXcyMXpkSTA?oc=5"
-    },
-    {
-     "source": "CNBC",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeld2LTNXNUtDZXYtTE1vWVhPdC10VkhSMUZSdWM5NlJRa1FsU2NqUE02d0Mta0ZSc0JPRVh3alBrcnlQWU83eWtVbjFXR1ZHOGV1cXBtUWlWOFZJUHVBSlAwOG5GdFlpNDIzbjg1STB2OEU2V3Q2WTJGOWhLdXZvbHd4N1bSAYoBQVVfeXFMUEFrZlZGRFJVZlpiMllCMTNtVnBsclZDVjEta0YycFVLZ2JiNVlWSGRhZVB6LXNoTjVaVjdnV29WUV9zLTZhLVN3RFRBZGg1MXR4M0hQMnJLX2ZYUmxndkw1VkVtdWxQQ2k0LWFsWkRfRkU4ZzFKTGZPY2VEWVZSNzZaZDhYcmZKNjNR?oc=5"
     }
    ]
   },
@@ -578,8 +605,26 @@
    ]
   },
   {
+   "id": "d025c55b8d68",
+   "score": 9.47,
+   "nsrc": 1,
+   "published": "2026-12-02T04:39:13Z",
+   "source": "CoinDesk",
+   "title_en": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
+   "summary_en": "The planned December launch is on hold after mathematical checks identified issues requiring fixes and…",
+   "title_ja": "リップルとXRPレジャーのバリデーター、最終確認を経て貸付サービスの開始を一時停止",
+   "cats": [
+    "crypto"
+   ],
+   "tickers": [
+    "BITSTAMP:XRPUSD"
+   ],
+   "link": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
+   "related": []
+  },
+  {
    "id": "79698f70e4c1",
-   "score": 9.48,
+   "score": 9.45,
    "nsrc": 3,
    "published": "2026-12-01T14:14:37Z",
    "source": "CNBC",
@@ -604,8 +649,24 @@
    ]
   },
   {
+   "id": "858362a7e9a1",
+   "score": 9.43,
+   "nsrc": 1,
+   "published": "2026-12-02T04:22:00Z",
+   "source": "Bloomberg",
+   "title_en": "Nvidia’s Huang Tells House He Didn’t Share Sensitive Data",
+   "summary_en": "",
+   "title_ja": "NVIDIAの黄氏は下院に対し、機密データを共有しなかったと述べた",
+   "cats": [],
+   "tickers": [
+    "NASDAQ:NVDA"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXRHLXZWRTNNdWVyN3dpUWt4Z0Z5TFZBQUt0bnpwbFNpVTVqN2xwUHI1SlAycEJqazRkaXFqQm5MT2l6UG1CQkUxa3hHaWRBazFJY1hPUXJuLUFYU0lVY25WMlc0bFN6MFVEWmtTVWpRVEI4OW5jNm1sT3lyRVdEMmprakY5NUxSd1BTSjVVbk5JRXkzTno5X1E0ZmtzU1lxcDVqVDFMNGpoTWFTTkJhUWJ3?oc=5",
+   "related": []
+  },
+  {
    "id": "53bcc24c7ded",
-   "score": 9.45,
+   "score": 9.42,
    "nsrc": 2,
    "published": "2026-12-01T19:19:29Z",
    "source": "Reuters",
@@ -626,7 +687,7 @@
   },
   {
    "id": "cf2437e57c9b",
-   "score": 9.45,
+   "score": 9.42,
    "nsrc": 4,
    "published": "2026-12-01T08:49:40Z",
    "source": "Cointelegraph",
@@ -659,7 +720,7 @@
   },
   {
    "id": "a2997c27f4be",
-   "score": 9.35,
+   "score": 9.32,
    "nsrc": 2,
    "published": "2026-12-01T18:43:18Z",
    "source": "Reuters",
@@ -678,7 +739,7 @@
   },
   {
    "id": "7aa4696d7b88",
-   "score": 9.12,
+   "score": 9.09,
    "nsrc": 3,
    "published": "2026-12-01T21:49:45Z",
    "source": "Reuters",
@@ -710,7 +771,7 @@
   },
   {
    "id": "25ec8da80a6f",
-   "score": 9.08,
+   "score": 9.05,
    "nsrc": 2,
    "published": "2026-12-02T02:53:00Z",
    "source": "Reuters",
@@ -735,7 +796,7 @@
   },
   {
    "id": "213f6a1ced2f",
-   "score": 9.06,
+   "score": 9.03,
    "nsrc": 3,
    "published": "2026-12-01T21:30:55Z",
    "source": "Investing.com",
@@ -760,7 +821,7 @@
   },
   {
    "id": "80070d825b4e",
-   "score": 9.01,
+   "score": 8.98,
    "nsrc": 2,
    "published": "2026-12-02T02:28:00Z",
    "source": "Reuters",
@@ -781,35 +842,8 @@
    ]
   },
   {
-   "id": "534dd83a6270",
-   "score": 9.01,
-   "nsrc": 2,
-   "published": "2026-12-02T02:27:58Z",
-   "source": "Investing.com",
-   "title_en": "Oil prices extend gains on shipping attacks in Strait of Hormuz By Reuters",
-   "summary_en": "",
-   "title_ja": "ホルムズ海峡での船舶襲撃を受け、原油価格は上昇幅を拡大　ロイター通信",
-   "cats": [
-    "commodities"
-   ],
-   "tickers": [
-    "TVC:USOIL"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSkl4dGtMU2lVMnRDcWtLdF9tdk93Z1RDLWcyeUlPajkzZ21pZkIyZXBaelc2UVAwM3AtcTh4UHU0aG1pQXpNdTlJc3UzRDlRSzl4WmV1LXhNRnZFWmkzOE9DLTh0SzhNY2ZEZzBGSlFwbWpVVHNtekdsYjJlZEpuNk9zbU9hcmZnOWxhQkEwZFJxcnYxalp1WEI2NnF0VHJsdXlvZVNXMXBjTVhjNTlfYlBuZm4yZjF4Yi04?oc=5",
-   "related": [
-    {
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"
-    },
-    {
-     "source": "Oninvest",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeVVrUXprR1J2Y0RRRkw1RXhvaG5OZWlhandnVWxRSGYwVko5N3QtdllrNmR3anFQUmVmVzNSVUR6aUN5SnBIcVQ2aFNFSzZOR1dDbWJacmZaS3ozdGVyeEVLcHRQRWNfejdrb2xhY0R1aXNNdlNncXlVR1ZZeHE0cTF4a2F1Mm1kUEhiWVkyXzJid1lhSmtUbHZKR0VlQWwtZnBya2ZYLVVOdE1WYXFV?oc=5"
-    }
-   ]
-  },
-  {
    "id": "0ca0c2529ee1",
-   "score": 8.98,
+   "score": 8.95,
    "nsrc": 2,
    "published": "2026-12-01T16:30:18Z",
    "source": "CNBC",
@@ -832,7 +866,7 @@
   },
   {
    "id": "94eb54ecb683",
-   "score": 8.91,
+   "score": 8.88,
    "nsrc": 3,
    "published": "2026-12-01T20:36:22Z",
    "source": "Axios",
@@ -857,7 +891,7 @@
   },
   {
    "id": "6300b89c4873",
-   "score": 8.86,
+   "score": 8.83,
    "nsrc": 2,
    "published": "2026-12-02T01:31:55Z",
    "source": "WSJ",
@@ -880,7 +914,7 @@
   },
   {
    "id": "95f960a9dd73",
-   "score": 8.84,
+   "score": 8.81,
    "nsrc": 2,
    "published": "2026-12-01T15:38:55Z",
    "source": "Bloomberg",
@@ -907,7 +941,7 @@
   },
   {
    "id": "186667fac90a",
-   "score": 8.8,
+   "score": 8.77,
    "nsrc": 2,
    "published": "2026-12-01T15:24:45Z",
    "source": "Bloomberg",
@@ -928,6 +962,20 @@
      "link": "https://www.investing.com/news/stock-market-news/fedex-orders-16-boeing-cargo-jets-to-replace-aging-md11-fleet-by-2032-5059157"
     }
    ]
+  },
+  {
+   "id": "93391d289ac3",
+   "score": 8.77,
+   "nsrc": 1,
+   "published": "2026-12-02T00:24:00Z",
+   "source": "Reuters",
+   "title_en": "Then and now: Warren Buffett's America in 1956",
+   "summary_en": "",
+   "title_ja": "当時と現在：1956年のウォーレン・バフェットが見たアメリカ",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZDk1ZURGM3liWFZqNHJTU085TEttcEJoSTh6bmg4cHFjT0NXY2NYUS1WWkpRaW81ZGhYUmhjSk5xRUJrMWRIa3lTdVdfQlJKZnlOR2JnR3E2RE16RG11Nk15MXhtQ1pmeGhJVS1oNWhiNEZMWTlEQ2l0alV6Yk9oY0Q0QjBlVWY0RG1yZzQ4YlpNaG0t?oc=5",
+   "related": []
   },
   {
    "id": "e54d7def3eb0",
@@ -966,22 +1014,8 @@
    ]
   },
   {
-   "id": "16ad73937387",
-   "score": 8.73,
-   "nsrc": 1,
-   "published": "2026-12-02T00:01:00Z",
-   "source": "Bloomberg",
-   "title_en": "Chinese Autos Tipped to Capture One in Four UK Sales Next Year",
-   "summary_en": "",
-   "title_ja": "来年の英国での自動車販売台数の4分の1を中国車が占めると見込まれている",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEZXSGRGQzBxZVV1WEp1a2xIZllfSEpQUlVIOE1pcDFOLTZyUzVHT1lUQVE1YVJwZEl3QUxjTVhZYlp5R0dwVUYxaXd0dWpXSmJHUEx0S2c3dHZ4TDAtcTY2NWxiQVBCYlNScWZuTTZLLXNkZTE1RGVLQThPYnFMRmZ2WGI5LV9NeFQ4ekVxTkNoM0ZoVUp0YmRMTUN2MVBlU0I3Y3lnS29zd1hsdDVVSnd3UQ?oc=5",
-   "related": []
-  },
-  {
    "id": "bd82c5f33759",
-   "score": 8.59,
+   "score": 8.56,
    "nsrc": 3,
    "published": "2026-12-01T08:56:44Z",
    "source": "CNBC",
@@ -1012,8 +1046,240 @@
    ]
   },
   {
-   "id": "9e6968b9f81f",
+   "id": "b89ccfc78bf9",
    "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-02T04:48:34Z",
+   "source": "Nikkei Asia",
+   "title_en": "Japan's Mizuho Bank securitizes default risk for sale to investors",
+   "summary_en": "",
+   "title_ja": "日本のみずほ銀行は、デフォルトリスクを証券化して投資家に販売している",
+   "cats": [
+    "world"
+   ],
+   "tickers": [],
+   "link": "https://asia.nikkei.com/business/finance/japan-s-mizuho-bank-securitizes-default-risk-for-sale-to-investors",
+   "related": []
+  },
+  {
+   "id": "285337804d3b",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-02T04:48:34Z",
+   "source": "Nikkei Asia",
+   "title_en": "Nvidia's AI supply chain stretched to limit by latest US export controls",
+   "summary_en": "",
+   "title_ja": "NvidiaのAIサプライチェーンは、最新の米国の輸出規制により限界まで逼迫している",
+   "cats": [
+    "world"
+   ],
+   "tickers": [
+    "NASDAQ:NVDA"
+   ],
+   "link": "https://asia.nikkei.com/business/technology/tech-asia/nvidia-s-ai-supply-chain-stretched-to-limit-by-latest-us-export-controls",
+   "related": []
+  },
+  {
+   "id": "34f7cae97ea4",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-02T04:48:34Z",
+   "source": "Nikkei Asia",
+   "title_en": "Mexico keeps BYD roadblocked as VinFast reaches deal for Nissan plant",
+   "summary_en": "",
+   "title_ja": "メキシコはBYDへの参入を依然として阻止し続けている一方、VinFastは日産の工場買収で合意に達した",
+   "cats": [
+    "world"
+   ],
+   "tickers": [
+    "OTC:BYDDY"
+   ],
+   "link": "https://asia.nikkei.com/business/automobiles/mexico-keeps-byd-roadblocked-as-vinfast-reaches-deal-for-nissan-plant",
+   "related": []
+  },
+  {
+   "id": "5da5db8920a2",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-02T04:48:34Z",
+   "source": "Nikkei Asia",
+   "title_en": "Japan's Shionogi to buy UK antifungal developer for $800mn",
+   "summary_en": "",
+   "title_ja": "日本の塩野義製薬、英国の抗真菌薬開発企業を8億ドルで買収へ",
+   "cats": [
+    "world"
+   ],
+   "tickers": [],
+   "link": "https://asia.nikkei.com/business/business-deals/japan-s-shionogi-to-buy-uk-antifungal-developer-for-800mn",
+   "related": []
+  },
+  {
+   "id": "3fc50c86dfd9",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-02T04:48:34Z",
+   "source": "Nikkei Asia",
+   "title_en": "Global chip market to grow 44% to $2.6tn next year on AI demand: WSTS",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "world"
+   ],
+   "tickers": [],
+   "link": "https://asia.nikkei.com/business/tech/semiconductors/global-chip-market-to-grow-44-to-2.6tn-next-year-on-ai-demand-wsts",
+   "related": []
+  },
+  {
+   "id": "a1bf79a9bee2",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-02T04:48:34Z",
+   "source": "Nikkei Asia",
+   "title_en": "Eli Lilly Japan eyes Mounjaro supply curbs to counter weight-loss use",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "world"
+   ],
+   "tickers": [
+    "NYSE:LLY"
+   ],
+   "link": "https://asia.nikkei.com/business/pharmaceuticals/eli-lilly-japan-eyes-mounjaro-supply-curbs-to-counter-weight-loss-use",
+   "related": []
+  },
+  {
+   "id": "ffd157fa8fe0",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-02T04:48:34Z",
+   "source": "Nikkei Asia",
+   "title_en": "El Nino highlights India's lagging battery storage as hydropower takes hit",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "world"
+   ],
+   "tickers": [],
+   "link": "https://asia.nikkei.com/business/energy/el-nino-highlights-india-s-lagging-battery-storage-as-hydropower-takes-hit",
+   "related": []
+  },
+  {
+   "id": "1ca96f32b88d",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-02T04:48:34Z",
+   "source": "Nikkei Asia",
+   "title_en": "Nvidia's Huang leaves US lawmakers with questions after 12-hour grilling",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "world"
+   ],
+   "tickers": [
+    "NASDAQ:NVDA"
+   ],
+   "link": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-leaves-us-lawmakers-with-questions-after-12-hour-grilling",
+   "related": []
+  },
+  {
+   "id": "1d0ae8d9739e",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-02T04:48:34Z",
+   "source": "Nikkei Asia",
+   "title_en": "Vietnam asserts greater role in internet cables with new projects",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "world"
+   ],
+   "tickers": [],
+   "link": "https://asia.nikkei.com/business/telecommunication/vietnam-asserts-greater-role-in-internet-cables-with-new-projects",
+   "related": []
+  },
+  {
+   "id": "a8ed72e286b3",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-02T04:48:34Z",
+   "source": "Nikkei Asia",
+   "title_en": "South Korea's Amorepacific returns to Japan luxury skincare market",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "world"
+   ],
+   "tickers": [],
+   "link": "https://asia.nikkei.com/business/consumer/south-korea-s-amorepacific-returns-to-japan-luxury-skincare-market",
+   "related": []
+  },
+  {
+   "id": "9db58be440af",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-02T04:48:34Z",
+   "source": "Nikkei Asia",
+   "title_en": "Japan's NTT East doubles Indonesia fiber-optic customers in a year",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "world"
+   ],
+   "tickers": [],
+   "link": "https://asia.nikkei.com/business/telecommunication/japan-s-ntt-east-doubles-indonesia-fiber-optic-customers-in-a-year",
+   "related": []
+  },
+  {
+   "id": "142650a0d310",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-02T04:48:34Z",
+   "source": "Nikkei Asia",
+   "title_en": "Sumitomo-led group to operate Dhaka airport terminal in 15-year deal",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "world"
+   ],
+   "tickers": [],
+   "link": "https://asia.nikkei.com/business/transportation/sumitomo-led-group-to-operate-dhaka-airport-terminal-in-15-year-deal",
+   "related": []
+  },
+  {
+   "id": "a9199d02d2e5",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-02T04:48:34Z",
+   "source": "Nikkei Asia",
+   "title_en": "South Korea sifts through remnants of martial law crisis 2 years on",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "world"
+   ],
+   "tickers": [],
+   "link": "https://asia.nikkei.com/politics/south-korea-sifts-through-remnants-of-martial-law-crisis-2-years-on2",
+   "related": []
+  },
+  {
+   "id": "92a939e05975",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-02T04:48:34Z",
+   "source": "Nikkei Asia",
+   "title_en": "Japan is 'positively changing' for drugmakers, industry chief says",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "world"
+   ],
+   "tickers": [],
+   "link": "https://asia.nikkei.com/editor-s-picks/interview/japan-is-positively-changing-for-drugmakers-industry-chief-says",
+   "related": []
+  },
+  {
+   "id": "9e6968b9f81f",
+   "score": 8.47,
    "nsrc": 1,
    "published": "2026-12-02T04:38:00Z",
    "source": "Nikkei Asia",
@@ -1031,7 +1297,7 @@
   },
   {
    "id": "9584e233d1a3",
-   "score": 8.5,
+   "score": 8.47,
    "nsrc": 1,
    "published": "2026-12-02T04:38:00Z",
    "source": "Nikkei Asia",
@@ -1050,7 +1316,7 @@
   },
   {
    "id": "d6e648f8a569",
-   "score": 8.5,
+   "score": 8.47,
    "nsrc": 1,
    "published": "2026-12-02T04:38:00Z",
    "source": "Nikkei Asia",
@@ -1065,240 +1331,8 @@
    "related": []
   },
   {
-   "id": "b89ccfc78bf9",
-   "score": 8.5,
-   "nsrc": 1,
-   "published": "2026-12-02T04:38:00Z",
-   "source": "Nikkei Asia",
-   "title_en": "Japan's Mizuho Bank securitizes default risk for sale to investors",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "world"
-   ],
-   "tickers": [],
-   "link": "https://asia.nikkei.com/business/finance/japan-s-mizuho-bank-securitizes-default-risk-for-sale-to-investors",
-   "related": []
-  },
-  {
-   "id": "285337804d3b",
-   "score": 8.5,
-   "nsrc": 1,
-   "published": "2026-12-02T04:38:00Z",
-   "source": "Nikkei Asia",
-   "title_en": "Nvidia's AI supply chain stretched to limit by latest US export controls",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "world"
-   ],
-   "tickers": [
-    "NASDAQ:NVDA"
-   ],
-   "link": "https://asia.nikkei.com/business/technology/tech-asia/nvidia-s-ai-supply-chain-stretched-to-limit-by-latest-us-export-controls",
-   "related": []
-  },
-  {
-   "id": "34f7cae97ea4",
-   "score": 8.5,
-   "nsrc": 1,
-   "published": "2026-12-02T04:38:00Z",
-   "source": "Nikkei Asia",
-   "title_en": "Mexico keeps BYD roadblocked as VinFast reaches deal for Nissan plant",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "world"
-   ],
-   "tickers": [
-    "OTC:BYDDY"
-   ],
-   "link": "https://asia.nikkei.com/business/automobiles/mexico-keeps-byd-roadblocked-as-vinfast-reaches-deal-for-nissan-plant",
-   "related": []
-  },
-  {
-   "id": "5da5db8920a2",
-   "score": 8.5,
-   "nsrc": 1,
-   "published": "2026-12-02T04:38:00Z",
-   "source": "Nikkei Asia",
-   "title_en": "Japan's Shionogi to buy UK antifungal developer for $800mn",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "world"
-   ],
-   "tickers": [],
-   "link": "https://asia.nikkei.com/business/business-deals/japan-s-shionogi-to-buy-uk-antifungal-developer-for-800mn",
-   "related": []
-  },
-  {
-   "id": "3fc50c86dfd9",
-   "score": 8.5,
-   "nsrc": 1,
-   "published": "2026-12-02T04:38:00Z",
-   "source": "Nikkei Asia",
-   "title_en": "Global chip market to grow 44% to $2.6tn next year on AI demand: WSTS",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "world"
-   ],
-   "tickers": [],
-   "link": "https://asia.nikkei.com/business/tech/semiconductors/global-chip-market-to-grow-44-to-2.6tn-next-year-on-ai-demand-wsts",
-   "related": []
-  },
-  {
-   "id": "a1bf79a9bee2",
-   "score": 8.5,
-   "nsrc": 1,
-   "published": "2026-12-02T04:38:00Z",
-   "source": "Nikkei Asia",
-   "title_en": "Eli Lilly Japan eyes Mounjaro supply curbs to counter weight-loss use",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "world"
-   ],
-   "tickers": [
-    "NYSE:LLY"
-   ],
-   "link": "https://asia.nikkei.com/business/pharmaceuticals/eli-lilly-japan-eyes-mounjaro-supply-curbs-to-counter-weight-loss-use",
-   "related": []
-  },
-  {
-   "id": "ffd157fa8fe0",
-   "score": 8.5,
-   "nsrc": 1,
-   "published": "2026-12-02T04:38:00Z",
-   "source": "Nikkei Asia",
-   "title_en": "El Nino highlights India's lagging battery storage as hydropower takes hit",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "world"
-   ],
-   "tickers": [],
-   "link": "https://asia.nikkei.com/business/energy/el-nino-highlights-india-s-lagging-battery-storage-as-hydropower-takes-hit",
-   "related": []
-  },
-  {
-   "id": "1ca96f32b88d",
-   "score": 8.5,
-   "nsrc": 1,
-   "published": "2026-12-02T04:38:00Z",
-   "source": "Nikkei Asia",
-   "title_en": "Nvidia's Huang leaves US lawmakers with questions after 12-hour grilling",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "world"
-   ],
-   "tickers": [
-    "NASDAQ:NVDA"
-   ],
-   "link": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-leaves-us-lawmakers-with-questions-after-12-hour-grilling",
-   "related": []
-  },
-  {
-   "id": "1d0ae8d9739e",
-   "score": 8.5,
-   "nsrc": 1,
-   "published": "2026-12-02T04:38:00Z",
-   "source": "Nikkei Asia",
-   "title_en": "Vietnam asserts greater role in internet cables with new projects",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "world"
-   ],
-   "tickers": [],
-   "link": "https://asia.nikkei.com/business/telecommunication/vietnam-asserts-greater-role-in-internet-cables-with-new-projects",
-   "related": []
-  },
-  {
-   "id": "a8ed72e286b3",
-   "score": 8.5,
-   "nsrc": 1,
-   "published": "2026-12-02T04:38:00Z",
-   "source": "Nikkei Asia",
-   "title_en": "South Korea's Amorepacific returns to Japan luxury skincare market",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "world"
-   ],
-   "tickers": [],
-   "link": "https://asia.nikkei.com/business/consumer/south-korea-s-amorepacific-returns-to-japan-luxury-skincare-market",
-   "related": []
-  },
-  {
-   "id": "9db58be440af",
-   "score": 8.5,
-   "nsrc": 1,
-   "published": "2026-12-02T04:38:00Z",
-   "source": "Nikkei Asia",
-   "title_en": "Japan's NTT East doubles Indonesia fiber-optic customers in a year",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "world"
-   ],
-   "tickers": [],
-   "link": "https://asia.nikkei.com/business/telecommunication/japan-s-ntt-east-doubles-indonesia-fiber-optic-customers-in-a-year",
-   "related": []
-  },
-  {
-   "id": "142650a0d310",
-   "score": 8.5,
-   "nsrc": 1,
-   "published": "2026-12-02T04:38:00Z",
-   "source": "Nikkei Asia",
-   "title_en": "Sumitomo-led group to operate Dhaka airport terminal in 15-year deal",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "world"
-   ],
-   "tickers": [],
-   "link": "https://asia.nikkei.com/business/transportation/sumitomo-led-group-to-operate-dhaka-airport-terminal-in-15-year-deal",
-   "related": []
-  },
-  {
-   "id": "a9199d02d2e5",
-   "score": 8.5,
-   "nsrc": 1,
-   "published": "2026-12-02T04:38:00Z",
-   "source": "Nikkei Asia",
-   "title_en": "South Korea sifts through remnants of martial law crisis 2 years on",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "world"
-   ],
-   "tickers": [],
-   "link": "https://asia.nikkei.com/politics/south-korea-sifts-through-remnants-of-martial-law-crisis-2-years-on2",
-   "related": []
-  },
-  {
-   "id": "92a939e05975",
-   "score": 8.5,
-   "nsrc": 1,
-   "published": "2026-12-02T04:38:00Z",
-   "source": "Nikkei Asia",
-   "title_en": "Japan is 'positively changing' for drugmakers, industry chief says",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "world"
-   ],
-   "tickers": [],
-   "link": "https://asia.nikkei.com/editor-s-picks/interview/japan-is-positively-changing-for-drugmakers-industry-chief-says",
-   "related": []
-  },
-  {
    "id": "de0da21b8eca",
-   "score": 8.49,
+   "score": 8.46,
    "nsrc": 1,
    "published": "2026-12-02T04:33:21Z",
    "source": "Nikkei Asia",
@@ -1314,7 +1348,7 @@
   },
   {
    "id": "3d302753c15d",
-   "score": 8.49,
+   "score": 8.46,
    "nsrc": 1,
    "published": "2026-12-02T04:33:21Z",
    "source": "Nikkei Asia",
@@ -1329,70 +1363,8 @@
    "related": []
   },
   {
-   "id": "1aeb86c75fbb",
-   "score": 8.47,
-   "nsrc": 1,
-   "published": "2026-12-02T04:25:48Z",
-   "source": "Nikkei Asia",
-   "title_en": "North Korea leader Kim praises Xi for China's rising global clout",
-   "summary_en": "",
-   "title_ja": "北朝鮮の金正恩委員長、中国の世界的な影響力の高まりについて習近平国家主席を称賛",
-   "cats": [
-    "world"
-   ],
-   "tickers": [],
-   "link": "https://asia.nikkei.com/politics/international-relations/north-korea-leader-kim-praises-xi-for-china-s-rising-global-clout",
-   "related": []
-  },
-  {
-   "id": "56f5ce7fc0d8",
-   "score": 8.47,
-   "nsrc": 1,
-   "published": "2026-12-02T04:25:48Z",
-   "source": "Nikkei Asia",
-   "title_en": "Malaysia backs US chip controls but rejects investment restrictions",
-   "summary_en": "",
-   "title_ja": "マレーシアは米国の半導体規制を支持する一方、投資制限には反対している",
-   "cats": [
-    "world"
-   ],
-   "tickers": [],
-   "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/malaysia-backs-us-chip-controls-but-rejects-investment-restrictions",
-   "related": []
-  },
-  {
-   "id": "c6b6ef3e0908",
-   "score": 8.47,
-   "nsrc": 1,
-   "published": "2026-12-02T04:25:48Z",
-   "source": "Nikkei Asia",
-   "title_en": "Taiwan and India kick-start direct flights after more than 6-year hiatus",
-   "summary_en": "",
-   "title_ja": "台湾とインド、6年余りの中断を経て直行便の運航を再開",
-   "cats": [
-    "world"
-   ],
-   "tickers": [],
-   "link": "https://asia.nikkei.com/business/travel-leisure/taiwan-and-india-kick-start-direct-flights-after-more-than-6-year-hiatus",
-   "related": []
-  },
-  {
-   "id": "a245a29b3220",
-   "score": 8.47,
-   "nsrc": 1,
-   "published": "2026-12-01T22:27:17Z",
-   "source": "Bloomberg",
-   "title_en": "US Exchanges Gear Up to Bet on All-Night Trading",
-   "summary_en": "",
-   "title_ja": "米国の取引所、24時間取引への参入に向け準備を進める",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ1o2T0FENUswMnl3dGV0RHBKZXgzbzhqeEpOTjJGbTJxTDRBMVVDMGo3QlpHV1FvSUxCY1Z6eDNhSWlNN2JvbDlBcTF2VmlhT205Z21zbjc4cmc1cVAyVEt4dmRQWjJIcHRteFZVNGJvbG9YQzJOZWgwV1M5Q0I4MVMyREwxLWdseHNhRnRrdkVoRkpnNUJsY0g2aTBtMGV4VFZDMm5mWFozckJXTGNkcU9KeU9NTkE?oc=5",
-   "related": []
-  },
-  {
    "id": "7f2a37715bce",
-   "score": 8.47,
+   "score": 8.44,
    "nsrc": 1,
    "published": "2026-12-02T04:26:41Z",
    "source": "Benzinga",
@@ -1409,8 +1381,56 @@
    "related": []
   },
   {
+   "id": "1aeb86c75fbb",
+   "score": 8.44,
+   "nsrc": 1,
+   "published": "2026-12-02T04:25:48Z",
+   "source": "Nikkei Asia",
+   "title_en": "North Korea leader Kim praises Xi for China's rising global clout",
+   "summary_en": "",
+   "title_ja": "北朝鮮の金正恩委員長、中国の世界的な影響力の高まりについて習近平国家主席を称賛",
+   "cats": [
+    "world"
+   ],
+   "tickers": [],
+   "link": "https://asia.nikkei.com/politics/international-relations/north-korea-leader-kim-praises-xi-for-china-s-rising-global-clout",
+   "related": []
+  },
+  {
+   "id": "56f5ce7fc0d8",
+   "score": 8.44,
+   "nsrc": 1,
+   "published": "2026-12-02T04:25:48Z",
+   "source": "Nikkei Asia",
+   "title_en": "Malaysia backs US chip controls but rejects investment restrictions",
+   "summary_en": "",
+   "title_ja": "マレーシアは米国の半導体規制を支持する一方、投資制限には反対している",
+   "cats": [
+    "world"
+   ],
+   "tickers": [],
+   "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/malaysia-backs-us-chip-controls-but-rejects-investment-restrictions",
+   "related": []
+  },
+  {
+   "id": "c6b6ef3e0908",
+   "score": 8.44,
+   "nsrc": 1,
+   "published": "2026-12-02T04:25:48Z",
+   "source": "Nikkei Asia",
+   "title_en": "Taiwan and India kick-start direct flights after more than 6-year hiatus",
+   "summary_en": "",
+   "title_ja": "台湾とインド、6年余りの中断を経て直行便の運航を再開",
+   "cats": [
+    "world"
+   ],
+   "tickers": [],
+   "link": "https://asia.nikkei.com/business/travel-leisure/taiwan-and-india-kick-start-direct-flights-after-more-than-6-year-hiatus",
+   "related": []
+  },
+  {
    "id": "8077f4563ef6",
-   "score": 8.46,
+   "score": 8.43,
    "nsrc": 1,
    "published": "2026-12-02T04:23:00Z",
    "source": "WSJ",
@@ -1428,27 +1448,8 @@
    "related": []
   },
   {
-   "id": "9ca51df313bd",
-   "score": 8.46,
-   "nsrc": 1,
-   "published": "2026-12-01T22:25:00Z",
-   "source": "Reuters",
-   "title_en": "Ecuador's Espinosa quits UN chief race as Nusseibeh gains ground",
-   "summary_en": "",
-   "title_ja": "エクアドルのエスピノサ氏が国連事務総長選から撤退、ヌセイベ氏が勢いを増す",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR2NCb3FzZ3FTUElMaTJtdW90aEFTeHZtUndBYXcyNzBYWDZXYnBRdGhoTXhMWjlYNjYyTlAxZ0NhSmtHOTFkWGszc3hSWlFqNEVrZTdORXVRRDJTS2o2N2RNY09PY2xCb1NaSF9JcS13SDF1ZHZjX1Rhd1RPak80RUY4OVVHUWlzZnJzOGgxWlkxcWN0blBtNkJuVVppbWQ1M0E?oc=5",
-   "related": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeGlBd1VLbEtGdjJvS3VwUDF0WTRCNDJDOUdPOEJ6Ym9DWTNnOHBwMXN3Q2VEaFNpTmV5Ql9NQkJvU2RRa3RLX2lXNDR5c0FLVks5MVlIUms0blhOVUxjMFMteUdtLWJQdkswTGZvNjFqT1Q0TGJ0S3ZQVnFGaU9HaWI2M3NYSkdmanBySTI0Z09PV09DenIwcUFpV3lrU0UxTzlSNXhR?oc=5"
-    }
-   ]
-  },
-  {
    "id": "0ff50063f571",
-   "score": 8.45,
+   "score": 8.42,
    "nsrc": 1,
    "published": "2026-12-02T04:19:33Z",
    "source": "Nikkei Asia",
@@ -1464,7 +1465,7 @@
   },
   {
    "id": "13427da409a0",
-   "score": 8.45,
+   "score": 8.42,
    "nsrc": 1,
    "published": "2026-12-02T04:19:33Z",
    "source": "Nikkei Asia",
@@ -1480,7 +1481,7 @@
   },
   {
    "id": "5418ade97c7a",
-   "score": 8.45,
+   "score": 8.42,
    "nsrc": 1,
    "published": "2026-12-02T04:19:33Z",
    "source": "Nikkei Asia",
@@ -1496,7 +1497,7 @@
   },
   {
    "id": "5e8d1825fc18",
-   "score": 8.45,
+   "score": 8.42,
    "nsrc": 1,
    "published": "2026-12-02T04:18:40Z",
    "source": "Investing.com",
@@ -1515,7 +1516,7 @@
   },
   {
    "id": "38a19d837403",
-   "score": 8.44,
+   "score": 8.41,
    "nsrc": 1,
    "published": "2026-12-02T04:17:30Z",
    "source": "Nikkei Asia",
@@ -1533,7 +1534,7 @@
   },
   {
    "id": "399a7323b69a",
-   "score": 8.44,
+   "score": 8.41,
    "nsrc": 1,
    "published": "2026-12-02T04:17:30Z",
    "source": "Nikkei Asia",
@@ -1549,7 +1550,7 @@
   },
   {
    "id": "9c2bc5e77e1c",
-   "score": 8.44,
+   "score": 8.41,
    "nsrc": 1,
    "published": "2026-12-02T04:17:30Z",
    "source": "Nikkei Asia",
@@ -1565,7 +1566,7 @@
   },
   {
    "id": "7886f9c0cebc",
-   "score": 8.44,
+   "score": 8.41,
    "nsrc": 1,
    "published": "2026-12-02T04:16:53Z",
    "source": "Nikkei Asia",
@@ -1581,7 +1582,7 @@
   },
   {
    "id": "b62269fe5d10",
-   "score": 8.44,
+   "score": 8.41,
    "nsrc": 1,
    "published": "2026-12-02T04:16:53Z",
    "source": "Nikkei Asia",
@@ -1597,7 +1598,7 @@
   },
   {
    "id": "86464e21fc92",
-   "score": 8.44,
+   "score": 8.41,
    "nsrc": 1,
    "published": "2026-12-02T04:16:53Z",
    "source": "Nikkei Asia",
@@ -1613,7 +1614,7 @@
   },
   {
    "id": "09ad6154e063",
-   "score": 8.43,
+   "score": 8.4,
    "nsrc": 1,
    "published": "2026-12-02T04:13:55Z",
    "source": "CNBC",
@@ -1631,7 +1632,7 @@
   },
   {
    "id": "4503905da659",
-   "score": 8.42,
+   "score": 8.4,
    "nsrc": 1,
    "published": "2026-12-02T04:11:00Z",
    "source": "WSJ",
@@ -1651,7 +1652,7 @@
   },
   {
    "id": "e6553d4be4ee",
-   "score": 8.42,
+   "score": 8.4,
    "nsrc": 1,
    "published": "2026-12-02T04:11:00Z",
    "source": "WSJ",
@@ -1671,22 +1672,8 @@
    "related": []
   },
   {
-   "id": "8cceef8f0672",
-   "score": 8.38,
-   "nsrc": 1,
-   "published": "2026-12-01T21:53:16Z",
-   "source": "Bloomberg",
-   "title_en": "Argentina Inks $6 Billion Financing Deal with IDB for 2027",
-   "summary_en": "",
-   "title_ja": "アルゼンチン、2027年に向けIDBと60億ドルの融資契約を締結",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVkhjV09SY05adXBZTHQySU0xTUFSdkwxa2VzXzE5dUozZ19odWE0YUNtQ1pYUDJ4R3lCV1E3U2FFR21XOURxMnFieEpjdFVicV9TaUtwSk1RdHdtcldiY0JLd1lLUkZSR3VBV19iTlB5OEZWeWRlaEFKSEtkR1lpd2VpblZUMWVrMFdWOUtUbnZtVVhlb2tXRlhmbGxUTkg1M1ZiYzRnVVR2NmQ0?oc=5",
-   "related": []
-  },
-  {
    "id": "c61c8e80b13b",
-   "score": 8.37,
+   "score": 8.35,
    "nsrc": 3,
    "published": "2026-12-01T17:23:00Z",
    "source": "WSJ",
@@ -1712,14 +1699,36 @@
    ]
   },
   {
+   "id": "d0283edce5a0",
+   "score": 8.35,
+   "nsrc": 2,
+   "published": "2026-12-02T04:40:05Z",
+   "source": "Seeking Alpha",
+   "title_en": "WuXi Biologics to buy Hangzhou site in capacity expansion",
+   "summary_en": "",
+   "title_ja": "ウーシー・バイオロジクス、生産能力拡大に向け杭州の拠点を買収へ",
+   "cats": [
+    "stocks",
+    "private"
+   ],
+   "tickers": [],
+   "link": "https://seekingalpha.com/news/4678450-wuxi-biologics-to-buy-hangzhou-site-in-capacity-expansion?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "related": [
+    {
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQU1A4ODBWOFI1eVR6UWFOUTZOUzN1aUNSU3E1TWpPTmtxcFBmbVhEQVlDbFY1d1FMc1NfVmM1NGkzV0JhRWR4dGtXU2N2QjJ0QjdiWHJCZFN6VDVSeG95QmNWTHdJS2xJZy1iTi05V1R2Q3J1LUlobVUycm5wT3ZHMXdQOWZxOFo1dkNiX0lWaUpiNGtLOXQ2RGNINW0zLXV1cUROT054cUVYUEtsSGQ3eGI0M3QtRDJPb01pOHBKV2syRGs?oc=5"
+    }
+   ]
+  },
+  {
    "id": "64dbffbc39a0",
-   "score": 8.36,
+   "score": 8.33,
    "nsrc": 1,
    "published": "2026-12-01T21:47:08Z",
    "source": "Bloomberg",
    "title_en": "Bullock Says RBA Must be Agile as Inflation ‘Uncomfortably’ High",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "ブルック氏、インフレ率が「不快なほど」高い中、RBAは機動性を発揮すべきと述べる",
    "cats": [],
    "tickers": [],
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZU5mX195d2lzdjJZZ3EzMHNicHdjc08xcVVNTkl6MDZxTTYwSTNuV3Y5cS1PSUQyY3ZGSzV6c2pmQ3NGMFBVMEE4eF9iaWVld3RjdUIwX0ZZU1JpVGdtbnV2V3RGcndWaHNoODNkNlloOUxXZHdBZXB5ODcxb05IRVhEQXRFVXYtVUVQX3ZValdxa0JYclUzbFRBMTh2OTZnYXJtTTFjdlhXeThKUFFVU2t2bw?oc=5",
@@ -1727,7 +1736,7 @@
   },
   {
    "id": "32e646566678",
-   "score": 8.32,
+   "score": 8.29,
    "nsrc": 1,
    "published": "2026-12-02T03:34:00Z",
    "source": "Bloomberg",
@@ -1741,7 +1750,7 @@
   },
   {
    "id": "88b185c0d198",
-   "score": 8.32,
+   "score": 8.29,
    "nsrc": 1,
    "published": "2026-12-02T03:32:08Z",
    "source": "CNBC",
@@ -1757,7 +1766,7 @@
   },
   {
    "id": "1cc5032d9318",
-   "score": 8.31,
+   "score": 8.28,
    "nsrc": 1,
    "published": "2026-12-02T03:31:00Z",
    "source": "Bloomberg",
@@ -1773,13 +1782,13 @@
   },
   {
    "id": "61ad5594905a",
-   "score": 8.29,
+   "score": 8.26,
    "nsrc": 1,
    "published": "2026-12-01T21:22:20Z",
    "source": "Bloomberg",
    "title_en": "Zoltan Pozsar Says the AI Trade Is Getting Tapered",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "ゾルタン・ポザール氏、AI関連銘柄への投資が縮小傾向にあると指摘",
    "cats": [],
    "tickers": [],
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWm1MYlEwSm5ib2tkb1NmSW1tMUp2VmZQQlRnMjR2VGhKN09xREVyclVJU3o0OTk5aGFzdzVaSC16b182MERodEx2UHpqWm5GZDdNUEViTW9HOUcyM2Q3TTI3TUdrTjRJSVpQSDY3Q1RhT3ZRUHYwTjZwYzV3UThmOF9iMDZTUktlMGJWcmNpY3hqY3dwd3pUTmN5bFVzZUFSN1VFVHpjZw?oc=5",
@@ -1787,7 +1796,7 @@
   },
   {
    "id": "c79dcb8d727e",
-   "score": 8.28,
+   "score": 8.25,
    "nsrc": 1,
    "published": "2026-12-02T03:18:00Z",
    "source": "Seeking Alpha",
@@ -1803,7 +1812,7 @@
   },
   {
    "id": "d28990391ff5",
-   "score": 8.27,
+   "score": 8.24,
    "nsrc": 1,
    "published": "2026-12-02T03:15:00Z",
    "source": "MarketWatch",
@@ -1823,55 +1832,8 @@
    ]
   },
   {
-   "id": "1f4caa07d2e1",
-   "score": 8.26,
-   "nsrc": 1,
-   "published": "2026-12-01T21:10:00Z",
-   "source": "WSJ",
-   "title_en": "Oil Futures Gain as Market Adds Back Middle East Risk Premium",
-   "summary_en": "Oil posted solid gains as continuing attacks in the Middle East prompted the market to return some of the…",
-   "title_ja": "中東リスクプレミアムが市場に再び織り込まれる中、原油先物が上昇",
-   "cats": [
-    "stocks",
-    "commodities"
-   ],
-   "tickers": [
-    "TVC:USOIL"
-   ],
-   "link": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-supply-disruption-concerns-b534b71e?mod=rss_markets_main",
-   "related": []
-  },
-  {
-   "id": "2719f0bda41f",
-   "score": 8.25,
-   "nsrc": 1,
-   "published": "2026-12-01T21:07:00Z",
-   "source": "WSJ",
-   "title_en": "U.S. Natural Gas Futures Gain on Colder Weather Forecasts",
-   "summary_en": "U.S. natural gas futures settled higher as mild near-term weather forecasts turned a little colder, raising…",
-   "title_ja": "寒波の予報を受け、米国の天然ガス先物価格が上昇",
-   "cats": [
-    "stocks",
-    "commodities"
-   ],
-   "tickers": [
-    "NYMEX:NG1!"
-   ],
-   "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-rebound-with-help-from-weather-8119d62e?mod=rss_markets_main",
-   "related": [
-    {
-     "source": "WSJ",
-     "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-rebound-with-help-from-weather-8119d62e?mod=rss_markets_main"
-    },
-    {
-     "source": "WSJ",
-     "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-extend-losses-on-weather-outlook-1788d1f7?mod=rss_markets_main"
-    }
-   ]
-  },
-  {
    "id": "fcd011a487af",
-   "score": 8.23,
+   "score": 8.2,
    "nsrc": 1,
    "published": "2026-12-02T03:00:00Z",
    "source": "WSJ",
@@ -1890,7 +1852,7 @@
   },
   {
    "id": "0b5fcaf30b3f",
-   "score": 8.23,
+   "score": 8.2,
    "nsrc": 2,
    "published": "2026-12-01T21:45:25Z",
    "source": "Bloomberg",
@@ -1912,7 +1874,7 @@
   },
   {
    "id": "662e97f2d37a",
-   "score": 8.22,
+   "score": 8.19,
    "nsrc": 1,
    "published": "2026-12-02T02:56:00Z",
    "source": "Bloomberg",
@@ -1928,7 +1890,7 @@
   },
   {
    "id": "ef855a68e816",
-   "score": 8.19,
+   "score": 8.16,
    "nsrc": 1,
    "published": "2026-12-02T02:45:00Z",
    "source": "Bloomberg",
@@ -1946,7 +1908,7 @@
   },
   {
    "id": "2271504fc82c",
-   "score": 8.19,
+   "score": 8.16,
    "nsrc": 2,
    "published": "2026-12-01T21:30:27Z",
    "source": "Reuters",
@@ -1969,13 +1931,13 @@
   },
   {
    "id": "d5082e7902eb",
-   "score": 8.18,
+   "score": 8.15,
    "nsrc": 1,
    "published": "2026-12-01T20:44:19Z",
    "source": "Reuters",
    "title_en": "Paraguay orders arrest of former first lady Leticia Ocampos in money laundering probe",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "パラグアイ、マネーロンダリング捜査でレティシア・オカンポス元大統領夫人の逮捕を命じる",
    "cats": [],
    "tickers": [],
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUWxkVS1DRTNFM21LUHZLdlJlUE9WbjdYcFBaendvNTRoWElMMUJYSUdiT2FIT09yLWJ6ZGlGM3FEMVU2U2lfNXROWnFpU0NWQnFPbUsyMmlSaDd5Nm9WbkczY3BQd3F4bl9zaTJGM3F6MFlvaEV2VEhrT1VpM2lEMzZYb21YYmJzTV9JQmtONmlZcXNVcEZkT0ZHWkpNeWRtRy1KaHV2dXdXY2JZX1NXUXdIRklGQVNQUTVWSHFLN21hRkMxUGM3NHNn?oc=5",
@@ -1983,7 +1945,7 @@
   },
   {
    "id": "06605bb4aff5",
-   "score": 8.17,
+   "score": 8.14,
    "nsrc": 1,
    "published": "2026-12-01T20:39:12Z",
    "source": "Bloomberg",
@@ -1998,24 +1960,8 @@
    "related": []
   },
   {
-   "id": "6abce2cd7c5a",
-   "score": 8.17,
-   "nsrc": 1,
-   "published": "2026-12-01T20:37:48Z",
-   "source": "Reuters",
-   "title_en": "Norway's competition watchdog raids airlines SAS, Norwegian Air",
-   "summary_en": "",
-   "title_ja": "ノルウェーの競争当局が航空会社のSASとノルウェジアン・エアを家宅捜索",
-   "cats": [
-    "sectors"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQUxOYVUweTR1NFVkWGNqVWhfS0gtOGg1TkVrclVIa3JENHV2SU93aGI0c1JoYkc2RER3X3A3WXJmT1JYUmFZSXl1UmY1VXpCNkZiNUhRUFVrdXZqVDZSSXRNUDlOYk1ocTlDTklIX3NLeUg4SXhBSTVLMl9fSUN3c2xTbUFzNWphbFVPX09OVkJDOWRZbmVtZDNOOGlHdkJzem4wcA?oc=5",
-   "related": []
-  },
-  {
    "id": "a5e88ff368d8",
-   "score": 8.16,
+   "score": 8.13,
    "nsrc": 1,
    "published": "2026-12-02T02:36:00Z",
    "source": "Reuters",
@@ -2041,7 +1987,7 @@
   },
   {
    "id": "794c0a05556e",
-   "score": 8.16,
+   "score": 8.13,
    "nsrc": 2,
    "published": "2026-12-01T11:36:36Z",
    "source": "Reuters",
@@ -2062,7 +2008,7 @@
   },
   {
    "id": "a70236f26cb9",
-   "score": 8.16,
+   "score": 8.13,
    "nsrc": 4,
    "published": "2026-12-01T10:51:22Z",
    "source": "Reuters",
@@ -2096,7 +2042,7 @@
   },
   {
    "id": "c74e23a21857",
-   "score": 8.14,
+   "score": 8.11,
    "nsrc": 1,
    "published": "2026-12-02T02:28:42Z",
    "source": "CNBC",
@@ -2111,8 +2057,22 @@
    "related": []
   },
   {
+   "id": "a500fd104f67",
+   "score": 8.11,
+   "nsrc": 1,
+   "published": "2026-12-01T20:26:28Z",
+   "source": "Reuters",
+   "title_en": "Vatican condemns Israeli settler attacks on West Bank churches",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMFIzaVJLUVhLYi1hTmhla0tOeXJ3YldVU254OF9ZLU43MVN1bmJTcDB6NU5yZGJjZnRaU0REMWRXRzZPeFN2SUxFWTVTMDVMaDQ5enpiWjg5QllGV2xKenBuVnE3VjBKNDQ5TXRWQzFyaGVJZGZiZjdkWGEydlBTcm13NHMtV25zT0hSenZCTkhIZjNzOWpFWk1jTy0tZGJOV1hB?oc=5",
+   "related": []
+  },
+  {
    "id": "4de6f8333910",
-   "score": 8.13,
+   "score": 8.1,
    "nsrc": 2,
    "published": "2026-12-01T11:23:18Z",
    "source": "CNBC",
@@ -2135,22 +2095,8 @@
    ]
   },
   {
-   "id": "a500fd104f67",
-   "score": 8.13,
-   "nsrc": 1,
-   "published": "2026-12-01T20:26:28Z",
-   "source": "Reuters",
-   "title_en": "Vatican condemns Israeli settler attacks on West Bank churches",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMFIzaVJLUVhLYi1hTmhla0tOeXJ3YldVU254OF9ZLU43MVN1bmJTcDB6NU5yZGJjZnRaU0REMWRXRzZPeFN2SUxFWTVTMDVMaDQ5enpiWjg5QllGV2xKenBuVnE3VjBKNDQ5TXRWQzFyaGVJZGZiZjdkWGEydlBTcm13NHMtV25zT0hSenZCTkhIZjNzOWpFWk1jTy0tZGJOV1hB?oc=5",
-   "related": []
-  },
-  {
    "id": "6a173bb212bb",
-   "score": 8.12,
+   "score": 8.09,
    "nsrc": 2,
    "published": "2026-12-01T11:21:57Z",
    "source": "Reuters",
@@ -2177,7 +2123,7 @@
   },
   {
    "id": "bebea585930b",
-   "score": 8.12,
+   "score": 8.09,
    "nsrc": 1,
    "published": "2026-12-01T20:22:32Z",
    "source": "Reuters",
@@ -2191,7 +2137,7 @@
   },
   {
    "id": "16a1c0c3453c",
-   "score": 8.12,
+   "score": 8.09,
    "nsrc": 1,
    "published": "2026-12-01T20:21:37Z",
    "source": "Reuters",
@@ -2205,7 +2151,7 @@
   },
   {
    "id": "9c20f7bca88d",
-   "score": 8.12,
+   "score": 8.09,
    "nsrc": 1,
    "published": "2026-12-01T20:22:03Z",
    "source": "Bloomberg",
@@ -2219,7 +2165,7 @@
   },
   {
    "id": "cc0f38e670ea",
-   "score": 8.11,
+   "score": 8.08,
    "nsrc": 1,
    "published": "2026-12-02T02:16:00Z",
    "source": "WSJ",
@@ -2238,7 +2184,7 @@
   },
   {
    "id": "50ed896c54fb",
-   "score": 8.11,
+   "score": 8.08,
    "nsrc": 1,
    "published": "2026-12-02T02:16:00Z",
    "source": "WSJ",
@@ -2254,7 +2200,7 @@
   },
   {
    "id": "11bba3a7e013",
-   "score": 8.07,
+   "score": 8.04,
    "nsrc": 1,
    "published": "2026-12-02T02:03:00Z",
    "source": "WSJ",
@@ -2270,7 +2216,7 @@
   },
   {
    "id": "8f5a22233409",
-   "score": 8.06,
+   "score": 8.03,
    "nsrc": 1,
    "published": "2026-12-02T02:01:00Z",
    "source": "WSJ",
@@ -2290,7 +2236,7 @@
   },
   {
    "id": "4be79da7f4b5",
-   "score": 8.06,
+   "score": 8.03,
    "nsrc": 1,
    "published": "2026-12-02T02:00:00Z",
    "source": "WSJ",
@@ -2305,24 +2251,8 @@
    "related": []
   },
   {
-   "id": "39ab3a816f36",
-   "score": 8.06,
-   "nsrc": 1,
-   "published": "2026-12-01T20:00:00Z",
-   "source": "WSJ",
-   "title_en": "It’s Prime Time for Charity Scams. Here’s How to Spot Them.",
-   "summary_en": "Technology has made it easy for swindlers to prey on Americans’ largess, but there are still signs to look…",
-   "title_ja": "チャリティー詐欺が横行する時期です。見分け方をご紹介します。",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://www.wsj.com/personal-finance/charity-scams-holidays-1fb1905f?mod=rss_markets_main",
-   "related": []
-  },
-  {
    "id": "f95b84719705",
-   "score": 8.05,
+   "score": 8.02,
    "nsrc": 1,
    "published": "2026-12-02T01:54:28Z",
    "source": "Investing.com",
@@ -2341,7 +2271,7 @@
   },
   {
    "id": "36960e13ec40",
-   "score": 8.05,
+   "score": 8.02,
    "nsrc": 1,
    "published": "2026-12-01T19:55:32Z",
    "source": "CNBC",
@@ -2355,7 +2285,7 @@
   },
   {
    "id": "7170980c0078",
-   "score": 8.05,
+   "score": 8.02,
    "nsrc": 1,
    "published": "2026-12-01T19:56:43Z",
    "source": "Bloomberg",
@@ -2369,13 +2299,13 @@
   },
   {
    "id": "b188af4364a2",
-   "score": 8.04,
+   "score": 8.01,
    "nsrc": 1,
    "published": "2026-12-01T19:51:00Z",
    "source": "WSJ",
    "title_en": "Bets For Faster Fed Rate Hikes Keep Dollar Supported",
    "summary_en": "The dollar edged higher and the recent run of stronger-than-expected U.S economic activity and inflation…",
-   "title_ja": "",
+   "title_ja": "FRBの利上げペース加速への見方が、ドル相場を下支えし続けている",
    "cats": [
     "stocks",
     "bonds",
@@ -2389,7 +2319,7 @@
   },
   {
    "id": "870f1a4e90dc",
-   "score": 8.03,
+   "score": 8.0,
    "nsrc": 1,
    "published": "2026-12-01T19:49:32Z",
    "source": "Reuters",
@@ -2403,7 +2333,7 @@
   },
   {
    "id": "22403e4066c6",
-   "score": 8.01,
+   "score": 7.98,
    "nsrc": 1,
    "published": "2026-12-02T01:42:59Z",
    "source": "Cointelegraph",
@@ -2421,7 +2351,7 @@
   },
   {
    "id": "d52a556685d8",
-   "score": 8.0,
+   "score": 7.97,
    "nsrc": 1,
    "published": "2026-12-02T01:38:00Z",
    "source": "The Guardian",
@@ -2440,7 +2370,7 @@
   },
   {
    "id": "1b726f739731",
-   "score": 7.99,
+   "score": 7.96,
    "nsrc": 1,
    "published": "2026-12-02T01:34:05Z",
    "source": "WSJ",
@@ -2456,7 +2386,7 @@
   },
   {
    "id": "9c170b1e94ae",
-   "score": 7.99,
+   "score": 7.96,
    "nsrc": 1,
    "published": "2026-12-01T19:35:00Z",
    "source": "Reuters",
@@ -2470,7 +2400,7 @@
   },
   {
    "id": "d42c45f62d2b",
-   "score": 7.98,
+   "score": 7.95,
    "nsrc": 1,
    "published": "2026-12-02T01:32:00Z",
    "source": "Bloomberg",
@@ -2484,13 +2414,13 @@
   },
   {
    "id": "3693ad560c40",
-   "score": 7.97,
+   "score": 7.94,
    "nsrc": 1,
    "published": "2026-12-01T19:27:27Z",
    "source": "CNBC",
    "title_en": "Disney shares are nearing a once-improbable milestone",
    "summary_en": "Disney shares are breaking out to four-year highs.",
-   "title_ja": "",
+   "title_ja": "ディズニーの株価は、かつては考えられなかったような節目に近づいている",
    "cats": [
     "stocks"
    ],
@@ -2502,7 +2432,7 @@
   },
   {
    "id": "df4c68ccd3c3",
-   "score": 7.96,
+   "score": 7.93,
    "nsrc": 1,
    "published": "2026-12-01T19:23:16Z",
    "source": "Bloomberg",
@@ -2516,7 +2446,7 @@
   },
   {
    "id": "43eba327eeac",
-   "score": 7.95,
+   "score": 7.92,
    "nsrc": 1,
    "published": "2026-12-02T01:18:39Z",
    "source": "Financial Times",
@@ -2537,7 +2467,7 @@
   },
   {
    "id": "b6977586b6fd",
-   "score": 7.94,
+   "score": 7.92,
    "nsrc": 1,
    "published": "2026-12-02T01:18:00Z",
    "source": "The Guardian",
@@ -2553,13 +2483,13 @@
   },
   {
    "id": "c9909a7b8f2a",
-   "score": 7.94,
+   "score": 7.91,
    "nsrc": 1,
    "published": "2026-12-01T19:15:14Z",
    "source": "CNBC",
    "title_en": "Salesforce options are doing something unusual ahead of earnings",
    "summary_en": "Options prices are implying an unusually large move on Wednesday's earnings",
-   "title_ja": "",
+   "title_ja": "セールスフォースのオプションは、決算発表を控えて異例の動きを見せている",
    "cats": [
     "stocks"
    ],
@@ -2571,7 +2501,7 @@
   },
   {
    "id": "178a7cda6c04",
-   "score": 7.94,
+   "score": 7.91,
    "nsrc": 1,
    "published": "2026-12-01T19:16:44Z",
    "source": "Reuters",
@@ -2585,7 +2515,7 @@
   },
   {
    "id": "1b09e55a095d",
-   "score": 7.93,
+   "score": 7.9,
    "nsrc": 1,
    "published": "2026-12-01T19:13:00Z",
    "source": "MarketWatch",
@@ -2601,7 +2531,7 @@
   },
   {
    "id": "baea13d232eb",
-   "score": 7.93,
+   "score": 7.9,
    "nsrc": 1,
    "published": "2026-12-01T19:13:00Z",
    "source": "WSJ",
@@ -2623,7 +2553,7 @@
   },
   {
    "id": "34bbd9a6df7c",
-   "score": 7.93,
+   "score": 7.9,
    "nsrc": 1,
    "published": "2026-12-01T19:13:40Z",
    "source": "Reuters",
@@ -2637,7 +2567,7 @@
   },
   {
    "id": "bd7269dd7fcd",
-   "score": 7.91,
+   "score": 7.88,
    "nsrc": 1,
    "published": "2026-12-02T01:07:00Z",
    "source": "MarketWatch",
@@ -2654,7 +2584,7 @@
   },
   {
    "id": "2af8fc15c317",
-   "score": 7.91,
+   "score": 7.88,
    "nsrc": 1,
    "published": "2026-12-02T01:07:00Z",
    "source": "WSJ",
@@ -2666,86 +2596,6 @@
    ],
    "tickers": [],
    "link": "https://www.wsj.com/finance/investing/why-buffetts-philosophy-is-more-relevant-than-ever-895dba62?mod=rss_markets_main",
-   "related": []
-  },
-  {
-   "id": "858362a7e9a1",
-   "score": 7.91,
-   "nsrc": 1,
-   "published": "2026-12-01T19:05:28Z",
-   "source": "Bloomberg",
-   "title_en": "Nvidia’s Huang Tells House He Didn’t Share Sensitive Data",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [
-    "NASDAQ:NVDA"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXRHLXZWRTNNdWVyN3dpUWt4Z0Z5TFZBQUt0bnpwbFNpVTVqN2xwUHI1SlAycEJqazRkaXFqQm5MT2l6UG1CQkUxa3hHaWRBazFJY1hPUXJuLUFYU0lVY25WMlc0bFN6MFVEWmtTVWpRVEI4OW5jNm1sT3lyRVdEMmprakY5NUxSd1BTSjVVbk5JRXkzTno5X1E0ZmtzU1lxcDVqVDFMNGpoTWFTTkJhUWJ3?oc=5",
-   "related": []
-  },
-  {
-   "id": "53ba8d63dfb9",
-   "score": 7.9,
-   "nsrc": 1,
-   "published": "2026-12-01T19:02:05Z",
-   "source": "Reuters",
-   "title_en": "Portugal's Rangel expects major changes to Spain's immigration policy",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY3ltVF9iZlNJc0lmVk1uZ0xCa0VVR2JNd0xBUFNpRDFoRmdvaVBoU1pvbnB4ZDhXRnFVZUp3Wl83RHdEY1VmQ2R0QmxzSmNxZDZJMVR3SUZzQU1LbVlkNkltNjdiQUdVUG9WMFk1STBuLTJGMWJhQ095TGNKQk9mOFlQaXBxV2tydlJZYmMxYkZ1TGFMS1R5dHRScVdnYW9uNllFZHpNclFnUVNCaGlZ?oc=5",
-   "related": []
-  },
-  {
-   "id": "210b46444a30",
-   "score": 7.89,
-   "nsrc": 1,
-   "published": "2026-12-02T01:00:00Z",
-   "source": "MarketWatch",
-   "title_en": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
-   "summary_en": "Executives bought stocks in their own companies in November at the highest rate in three years",
-   "title_ja": "企業のインサイダーが再び値下がり局面で買いを入れている――これは株式市場にとって良い兆候だ",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
-   "id": "71de68b67824",
-   "score": 7.89,
-   "nsrc": 1,
-   "published": "2026-12-02T00:58:00Z",
-   "source": "Bloomberg",
-   "title_en": "BofA Picks Yen as Top Currency Bet for 2027, Sees 147 Per Dollar",
-   "summary_en": "",
-   "title_ja": "BofA、2027年の最有力通貨として円を選定、1ドル＝147円と予想",
-   "cats": [
-    "forex"
-   ],
-   "tickers": [
-    "NYSE:BAC",
-    "FX_IDC:USDJPY",
-    "TVC:DXY"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFpKN1dGWVFkTHRiRG9icWJEWjU4X2I0c0k4ZUVXcTl0Qm01RUtJN1gzZHFGOWNoNmFDLUZ0clJVa0U3cFhHSUFPNjdmMGl2akJ5SU1fSklhNm84MUxXc2JKQlppZVNQVzJ5Y21aX1ZJYmd3anNWR0h4aGk5V0l4NEI3cjZmeDE3eWtLV193Z0RXMmN3SDluYUMtN3pyQUYxQ2xfVklmR1pfY2ZlLW1XVXBGRFY?oc=5",
-   "related": []
-  },
-  {
-   "id": "af98a792883b",
-   "score": 7.89,
-   "nsrc": 1,
-   "published": "2026-12-01T18:58:08Z",
-   "source": "Bloomberg",
-   "title_en": "Apollo’s Grewal Cautions Credit Investors on AI Concentration",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTVdQUndXVjBuRVc3eTNoaks5aE9hWmFDVWRYelBZYnNqU0lHWDBjYlFxS0ZtZ0daM0RLNExZMHhleUVybFo0ZjNKb0JLcWhwcUtRVXB0VFJuNUl4TG9tVGM1Y2ludE04dDlrdDh2LTR1bnFjbXdFazNMcHFXelN1Um5ObWttYnlRU3FCU3ZQVHJlT0JkS205aG1tX0xKZlhFZktQYVd2SldJTW1QWEY3RVVn?oc=5",
    "related": []
   },
   {
@@ -2775,8 +2625,72 @@
    ]
   },
   {
-   "id": "e1ac94056265",
+   "id": "210b46444a30",
    "score": 7.87,
+   "nsrc": 1,
+   "published": "2026-12-02T01:00:00Z",
+   "source": "MarketWatch",
+   "title_en": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
+   "summary_en": "Executives bought stocks in their own companies in November at the highest rate in three years",
+   "title_ja": "企業のインサイダーが再び値下がり局面で買いを入れている――これは株式市場にとって良い兆候だ",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [],
+   "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+   "related": []
+  },
+  {
+   "id": "53ba8d63dfb9",
+   "score": 7.87,
+   "nsrc": 1,
+   "published": "2026-12-01T19:02:05Z",
+   "source": "Reuters",
+   "title_en": "Portugal's Rangel expects major changes to Spain's immigration policy",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY3ltVF9iZlNJc0lmVk1uZ0xCa0VVR2JNd0xBUFNpRDFoRmdvaVBoU1pvbnB4ZDhXRnFVZUp3Wl83RHdEY1VmQ2R0QmxzSmNxZDZJMVR3SUZzQU1LbVlkNkltNjdiQUdVUG9WMFk1STBuLTJGMWJhQ095TGNKQk9mOFlQaXBxV2tydlJZYmMxYkZ1TGFMS1R5dHRScVdnYW9uNllFZHpNclFnUVNCaGlZ?oc=5",
+   "related": []
+  },
+  {
+   "id": "71de68b67824",
+   "score": 7.86,
+   "nsrc": 1,
+   "published": "2026-12-02T00:58:00Z",
+   "source": "Bloomberg",
+   "title_en": "BofA Picks Yen as Top Currency Bet for 2027, Sees 147 Per Dollar",
+   "summary_en": "",
+   "title_ja": "BofA、2027年の最有力通貨として円を選定、1ドル＝147円と予想",
+   "cats": [
+    "forex"
+   ],
+   "tickers": [
+    "NYSE:BAC",
+    "FX_IDC:USDJPY",
+    "TVC:DXY"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFpKN1dGWVFkTHRiRG9icWJEWjU4X2I0c0k4ZUVXcTl0Qm01RUtJN1gzZHFGOWNoNmFDLUZ0clJVa0U3cFhHSUFPNjdmMGl2akJ5SU1fSklhNm84MUxXc2JKQlppZVNQVzJ5Y21aX1ZJYmd3anNWR0h4aGk5V0l4NEI3cjZmeDE3eWtLV193Z0RXMmN3SDluYUMtN3pyQUYxQ2xfVklmR1pfY2ZlLW1XVXBGRFY?oc=5",
+   "related": []
+  },
+  {
+   "id": "af98a792883b",
+   "score": 7.86,
+   "nsrc": 1,
+   "published": "2026-12-01T18:58:08Z",
+   "source": "Bloomberg",
+   "title_en": "Apollo’s Grewal Cautions Credit Investors on AI Concentration",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTVdQUndXVjBuRVc3eTNoaks5aE9hWmFDVWRYelBZYnNqU0lHWDBjYlFxS0ZtZ0daM0RLNExZMHhleUVybFo0ZjNKb0JLcWhwcUtRVXB0VFJuNUl4TG9tVGM1Y2ludE04dDlrdDh2LTR1bnFjbXdFazNMcHFXelN1Um5ObWttYnlRU3FCU3ZQVHJlT0JkS205aG1tX0xKZlhFZktQYVd2SldJTW1QWEY3RVVn?oc=5",
+   "related": []
+  },
+  {
+   "id": "e1ac94056265",
+   "score": 7.85,
    "nsrc": 1,
    "published": "2026-12-02T00:53:00Z",
    "source": "WSJ",
@@ -2795,22 +2709,8 @@
    "related": []
   },
   {
-   "id": "b6c776e5c1c9",
-   "score": 7.87,
-   "nsrc": 1,
-   "published": "2026-12-02T00:50:00Z",
-   "source": "Bloomberg",
-   "title_en": "Xi’s Robot Curbs Show Trump That China Has Cards to Play",
-   "summary_en": "",
-   "title_ja": "習近平のロボット規制は、中国には切り札があることをトランプに示している",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTHVaQS14RHY0d1AyT3ZOdEg1aDJ6WmNCQWhkZnpuM1p1b0ZkbmVrMGlKanZIdUJSZVRudnA2c1M3U05aZjRZSjc0X3lkWm81clQ3dEJfVjBWeGIzZjR5ZkNJTkE2NW5hZjI1dmdFdDl4TTJHcE5yT3JCSldveVg1MHdLX3ZrNmtGVldTNDNPLUpWaS1iNnlCMGpzY0pUWERGOXduYzNFeVY2QWRVZ3oxTjJR?oc=5",
-   "related": []
-  },
-  {
    "id": "af6028e621d2",
-   "score": 7.87,
+   "score": 7.85,
    "nsrc": 1,
    "published": "2026-12-01T18:52:48Z",
    "source": "Reuters",
@@ -2823,8 +2723,22 @@
    "related": []
   },
   {
+   "id": "b6c776e5c1c9",
+   "score": 7.84,
+   "nsrc": 1,
+   "published": "2026-12-02T00:50:00Z",
+   "source": "Bloomberg",
+   "title_en": "Xi’s Robot Curbs Show Trump That China Has Cards to Play",
+   "summary_en": "",
+   "title_ja": "習近平のロボット規制は、中国には切り札があることをトランプに示している",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTHVaQS14RHY0d1AyT3ZOdEg1aDJ6WmNCQWhkZnpuM1p1b0ZkbmVrMGlKanZIdUJSZVRudnA2c1M3U05aZjRZSjc0X3lkWm81clQ3dEJfVjBWeGIzZjR5ZkNJTkE2NW5hZjI1dmdFdDl4TTJHcE5yT3JCSldveVg1MHdLX3ZrNmtGVldTNDNPLUpWaS1iNnlCMGpzY0pUWERGOXduYzNFeVY2QWRVZ3oxTjJR?oc=5",
+   "related": []
+  },
+  {
    "id": "994c73e9ebd8",
-   "score": 7.86,
+   "score": 7.83,
    "nsrc": 1,
    "published": "2026-12-01T18:46:54Z",
    "source": "Reuters",
@@ -2838,7 +2752,7 @@
   },
   {
    "id": "cd9d931978dd",
-   "score": 7.86,
+   "score": 7.83,
    "nsrc": 1,
    "published": "2026-12-01T18:49:10Z",
    "source": "Bloomberg",
@@ -2851,39 +2765,8 @@
    "related": []
   },
   {
-   "id": "2890221f1aa9",
-   "score": 7.85,
-   "nsrc": 1,
-   "published": "2026-12-01T18:42:31Z",
-   "source": "CNBC",
-   "title_en": "Constellation’s new CEO is going outside the brewer’s sweet spot for the next leg of growth",
-   "summary_en": "CEO Nick Fink is making an effort to attract consumers who want other options.",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://www.cnbc.com/investingclub/2026/12/01/constellation-ceo-going-outside-brewer-sweet-spot-for-next-leg-of-growth.html",
-   "related": []
-  },
-  {
-   "id": "54902de124d2",
-   "score": 7.85,
-   "nsrc": 1,
-   "published": "2026-12-01T18:45:17Z",
-   "source": "Reuters",
-   "title_en": "Nvidia's Huang denies sharing secrets with suspected China spy as Trump comes to his defense",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [
-    "NASDAQ:NVDA",
-    "AMEX:SPY"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR?oc=5",
-   "related": []
-  },
-  {
    "id": "96f490ff1cd8",
-   "score": 7.84,
+   "score": 7.82,
    "nsrc": 1,
    "published": "2026-12-02T00:42:10Z",
    "source": "CNBC",
@@ -2900,8 +2783,39 @@
    "related": []
   },
   {
+   "id": "2890221f1aa9",
+   "score": 7.82,
+   "nsrc": 1,
+   "published": "2026-12-01T18:42:31Z",
+   "source": "CNBC",
+   "title_en": "Constellation’s new CEO is going outside the brewer’s sweet spot for the next leg of growth",
+   "summary_en": "CEO Nick Fink is making an effort to attract consumers who want other options.",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://www.cnbc.com/investingclub/2026/12/01/constellation-ceo-going-outside-brewer-sweet-spot-for-next-leg-of-growth.html",
+   "related": []
+  },
+  {
+   "id": "54902de124d2",
+   "score": 7.82,
+   "nsrc": 1,
+   "published": "2026-12-01T18:45:17Z",
+   "source": "Reuters",
+   "title_en": "Nvidia's Huang denies sharing secrets with suspected China spy as Trump comes to his defense",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [
+    "NASDAQ:NVDA",
+    "AMEX:SPY"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR?oc=5",
+   "related": []
+  },
+  {
    "id": "9a253a7eeb07",
-   "score": 7.84,
+   "score": 7.81,
    "nsrc": 1,
    "published": "2026-12-01T18:39:29Z",
    "source": "Bloomberg",
@@ -2915,7 +2829,7 @@
   },
   {
    "id": "dd88074bc3b4",
-   "score": 7.83,
+   "score": 7.8,
    "nsrc": 1,
    "published": "2026-12-01T18:35:54Z",
    "source": "CNBC",
@@ -2929,7 +2843,7 @@
   },
   {
    "id": "3c26efa2811b",
-   "score": 7.83,
+   "score": 7.8,
    "nsrc": 1,
    "published": "2026-12-01T18:37:37Z",
    "source": "Reuters",
@@ -2943,7 +2857,7 @@
   },
   {
    "id": "cc93a49c9d5f",
-   "score": 7.82,
+   "score": 7.79,
    "nsrc": 1,
    "published": "2026-12-02T00:34:00Z",
    "source": "Reuters",
@@ -2959,7 +2873,7 @@
   },
   {
    "id": "a342c49a9717",
-   "score": 7.82,
+   "score": 7.79,
    "nsrc": 1,
    "published": "2026-12-01T18:31:26Z",
    "source": "Reuters",
@@ -2973,7 +2887,7 @@
   },
   {
    "id": "ecfb546ee5e2",
-   "score": 7.81,
+   "score": 7.78,
    "nsrc": 1,
    "published": "2026-12-02T00:30:00Z",
    "source": "MarketWatch",
@@ -2993,7 +2907,7 @@
   },
   {
    "id": "b2f0686cb326",
-   "score": 7.8,
+   "score": 7.77,
    "nsrc": 1,
    "published": "2026-12-01T18:26:53Z",
    "source": "Reuters",
@@ -3007,7 +2921,7 @@
   },
   {
    "id": "ccb42c95c534",
-   "score": 7.79,
+   "score": 7.76,
    "nsrc": 1,
    "published": "2026-12-02T00:23:00Z",
    "source": "Reuters",
@@ -3021,7 +2935,7 @@
   },
   {
    "id": "f2addd44faf6",
-   "score": 7.79,
+   "score": 7.76,
    "nsrc": 2,
    "published": "2026-12-01T09:21:43Z",
    "source": "Reuters",
@@ -3045,7 +2959,7 @@
   },
   {
    "id": "bcfbd3701141",
-   "score": 7.79,
+   "score": 7.76,
    "nsrc": 1,
    "published": "2026-12-01T18:22:00Z",
    "source": "MarketWatch",
@@ -3059,7 +2973,7 @@
   },
   {
    "id": "3a7cfb25f422",
-   "score": 7.77,
+   "score": 7.74,
    "nsrc": 2,
    "published": "2026-12-01T19:00:53Z",
    "source": "Reuters",
@@ -3084,7 +2998,7 @@
   },
   {
    "id": "62df8fdfb9d7",
-   "score": 7.77,
+   "score": 7.74,
    "nsrc": 1,
    "published": "2026-12-01T18:16:10Z",
    "source": "CNBC",
@@ -3098,7 +3012,7 @@
   },
   {
    "id": "0e6b395de610",
-   "score": 7.76,
+   "score": 7.73,
    "nsrc": 1,
    "published": "2026-12-02T00:13:00Z",
    "source": "Bloomberg",
@@ -3117,7 +3031,7 @@
   },
   {
    "id": "5d43a22f8d30",
-   "score": 7.75,
+   "score": 7.72,
    "nsrc": 1,
    "published": "2026-12-01T18:08:47Z",
    "source": "Reuters",
@@ -3133,7 +3047,7 @@
   },
   {
    "id": "bfb3c96612ef",
-   "score": 7.73,
+   "score": 7.7,
    "nsrc": 1,
    "published": "2026-12-02T00:01:15Z",
    "source": "Bloomberg",
@@ -3146,8 +3060,22 @@
    "related": []
   },
   {
+   "id": "16ad73937387",
+   "score": 7.7,
+   "nsrc": 1,
+   "published": "2026-12-02T00:01:00Z",
+   "source": "Bloomberg",
+   "title_en": "Chinese Autos Tipped to Capture One in Four UK Sales Next Year",
+   "summary_en": "",
+   "title_ja": "来年の英国での自動車販売台数の4分の1を中国車が占めると見込まれている",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEZXSGRGQzBxZVV1WEp1a2xIZllfSEpQUlVIOE1pcDFOLTZyUzVHT1lUQVE1YVJwZEl3QUxjTVhZYlp5R0dwVUYxaXd0dWpXSmJHUEx0S2c3dHZ4TDAtcTY2NWxiQVBCYlNScWZuTTZLLXNkZTE1RGVLQThPYnFMRmZ2WGI5LV9NeFQ4ekVxTkNoM0ZoVUp0YmRMTUN2MVBlU0I3Y3lnS29zd1hsdDVVSnd3UQ?oc=5",
+   "related": []
+  },
+  {
    "id": "d4ff9a5c6211",
-   "score": 7.73,
+   "score": 7.7,
    "nsrc": 1,
    "published": "2026-12-02T00:00:00Z",
    "source": "MarketWatch",
@@ -3161,7 +3089,7 @@
   },
   {
    "id": "5b492b88aba1",
-   "score": 7.73,
+   "score": 7.7,
    "nsrc": 1,
    "published": "2026-12-02T00:00:00Z",
    "source": "Bloomberg",
@@ -3176,49 +3104,8 @@
    "related": []
   },
   {
-   "id": "beb3edbee4b8",
-   "score": 7.73,
-   "nsrc": 2,
-   "published": "2026-12-01T09:02:00Z",
-   "source": "WSJ",
-   "title_en": "Gold Futures Edge Higher Ahead of U.S. Jobs Data",
-   "summary_en": "Gold prices edged higher as investors awaited U.S. jobs data due later this week.",
-   "title_ja": "米国の雇用統計発表を控え、金先物が小幅高",
-   "cats": [
-    "commodities",
-    "stocks"
-   ],
-   "tickers": [
-    "TVC:GOLD"
-   ],
-   "link": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main",
-   "related": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHdReHcwVjNwQm4wcFo1MjdFMlVGMUZSYzNSdG1xOVRENjFWUVNSMGVUbl9CanhHcTAxOHVEYUluTldPSlpnNERTSzJnLTNlVWd2YnF0eHp3dUEyS3Y0U3FtbWMxdGYyX0paVEFlckhyM3pBQTl0ZlBFRF9xZFdsTTJ5YmJWb1dobjIxVXRFRUU3dw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "8d898d242ea7",
-   "score": 7.73,
-   "nsrc": 1,
-   "published": "2026-12-01T18:01:00Z",
-   "source": "WSJ",
-   "title_en": "Canada’s Big Banks Set to Round Out Strong Year",
-   "summary_en": "Canada’s biggest banks are set to cap a strong financial year with another solid quarter, though the outlooks…",
-   "title_ja": "",
-   "cats": [
-    "stocks",
-    "sectors"
-   ],
-   "tickers": [],
-   "link": "https://www.wsj.com/economy/central-banking/canadas-big-banks-set-to-round-out-strong-year-31f7a704?mod=rss_markets_main",
-   "related": []
-  },
-  {
    "id": "8c628aed2006",
-   "score": 7.72,
+   "score": 7.7,
    "nsrc": 1,
    "published": "2026-12-01T23:59:00Z",
    "source": "WSJ",
@@ -3236,7 +3123,7 @@
   },
   {
    "id": "348fd9509c41",
-   "score": 7.72,
+   "score": 7.7,
    "nsrc": 1,
    "published": "2026-12-01T23:59:00Z",
    "source": "WSJ",
@@ -3263,8 +3150,49 @@
    ]
   },
   {
+   "id": "beb3edbee4b8",
+   "score": 7.7,
+   "nsrc": 2,
+   "published": "2026-12-01T09:02:00Z",
+   "source": "WSJ",
+   "title_en": "Gold Futures Edge Higher Ahead of U.S. Jobs Data",
+   "summary_en": "Gold prices edged higher as investors awaited U.S. jobs data due later this week.",
+   "title_ja": "米国の雇用統計発表を控え、金先物が小幅高",
+   "cats": [
+    "commodities",
+    "stocks"
+   ],
+   "tickers": [
+    "TVC:GOLD"
+   ],
+   "link": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main",
+   "related": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbHdReHcwVjNwQm4wcFo1MjdFMlVGMUZSYzNSdG1xOVRENjFWUVNSMGVUbl9CanhHcTAxOHVEYUluTldPSlpnNERTSzJnLTNlVWd2YnF0eHp3dUEyS3Y0U3FtbWMxdGYyX0paVEFlckhyM3pBQTl0ZlBFRF9xZFdsTTJ5YmJWb1dobjIxVXRFRUU3dw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "8d898d242ea7",
+   "score": 7.7,
+   "nsrc": 1,
+   "published": "2026-12-01T18:01:00Z",
+   "source": "WSJ",
+   "title_en": "Canada’s Big Banks Set to Round Out Strong Year",
+   "summary_en": "Canada’s biggest banks are set to cap a strong financial year with another solid quarter, though the outlooks…",
+   "title_ja": "",
+   "cats": [
+    "stocks",
+    "sectors"
+   ],
+   "tickers": [],
+   "link": "https://www.wsj.com/economy/central-banking/canadas-big-banks-set-to-round-out-strong-year-31f7a704?mod=rss_markets_main",
+   "related": []
+  },
+  {
    "id": "89f1fbb71211",
-   "score": 7.72,
+   "score": 7.69,
    "nsrc": 1,
    "published": "2026-12-01T17:58:08Z",
    "source": "Reuters",
@@ -3285,7 +3213,7 @@
   },
   {
    "id": "5494fbd84806",
-   "score": 7.7,
+   "score": 7.67,
    "nsrc": 1,
    "published": "2026-12-01T23:49:38Z",
    "source": "CNBC",
@@ -3299,7 +3227,7 @@
   },
   {
    "id": "fb6f553d3774",
-   "score": 7.7,
+   "score": 7.67,
    "nsrc": 1,
    "published": "2026-12-01T23:48:31Z",
    "source": "Reuters",
@@ -3313,7 +3241,7 @@
   },
   {
    "id": "9d2bc0a97bc7",
-   "score": 7.69,
+   "score": 7.66,
    "nsrc": 1,
    "published": "2026-12-01T23:45:00Z",
    "source": "MarketWatch",
@@ -3332,7 +3260,7 @@
   },
   {
    "id": "65d06dbda6d7",
-   "score": 7.69,
+   "score": 7.66,
    "nsrc": 1,
    "published": "2026-12-01T17:45:01Z",
    "source": "CNBC",
@@ -3348,7 +3276,7 @@
   },
   {
    "id": "357137ba3440",
-   "score": 7.67,
+   "score": 7.64,
    "nsrc": 1,
    "published": "2026-12-01T17:38:50Z",
    "source": "Reuters",
@@ -3362,7 +3290,7 @@
   },
   {
    "id": "c0579c8317a1",
-   "score": 7.66,
+   "score": 7.63,
    "nsrc": 1,
    "published": "2026-12-01T23:34:46Z",
    "source": "Bloomberg",
@@ -3378,7 +3306,7 @@
   },
   {
    "id": "66aff142a6f8",
-   "score": 7.66,
+   "score": 7.63,
    "nsrc": 1,
    "published": "2026-12-01T23:34:11Z",
    "source": "Bloomberg",
@@ -3397,7 +3325,7 @@
   },
   {
    "id": "018892761ccc",
-   "score": 7.66,
+   "score": 7.63,
    "nsrc": 1,
    "published": "2026-12-01T23:34:00Z",
    "source": "Reuters",
@@ -3411,7 +3339,7 @@
   },
   {
    "id": "b0bab35afaad",
-   "score": 7.66,
+   "score": 7.63,
    "nsrc": 1,
    "published": "2026-12-01T17:34:25Z",
    "source": "Bloomberg",
@@ -3430,7 +3358,7 @@
   },
   {
    "id": "47234221d1a2",
-   "score": 7.65,
+   "score": 7.62,
    "nsrc": 1,
    "published": "2026-12-01T23:30:25Z",
    "source": "Reuters",
@@ -3444,7 +3372,7 @@
   },
   {
    "id": "943fcde853ee",
-   "score": 7.65,
+   "score": 7.62,
    "nsrc": 1,
    "published": "2026-12-01T17:31:35Z",
    "source": "Reuters",
@@ -3458,7 +3386,7 @@
   },
   {
    "id": "c9089477e745",
-   "score": 7.64,
+   "score": 7.61,
    "nsrc": 2,
    "published": "2026-12-01T08:27:32Z",
    "source": "CNBC",
@@ -3479,7 +3407,7 @@
   },
   {
    "id": "e1b52d9e9bd8",
-   "score": 7.64,
+   "score": 7.61,
    "nsrc": 1,
    "published": "2026-12-01T17:29:00Z",
    "source": "WSJ",
@@ -3503,7 +3431,7 @@
   },
   {
    "id": "3ac2da08b34e",
-   "score": 7.63,
+   "score": 7.6,
    "nsrc": 1,
    "published": "2026-12-01T23:26:08Z",
    "source": "Yahoo Finance",
@@ -3520,7 +3448,7 @@
   },
   {
    "id": "56dec33a9d26",
-   "score": 7.63,
+   "score": 7.6,
    "nsrc": 1,
    "published": "2026-12-01T23:25:42Z",
    "source": "Reuters",
@@ -3539,7 +3467,7 @@
   },
   {
    "id": "7de62f6fef9f",
-   "score": 7.63,
+   "score": 7.6,
    "nsrc": 1,
    "published": "2026-12-01T17:23:09Z",
    "source": "Reuters",
@@ -3555,7 +3483,7 @@
   },
   {
    "id": "bd4e40dcfc0c",
-   "score": 7.62,
+   "score": 7.59,
    "nsrc": 1,
    "published": "2026-12-01T23:20:02Z",
    "source": "Yahoo Finance",
@@ -3570,8 +3498,22 @@
    "related": []
   },
   {
+   "id": "b5b057fe4485",
+   "score": 7.58,
+   "nsrc": 1,
+   "published": "2026-12-01T17:15:45Z",
+   "source": "Reuters",
+   "title_en": "Novo cuts jobs at product strategy arm in Denmark",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeWpyTkJ1X1R1VWYtT2R1VkE3QkZicXprU2h2U0RFNUoyWmpKYTFvRVFNa0h0R2hGSmNFampmd3BMX1dvVjNOcG1mRVFHb05xSUV5TTJWdnhKOGFpdjE4MEVpbGxHU2hLU1FoelQwOWk4Y3VzVEpPZGRKaS1ENVNSZWNaV2F5dHdrcHN2VVNzbnN6ZUFIUjhvSmdsM1I?oc=5",
+   "related": []
+  },
+  {
    "id": "56fc59800821",
-   "score": 7.6,
+   "score": 7.57,
    "nsrc": 1,
    "published": "2026-12-01T23:15:17Z",
    "source": "Financial Times",
@@ -3590,7 +3532,7 @@
   },
   {
    "id": "59c5747267f4",
-   "score": 7.6,
+   "score": 7.57,
    "nsrc": 1,
    "published": "2026-12-01T23:14:34Z",
    "source": "CNBC",
@@ -3606,7 +3548,7 @@
   },
   {
    "id": "51753f32fa0d",
-   "score": 7.6,
+   "score": 7.57,
    "nsrc": 1,
    "published": "2026-12-01T23:14:13Z",
    "source": "Bloomberg",
@@ -3620,7 +3562,7 @@
   },
   {
    "id": "0bbed76097bf",
-   "score": 7.6,
+   "score": 7.57,
    "nsrc": 1,
    "published": "2026-12-01T17:15:05Z",
    "source": "Bloomberg",
@@ -3633,22 +3575,8 @@
    "related": []
   },
   {
-   "id": "b5b057fe4485",
-   "score": 7.6,
-   "nsrc": 1,
-   "published": "2026-12-01T17:15:45Z",
-   "source": "Reuters",
-   "title_en": "Novo cuts jobs at product strategy arm in Denmark",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeWpyTkJ1X1R1VWYtT2R1VkE3QkZicXprU2h2U0RFNUoyWmpKYTFvRVFNa0h0R2hGSmNFampmd3BMX1dvVjNOcG1mRVFHb05xSUV5TTJWdnhKOGFpdjE4MEVpbGxHU2hLU1FoelQwOWk4Y3VzVEpPZGRKaS1ENVNSZWNaV2F5dHdrcHN2VVNzbnN6ZUFIUjhvSmdsM1I?oc=5",
-   "related": []
-  },
-  {
    "id": "d9abc019b2aa",
-   "score": 7.59,
+   "score": 7.56,
    "nsrc": 1,
    "published": "2026-12-01T17:09:44Z",
    "source": "CNBC",
@@ -3664,7 +3592,7 @@
   },
   {
    "id": "ab554b711402",
-   "score": 7.59,
+   "score": 7.56,
    "nsrc": 1,
    "published": "2026-12-01T17:10:51Z",
    "source": "Bloomberg",
@@ -3678,7 +3606,7 @@
   },
   {
    "id": "97553b69ac84",
-   "score": 7.59,
+   "score": 7.56,
    "nsrc": 1,
    "published": "2026-12-01T17:10:09Z",
    "source": "Reuters",
@@ -3692,7 +3620,7 @@
   },
   {
    "id": "99f3f0add96f",
-   "score": 7.58,
+   "score": 7.55,
    "nsrc": 1,
    "published": "2026-12-01T17:06:24Z",
    "source": "Reuters",
@@ -3707,8 +3635,22 @@
    "related": []
   },
   {
+   "id": "98679f6367f9",
+   "score": 7.54,
+   "nsrc": 1,
+   "published": "2026-12-01T17:01:17Z",
+   "source": "CNBC",
+   "title_en": "Job openings rose in October to highest level in more than two years",
+   "summary_en": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+   "related": []
+  },
+  {
    "id": "ddb53c92419f",
-   "score": 7.57,
+   "score": 7.54,
    "nsrc": 1,
    "published": "2026-12-01T17:04:44Z",
    "source": "Bloomberg",
@@ -3724,7 +3666,7 @@
   },
   {
    "id": "080429a79c0c",
-   "score": 7.56,
+   "score": 7.53,
    "nsrc": 1,
    "published": "2026-12-01T23:00:36Z",
    "source": "Bloomberg",
@@ -3740,7 +3682,7 @@
   },
   {
    "id": "5cc8548e4f35",
-   "score": 7.56,
+   "score": 7.53,
    "nsrc": 3,
    "published": "2026-12-01T12:28:27Z",
    "source": "Yahoo Finance",
@@ -3770,22 +3712,8 @@
    ]
   },
   {
-   "id": "98679f6367f9",
-   "score": 7.56,
-   "nsrc": 1,
-   "published": "2026-12-01T17:01:17Z",
-   "source": "CNBC",
-   "title_en": "Job openings rose in October to highest level in more than two years",
-   "summary_en": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
-   "related": []
-  },
-  {
    "id": "b2e2b8d0724e",
-   "score": 7.55,
+   "score": 7.52,
    "nsrc": 1,
    "published": "2026-12-01T22:57:10Z",
    "source": "Bloomberg",
@@ -3799,7 +3727,7 @@
   },
   {
    "id": "618b145126b0",
-   "score": 7.55,
+   "score": 7.52,
    "nsrc": 1,
    "published": "2026-12-01T22:55:00Z",
    "source": "MarketWatch",
@@ -3813,7 +3741,7 @@
   },
   {
    "id": "99462c0b12ea",
-   "score": 7.53,
+   "score": 7.5,
    "nsrc": 1,
    "published": "2026-12-01T22:48:37Z",
    "source": "Cointelegraph",
@@ -3829,7 +3757,7 @@
   },
   {
    "id": "8ac462c5ffe2",
-   "score": 7.53,
+   "score": 7.5,
    "nsrc": 1,
    "published": "2026-12-01T16:49:27Z",
    "source": "Bloomberg",
@@ -3843,7 +3771,7 @@
   },
   {
    "id": "16876db07bc4",
-   "score": 7.52,
+   "score": 7.49,
    "nsrc": 2,
    "published": "2026-12-01T17:31:06Z",
    "source": "Reuters",
@@ -3869,7 +3797,7 @@
   },
   {
    "id": "a3e0a741ee1e",
-   "score": 7.51,
+   "score": 7.48,
    "nsrc": 3,
    "published": "2026-12-01T12:11:49Z",
    "source": "CoinDesk",
@@ -3894,8 +3822,54 @@
    ]
   },
   {
+   "id": "e85a9338775b",
+   "score": 7.48,
+   "nsrc": 4,
+   "published": "2026-12-02T04:42:34Z",
+   "source": "New Haven Register",
+   "title_en": "Asian stocks mostly rise after a tech-led rebound on Wall Street",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "world",
+    "stocks"
+   ],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZXhiTGIybzV4d2lzTjNxeE12Rl9TQjExY1lFTm92Q3VVNjlydDVjVHVQSWxCNkU2REFFWWRPVmpsRGlHUDZ6YmFsa1NKX1Q2QTNmQ2dYR29QLTVGek5TQ3hXdHNtNWlIMEZIVWgyMTctQUlDNmtUeG1RXzBaTmcyclUyMFJMUGFkUjVJcklMTG5FLXAxekxDRXgwSHpiUnJyZ0VST3YzY25TMXNY?oc=5",
+   "related": [
+    {
+     "source": "Bay to Bay News",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNVo4c3ZubDlXNnQ2c3UyaE04RndkVnA5cnNxZzVFb0l1VzM1NWVZemxNYnF1OHI5Z3o5Z2NaVWU0V2RtOG4tR09iOHA2UlhNR2s1U1h2Q0hsTXo3d0NvS2VkeXBDLWppakktWUhkQkgzcW5aMWs0UU9UMW9Udno0TFAxVF84c3A3ck1uQmlpblZvNkNDSXdfS0c2NGR1QlIxU3VfWjFWdDhTRTBraDItNi1fTQ?oc=5"
+    },
+    {
+     "source": "myMotherLode.com",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMXJJY3dTY2lJNG9aQl9YQzdNVkZKVjNFZzk2UXFyclVGNGdRbDJ5d1Q5emR4bmdOdktKZk1QYkZKSXl4VkRIZDFFVWNlaXlZX05jeHhaOFVOdm54UGxGTENvajJJTHlwV1ZsaDZ4VG5aUnBVdTd2dldOS1pVMTlKeFI1ZWNPTzJMQXpOMU1WTHcycTlqUHJlUVVhekJENXNLRWZuZ21GcWF0aDEzeXYxWWNIaVMyZHFpZXJQV3l0d2JGVHpya2phX9IByAFBVV95cUxPMXJJY3dTY2lJNG9aQl9YQzdNVkZKVjNFZzk2UXFyclVGNGdRbDJ5d1Q5emR4bmdOdktKZk1QYkZKSXl4VkRIZDFFVWNlaXlZX05jeHhaOFVOdm54UGxGTENvajJJTHlwV1ZsaDZ4VG5aUnBVdTd2dldOS1pVMTlKeFI1ZWNPTzJMQXpOMU1WTHcycTlqUHJlUVVhekJENXNLRWZuZ21GcWF0aDEzeXYxWWNIaVMyZHFpZXJQV3l0d2JGVHpya2phXw?oc=5"
+    },
+    {
+     "source": "The Courier of Montgomery County",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbExWV3FPWGk4YVFRQ3V1UDVmcGRTNU9lV2dfVXlkXzRsVk5EbFhndEg2VmJZSDg3WXRQMmRUTHZ0MThqcTFnd3FadFp0RUpsV3NwN0VLVU9qVXhDVVZIcEsxclBYMlNvTmo0OFdLR19Dc3pQd0hkY01Vd3AtaElOZEd2QXRyQ0pVckNjS1JQYUpjWGhJa1ZBanlSb1pBS3ZSd3l5QU0wOHFwOFJYLTFCeQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "2737dfe2f154",
+   "score": 7.48,
+   "nsrc": 1,
+   "published": "2026-12-02T04:40:45Z",
+   "source": "BBC",
+   "title_en": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [
+    "AMEX:SPY"
+   ],
+   "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "related": []
+  },
+  {
    "id": "bd11e110c63c",
-   "score": 7.51,
+   "score": 7.48,
    "nsrc": 1,
    "published": "2026-12-01T16:41:43Z",
    "source": "Reuters",
@@ -3909,7 +3883,7 @@
   },
   {
    "id": "2bef291b8697",
-   "score": 7.51,
+   "score": 7.48,
    "nsrc": 1,
    "published": "2026-12-01T16:40:56Z",
    "source": "Bloomberg",
@@ -3925,7 +3899,7 @@
   },
   {
    "id": "fc012a4482bf",
-   "score": 7.51,
+   "score": 7.48,
    "nsrc": 1,
    "published": "2026-12-01T16:40:05Z",
    "source": "Bloomberg",
@@ -3939,7 +3913,7 @@
   },
   {
    "id": "3c4f57d06df8",
-   "score": 7.5,
+   "score": 7.47,
    "nsrc": 1,
    "published": "2026-12-01T16:36:16Z",
    "source": "CNBC",
@@ -3953,7 +3927,7 @@
   },
   {
    "id": "9ff4da1e6723",
-   "score": 7.5,
+   "score": 7.47,
    "nsrc": 1,
    "published": "2026-12-01T16:36:54Z",
    "source": "Reuters",
@@ -3966,8 +3940,26 @@
    "related": []
   },
   {
+   "id": "18a31a7ab120",
+   "score": 7.47,
+   "nsrc": 1,
+   "published": "2026-12-02T04:37:04Z",
+   "source": "Investing.com",
+   "title_en": "Huang testimony the start of ‘robust’ investigation into Nvidia, lawmaker says",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [
+    "NASDAQ:NVDA"
+   ],
+   "link": "https://www.investing.com/news/stock-market-news/huang-testimony-the-start-of-robust-investigation-into-nvidia-lawmaker-says-5060295",
+   "related": []
+  },
+  {
    "id": "48d30fbf2a9c",
-   "score": 7.49,
+   "score": 7.46,
    "nsrc": 3,
    "published": "2026-12-01T12:05:00Z",
    "source": "Yahoo Finance",
@@ -3993,7 +3985,7 @@
   },
   {
    "id": "bd416fd4424a",
-   "score": 7.49,
+   "score": 7.46,
    "nsrc": 1,
    "published": "2026-12-01T16:32:40Z",
    "source": "Reuters",
@@ -4007,7 +3999,7 @@
   },
   {
    "id": "9d1bb24a52c0",
-   "score": 7.48,
+   "score": 7.45,
    "nsrc": 1,
    "published": "2026-12-01T16:29:07Z",
    "source": "Reuters",
@@ -4021,7 +4013,7 @@
   },
   {
    "id": "5126acfd5ec4",
-   "score": 7.48,
+   "score": 7.45,
    "nsrc": 1,
    "published": "2026-12-02T04:31:25Z",
    "source": "Seeking Alpha",
@@ -4038,8 +4030,22 @@
    "related": []
   },
   {
+   "id": "a245a29b3220",
+   "score": 7.44,
+   "nsrc": 1,
+   "published": "2026-12-01T22:27:17Z",
+   "source": "Bloomberg",
+   "title_en": "US Exchanges Gear Up to Bet on All-Night Trading",
+   "summary_en": "",
+   "title_ja": "米国の取引所、24時間取引への参入に向け準備を進める",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ1o2T0FENUswMnl3dGV0RHBKZXgzbzhqeEpOTjJGbTJxTDRBMVVDMGo3QlpHV1FvSUxCY1Z6eDNhSWlNN2JvbDlBcTF2VmlhT205Z21zbjc4cmc1cVAyVEt4dmRQWjJIcHRteFZVNGJvbG9YQzJOZWgwV1M5Q0I4MVMyREwxLWdseHNhRnRrdkVoRkpnNUJsY0g2aTBtMGV4VFZDMm5mWFozckJXTGNkcU9KeU9NTkE?oc=5",
+   "related": []
+  },
+  {
    "id": "4b9bc88c9e3b",
-   "score": 7.47,
+   "score": 7.44,
    "nsrc": 1,
    "published": "2026-12-01T22:27:00Z",
    "source": "WSJ",
@@ -4055,7 +4061,7 @@
   },
   {
    "id": "0310bdbd0678",
-   "score": 7.47,
+   "score": 7.44,
    "nsrc": 1,
    "published": "2026-12-01T22:26:34Z",
    "source": "Investing.com",
@@ -4075,7 +4081,7 @@
   },
   {
    "id": "f37fe2aecb7a",
-   "score": 7.47,
+   "score": 7.44,
    "nsrc": 1,
    "published": "2026-12-01T22:25:41Z",
    "source": "Cointelegraph",
@@ -4091,8 +4097,27 @@
    "related": []
   },
   {
+   "id": "9ca51df313bd",
+   "score": 7.43,
+   "nsrc": 1,
+   "published": "2026-12-01T22:25:00Z",
+   "source": "Reuters",
+   "title_en": "Ecuador's Espinosa quits UN chief race as Nusseibeh gains ground",
+   "summary_en": "",
+   "title_ja": "エクアドルのエスピノサ氏が国連事務総長選から撤退、ヌセイベ氏が勢いを増す",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR2NCb3FzZ3FTUElMaTJtdW90aEFTeHZtUndBYXcyNzBYWDZXYnBRdGhoTXhMWjlYNjYyTlAxZ0NhSmtHOTFkWGszc3hSWlFqNEVrZTdORXVRRDJTS2o2N2RNY09PY2xCb1NaSF9JcS13SDF1ZHZjX1Rhd1RPak80RUY4OVVHUWlzZnJzOGgxWlkxcWN0blBtNkJuVVppbWQ1M0E?oc=5",
+   "related": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeGlBd1VLbEtGdjJvS3VwUDF0WTRCNDJDOUdPOEJ6Ym9DWTNnOHBwMXN3Q2VEaFNpTmV5Ql9NQkJvU2RRa3RLX2lXNDR5c0FLVks5MVlIUms0blhOVUxjMFMteUdtLWJQdkswTGZvNjFqT1Q0TGJ0S3ZQVnFGaU9HaWI2M3NYSkdmanBySTI0Z09PV09DenIwcUFpV3lrU0UxTzlSNXhR?oc=5"
+    }
+   ]
+  },
+  {
    "id": "30df7f08f4a7",
-   "score": 7.46,
+   "score": 7.43,
    "nsrc": 1,
    "published": "2026-12-01T22:23:25Z",
    "source": "BBC",
@@ -4107,8 +4132,24 @@
    "related": []
   },
   {
+   "id": "fe41d0703052",
+   "score": 7.43,
+   "nsrc": 1,
+   "published": "2026-12-01T22:21:42Z",
+   "source": "CoinDesk",
+   "title_en": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+   "summary_en": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two…",
+   "title_ja": "米上院委員会がトランプ大統領のSEC委員候補者を承認、最終承認に向けて前進",
+   "cats": [
+    "crypto"
+   ],
+   "tickers": [],
+   "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
+   "related": []
+  },
+  {
    "id": "995b28750ea1",
-   "score": 7.46,
+   "score": 7.43,
    "nsrc": 1,
    "published": "2026-12-02T04:24:52Z",
    "source": "Investing.com",
@@ -4127,7 +4168,7 @@
   },
   {
    "id": "3c3874da2d47",
-   "score": 7.46,
+   "score": 7.43,
    "nsrc": 1,
    "published": "2026-12-02T04:24:18Z",
    "source": "Investing.com",
@@ -4146,24 +4187,22 @@
    "related": []
   },
   {
-   "id": "fe41d0703052",
-   "score": 7.45,
+   "id": "eb127c3f9017",
+   "score": 7.43,
    "nsrc": 1,
-   "published": "2026-12-01T22:21:42Z",
-   "source": "CoinDesk",
-   "title_en": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
-   "summary_en": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two…",
-   "title_ja": "米上院委員会がトランプ大統領のSEC委員候補者を承認、最終承認に向けて前進",
-   "cats": [
-    "crypto"
-   ],
+   "published": "2026-12-01T16:23:28Z",
+   "source": "Bloomberg",
+   "title_en": "Bill to Ban Chinese Cars Headed for Vote Next Week, Moreno Says",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
    "tickers": [],
-   "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOak83V2x1TUs3Wk5CRnFpZnJrZ0J0c2dsV3FsS2xqcjUtUTc3Y1UyOXRtSlRRNUlnXzk4NXRwa0JKblk2dEhPTG9vMzMzN3d0RE9Ed2RtU2VQRFZhdlFYdktheXV6REV0OWNJbmNXdGk3SGFCRkhCN1dINW9rYV9LNGVfdWt1RW5STGNmQm5XOUtVcUszbVpsMktLTVc5VDNQekpkNzlfYzJWWkc2NW84Z1JrMA?oc=5",
    "related": []
   },
   {
    "id": "04fafb3fd866",
-   "score": 7.45,
+   "score": 7.42,
    "nsrc": 1,
    "published": "2026-12-01T16:20:20Z",
    "source": "Reuters",
@@ -4177,7 +4216,7 @@
   },
   {
    "id": "1ca4c231f6dc",
-   "score": 7.44,
+   "score": 7.41,
    "nsrc": 1,
    "published": "2026-12-01T22:17:00Z",
    "source": "Reuters",
@@ -4195,7 +4234,7 @@
   },
   {
    "id": "89279441d6aa",
-   "score": 7.44,
+   "score": 7.41,
    "nsrc": 1,
    "published": "2026-12-01T22:15:00Z",
    "source": "WSJ",
@@ -4211,8 +4250,24 @@
    "related": []
   },
   {
+   "id": "81dc8a60446b",
+   "score": 7.41,
+   "nsrc": 1,
+   "published": "2026-12-01T16:14:29Z",
+   "source": "Reuters",
+   "title_en": "Nvidia CEO statement ahead of congressional testimony",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [
+    "NASDAQ:NVDA"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQblNnM2pXdmdUdEprdVZ5UHd1ZkJHVU5GZ2FlRkp3UW1zeHk3LTA5WlR3ckdCZERYajR6WHZuOEFWZkFqRHp6S3B1R0Q5MEZMOU5SUGhOMlg0bXByOTFtOHE5YjJKMG1VeVp0M293WjRCNlBfNExyYnJGeWwtUkZiTVV1QkdtQXl2UUpycHpsVjNPN0xPSjg5bTZLMA?oc=5",
+   "related": []
+  },
+  {
    "id": "a4ced7e924e8",
-   "score": 7.44,
+   "score": 7.41,
    "nsrc": 1,
    "published": "2026-12-02T04:16:34Z",
    "source": "Seeking Alpha",
@@ -4228,7 +4283,7 @@
   },
   {
    "id": "294e610a2ee3",
-   "score": 7.43,
+   "score": 7.4,
    "nsrc": 1,
    "published": "2026-12-01T22:13:01Z",
    "source": "Cointelegraph",
@@ -4246,7 +4301,7 @@
   },
   {
    "id": "9c0f01c29cb2",
-   "score": 7.43,
+   "score": 7.4,
    "nsrc": 3,
    "published": "2026-12-01T11:43:15Z",
    "source": "CoinDesk",
@@ -4275,24 +4330,8 @@
    ]
   },
   {
-   "id": "81dc8a60446b",
-   "score": 7.43,
-   "nsrc": 1,
-   "published": "2026-12-01T16:14:29Z",
-   "source": "Reuters",
-   "title_en": "Nvidia CEO statement ahead of congressional testimony",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [
-    "NASDAQ:NVDA"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQblNnM2pXdmdUdEprdVZ5UHd1ZkJHVU5GZ2FlRkp3UW1zeHk3LTA5WlR3ckdCZERYajR6WHZuOEFWZkFqRHp6S3B1R0Q5MEZMOU5SUGhOMlg0bXByOTFtOHE5YjJKMG1VeVp0M293WjRCNlBfNExyYnJGeWwtUkZiTVV1QkdtQXl2UUpycHpsVjNPN0xPSjg5bTZLMA?oc=5",
-   "related": []
-  },
-  {
    "id": "c13fb3028f6d",
-   "score": 7.43,
+   "score": 7.4,
    "nsrc": 1,
    "published": "2026-12-02T04:13:41Z",
    "source": "Investing.com",
@@ -4307,26 +4346,8 @@
    "related": []
   },
   {
-   "id": "18a31a7ab120",
-   "score": 7.43,
-   "nsrc": 1,
-   "published": "2026-12-02T04:11:46Z",
-   "source": "Investing.com",
-   "title_en": "Huang testimony the start of ‘robust’ investigation into Nvidia, lawmaker says",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [
-    "NASDAQ:NVDA"
-   ],
-   "link": "https://www.investing.com/news/stock-market-news/huang-testimony-the-start-of-robust-investigation-into-nvidia-lawmaker-says-5060295",
-   "related": []
-  },
-  {
    "id": "5768e8c2415b",
-   "score": 7.42,
+   "score": 7.39,
    "nsrc": 1,
    "published": "2026-12-01T22:08:12Z",
    "source": "Investing.com",
@@ -4344,7 +4365,7 @@
   },
   {
    "id": "c72d6b586f69",
-   "score": 7.42,
+   "score": 7.39,
    "nsrc": 1,
    "published": "2026-12-01T16:09:00Z",
    "source": "Reuters",
@@ -4367,7 +4388,7 @@
   },
   {
    "id": "920ecfca6b2a",
-   "score": 7.4,
+   "score": 7.37,
    "nsrc": 1,
    "published": "2026-12-01T16:03:00Z",
    "source": "MarketWatch",
@@ -4381,7 +4402,7 @@
   },
   {
    "id": "cb9346a946c4",
-   "score": 7.39,
+   "score": 7.36,
    "nsrc": 1,
    "published": "2026-12-01T21:58:00Z",
    "source": "MarketWatch",
@@ -4399,8 +4420,22 @@
    "related": []
   },
   {
+   "id": "8cceef8f0672",
+   "score": 7.35,
+   "nsrc": 1,
+   "published": "2026-12-01T21:53:16Z",
+   "source": "Bloomberg",
+   "title_en": "Argentina Inks $6 Billion Financing Deal with IDB for 2027",
+   "summary_en": "",
+   "title_ja": "アルゼンチン、2027年に向けIDBと60億ドルの融資契約を締結",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVkhjV09SY05adXBZTHQySU0xTUFSdkwxa2VzXzE5dUozZ19odWE0YUNtQ1pYUDJ4R3lCV1E3U2FFR21XOURxMnFieEpjdFVicV9TaUtwSk1RdHdtcldiY0JLd1lLUkZSR3VBV19iTlB5OEZWeWRlaEFKSEtkR1lpd2VpblZUMWVrMFdWOUtUbnZtVVhlb2tXRlhmbGxUTkg1M1ZiYzRnVVR2NmQ0?oc=5",
+   "related": []
+  },
+  {
    "id": "c62963e309b8",
-   "score": 7.38,
+   "score": 7.35,
    "nsrc": 1,
    "published": "2026-12-01T15:55:47Z",
    "source": "Reuters",
@@ -4414,7 +4449,7 @@
   },
   {
    "id": "c3a91b28e770",
-   "score": 7.38,
+   "score": 7.35,
    "nsrc": 1,
    "published": "2026-12-01T15:56:03Z",
    "source": "Bloomberg",
@@ -4428,7 +4463,7 @@
   },
   {
    "id": "d9fccfcb8735",
-   "score": 7.38,
+   "score": 7.35,
    "nsrc": 1,
    "published": "2026-12-01T15:53:15Z",
    "source": "Bloomberg",
@@ -4446,7 +4481,7 @@
   },
   {
    "id": "f0d0d949a04d",
-   "score": 7.37,
+   "score": 7.34,
    "nsrc": 1,
    "published": "2026-12-01T21:49:52Z",
    "source": "Nikkei Asia",
@@ -4462,7 +4497,7 @@
   },
   {
    "id": "4fd9d9a96ba3",
-   "score": 7.37,
+   "score": 7.34,
    "nsrc": 1,
    "published": "2026-12-01T21:49:52Z",
    "source": "Nikkei Asia",
@@ -4478,7 +4513,7 @@
   },
   {
    "id": "ca3d09c92a8f",
-   "score": 7.37,
+   "score": 7.34,
    "nsrc": 1,
    "published": "2026-12-01T21:49:52Z",
    "source": "Nikkei Asia",
@@ -4494,7 +4529,7 @@
   },
   {
    "id": "cb74e7861ea8",
-   "score": 7.37,
+   "score": 7.34,
    "nsrc": 2,
    "published": "2026-12-01T06:51:22Z",
    "source": "Bloomberg",
@@ -4516,7 +4551,7 @@
   },
   {
    "id": "2134a9c2ac38",
-   "score": 7.37,
+   "score": 7.34,
    "nsrc": 1,
    "published": "2026-12-01T21:49:52Z",
    "source": "Nikkei Asia",
@@ -4532,7 +4567,7 @@
   },
   {
    "id": "e44238adf51d",
-   "score": 7.37,
+   "score": 7.34,
    "nsrc": 1,
    "published": "2026-12-01T21:49:52Z",
    "source": "Nikkei Asia",
@@ -4548,7 +4583,7 @@
   },
   {
    "id": "be43b197638c",
-   "score": 7.37,
+   "score": 7.34,
    "nsrc": 1,
    "published": "2026-12-01T21:49:52Z",
    "source": "Nikkei Asia",
@@ -4564,7 +4599,7 @@
   },
   {
    "id": "5d88562f20c8",
-   "score": 7.37,
+   "score": 7.34,
    "nsrc": 1,
    "published": "2026-12-01T21:49:52Z",
    "source": "Nikkei Asia",
@@ -4580,7 +4615,7 @@
   },
   {
    "id": "2066313ae4f9",
-   "score": 7.37,
+   "score": 7.34,
    "nsrc": 1,
    "published": "2026-12-01T21:49:52Z",
    "source": "Nikkei Asia",
@@ -4598,7 +4633,7 @@
   },
   {
    "id": "14ac1b77976c",
-   "score": 7.37,
+   "score": 7.34,
    "nsrc": 1,
    "published": "2026-12-01T15:51:38Z",
    "source": "Reuters",
@@ -4612,7 +4647,7 @@
   },
   {
    "id": "3d10ecbc9221",
-   "score": 7.37,
+   "score": 7.34,
    "nsrc": 1,
    "published": "2026-12-01T15:49:53Z",
    "source": "Bloomberg",
@@ -4625,8 +4660,22 @@
    "related": []
   },
   {
+   "id": "875f96a0efda",
+   "score": 7.34,
+   "nsrc": 1,
+   "published": "2026-12-01T15:49:24Z",
+   "source": "Reuters",
+   "title_en": "US construction spending rebounds in October as home renovations rise",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQakpXQVk5VVRYV3g4U1FiYmNRQnNlbUs4b0dsQUgxRzdtRF9vTmloM0dlanp4Nm4ta0k3blFoellxZDc3VDktbHkyTkxOYmYwSXB0NnlrVGJiZUhIak01VXZ2bzB1ajJsYm5RY1BjaFo5NlhxSHpva3JteW9NdFhyc0pBbVNNUWZDSjMwckw5bUxvMS1OQ3ppWlY5ai1XX1dfQ0pDdk5KQ2ROLXZY?oc=5",
+   "related": []
+  },
+  {
    "id": "e8089a6908ac",
-   "score": 7.36,
+   "score": 7.33,
    "nsrc": 1,
    "published": "2026-12-01T21:47:00Z",
    "source": "MarketWatch",
@@ -4644,22 +4693,8 @@
    "related": []
   },
   {
-   "id": "875f96a0efda",
-   "score": 7.36,
-   "nsrc": 1,
-   "published": "2026-12-01T15:49:24Z",
-   "source": "Reuters",
-   "title_en": "US construction spending rebounds in October as home renovations rise",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQakpXQVk5VVRYV3g4U1FiYmNRQnNlbUs4b0dsQUgxRzdtRF9vTmloM0dlanp4Nm4ta0k3blFoellxZDc3VDktbHkyTkxOYmYwSXB0NnlrVGJiZUhIak01VXZ2bzB1ajJsYm5RY1BjaFo5NlhxSHpva3JteW9NdFhyc0pBbVNNUWZDSjMwckw5bUxvMS1OQ3ppWlY5ai1XX1dfQ0pDdk5KQ2ROLXZY?oc=5",
-   "related": []
-  },
-  {
    "id": "41caab62edc7",
-   "score": 7.35,
+   "score": 7.32,
    "nsrc": 1,
    "published": "2026-12-01T21:43:20Z",
    "source": "CNBC",
@@ -4673,7 +4708,7 @@
   },
   {
    "id": "fa388c986cbb",
-   "score": 7.35,
+   "score": 7.32,
    "nsrc": 1,
    "published": "2026-12-01T15:45:00Z",
    "source": "MarketWatch",
@@ -4687,7 +4722,7 @@
   },
   {
    "id": "4a5c27fd5632",
-   "score": 7.35,
+   "score": 7.32,
    "nsrc": 1,
    "published": "2026-12-02T03:45:01Z",
    "source": "Investing.com",
@@ -4703,7 +4738,7 @@
   },
   {
    "id": "d200a2a8e44a",
-   "score": 7.34,
+   "score": 7.31,
    "nsrc": 1,
    "published": "2026-12-01T21:41:12Z",
    "source": "Investing.com",
@@ -4721,7 +4756,7 @@
   },
   {
    "id": "22d25f892ea6",
-   "score": 7.34,
+   "score": 7.31,
    "nsrc": 1,
    "published": "2026-12-01T21:39:49Z",
    "source": "Nikkei Asia",
@@ -4737,7 +4772,7 @@
   },
   {
    "id": "9290dff1d6dd",
-   "score": 7.34,
+   "score": 7.31,
    "nsrc": 1,
    "published": "2026-12-01T21:39:49Z",
    "source": "Nikkei Asia",
@@ -4753,7 +4788,7 @@
   },
   {
    "id": "d3cbffd7e9f7",
-   "score": 7.34,
+   "score": 7.31,
    "nsrc": 1,
    "published": "2026-12-01T15:39:20Z",
    "source": "Bloomberg",
@@ -4769,7 +4804,7 @@
   },
   {
    "id": "2b98a2cfa64e",
-   "score": 7.33,
+   "score": 7.3,
    "nsrc": 1,
    "published": "2026-12-01T21:38:00Z",
    "source": "WSJ",
@@ -4786,7 +4821,7 @@
   },
   {
    "id": "6955f102b3b3",
-   "score": 7.33,
+   "score": 7.3,
    "nsrc": 1,
    "published": "2026-12-02T03:36:19Z",
    "source": "Investing.com",
@@ -4804,7 +4839,7 @@
   },
   {
    "id": "6cfa5dee55cf",
-   "score": 7.32,
+   "score": 7.29,
    "nsrc": 1,
    "published": "2026-12-01T21:33:05Z",
    "source": "CNBC",
@@ -4822,7 +4857,7 @@
   },
   {
    "id": "613f5560c2ad",
-   "score": 7.31,
+   "score": 7.28,
    "nsrc": 1,
    "published": "2026-12-01T21:30:55Z",
    "source": "Investing.com",
@@ -4838,7 +4873,7 @@
   },
   {
    "id": "55c9a5109994",
-   "score": 7.31,
+   "score": 7.28,
    "nsrc": 1,
    "published": "2026-12-01T21:30:00Z",
    "source": "MarketWatch",
@@ -4857,7 +4892,7 @@
   },
   {
    "id": "739dcae19c92",
-   "score": 7.31,
+   "score": 7.28,
    "nsrc": 1,
    "published": "2026-12-01T15:31:10Z",
    "source": "Bloomberg",
@@ -4871,7 +4906,7 @@
   },
   {
    "id": "5b9bf67a1a17",
-   "score": 7.3,
+   "score": 7.27,
    "nsrc": 1,
    "published": "2026-12-02T03:24:22Z",
    "source": "Investing.com",
@@ -4889,7 +4924,7 @@
   },
   {
    "id": "3957055cac45",
-   "score": 7.3,
+   "score": 7.27,
    "nsrc": 1,
    "published": "2026-12-01T15:26:05Z",
    "source": "Bloomberg",
@@ -4903,7 +4938,7 @@
   },
   {
    "id": "03b878f12703",
-   "score": 7.29,
+   "score": 7.26,
    "nsrc": 1,
    "published": "2026-12-01T15:22:43Z",
    "source": "Bloomberg",
@@ -4919,7 +4954,7 @@
   },
   {
    "id": "840411a93d5e",
-   "score": 7.29,
+   "score": 7.26,
    "nsrc": 1,
    "published": "2026-12-01T15:23:52Z",
    "source": "Reuters",
@@ -4936,7 +4971,7 @@
   },
   {
    "id": "142548c3b62a",
-   "score": 7.28,
+   "score": 7.25,
    "nsrc": 1,
    "published": "2026-12-01T21:20:00Z",
    "source": "MarketWatch",
@@ -4952,7 +4987,7 @@
   },
   {
    "id": "0117b6907cb0",
-   "score": 7.28,
+   "score": 7.25,
    "nsrc": 1,
    "published": "2026-12-01T21:20:00Z",
    "source": "WSJ",
@@ -4975,7 +5010,7 @@
   },
   {
    "id": "656ea88e13f2",
-   "score": 7.28,
+   "score": 7.25,
    "nsrc": 1,
    "published": "2026-12-01T21:18:00Z",
    "source": "MarketWatch",
@@ -4991,7 +5026,7 @@
   },
   {
    "id": "13640d1ac6b0",
-   "score": 7.28,
+   "score": 7.25,
    "nsrc": 1,
    "published": "2026-12-01T15:17:16Z",
    "source": "Reuters",
@@ -5005,7 +5040,7 @@
   },
   {
    "id": "e237d837c273",
-   "score": 7.27,
+   "score": 7.24,
    "nsrc": 1,
    "published": "2026-12-01T21:15:51Z",
    "source": "Yahoo Finance",
@@ -5021,7 +5056,7 @@
   },
   {
    "id": "5ab0e116ff1c",
-   "score": 7.27,
+   "score": 7.24,
    "nsrc": 1,
    "published": "2026-12-01T15:16:43Z",
    "source": "Reuters",
@@ -5035,7 +5070,7 @@
   },
   {
    "id": "132c9e59bfef",
-   "score": 7.26,
+   "score": 7.23,
    "nsrc": 1,
    "published": "2026-12-01T21:13:00Z",
    "source": "MarketWatch",
@@ -5049,7 +5084,7 @@
   },
   {
    "id": "8952ccbb1d59",
-   "score": 7.26,
+   "score": 7.23,
    "nsrc": 1,
    "published": "2026-12-01T21:11:27Z",
    "source": "Yahoo Finance",
@@ -5068,7 +5103,7 @@
   },
   {
    "id": "fb62b8d1fe5d",
-   "score": 7.26,
+   "score": 7.23,
    "nsrc": 1,
    "published": "2026-12-01T21:10:55Z",
    "source": "Financial Times",
@@ -5084,7 +5119,7 @@
   },
   {
    "id": "54709d4cceeb",
-   "score": 7.26,
+   "score": 7.23,
    "nsrc": 1,
    "published": "2026-12-01T21:10:48Z",
    "source": "Yahoo Finance",
@@ -5107,8 +5142,27 @@
    ]
   },
   {
+   "id": "1f4caa07d2e1",
+   "score": 7.23,
+   "nsrc": 1,
+   "published": "2026-12-01T21:10:00Z",
+   "source": "WSJ",
+   "title_en": "Oil Futures Gain as Market Adds Back Middle East Risk Premium",
+   "summary_en": "Oil posted solid gains as continuing attacks in the Middle East prompted the market to return some of the…",
+   "title_ja": "中東リスクプレミアムが市場に再び織り込まれる中、原油先物が上昇",
+   "cats": [
+    "stocks",
+    "commodities"
+   ],
+   "tickers": [
+    "TVC:USOIL"
+   ],
+   "link": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-supply-disruption-concerns-b534b71e?mod=rss_markets_main",
+   "related": []
+  },
+  {
    "id": "35aad63a508d",
-   "score": 7.26,
+   "score": 7.23,
    "nsrc": 1,
    "published": "2026-12-01T15:10:00Z",
    "source": "MarketWatch",
@@ -5125,7 +5179,7 @@
   },
   {
    "id": "c1d2c9b6801b",
-   "score": 7.26,
+   "score": 7.23,
    "nsrc": 1,
    "published": "2026-12-02T03:12:25Z",
    "source": "Investing.com",
@@ -5143,7 +5197,7 @@
   },
   {
    "id": "5766899efb40",
-   "score": 7.25,
+   "score": 7.22,
    "nsrc": 1,
    "published": "2026-12-01T21:09:18Z",
    "source": "Benzinga",
@@ -5162,8 +5216,36 @@
    "related": []
   },
   {
+   "id": "2719f0bda41f",
+   "score": 7.22,
+   "nsrc": 1,
+   "published": "2026-12-01T21:07:00Z",
+   "source": "WSJ",
+   "title_en": "U.S. Natural Gas Futures Gain on Colder Weather Forecasts",
+   "summary_en": "U.S. natural gas futures settled higher as mild near-term weather forecasts turned a little colder, raising…",
+   "title_ja": "寒波の予報を受け、米国の天然ガス先物価格が上昇",
+   "cats": [
+    "stocks",
+    "commodities"
+   ],
+   "tickers": [
+    "NYMEX:NG1!"
+   ],
+   "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-rebound-with-help-from-weather-8119d62e?mod=rss_markets_main",
+   "related": [
+    {
+     "source": "WSJ",
+     "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-rebound-with-help-from-weather-8119d62e?mod=rss_markets_main"
+    },
+    {
+     "source": "WSJ",
+     "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-extend-losses-on-weather-outlook-1788d1f7?mod=rss_markets_main"
+    }
+   ]
+  },
+  {
    "id": "fa42712ae2f2",
-   "score": 7.25,
+   "score": 7.22,
    "nsrc": 1,
    "published": "2026-12-01T21:06:19Z",
    "source": "Bloomberg",
@@ -5180,7 +5262,7 @@
   },
   {
    "id": "3e7eec3a53f8",
-   "score": 7.24,
+   "score": 7.21,
    "nsrc": 1,
    "published": "2026-12-01T21:05:37Z",
    "source": "Bloomberg",
@@ -5198,7 +5280,7 @@
   },
   {
    "id": "ec55a9e40190",
-   "score": 7.23,
+   "score": 7.2,
    "nsrc": 1,
    "published": "2026-12-01T21:00:00Z",
    "source": "Financial Times",
@@ -5220,7 +5302,7 @@
   },
   {
    "id": "4c78eeeba9d0",
-   "score": 7.23,
+   "score": 7.2,
    "nsrc": 1,
    "published": "2026-12-01T21:00:00Z",
    "source": "Federal Reserve",
@@ -5237,7 +5319,7 @@
   },
   {
    "id": "37ec8b5e135b",
-   "score": 7.23,
+   "score": 7.2,
    "nsrc": 1,
    "published": "2026-12-02T03:02:09Z",
    "source": "Seeking Alpha",
@@ -5256,7 +5338,7 @@
   },
   {
    "id": "a541874c81ca",
-   "score": 7.22,
+   "score": 7.19,
    "nsrc": 1,
    "published": "2026-12-01T20:58:24Z",
    "source": "Investing.com",
@@ -5274,7 +5356,7 @@
   },
   {
    "id": "262bc26f3a56",
-   "score": 7.22,
+   "score": 7.19,
    "nsrc": 1,
    "published": "2026-12-01T20:55:54Z",
    "source": "Bloomberg",
@@ -5290,7 +5372,7 @@
   },
   {
    "id": "f57d123a1c92",
-   "score": 7.21,
+   "score": 7.18,
    "nsrc": 1,
    "published": "2026-12-01T14:52:00Z",
    "source": "WSJ",
@@ -5314,7 +5396,7 @@
   },
   {
    "id": "c79e4a39b187",
-   "score": 7.21,
+   "score": 7.18,
    "nsrc": 1,
    "published": "2026-12-01T14:54:58Z",
    "source": "Reuters",
@@ -5328,7 +5410,7 @@
   },
   {
    "id": "d23bec0b8bce",
-   "score": 7.21,
+   "score": 7.18,
    "nsrc": 1,
    "published": "2026-12-02T02:54:45Z",
    "source": "Investing.com",
@@ -5343,24 +5425,8 @@
    "related": []
   },
   {
-   "id": "1b05dc0cb5ae",
-   "score": 7.2,
-   "nsrc": 1,
-   "published": "2026-12-01T14:48:31Z",
-   "source": "Bloomberg",
-   "title_en": "Insiders Are Loading Up on Their Companies’ Shares",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWC1reURNY01PaVpLZHloSnlnSGdZTTMzZ3Z1UGQxa1NNYTZaVURMSWliVnFQeVM3Tm5oLVdVVnRycjRsalo5dHp4T2NVWGFxQ2ZKUHVBVnZqempUOGJNUkVac2dGSzZVT0FQRUcwNzhkZEZBQVBtdTltY09YMEQ2VjdQMVA4VHZ3eEg2QVVwYU9kaWN6QjdGMV80di1hSjJtU04xOVRR?oc=5",
-   "related": []
-  },
-  {
    "id": "50e28dc6e4a0",
-   "score": 7.19,
+   "score": 7.17,
    "nsrc": 1,
    "published": "2026-12-01T20:48:11Z",
    "source": "CNBC",
@@ -5377,8 +5443,24 @@
    "related": []
   },
   {
+   "id": "1b05dc0cb5ae",
+   "score": 7.17,
+   "nsrc": 1,
+   "published": "2026-12-01T14:48:31Z",
+   "source": "Bloomberg",
+   "title_en": "Insiders Are Loading Up on Their Companies’ Shares",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWC1reURNY01PaVpLZHloSnlnSGdZTTMzZ3Z1UGQxa1NNYTZaVURMSWliVnFQeVM3Tm5oLVdVVnRycjRsalo5dHp4T2NVWGFxQ2ZKUHVBVnZqempUOGJNUkVac2dGSzZVT0FQRUcwNzhkZEZBQVBtdTltY09YMEQ2VjdQMVA4VHZ3eEg2QVVwYU9kaWN6QjdGMV80di1hSjJtU04xOVRR?oc=5",
+   "related": []
+  },
+  {
    "id": "4e2202b6d5f3",
-   "score": 7.19,
+   "score": 7.16,
    "nsrc": 1,
    "published": "2026-12-01T20:45:02Z",
    "source": "Yahoo Finance",
@@ -5395,7 +5477,7 @@
   },
   {
    "id": "e22653f6ece9",
-   "score": 7.19,
+   "score": 7.16,
    "nsrc": 1,
    "published": "2026-12-01T14:47:00Z",
    "source": "WSJ",
@@ -5414,7 +5496,7 @@
   },
   {
    "id": "cb921014aec4",
-   "score": 7.18,
+   "score": 7.15,
    "nsrc": 1,
    "published": "2026-12-01T20:43:51Z",
    "source": "Reuters",
@@ -5428,7 +5510,7 @@
   },
   {
    "id": "dc5e1ce922b8",
-   "score": 7.18,
+   "score": 7.15,
    "nsrc": 1,
    "published": "2026-12-02T02:42:56Z",
    "source": "Seeking Alpha",
@@ -5443,88 +5525,8 @@
    "related": []
   },
   {
-   "id": "16489ba98518",
-   "score": 7.17,
-   "nsrc": 1,
-   "published": "2026-12-01T14:38:31Z",
-   "source": "Reuters",
-   "title_en": "SocGen announces Americas hires targeting US expansion",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeDJkbS1uUG9tWmVZLWdqZ3hHLTlBTUdzR1RNSU0yaFZpNTM1LTBqN0VlY3V6RmZpQXQxcjFRNmJWUC04VFJfdjk5czctSEhxVjd5b1ZOUEc1Z1dadnhLVWxZaWlpRnI0b0dtck5TbEdVZEF2QldLZzVXVWJsak9vUjlkb2pfTWFFTVI4b2lrMlFDV3Azc3pYR2tETEJoZURMTDNMdTVES1AtTkk?oc=5",
-   "related": []
-  },
-  {
-   "id": "b99151b313c0",
-   "score": 7.16,
-   "nsrc": 1,
-   "published": "2026-12-01T20:36:36Z",
-   "source": "Investing.com",
-   "title_en": "Western allies to weigh more ship boardings to disrupt Russia’s shadow fleet",
-   "summary_en": "",
-   "title_ja": "西側同盟国は、ロシアの「影の艦隊」を混乱させるため、さらなる船舶の立ち入りを検討する見通しだ",
-   "cats": [
-    "commodities"
-   ],
-   "tickers": [],
-   "link": "https://www.investing.com/news/commodities-news/western-allies-to-weigh-more-ship-boardings-to-disrupt-russias-shadow-fleet-5059398",
-   "related": []
-  },
-  {
-   "id": "7061ee7cc618",
-   "score": 7.16,
-   "nsrc": 1,
-   "published": "2026-12-01T20:34:58Z",
-   "source": "Bloomberg",
-   "title_en": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount",
-   "summary_en": "",
-   "title_ja": "FRBの利上げ観測が強まる中、米国10年物国債利回りが5％を突破",
-   "cats": [
-    "bonds"
-   ],
-   "tickers": [
-    "TVC:US10Y"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkZrd0FHcEs0MXNIUlVQckg0X0hneFU0cTBiamtxbDd3TmFDN3hFR0VjWFdDT3k3bDRGbUZTUDJhYWRGc1JZQmFQcmFnVnBLaFVPOWp6YnBUME1VYU9kVEhFY1Jia0ZNR0RjUENXWTUtU2ZoMDd1TXY2LVFmaFpOTkh5Ump3QlpZa3pmNVYyVlBza2RLYlJwTjNmRWxoN0tyQzJTY1hsWUszOTNxc3VLTHpNbw?oc=5",
-   "related": []
-  },
-  {
-   "id": "822d0c65dcff",
-   "score": 7.16,
-   "nsrc": 1,
-   "published": "2026-12-01T14:35:25Z",
-   "source": "Bloomberg",
-   "title_en": "Memory Selloff Gives Investors a Shot at Market’s High Flyers",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlg0MHhXa3QzRkU0azBPblNqa2toWkdhQW5MT09FTHE4Mm93a1I1YTYxQWdHOVdSbWpjcUVETkVNTWwwdWhnUHVfRzFOVW5mZmNnazFXNGh3SG1mdmVHN0tuOVBTN29QTkpNTW1PTXVVY1h5ZERqVzVUSzlNZlVZLV9XUTMwcGFyYzVUd3FfdDdUOXBiUXlBaUZ2OTR5SFVTSUg3Smp6OXVkOXpqb2RGamtB?oc=5",
-   "related": []
-  },
-  {
-   "id": "05ea51ac38ee",
-   "score": 7.13,
-   "nsrc": 1,
-   "published": "2026-12-01T20:23:20Z",
-   "source": "Cointelegraph",
-   "title_en": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
-   "summary_en": "",
-   "title_ja": "CFTCの新人選任、依然として残る課題：超党派の指導部は暗号資産業界に成果をもたらせるか？",
-   "cats": [
-    "crypto"
-   ],
-   "tickers": [],
-   "link": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "related": []
-  },
-  {
    "id": "0438af919ab8",
-   "score": 7.0,
+   "score": 6.97,
    "nsrc": 1,
    "published": "2026-12-01T19:37:48Z",
    "source": "Yahoo Finance",
@@ -5542,7 +5544,7 @@
   },
   {
    "id": "3a96ff0a7f55",
-   "score": 6.83,
+   "score": 6.8,
    "nsrc": 2,
    "published": "2026-12-01T13:22:00Z",
    "source": "Yahoo Finance",
@@ -5564,7 +5566,7 @@
   },
   {
    "id": "7027cb4f3b0a",
-   "score": 6.01,
+   "score": 5.98,
    "nsrc": 1,
    "published": "2026-12-01T13:42:04Z",
    "source": "Bloomberg",
@@ -5581,7 +5583,7 @@
   },
   {
    "id": "f593ad916c25",
-   "score": 5.85,
+   "score": 5.82,
    "nsrc": 1,
    "published": "2026-12-01T12:45:01Z",
    "source": "CNBC",
@@ -5599,7 +5601,7 @@
   },
   {
    "id": "72d7050ca87e",
-   "score": 5.68,
+   "score": 5.65,
    "nsrc": 1,
    "published": "2026-12-01T11:43:26Z",
    "source": "Investing.com",
@@ -5617,7 +5619,7 @@
   },
   {
    "id": "39ce009af7eb",
-   "score": 5.68,
+   "score": 5.65,
    "nsrc": 1,
    "published": "2026-12-01T11:43:15Z",
    "source": "CoinDesk",
@@ -5660,7 +5662,7 @@
   },
   {
    "id": "877d3f27b178",
-   "score": 5.32,
+   "score": 5.29,
    "nsrc": 1,
    "published": "2026-12-01T09:32:58Z",
    "source": "Bloomberg",
@@ -5680,7 +5682,7 @@
   },
   {
    "id": "814b1c0f2ce1",
-   "score": 4.39,
+   "score": 4.36,
    "nsrc": 1,
    "published": "2026-12-02T01:44:40Z",
    "source": "Wisevoter",
@@ -5698,7 +5700,7 @@
   },
   {
    "id": "3e69c2541234",
-   "score": 4.24,
+   "score": 4.21,
    "nsrc": 1,
    "published": "2026-12-02T00:49:00Z",
    "source": "www.tokenpost.com",
@@ -5717,7 +5719,7 @@
   },
   {
    "id": "a886f107b9e7",
-   "score": 4.24,
+   "score": 4.21,
    "nsrc": 1,
    "published": "2026-12-02T00:48:00Z",
    "source": "www.tokenpost.com",
@@ -5736,7 +5738,7 @@
   },
   {
    "id": "004b8aafbc7a",
-   "score": 4.04,
+   "score": 4.01,
    "nsrc": 1,
    "published": "2026-12-01T23:35:59Z",
    "source": "FashionNetwork France",
@@ -5754,7 +5756,7 @@
   },
   {
    "id": "e2e5daa1eea5",
-   "score": 3.73,
+   "score": 3.7,
    "nsrc": 1,
    "published": "2026-12-01T21:45:22Z",
    "source": "ad-hoc-news.de",
@@ -5773,7 +5775,7 @@
   },
   {
    "id": "0ac715a4056d",
-   "score": 7.15,
+   "score": 7.12,
    "nsrc": 1,
    "published": "2026-12-01T20:33:14Z",
    "source": "Investing.com",
@@ -5791,7 +5793,7 @@
   },
   {
    "id": "6a76940cd9a5",
-   "score": 6.49,
+   "score": 6.46,
    "nsrc": 1,
    "published": "2026-12-01T10:33:00Z",
    "source": "WSJ",
@@ -5812,7 +5814,7 @@
   },
   {
    "id": "72742341f118",
-   "score": 6.37,
+   "score": 6.34,
    "nsrc": 1,
    "published": "2026-12-01T15:52:44Z",
    "source": "Investing.com",
@@ -5831,7 +5833,7 @@
   },
   {
    "id": "841d4b7f8b74",
-   "score": 6.47,
+   "score": 6.45,
    "nsrc": 1,
    "published": "2026-12-01T16:29:00Z",
    "source": "The Block",
@@ -5850,7 +5852,7 @@
   },
   {
    "id": "15365f1b257b",
-   "score": 6.28,
+   "score": 6.25,
    "nsrc": 1,
    "published": "2026-12-01T15:17:47Z",
    "source": "Investing.com",
@@ -5871,7 +5873,7 @@
   },
   {
    "id": "db4f4ead209d",
-   "score": 5.93,
+   "score": 5.9,
    "nsrc": 1,
    "published": "2026-12-01T13:12:00Z",
    "source": "Yahoo Finance",
@@ -5891,7 +5893,7 @@
   },
   {
    "id": "638751efe07a",
-   "score": 5.79,
+   "score": 5.76,
    "nsrc": 1,
    "published": "2026-12-01T12:22:36Z",
    "source": "CoinDesk",
@@ -5915,7 +5917,7 @@
   },
   {
    "id": "fd41e44b38bb",
-   "score": 5.66,
+   "score": 5.63,
    "nsrc": 2,
    "published": "2026-12-02T04:04:46Z",
    "source": "Pluang",
@@ -5963,7 +5965,7 @@
   },
   {
    "id": "c72f810b6a4a",
-   "score": 5.47,
+   "score": 5.44,
    "nsrc": 1,
    "published": "2026-12-01T16:26:52Z",
    "source": "Seeking Alpha",
@@ -5990,7 +5992,7 @@
   },
   {
    "id": "671f6dff43c2",
-   "score": 5.46,
+   "score": 5.43,
    "nsrc": 1,
    "published": "2026-12-01T16:23:49Z",
    "source": "Seeking Alpha",
@@ -6008,7 +6010,7 @@
   },
   {
    "id": "9c8e409f127c",
-   "score": 7.04,
+   "score": 7.01,
    "nsrc": 1,
    "published": "2026-12-01T19:50:41Z",
    "source": "Morningstar",
@@ -6024,7 +6026,7 @@
   },
   {
    "id": "28e0bad413d4",
-   "score": 7.03,
+   "score": 7.01,
    "nsrc": 1,
    "published": "2026-12-01T19:50:34Z",
    "source": "Financial Times",
@@ -6043,7 +6045,7 @@
   },
   {
    "id": "f8ce0bd682c3",
-   "score": 6.89,
+   "score": 6.86,
    "nsrc": 1,
    "published": "2026-12-01T18:58:45Z",
    "source": "Bloomberg",
@@ -6060,7 +6062,7 @@
   },
   {
    "id": "bb5ba59beee1",
-   "score": 6.6,
+   "score": 6.57,
    "nsrc": 2,
    "published": "2026-12-01T12:00:02Z",
    "source": "Yahoo Finance",
@@ -6081,7 +6083,7 @@
   },
   {
    "id": "f69eaa21514a",
-   "score": 6.59,
+   "score": 6.56,
    "nsrc": 1,
    "published": "2026-12-01T17:10:32Z",
    "source": "Bloomberg",
@@ -6101,7 +6103,7 @@
   },
   {
    "id": "f171358419ec",
-   "score": 6.06,
+   "score": 6.03,
    "nsrc": 1,
    "published": "2026-12-01T13:59:55Z",
    "source": "Reuters",
@@ -6120,7 +6122,7 @@
   },
   {
    "id": "383928d33c17",
-   "score": 6.05,
+   "score": 6.02,
    "nsrc": 1,
    "published": "2026-12-01T13:56:15Z",
    "source": "Yahoo Finance",
@@ -6136,7 +6138,7 @@
   },
   {
    "id": "547cbc99aa18",
-   "score": 6.0,
+   "score": 5.97,
    "nsrc": 1,
    "published": "2026-12-01T13:38:37Z",
    "source": "Kiplinger",
