@@ -162,6 +162,9 @@ button.chip:hover { background: var(--accent); color: #fff; }
 .dg.big { grid-column: 1 / -1; border-top: 4px solid var(--accent); padding: 18px 22px; }
 .dg h3 { margin: 0; font-size: 16.5px; line-height: 1.45; font-weight: 800; }
 .dg.big h3 { font-size: 22px; }
+.new-badge { display: inline-block; background: #e5484d; color: #fff; font-size: 11.5px; font-weight: 800; letter-spacing: .02em; line-height: 1; padding: 4px 7px; border-radius: 4px; margin-right: 8px; vertical-align: 3px; }
+.new-count { margin: 0 0 0 10px; vertical-align: 1px; }
+.dg.big .new-badge { font-size: 13px; vertical-align: 4px; }
 .dg p { margin: 6px 0 0; font-size: 14.5px; color: var(--ink-2); line-height: 1.7; }
 .dg.big p { font-size: 15.5px; }
 .dg p.why { font-size: 13.5px; }
