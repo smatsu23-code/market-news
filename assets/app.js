@@ -247,11 +247,11 @@
 
   // ---------- トップ（厳選まとめ） ----------
   const srcLinks = (arr) => (arr || []).slice(0, 4).map((x) => `<a class="orig" href="${esc(x.url || x.link)}" target="_blank" rel="noopener noreferrer">${esc(x.name || x.source)} ↗</a>`).join("");
-  function digestCard(x, big) {
+  function digestCard(x, big, isNew) {
     const t = x.time ? new Date(x.time) : null;
-    return `<article class="dg ${big ? "big" : ""}">
+    return `<article class="dg ${big ? "big" : ""}${isNew ? " is-new" : ""}">
       ${tagRow(x.tickers)}
-      <h3>${hl(x.title, x.tickers)}</h3>
+      <h3>${isNew ? `<span class="new-badge" title="前回の更新には無かった項目">New!</span>` : ""}${hl(x.title, x.tickers)}</h3>
       ${x.summary ? `<p>${hl(x.summary, x.tickers)}</p>` : ""}
       ${x.why ? `<p class="why"><b>注目点</b>${hl(x.why, x.tickers)}</p>` : ""}
       <div class="meta">${t ? `<span>${ago(t)}</span>` : ""}${srcLinks(x.sources)}</div>
@@ -270,7 +270,7 @@
     const c = counts();
     const fresh = dg && (Date.now() - new Date(dg.generated)) < 36 * 3600e3;
     const when = dg ? fmt(new Date(dg.generated), { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" }) : "";
-    let html = `<div class="sec-head"><h1>トップニュース</h1><span class="sub">${fresh ? `Claude が厳選・要約（${when} 時点）` : "重要度の高い順（自動選択）"}</span></div>`;
+    let html = `<div class="sec-head"><h1>トップニュース</h1><span class="sub">${fresh ? `Claude が厳選・要約（${when} 時点）` : "重要度の高い順（自動選択）"}${fresh && dg.top?.some((x) => x.new === true) ? `<span class="new-badge new-count">New! 前回から新着 ${dg.top.filter((x) => x.new === true).length}件</span>` : ""}</span></div>`;
     if (fresh && dg.overview) {
       // 箇条書き：配列ならそのまま、文字列なら「。」で区切る
       const pts = Array.isArray(dg.overview) ? dg.overview
@@ -282,7 +282,7 @@
     }
     const newest = (arr) => [...arr].sort((a, b) => String(b.time || "").localeCompare(String(a.time || "")));
     const top = newest(fresh && dg.top?.length ? dg.top : autoPick(null, 6));
-    html += `<div class="dg-top">${top.map((x, i) => digestCard(x, i === 0)).join("")}</div>`;
+    html += `<div class="dg-top">${top.map((x, i) => digestCard(x, i === 0, fresh && x.new === true)).join("")}</div>`;
     if (fresh) {
       const perSrc = {};
       const later = state.news.filter((x) => x.published > dg.generated && ((x.major && (x.nsrc || 1) >= 2) || (x.nsrc || 1) >= 3))
