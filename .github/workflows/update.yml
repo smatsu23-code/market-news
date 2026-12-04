@@ -84,6 +84,9 @@ jobs:
       - name: 恐怖と強欲指数
         run: python3 scripts/feargreed.py || true
 
+      - name: ビットコイン・レインボーチャートの現在帯
+        run: python3 scripts/rainbow.py || true
+
       - name: Form 13F の新着
         id: f13
         env:

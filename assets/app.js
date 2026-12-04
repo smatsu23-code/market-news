@@ -191,9 +191,28 @@
         <span class="fg-hist">${diff(d.prev, "前日")}${diff(d.week, "1週前")}${diff(d.month, "1か月前")}</span></a>`;
     };
     const html = one("stocks", "株（CNN）") + one("crypto", "暗号資産");
-    if (!html) return;
-    box.innerHTML = `<div class="card-head"><h2>恐怖と強欲指数</h2><span class="fg-upd">${fg.updated ? esc(ago(new Date(fg.updated))) + "取得" : ""}</span></div><div class="fg-row">${html}</div>`;
+    const rb = rainbow(fg.rainbow);
+    if (!html && !rb) return;
+    box.innerHTML = `<div class="card-head"><h2>恐怖と強欲指数</h2><span class="fg-upd">${fg.updated ? esc(ago(new Date(fg.updated))) + "取得" : ""}</span></div>${html ? `<div class="fg-row">${html}</div>` : ""}${rb}`;
     box.hidden = false;
+  }
+
+  // ビットコイン・レインボーチャートの現在帯（左＝投げ売り、右＝最大バブル）
+  function rainbow(r) {
+    if (!r || r.band == null || !Array.isArray(r.bands)) return "";
+    const segs = r.bands.map((b, i) => [b, i]).reverse().map(([b, i]) =>
+      `<span class="rb-seg${i === r.band ? " on" : ""}" style="background:${esc(b[2])}" title="${esc(b[1])}（${esc(b[0])}）"></span>`).join("");
+    const pct = (v) => (v > 0 ? "+" : "") + v.toFixed(1) + "%";
+    const sub = [
+      r.days != null ? `${r.days}日目${r.avg_days ? `（平均${r.avg_days}日）` : ""}` : "",
+      r.to_upper != null ? `上の帯まで <b>${pct(r.to_upper)}</b>` : "",
+      r.to_lower != null ? `下の帯まで <b>${pct(r.to_lower)}</b>` : "",
+    ].filter(Boolean).join("・");
+    return `<a class="rb" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer" title="レインボーチャートの元ページを開く">
+      <span class="fg-name">BTC レインボーチャート（Dynamic）</span>
+      <span class="rb-bar">${segs}</span>
+      <span class="rb-label"><i class="rb-dot" style="background:${esc(r.color)}"></i><b>${esc(r.label_ja)}</b> <span>${esc(r.label)}</span>${r.estimated ? ' <span class="rb-est" title="元ページが取れず、前回の式と現在値から推定">推定</span>' : ""}</span>
+      <span class="fg-hist">${sub}</span></a>`;
   }
 
   // ---------- タブ ----------
