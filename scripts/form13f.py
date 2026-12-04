@@ -19,7 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CONF = ROOT / "scripts" / "form13f.json"
 OUT = ROOT / "data" / "form13f.json"
-UA = os.environ.get("SEC_USER_AGENT") or "market-news-reader/1.0 (personal news page; low-volume)"
+UA = os.environ.get("SEC_USER_AGENT") or "market-news-reader 346624269+smatsu23-code@users.noreply.github.com"
 KEEP_FILINGS = 6
 TOP = 10
 FORMS = ("13F-HR", "13F-HR/A")
