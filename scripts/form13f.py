@@ -40,7 +40,10 @@ def get(url, as_json=False):
                 body = zlib.decompress(body)
     except urllib.error.HTTPError as e:
         # 断られた理由を記録に残す（SEC は本文に理由を書く）
-        msg = re.sub(r"<[^>]+>|\s+", " ", e.read()[:2000].decode("utf-8", "replace")).strip()
+        raw = e.read()
+        if e.headers.get("Content-Encoding") == "gzip":
+            raw = gzip.decompress(raw)
+        msg = re.sub(r"<[^>]+>|\s+", " ", raw[:4000].decode("utf-8", "replace")).strip()
         raise RuntimeError(f"{url} → HTTP {e.code}: {msg[:300]}") from None
     time.sleep(0.25)  # SEC のお願い（毎秒10回まで）より十分ゆっくり
     return json.loads(body) if as_json else body
