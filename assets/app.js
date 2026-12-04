@@ -77,6 +77,7 @@
     const [n, c, m, d, tk] = await Promise.allSettled([getJSON("data/news.json"), getJSON("data/calendar.json"), getJSON("data/meta.json"), getJSON("data/digest.json"), state.tmap ? Promise.resolve(null) : getJSON("data/tickers.json")]);
     getJSON("data/postprime.json").then(renderPP, () => {});
     getJSON("data/feargreed.json").then(renderFG, () => {});
+    getJSON("data/form13f.json").then(renderF13, () => {});
     if (d.status === "fulfilled" && d.value && d.value.generated) state.digest = d.value;
     if (tk.status === "fulfilled" && tk.value) buildTickers(tk.value.tickers || []);
     if (n.status === "fulfilled") state.news = (n.value.items || []).filter((x) => x.title);
@@ -101,6 +102,66 @@
       ${pp.posts.length > 1 ? `<details class="pp-more"><summary>前の投稿</summary>${pp.posts.slice(1).map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer"><span class="pp-lb">${esc(x.label)}</span>${esc(x.title)}<span class="pp-when">${esc(new Date(x.published).toLocaleDateString("ja-JP", { timeZone: "Asia/Tokyo", month: "numeric", day: "numeric" }))}</span></a>`).join("")}</details>` : ""}`;
     box.hidden = false;
     box.querySelector(".pp-main").addEventListener("click", () => { try { localStorage.setItem("ppSeen", String(p.id)); } catch (e) { /* 無視 */ } });
+  }
+
+  // ---------- Form 13F（著名投資家の四半期ごとの保有株報告） ----------
+  const usd = (v) => {
+    const oku = v / 1e8;
+    return oku >= 100 ? `${Math.round(oku).toLocaleString("ja-JP")}億ドル` : oku >= 1 ? `${oku.toFixed(1)}億ドル` : `${Math.round(v / 1e4).toLocaleString("ja-JP")}万ドル`;
+  };
+  const jd = (s) => { const [y, m, d] = s.split("-").map(Number); return { y, m, d }; };
+  const periodJa = (s) => { const p = jd(s); return `${p.y}年${p.m}月末`; };
+  function renderF13(data) {
+    const box = $("#f13");
+    if (!box || !data || !data.filers || !data.filers.length) return;
+    const seenKey = (f) => `f13Seen_${f.cik}`;
+    const isNew = (f) => {
+      const lt = f.latest; if (!lt) return false;
+      let seen = ""; try { seen = localStorage.getItem(seenKey(f)) || ""; } catch (e) { /* 保存できない環境 */ }
+      return Date.now() - new Date(lt.accepted).getTime() < 7 * 86400e3 && seen !== lt.accession;
+    };
+    const chips = (list, cls, lb, fmt) => list && list.length ? `<div class="f13-chg"><span class="f13-k ${cls}">${lb}</span>${list.slice(0, 6).map((x) => `<span class="f13-c" title="${esc(x.issuer)}">${esc(x.name)}${fmt ? `<small>${esc(fmt(x))}</small>` : ""}</span>`).join("")}${list.length > 6 ? `<span class="f13-c more">ほか${list.length - 6}</span>` : ""}</div>` : "";
+    const pc = (x) => `${x.chg > 0 ? "+" : ""}${x.chg}%`;
+    const one = (f) => {
+      const lt = f.latest; if (!lt) return "";
+      const d = new Date(lt.accepted);
+      const when = `${d.toLocaleDateString("ja-JP", { timeZone: "Asia/Tokyo", month: "numeric", day: "numeric" })}提出・${ago(d)}`;
+      const ch = lt.changes;
+      const diff = lt.prev && lt.prev.total ? (lt.total - lt.prev.total) / lt.prev.total * 100 : null;
+      const sum = lt.amendment
+        ? `${periodJa(lt.period)}時点分の<b>訂正・追加開示</b>（13F-HR/A）`
+        : `${periodJa(lt.period)}時点・${lt.count}銘柄・総額 <b>${usd(lt.total)}</b>${diff == null ? "" : `<span class="${diff >= 0 ? "up" : "down"}">（前期比 ${diff >= 0 ? "+" : ""}${diff.toFixed(1)}%）</span>`}`;
+      const changes = ch ? chips(ch.new, "nw", "新規", null) + chips(ch.added, "ad", "買い増し", pc) + chips(ch.reduced, "rd", "一部売却", pc) + chips(ch.sold, "sd", "全売却", null) : "";
+      const noChg = ch && !ch.new.length && !ch.added.length && !ch.reduced.length && !ch.sold.length ? `<div class="f13-none">前の四半期から株数の変化はありません</div>` : "";
+      const top = (lt.top || []).map((x) => `<li><span class="f13-n" title="${esc(x.issuer)}">${esc(x.name)}</span><span class="f13-bar"><i style="width:${Math.min(100, x.pct / ((lt.top[0] && lt.top[0].pct) || 100) * 100)}%"></i></span><span class="f13-p">${x.pct}%</span></li>`).join("");
+      const hist = (f.filings || []).slice(1, 5).map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.form)}<span>${esc(periodJa(x.period))}時点・${esc(x.filed)}提出</span></a>`).join("");
+      return `<div class="f13-one" data-cik="${esc(f.cik)}">
+        <a class="f13-main" href="${esc(lt.url)}" target="_blank" rel="noopener noreferrer">
+          <span class="pp-head">${isNew(f) ? '<span class="new">NEW</span>' : ""}<span class="f13-lb">13F</span>${esc(f.name)}${f.person ? `（${esc(f.person)}）` : ""}<span class="pp-when">${esc(when)}</span></span>
+          <span class="f13-sum">${sum}</span></a>
+        ${changes}${noChg}
+        ${top ? `<details class="pp-more"><summary>保有上位${lt.top.length}銘柄</summary><ol class="f13-top">${top}</ol></details>` : ""}
+        ${hist ? `<details class="pp-more"><summary>過去の提出</summary>${hist}</details>` : ""}
+      </div>`;
+    };
+    const nx = data.next;
+    let next = "";
+    if (nx) {
+      const p = jd(nx.deadline), dl = new Date(Date.UTC(p.y, p.m - 1, p.d));
+      const days = Math.ceil((dl - Date.now()) / 86400e3);
+      next = `<p class="note">次の提出期限：<b>${p.y}/${p.m}/${p.d}</b>（${esc(periodJa(nx.period))}時点分${days > 0 ? `・あと${days}日` : ""}）。期限前に出ることもあります。出典：<a href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener noreferrer">SEC EDGAR</a></p>`;
+    }
+    box.innerHTML = data.filers.map(one).join("") + next;
+    box.hidden = false;
+    // 開いたら「見た」にする
+    box.querySelectorAll(".f13-one").forEach((el) => {
+      const f = data.filers.find((x) => x.cik === el.dataset.cik);
+      const mark = () => { try { localStorage.setItem(seenKey(f), f.latest.accession); } catch (e) { /* 無視 */ } const n = el.querySelector(".new"); if (n) n.remove(); };
+      el.querySelector(".f13-main").addEventListener("click", mark);
+      el.querySelectorAll("details").forEach((d) => d.addEventListener("toggle", () => d.open && mark()));
+    });
+    const fresh = data.filers.filter(isNew);
+    if (fresh.length) toast(`Form 13F の新しい提出：${fresh.map((f) => f.person || f.name).join("、")}`, 6000);
   }
 
   // ---------- 恐怖と強欲指数 ----------

@@ -295,6 +295,32 @@ dialog::backdrop { background: rgba(0,0,0,.45); }
 .pp-more a:hover { text-decoration: underline; }
 .pp-more .pp-lb { flex: none; }
 
+/* Form 13F の新着（PostPrime の下） */
+.f13 { padding: 10px 14px; border-left: 4px solid #6d28d9; }
+.f13 a { color: inherit; text-decoration: none; }
+.f13-one + .f13-one { border-top: 1px solid var(--line); margin-top: 8px; padding-top: 8px; }
+.f13-main { display: block; }
+.f13-main:hover .f13-sum { text-decoration: underline; }
+.f13-lb { display: inline-block; background: #6d28d9; color: #fff; font-size: 10.5px; font-weight: 800; padding: 1px 5px; border-radius: 4px; }
+.f13-sum { display: block; font-size: 13px; line-height: 1.5; margin-top: 4px; }
+.f13-sum .up { color: var(--up); } .f13-sum .down { color: var(--down); }
+.f13-chg { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 4px; margin-top: 5px; font-size: 12px; }
+.f13-k { flex: none; font-size: 10.5px; font-weight: 800; padding: 1px 5px; border-radius: 3px; color: #fff; margin-right: 2px; }
+.f13-k.nw { background: var(--up); } .f13-k.ad { background: #2e7d32; } .f13-k.rd { background: #f57c00; } .f13-k.sd { background: var(--down); }
+.f13-c { background: var(--chip); border-radius: 4px; padding: 1px 6px; }
+.f13-c small { margin-left: 3px; color: var(--muted); font-size: 10.5px; }
+.f13-c.more { background: none; color: var(--muted); }
+.f13-none { font-size: 12px; color: var(--muted); margin-top: 4px; }
+.f13-top { list-style: none; margin: 4px 0 0; padding: 0; }
+.f13-top li { display: grid; grid-template-columns: 9.5em 1fr 3.2em; align-items: center; gap: 6px; padding: 2px 0; }
+.f13-n { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.f13-bar { height: 7px; background: var(--chip); border-radius: 4px; overflow: hidden; }
+.f13-bar i { display: block; height: 100%; background: #8b5cf6; border-radius: 4px; }
+.f13-p { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+.f13 .pp-more a { display: flex; gap: 6px; padding: 4px 0; border-top: 1px dashed var(--line); }
+.f13 .pp-more a span { color: var(--muted); }
+.f13 .note { margin: 8px 0 0; }
+
 /* 恐怖と強欲指数 */
 .fg { padding: 10px 14px; }
 .fg .card-head { margin-bottom: 4px; }
