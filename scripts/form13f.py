@@ -6,12 +6,15 @@ data/form13f.json に「最新の提出・主な保有・前の四半期から�
 保有明細（情報表 XML）を読む。取得に失敗しても前回のファイルを残し、ニュース更新は止めない。
 SEC は自動取得に User-Agent の明示を求めるので、環境変数 SEC_USER_AGENT があればそれを使う。
 """
+import gzip
 import json
 import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
+import zlib
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -26,9 +29,19 @@ FORMS = ("13F-HR", "13F-HR/A")
 
 
 def get(url, as_json=False):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "identity"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        body = r.read()
+    # SEC の案内どおりの見出し（User-Agent・Accept-Encoding・Host）を付ける
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "gzip, deflate", "Host": url.split("/")[2]})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            body = r.read()
+            if r.headers.get("Content-Encoding") == "gzip":
+                body = gzip.decompress(body)
+            elif r.headers.get("Content-Encoding") == "deflate":
+                body = zlib.decompress(body)
+    except urllib.error.HTTPError as e:
+        # 断られた理由を記録に残す（SEC は本文に理由を書く）
+        msg = re.sub(r"<[^>]+>|\s+", " ", e.read()[:2000].decode("utf-8", "replace")).strip()
+        raise RuntimeError(f"{url} → HTTP {e.code}: {msg[:300]}") from None
     time.sleep(0.25)  # SEC のお願い（毎秒10回まで）より十分ゆっくり
     return json.loads(body) if as_json else body
 
