@@ -333,3 +333,13 @@ dialog::backdrop { background: rgba(0,0,0,.45); }
 .fg-val { font-size: 22px; font-weight: 800; line-height: 1; margin-top: -2px; }
 .fg-rt { font-size: 12px; font-weight: 700; margin-top: 2px; }
 .fg-hist { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 8px; font-size: 10.5px; color: var(--muted); margin-top: 4px; }
+.rb { display: flex; flex-direction: column; align-items: center; text-decoration: none; color: inherit; border-radius: 8px; padding: 6px 2px 4px; margin-top: 6px; border-top: 1px dashed var(--line); }
+.rb:hover { background: var(--line); }
+.rb-bar { display: flex; gap: 2px; width: 100%; max-width: 300px; margin: 6px 0 4px; }
+.rb-seg { flex: 1; height: 10px; border-radius: 2px; opacity: .45; }
+.rb-seg.on { opacity: 1; height: 16px; margin-top: -3px; outline: 2px solid var(--ink); outline-offset: 1px; }
+.rb-label { font-size: 13px; text-align: center; }
+.rb-label b { font-size: 16px; font-weight: 800; }
+.rb-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: 1px; }
+.rb-label > span { font-size: 11px; color: var(--muted); }
+.rb-est { font-size: 10px; padding: 0 4px; border: 1px solid var(--muted); border-radius: 4px; }
