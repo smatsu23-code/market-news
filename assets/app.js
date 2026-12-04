@@ -149,7 +149,7 @@
     if (nx) {
       const p = jd(nx.deadline), dl = new Date(Date.UTC(p.y, p.m - 1, p.d));
       const days = Math.ceil((dl - Date.now()) / 86400e3);
-      next = `<p class="note">次の提出期限：<b>${p.y}/${p.m}/${p.d}</b>（${esc(periodJa(nx.period))}時点分${days > 0 ? `・あと${days}日` : ""}）。期限前に出ることもあります。出典：<a href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener noreferrer">SEC EDGAR</a></p>`;
+      next = `<p class="note">次の提出期限：<b>${p.y}/${p.m}/${p.d}</b>（${esc(periodJa(nx.period))}時点分${days > 0 ? `・あと${days}日` : ""}）。期限前に出ることもあります。出典：<a href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener noreferrer">SEC EDGAR</a>${data.filers.some((f) => f.source === "13f.info") ? '（取得は <a href="https://13f.info/" target="_blank" rel="noopener noreferrer">13f.info</a> 経由）' : ""}</p>`;
     }
     box.innerHTML = data.filers.map(one).join("") + next;
     box.hidden = false;

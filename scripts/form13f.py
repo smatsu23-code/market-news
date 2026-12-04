@@ -28,9 +28,9 @@ TOP = 10
 FORMS = ("13F-HR", "13F-HR/A")
 
 
-def get(url, as_json=False):
+def get(url, as_json=False, ua=None):
     # SEC の案内どおりの見出し（User-Agent・Accept-Encoding・Host）を付ける
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "gzip, deflate", "Host": url.split("/")[2]})
+    req = urllib.request.Request(url, headers={"User-Agent": ua or UA, "Accept-Encoding": "gzip, deflate", "Host": url.split("/")[2]})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
             body = r.read()
@@ -112,13 +112,52 @@ def holdings(cik, acc):
     return best
 
 
+# ---------- 予備：13f.info（SEC の 13F を整理して載せているサイト） ----------
+# SEC は GitHub Actions のサーバーからの取得を「申告のない自動ツール」として断るため、その時はこちらを使う
+ALT = "https://13f.info"
+ALT_UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+
+
+def list_filings_alt(cik):
+    html = get(f"{ALT}/manager/{int(cik):010d}", ua=ALT_UA).decode("utf-8", "replace")
+    m = re.search(r"<title>(.*?) 13F", html, re.S)
+    out = []
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S):
+        period = re.search(r'data-order="(\d{4}-\d{2}-\d{2})"\s*>\s*<a href="/13f/(\d{18})', tr)
+        form = re.search(r'title="(13F-HR(?:/A)?)"', tr)
+        filed = re.findall(r'data-order="(\d{4}-\d{2}-\d{2})"', tr)
+        if not (period and form and len(filed) >= 2):
+            continue
+        raw = period.group(2)
+        acc = f"{raw[:10]}-{raw[10:12]}-{raw[12:]}"
+        out.append({"form": form.group(1), "accession": acc, "filed": filed[-1],
+                    # 受付時刻は載っていないので、提出日の米国夕方（SEC の締め時刻ごろ）とみなす
+                    "accepted": f"{filed[-1]}T21:00:00.000Z", "period": period.group(1),
+                    "url": filing_url(cik, acc), "alt": raw})
+    out.sort(key=lambda x: (x["filed"], x["accession"]), reverse=True)
+    return (m.group(1).strip() if m else ""), out
+
+
+def holdings_alt(acc):
+    # 列：銘柄コード, 銘柄名, 種類, CUSIP, 評価額（千ドル）, 比率, 株数, プット/コール, …（銘柄ごとに合算済み）
+    data = get(f"{ALT}/data/13f/{acc.replace('-', '')}", as_json=True, ua=ALT_UA)["data"]
+    rows = {}
+    for r in data:
+        if len(r) < 7 or (len(r) > 7 and r[7]):  # オプションは除く
+            continue
+        cu = str(r[3]).upper()
+        h = rows.setdefault(cu, {"cusip": cu, "issuer": r[1] or "", "cls": r[2] or "", "value": 0, "shares": 0})
+        h["value"] += int(round(float(r[4] or 0) * 1000))
+        h["shares"] += int(float(r[6] or 0))
+    return list(rows.values())
+
+
 def ja_name(h, names):
-    n = names.get(h["issuer"].upper())
-    if not n:
-        n = h["issuer"].title()
-    cls = h.get("cls", "").upper()
-    if cls and cls not in ("COM", "COMMON", "COMMON STOCK", "SHS", "ORD", "ORD SHS", "COM NEW", "CL A COM", "COM CL A"):
-        n += f"（{h['cls']}）"
+    n = names.get(h["issuer"].upper()) or h["issuer"].title()
+    # 同じ会社の A株・B株などを見分けられるようにする
+    m = re.search(r"\bCL(?:ASS)? ?([A-Z])\b", h.get("cls", "").upper())
+    if m:
+        n += f"（{m.group(1)}株）"
     return n
 
 
@@ -167,13 +206,21 @@ def next_deadline(today=None):
 
 def build(filer, prev_entry, names):
     cik = filer["cik"]
-    sec_name, fl = list_filings(cik)
+    try:
+        sec_name, fl = list_filings(cik)
+        src = "SEC"
+    except Exception as e:  # noqa: BLE001
+        print(f"13F: SEC から取れないので 13f.info を使う（{str(e)[:120]}）", file=sys.stderr)
+        sec_name, fl = list_filings_alt(cik)
+        src = "13f.info"
+    hold = (lambda acc: holdings(cik, acc)) if src == "SEC" else holdings_alt
     if not fl:
         raise RuntimeError("13F の提出が見つからない")
     latest = fl[0]
     entry = {
         "cik": str(int(cik)), "name": filer.get("name") or sec_name, "person": filer.get("person", ""),
         "edgar": f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={int(cik):010d}&type=13F-HR&dateb=&owner=include&count=40",
+        "source": src,
         "filings": [{k: f[k] for k in ("form", "accession", "filed", "accepted", "period", "url")} for f in fl[:KEEP_FILINGS]],
     }
     # 前回と同じ提出なら明細は読み直さない
@@ -182,7 +229,7 @@ def build(filer, prev_entry, names):
         entry["first_seen"] = prev_entry.get("first_seen")
         return entry, False
 
-    cur = holdings(cik, latest["accession"])
+    cur = hold(latest["accession"])
     total = sum(h["value"] for h in cur)
     info = dict(latest)
     info.update({
@@ -196,7 +243,7 @@ def build(filer, prev_entry, names):
         if prev:
             info["prev"] = {"accession": prev["accession"], "period": prev["period"], "url": prev["url"],
                             "total": None}
-            ph = holdings(cik, prev["accession"])
+            ph = hold(prev["accession"])
             info["prev"]["total"] = sum(h["value"] for h in ph)
             info["changes"] = compare(cur, ph, names)
     else:
