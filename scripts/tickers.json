@@ -1598,6 +1598,69 @@
 "ブライトハウス"
 ],
 "en": "brighthouse"
+},
+{
+"sym": "NYSE:VZ",
+"type": "stock",
+"label": "VZ",
+"ja": [
+"ベライゾン"
+],
+"en": "\\bverizon\\b"
+},
+{
+"sym": "NYSE:NYT",
+"type": "stock",
+"label": "NYT",
+"ja": [
+"ニューヨーク・タイムズ"
+],
+"en": "new york times"
+},
+{
+"sym": "NYSE:GEV",
+"type": "stock",
+"label": "GEV",
+"ja": [
+"GEバーノバ"
+],
+"en": "ge vernova"
+},
+{
+"sym": "NASDAQ:ARM",
+"type": "stock",
+"label": "ARM",
+"ja": [
+"アーム"
+],
+"en": "\\barm holdings\\b|\\barm\\b(?= (stock|shares|options))"
+},
+{
+"sym": "NASDAQ:SMH",
+"type": "etf",
+"label": "SMH",
+"ja": [
+"SMH"
+],
+"en": "\\bsmh\\b"
+},
+{
+"sym": "NASDAQ:SOXX",
+"type": "etf",
+"label": "SOXX",
+"ja": [
+"SOXX"
+],
+"en": "\\bsoxx\\b"
+},
+{
+"sym": "NYSE:ICE",
+"type": "stock",
+"label": "ICE",
+"ja": [
+"ICE"
+],
+"en": "intercontinental exchange|nyse parent ice"
 }
 ]
 }
