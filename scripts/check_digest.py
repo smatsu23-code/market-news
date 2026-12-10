@@ -30,6 +30,8 @@ def main():
                 continue
             if not isinstance(x, dict) or not x.get("text"):
                 errs.append(f"overview[{i}] は {{\"text\": …, \"tickers\": […]}} の形で")
+            elif not re.match(r"^\d{4}-\d\d-\d\dT\d\d:\d\d", str(x.get("time", ""))):
+                errs.append(f"overview[{i}] に time（素材の published、予定なら予定時刻の UTC）がありません")
             elif not str(x.get("tag", "")).strip():
                 errs.append(f"overview[{i}] に tag（テーマ2〜5字。例「金融政策」）がありません")
             elif len(str(x["tag"]).strip()) > 6:
