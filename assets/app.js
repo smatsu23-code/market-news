@@ -355,10 +355,13 @@
       // 箇条書き：配列ならそのまま、文字列なら「。」で区切る
       const pts = Array.isArray(dg.overview) ? dg.overview
         : String(dg.overview).split(/(?<=。)/).map((x) => x.trim()).filter(Boolean);
-      html += `<div class="overview"><b>今日の要点</b><ul>${pts.map((x) => {
+      // 【タグ】【内容】の順：左の列にテーマ（tag）と銘柄タグ、右の列に本文
+      html += `<div class="overview"><div class="ov-head"><b>今日の要点</b><span>${pts.length}項目</span></div><ol class="ov-list">${pts.map((x, i) => {
         const o = typeof x === "string" ? { text: x, tickers: [] } : x;
-        return `<li><span class="ov-t">${hl(String(o.text || "").replace(/。$/, ""), o.tickers)}</span>${tagRow(o.tickers)}</li>`;
-      }).join("")}</ul></div>`;
+        const theme = o.tag ? `<span class="ov-theme">${esc(o.tag)}</span>` : "";
+        const tags = theme || (o.tickers && o.tickers.length) ? `${theme}${tagRow(o.tickers)}` : `<span class="ov-none">—</span>`;
+        return `<li><span class="ov-n">${i + 1}</span><div class="ov-tags">${tags}</div><div class="ov-t">${hl(String(o.text || "").replace(/。$/, ""), o.tickers)}</div></li>`;
+      }).join("")}</ol></div>`;
     }
     const newest = (arr) => [...arr].sort((a, b) => String(b.time || "").localeCompare(String(a.time || "")));
     const top = newest(fresh && dg.top?.length ? dg.top : autoPick(null, 6));

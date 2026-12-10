@@ -23,7 +23,11 @@
    - `sources`：素材の `link` と `related` から最大3件（http で始まる URL だけ） `{"name": 媒体名, "url": URL}`。大手媒体を先に
    - `time`：素材の `published` をそのまま
    - `tickers`：その記事の主役になっている銘柄・指数・通貨・商品・暗号資産を、重要な順に最大4つ。TradingView の銘柄コードで書く（例 `NASDAQ:NVDA`、`TSE:7203`、`TVC:USOIL`、`BITSTAMP:BTCUSD`）。まず `scripts/tickers.json` にあるコードを使う（素材の `tickers` は自動で付けた候補なので、合っていなければ直す）。辞書にない銘柄は正しいコードが確かな時だけ書き、必要なら `scripts/tickers.json` に追記してよい（`ja` に本文で使った日本語名を入れると本文が色付けされる）。本文（title / summary）では、`ja` にある日本語名で銘柄を書く
-   - `overview`：今日の相場の要点を **3〜5個の箇条書き**。各項目は `{"text": "…", "tickers": ["…"]}`（tickers は関係する銘柄コードを最大3つ、なければ空）。1項目60字以内、文末の「。」は不要。予定（雇用統計・CPI・FOMC など）が近ければ1項目入れる
+   - `overview`：今日の相場の要点を **3〜5個の箇条書き**。各項目は `{"tag": "…", "tickers": ["…"], "text": "…"}`。サイトでは **【タグ】【内容】の順**（左に tag と銘柄タグ、右に text）で1項目1行に並ぶ
+     - `tag`：その項目のテーマを2〜5字で必ず付ける（例「金融政策」「決算」「為替」「日本株」「米国株」「原油」「暗号資産」「指標予定」「地政学」）
+     - `tickers`：関係する銘柄コードを最大3つ（なければ空）
+     - `text`：内容。1項目60字以内、文末の「。」は不要。tag と同じ言葉で書き出さず、結論（何がどう動いたか）から書く
+     - 予定（雇用統計・CPI・FOMC など）が近ければ1項目入れる（tag は「指標予定」）。並びは重要な順
 5. `data/digest.json` に下の形で保存し、`python3 scripts/check_digest.py` で検査する（エラーが出たら直す）
 6. `python3 scripts/mark_new.py` を**毎回**実行する。前回のまとめ（git の HEAD にある `data/digest.json`）と出典 URL・見出しで照合し、前回の top にも各カテゴリにも無かったトップニュースに `"new": true` を付ける（サイトで「New!」バッジが出る。カテゴリ別の欄には付けない）。`new` は手で書かない。**コミットより前に**実行すること（コミット後だと自分自身と比べてしまう）
 7. `git add data/digest.json scripts/tickers.json && git commit -m "Claude 厳選まとめ" && git push origin HEAD:main`（作業ブランチにいても main に送る。push に失敗したら `git pull --rebase origin main` してからもう一度）
@@ -34,7 +38,7 @@
 {
   "generated": "2026-11-30T03:00:00Z",
   "by": "Claude",
-  "overview": [{"text": "…", "tickers": ["SP:SPX"]}, {"text": "…", "tickers": []}],
+  "overview": [{"tag": "金融政策", "tickers": ["TVC:US10Y"], "text": "…"}, {"tag": "指標予定", "tickers": [], "text": "…"}],
   "top": [{"title": "…", "summary": "…", "why": "…", "time": "…", "new": true, "tickers": ["NASDAQ:NVDA", "SP:SPX"], "sources": [{"name": "Reuters", "url": "https://…"}]}],
   "sections": {"stocks": [{"title": "…", "summary": "…", "time": "…", "sources": [{"name": "…", "url": "…"}]}], "crypto": [], "…": []}
 }

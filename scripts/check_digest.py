@@ -30,6 +30,10 @@ def main():
                 continue
             if not isinstance(x, dict) or not x.get("text"):
                 errs.append(f"overview[{i}] は {{\"text\": …, \"tickers\": […]}} の形で")
+            elif not str(x.get("tag", "")).strip():
+                errs.append(f"overview[{i}] に tag（テーマ2〜5字。例「金融政策」）がありません")
+            elif len(str(x["tag"]).strip()) > 6:
+                errs.append(f"overview[{i}].tag が長すぎます（6字以内）")
             elif any(":" not in t for t in x.get("tickers", [])):
                 errs.append(f"overview[{i}].tickers は [\"NASDAQ:NVDA\"] の形で")
 
