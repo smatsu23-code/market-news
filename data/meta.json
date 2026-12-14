@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T03:52:13Z",
- "new_translated": 24,
- "pending": 984,
+ "updated": "2026-12-14T05:20:08Z",
+ "new_translated": 27,
+ "pending": 1050,
  "total": 900,
  "feeds": [
   {
@@ -50,7 +50,7 @@
    "name": "WSJ",
    "category": "stocks",
    "ok": true,
-   "count": 61,
+   "count": 60,
    "error": null
   },
   {
@@ -133,89 +133,89 @@
   {
    "name": "Google News",
    "category": "top",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 100,
+   "error": null
   },
   {
    "name": "Google News",
    "category": "top",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 100,
+   "error": null
   },
   {
    "name": "Google News",
    "category": "private",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 100,
+   "error": null
   },
   {
    "name": "Google News",
    "category": "options",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 23,
+   "error": null
   },
   {
    "name": "Google News",
    "category": "sectors",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 91,
+   "error": null
   },
   {
    "name": "Google News",
    "category": "bonds",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 51,
+   "error": null
   },
   {
    "name": "Google News",
    "category": "forex",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 37,
+   "error": null
   },
   {
    "name": "Google News",
    "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 67,
+   "error": null
   },
   {
    "name": "Google News",
    "category": "commodities",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 100,
+   "error": null
   },
   {
    "name": "Google News",
    "category": "etf",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 100,
+   "error": null
   },
   {
    "name": "Google News",
    "category": "funds",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 92,
+   "error": null
   }
  ],
- "feeds_ok": 16,
+ "feeds_ok": 27,
  "feeds_total": 29,
  "calendar_ok": true,
  "chars": {
-  "DeepL": 2009
+  "DeepL": 2002
  },
  "deepl_usage": {
-  "used": 513592,
+  "used": 515594,
   "limit": 1000000
  }
 }
