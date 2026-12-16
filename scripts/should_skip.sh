@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 # 厳選まとめが重なって動いたときに、すぐ終わるための判定。
-# origin/main の data/digest.json が最近（既定30分以内）コミットされていれば、
+# origin/main の data/digest.json が最近（既定90分以内）コミットされていれば、
 # 別の回がすでにまとめを作ったとみなし、終了コード 0 で「スキップ」と表示する。
 # まとめを作るべきときは終了コード 1 を返す。
-#   SKIP_MIN=分  … 判定の時間（既定 30）
+#   SKIP_MIN=分  … 判定の時間（既定 90）
 #   FORCE=1      … 判定せず必ず作る（手動で作り直したいとき）
 set -u
-SKIP_MIN=${SKIP_MIN:-30}
+SKIP_MIN=${SKIP_MIN:-90}
 if [ "${FORCE:-0}" = "1" ]; then echo "FORCE=1 のため、まとめを作ります"; exit 1; fi
 if ! git fetch -q origin main; then echo "fetch に失敗。まとめを作ります"; exit 1; fi
 last=$(git log -1 --format=%ct origin/main -- data/digest.json)
