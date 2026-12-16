@@ -54,6 +54,8 @@ DRY_RUN = os.environ.get("DRY_RUN") == "1"
 KEEP_DAYS = 7            # 訳した記事を残す日数
 KEEP_MAX = 900           # 訳した記事の最大保持数
 PENDING_HOURS = 36       # 未翻訳の記事をこの時間まで翻訳待ちにする
+POOL_TOP = 60            # pool.json に入れる話題（重要度上位）
+POOL_PER_CAT = 5         # 上位に入らなくても各カテゴリこの件数は pool.json に入れる
 MAX_AGE_HOURS = 72       # これより古い記事は取り込まない
 
 CATEGORIES = ["stocks", "crypto", "private", "options", "sectors", "bonds",
@@ -794,9 +796,10 @@ def main():
         if it.get("lead") or lead is None:
             topics[c] = it
     ranked = sorted((t for t in topics.values() if not JUNK_RE.search(t["title_en"])), key=lambda x: x.get("score", 0), reverse=True)
-    cand, seen_ids = ranked[:300], {t["id"] for t in ranked[:300]}
-    for c in CATEGORIES:  # 記事の少ないカテゴリも素材が足りるように各15件は入れる
-        for t in [t for t in ranked if c in t.get("cats", [])][:15]:
+    # Claude が毎回全部読むので、重要度上位だけに絞る（読む量＝使用量を減らす）
+    cand, seen_ids = ranked[:POOL_TOP], {t["id"] for t in ranked[:POOL_TOP]}
+    for c in CATEGORIES:  # 記事の少ないカテゴリも素材が足りるように各カテゴリ上位 POOL_PER_CAT 件は入れる
+        for t in [t for t in ranked if c in t.get("cats", [])][:POOL_PER_CAT]:
             if t["id"] not in seen_ids:
                 cand.append(t)
                 seen_ids.add(t["id"])
