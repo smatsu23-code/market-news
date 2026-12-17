@@ -1,32 +1,31 @@
 {
- "generated": "2026-12-16T21:50:00Z",
+ "generated": "2026-12-17T03:51:55Z",
  "by": "Claude",
  "overview": [
   {
-   "time": "2026-12-16T19:58:18Z",
-   "tag": "米国株",
-   "tickers": [
-    "NASDAQ:NDX",
-    "SP:SPX"
-   ],
-   "text": "ハイテク株の反発で**主要3指数が上昇**、ナスダックが主導"
-  },
-  {
-   "time": "2026-12-16T13:48:45Z",
+   "time": "2026-12-16T20:18:45Z",
    "tag": "原油",
    "tickers": [
     "TVC:USOIL"
    ],
-   "text": "中東でのタンカー攻撃を受けて原油が**3％近く上昇**"
+   "text": "在庫減とタンカー攻撃で原油が**3％高**、アジア時間も上げ幅拡大"
   },
   {
-   "time": "2026-12-16T15:55:13Z",
+   "time": "2026-12-17T00:14:49Z",
+   "tag": "米国株",
+   "tickers": [
+    "NASDAQ:NDX",
+    "NASDAQ:MU"
+   ],
+   "text": "ハイテク株の買いで**米国株が反発**、マイクロンが大幅高"
+  },
+  {
+   "time": "2026-12-17T02:05:43Z",
    "tag": "為替",
    "tickers": [
-    "TVC:DXY",
-    "TVC:GOLD"
+    "TVC:DXY"
    ],
-   "text": "タカ派的なFRB見通しでドル指数が**21か月ぶり高値**、金は下落"
+   "text": "ドル指数は**21か月ぶり高値圏**を維持、欧州の中銀会合待ち"
   },
   {
    "time": "2026-12-17T12:00:00Z",
@@ -35,7 +34,7 @@
     "FX:GBPUSD",
     "FX:EURUSD"
    ],
-   "text": "英中銀とECBが金利発表、ともに**利上げ予想**（英4.25％、ユーロ圏2.90％）"
+   "text": "英中銀とECBが金利発表、ともに**0.25％の利上げ**予想（英4.25％、ユーロ圏2.90％）"
   },
   {
    "time": "2026-12-18T03:30:00Z",
@@ -49,14 +48,63 @@
  ],
  "top": [
   {
-   "title": "米国株が上昇、ハイテク株の反発が相場をけん引",
-   "summary": "米主要3指数がそろって上昇し、**ナスダック総合指数が上げを主導**した。ハイテク株が買い戻され、アンソロピック関連の上昇がAI関連株への買いを後押しした。",
-   "why": "AI関連株の買い戻しが続くかが年末相場の方向を左右する",
-   "time": "2026-12-16T19:58:18Z",
+   "title": "原油が3％高で引け、在庫減とタンカー攻撃が支え",
+   "summary": "米国の原油在庫が予想外に減ったことと中東でのタンカー攻撃を受け、原油は**3％高で引けた**。アジア時間でもイラン関連のタンカー攻撃が供給不安を呼び、**上げ幅を広げている**。",
+   "why": "供給懸念の再燃で原油の下げ止まりが続くかが焦点",
+   "time": "2026-12-16T20:18:45Z",
+   "tickers": [
+    "TVC:USOIL",
+    "TVC:UKOIL"
+   ],
+   "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmZkRjAtV05BdlBhRlo3VFQ5c1NpdmU2cVU2aVB5Skx3eUkzWDE3MDVkb25RZjByOXMydG93VjY1NEJoang5b0N0SnRodlZoNmEtZUZ3QXc4aVFIMm5Bb3dLWk9uaU03SmxUQWN3eGh2bllmSFJrdlZFWS1rVkJ2NUZEbkppUWNqX2pjS1UxdU4tRWc1UVZNRjBfeW51Zw?oc=5"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/commodities-news/oil-prices-edge-higher-on-us-inventory-draw-5088737"
+    },
+    {
+     "name": "investingLive",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUlV4MUQ5U0w3dlhvN0N1NTgwbFNHVW14VlRvX1FyWWF1X0xKSy1COTN6VXJzeFltdl9UbFhaOGdNQ2xMLVRFTjNMLVVDcGlOZVpOcEdyS0hPVklsN3p2WmZhUm00enFzZWwwZTVYampnVTU5MFlSbnRFcUo3UkpINjd2WEdnNmhrYjJRNnlwYld5SGtWaURPdmxMNEozVUlSaVlTN2RhQkZ3MGc5WEVMZzV6bTJsS1lPNUY0a3VSUjc?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "英中銀とECB、きょう利上げの見通し",
+   "summary": "市場は英中銀とECBがともに**0.25％の利上げ**を決めると見込んでいる。FRBに続く年末の利上げとなる見通しで、ドルは中銀会合を前に**21か月ぶりの高値圏**にとどまっている。",
+   "why": "欧州の利上げ幅と来年の見通しが**ユーロ・ポンド相場**を左右する",
+   "time": "2026-12-17T00:01:01Z",
+   "tickers": [
+    "FX:GBPUSD",
+    "FX:EURUSD",
+    "TVC:DXY"
+   ],
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQlhiMFJJand6dEROZ0YwbHpMa3NkdGlkU29wQ180N2o4Y1JCM0d6QUJfbzdvU1d2dmlDZ09jRms0ZjdpdWtOcGU1WlBmN2Q2NWJjZzdZOF9oMzRHNi1lZVJDTWFuX1d3NzE2SHFVaXEzV2libUstVTY1V18xXzZPdTlZSWpNb01pd1lzWm1PWUN4X1lsUkE?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "米国株が反発、ハイテク株とマイクロンがけん引",
+   "summary": "米国株はハイテク株に買いが入り**上昇**した。マイクロンが**大きく上げ**、ドル高も続いた。この流れを受けてアジア株も**上昇して始まった**。",
+   "time": "2026-12-17T00:14:49Z",
    "tickers": [
     "NASDAQ:NDX",
     "SP:SPX",
-    "DJ:DJI"
+    "NASDAQ:MU"
    ],
    "sources": [
     {
@@ -64,203 +112,535 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5"
     },
     {
-     "name": "WSJ",
-     "url": "https://www.wsj.com/finance/commodities-futures/u-s-futures-rebound-as-investor-sentiment-remains-mixed-ef3e3ec2?mod=rss_markets_main"
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVG1hMGRFbHpFYTFvQndYZmlmMUNKZTZsancyaFhWNEM5QVN5elN1RlR5Vlk3MmNER05MdEFXN3NJOUNobWF1dDRyMHp4UW9xT2F4dmlzbVdLLWdyTDdvR0d1U1FjOHliQTV2aDRzd0pYZG9ieUZHdmc3akVfaHRSbks3Ulpma3ZhejRMejlQWWNtdGFsczdrNUJlS3loaWdMY2ZoQXpB?oc=5"
     },
-    {
-     "name": "Bloomberg",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLVE4WGJUY0Z4bFQ5NlF3TkExSUZ4VnRhdVp3bHE5SGNULUFUV3VVRjNHSVdtQkZyZWpEV1pJTkh1WEJTZExMZEtSa1BSazhZWlZ5cUl6LUVFeENvaUNmZ1NBcHFybGs4NDZBQmhqLVBJbEV0bTZEdjBvSTZlQUE2OVczNS0tOUtjLXVTckRXaUhsa3ZUVkdMcW8zSjNWbFpRc1JWLS1wQnA2LThpQ21QVg?oc=5"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "中東でタンカー攻撃、原油が3％近く上昇",
-   "summary": "中東でタンカーへの攻撃が起き、原油価格が**3％近く上昇**した。ペルシャ湾の輸送リスクが価格に上乗せされ、米国の原油在庫の減少も先物の反発を支えた。",
-   "why": "輸送リスクが続けばエネルギー株とインフレ見通しに波及する",
-   "time": "2026-12-16T13:48:45Z",
-   "tickers": [
-    "TVC:USOIL",
-    "TVC:UKOIL"
-   ],
-   "sources": [
-    {
-     "name": "Investing.com",
-     "url": "https://www.investing.com/news/commodities-news/oil-prices-edge-higher-on-us-inventory-draw-5088737"
-    },
-    {
-     "name": "WSJ",
-     "url": "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8?mod=rss_markets_main"
-    },
-    {
-     "name": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaTR6ZjZGaWxPYkNaVUdFMlBuVHVQZWVQbWtTdlMwaDZ0MEJ5WGRabzN6QTVfM21OOEw1ZzVyNm1xdEcwVlhZTUJKUlJ0ODJfQWV5VDdlbG9uVVpQTjZ1djRYRjVtZDFESDJ5UFR1aXd4RC1HemZzeFpWMlBwRzh4NEQxOEFRUi1RVEE?oc=5"
-    }
-   ],
-   "new": true
-  },
-  {
-   "title": "ドルが一段高、タカ派的なFRB見通しが支え",
-   "summary": "FRBのタカ派的な見通しと新しい米経済指標を受けて、ドルが**高値を更新**した。ドル指数は**21か月ぶりの高値**を付け、米金利もやや上昇した。",
-   "why": "利上げ観測によるドル高は金や新興国通貨の重しになる",
-   "time": "2026-12-16T15:55:13Z",
-   "tickers": [
-    "TVC:DXY",
-    "TVC:US10Y"
-   ],
-   "sources": [
     {
      "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5"
-    },
-    {
-     "name": "WSJ",
-     "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main"
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5"
     }
    ]
   },
   {
-   "title": "米中が半導体分野で協力に合意、半導体株が上昇",
-   "summary": "中国国営の新華社によると、米国と中国が**半導体分野で協力することに合意**した。これを受けてエヌビディアなど半導体株が上昇した。",
-   "why": "輸出規制の緩和につながれば中国売上の多い半導体株に追い風",
-   "time": "2026-12-16T15:02:55Z",
+   "title": "グーグル、FTCと10億ドルで和解へ",
+   "summary": "グーグルは子ども向けAIをめぐるFTCとの和解で**10億ドルを支払い**、学校がAIモードを使わない選択をできるようにする。この種の和解として**過去最大**の金額と報じられた。",
+   "why": "AI規制の負担がIT大手の費用に表れ始めた",
+   "time": "2026-12-16T22:11:43Z",
    "tickers": [
-    "NASDAQ:NVDA",
-    "NASDAQ:SMH"
+    "NASDAQ:GOOGL"
    ],
    "sources": [
     {
-     "name": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaWFvbU5QRmNLaENjLWw1ZFdNb1VFRHhDb0w0TVJHLWUyZElxV3RyTGpWRXdwUklLRzR3U01IZ1dnMWpkcmFJZ0Z5MmRxeWlBZk9SSWw3M3A3RHJXNTF4SnFyX0RNZlo4b2ZXLXJjczBYdWhMby16Wnh2ODZUZGx6X0ExV1BQbXdOVmRHem5HdW5PenpfQ1hFN1hHVW8zZkJ6RXBwSVE4MzYwdC1FY2VuRFZWMHVEUXBUX3J5d1dxNA?oc=5"
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5"
     },
     {
-     "name": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYWN2M3k4ZGZ0TTF6LWxmOW90ajNRRS1ZZFcwQ1ZNWEh0VTZoNWszMEx0WHN3ZXNMbnR4WkkteV9YYXltVWd4aW5FeFNZYUJiV2liUFdrQ21ZUU81UVhkWkVFbzhDMXRSMk1pbEZpVXhVX0M0QjA4QVNCRXhDaDlFS2lFYkZpc2xFWV94aklpUDNuOHh3WHg1Mks2V0ZiVUtwTkhOS2ZubWJPVklISXNuMi1aNW9lRUhSZ0YtbEpOMzliM29SR3pzdkJGc1BTaEtVWEJMaE4zOUZlU3dReFdqeA?oc=5"
+     "name": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd0FtRGxYSklZVmlFTlk3NmVxdkU3bTI2X1ZjYWQ4XzlSOFRhREVkQ3k5UTV5VU8xbUx0Z0tneWM1LS1wcVhmMzRPRzZJTnFTSDQydVo4c2VfRm1JeEE5NFRibjBnWGV5eURPU29qSVFzd1h4Y05QaV90QnZHSjNDQTgxbWJnVEdtQ3pBdmY5UjhUc2lPZlBmSHFxZ1RmcUdjZl9rUno4NkpVOGZ3R2RoTg?oc=5"
     },
     {
-     "name": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5"
+     "name": "WSJ",
+     "url": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=rss_markets_main"
     }
    ],
    "new": true
   },
   {
-   "title": "アップル、マイクロンと85億ドルのメモリー契約",
-   "summary": "アップルがマイクロンと**85億ドルの契約**を結んだと発表した。マイクロンはバージニア州の工場でアップルの通信モデム向け特殊メモリーを生産する。発表を受けてマイクロン株は**大きく上昇**した。",
-   "why": "メモリー需要の強さと米国内生産の流れを示す大型契約",
-   "time": "2026-12-16T16:42:26Z",
-   "tickers": [
-    "NASDAQ:MU",
-    "NASDAQ:AAPL"
-   ],
+   "title": "米上院、中国車の締め出し法案を可決",
+   "summary": "米上院は、中国などに関係するコネクテッド車と技術を制限する法案を可決した。中国の自動車メーカーを**少なくとも2042年まで**米国から締め出す内容で、**下院の最終採決**へ進む。",
+   "why": "成立すれば米自動車市場の競争環境が長期に固定される",
+   "time": "2026-12-17T00:52:38Z",
+   "tickers": [],
    "sources": [
+    {
+     "name": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaTNBb1ZjMUpVSEx6d2YwTXNPVGNTVFlmY29nMENQaWhNbTQxVWZkTk96Z0xla1hQWThXejlHa0ZEdjVJejFOZlhxdV82Zm5MNFF1cU1mMzdPdDF6RG00Qnh4b3BMMHNvTkpyeHpUcUZzWFNiUGtGeU5tMXk2TTBvY1NuRkVvX2tKV2dZaHFTUlM4NUg3UFdEWm5uWnRSRnVmdVhPamRGLXVBb2FmNkpzVg?oc=5"
+    },
     {
      "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html"
+     "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html"
     },
     {
-     "name": "MarketWatch",
-     "url": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories"
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-chinese-car-ban-through-at-least-2042-5091325"
     }
    ],
    "new": true
   },
   {
-   "title": "アルトリアとJT、英インペリアル買収案を364億ドルに引き上げ",
-   "summary": "アルトリアと日本たばこ産業が、英インペリアル・ブランズへの買収提案額を**364億ドルに引き上げた**。インペリアル・ブランズはこれまで**2回提案を拒否**していた。",
-   "why": "成立すればJTの財務負担と株主還元方針に影響する",
-   "time": "2026-12-16T18:32:17Z",
+   "title": "アンソロピック、エヌビディア製チップ購入へ170億ドルの資金調達協議",
+   "summary": "アンソロピックがエヌビディア製チップを買うため**170億ドル**の資金調達を協議していると報じられた。提携先のデータセンター企業テラウルフは**50億ドルの社債**で高い金利を負担し、その一部をアンソロピックが補う。",
+   "why": "AI投資の資金繰りが循環的だとの見方も出ている",
+   "time": "2026-12-16T22:58:44Z",
    "tickers": [
-    "TSE:2914",
-    "NYSE:MO",
-    "LSE:IMB"
+    "NASDAQ:NVDA"
    ],
    "sources": [
     {
      "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTFZod3c2NGFnWkFCd0p2Rzllem1pVHMzVXRNQ1lfNG9UeUpQNVdMSWdHbWtEX3FJNGNKekl1SE9XU3czb2xGYWxZdEtXTXh6UGg0VWFrZkFQd1NLVmdnVld1YTFNMVo0MFBTUnVyNXZtSGQxbTFYRm9pa01IRnZpTjdCZ2JLQWhEempGZEV3eHRYYWtqRFpmNjdVVkpISVNMSWdwN0NCaVVwT2Q3N2Z2UVRkbw?oc=5"
-    },
-    {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5"
     },
     {
      "name": "Bloomberg",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaC1iMmFMUi1KcGZ6amVoeEJlVjhfd21wMlB4cVNkNFJvdmdnUFN1T2VIUWxTSEg1NWZuX3l2ZlVhWjNfenFBbGNzUWt5ekFBSDBmMmFjVEk2ck45N2tJNmUzWDhBUWdtWnJJRmc1MlNhbXVNWTdxbDZUZGYtVVhMS19sN1Z6SXB2eFpUZlJROHdpcWtsbExDcENaMDFpUHV3SlFncmNtbEY2TmlFSXFIbA?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMUt4RHpyQl93Sm9obTRTbmpaSkxUZVFZVlQxX0lsX0NWaFdZcmROc3RkWUx1bGRFbDhwOC1VTmhxV0xXU083STFrMFNrdUpYNngzUEhscU94bjJiNzRpbXBGTlRCM3VfU3Jlbmt1ZWw0Z1dyend4NkJEY3FCbHN0UUt1QWpQVFJmTEZxSzBJNXpkR3dYWUJCMFc1LXFsUlBCMjVaek9kcWNsTHdUMmhQN1ZpY1NERldfNVJwZ3VIZUhTaU9n?oc=5"
+    },
+    {
+     "name": "Financial Times",
+     "url": "https://www.ft.com/content/6fbf3c08-04f2-4a45-9553-7e4ffdb92c02?syn-25a6b1a6=1"
     }
-   ]
+   ],
+   "new": true
   }
  ],
  "sections": {
   "stocks": [
    {
-    "title": "TSMC、米テキサスに226億ドルの半導体拠点",
-    "summary": "TSMCが新たな半導体工場の建設地に米テキサス州を選んだと、同州知事が明らかにした。投資額は**226億ドル**にのぼる。",
-    "time": "2026-12-16T03:32:02Z",
+    "title": "マイクロソフトとアマゾン、トランプ政権のAI安全協定に参加",
+    "summary": "マイクロソフトとアマゾンが、ほかのIT企業6社とともにホワイトハウスの任意のAI安全協定に加わった。協定は社内でのAI安全対策を求める内容となっている。",
+    "time": "2026-12-17T01:22:57Z",
     "tickers": [
-     "NYSE:TSM"
+     "NASDAQ:MSFT",
+     "NASDAQ:AMZN"
     ],
     "sources": [
      {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5"
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
      },
      {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0s4dVh1VXlpbXFKc0ljMmd3aDZXemVYOUFodHVLaVdDVVl3VmVoY21pQ1IzdnFTOTRHN29WbnFwekFia3JaZjd2ZXlac0Mzdk9LMmNnV3lHcWhGLTMyalJJNThCY1dRZlgtNTB3T0tBbWNaN0l1eWg4Zk5sMmE0anYyc3pMdzZWaG56LUxOYVBWYnphMGxIeWx4OUEzdU5NMjBLTEJfQmtKTVNKVlE?oc=5"
-     },
-     {
-      "name": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/tsmc-picks-texas-site-for-226-bln-chip-plant-in-brazos-county-93CH-5088790"
+      "name": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
-    "title": "HSBC、交通銀行の会計変更で85億ドルを減損",
-    "summary": "HSBCは中国の交通銀行（BoCom）への出資の会計処理を変更し、**85億ドル**の評価を引き下げる。",
-    "time": "2026-12-16T05:51:59Z",
+    "title": "ウーバー、過去最長の連続安が止まる",
+    "summary": "ウーバー株は記録的な連続安に歯止めがかかった。ここ数日、ウェイモなどロボタクシー勢との競争を理由に**アナリストの格下げが相次いでいた**。",
+    "time": "2026-12-16T22:45:46Z",
     "tickers": [
-     "LSE:HSBA"
+     "NYSE:UBER"
     ],
     "sources": [
      {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNODFLREhOU2c0WjNsNm9ZdXRKQ1pVZXVoVDktOHhzdkwzWUFfQlNhM28taENuamxtRlJqM2VjdENyLWo0UWVsMjJ4dzFpU1lUeURTeWcwYVJ2MFNJS0tqc0F2ZllRTzJDaG1CcW5PYlRpRk8xMlIyaWZGc01POXFhMkZvTjRMeFNFeC1uQXVsQThKSUhYSjdEM2tFOTdGb2NEcEFOcDZFQnUtdkpTNzhn?oc=5"
-     },
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdmxGbXNyR3JnRHhBZEV5N3lmSDZ1Rl80VlVwNWcwX0EyZklDMHNhVnJ6WlA3ZEFMdE9XOUt0WExhbXQ3SjRrclJ6N3duNUFkZEVhZXdiUXJEUWxWamsxNTBPUEJDdkNMS1h6WWt5bkNWakhCc0pfNV9pREY4SWFHcEVXVE9pZzg4eTFkc0RVczFKTjBXdm01Wi14bTVKalBnaWhuLWYxaEtGd1prYkdv?oc=5"
-     },
-     {
-      "name": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/hsbc-to-write-down-85-billion-in-bocom-stake-under-accounting-change-5089016"
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html"
      }
     ]
    },
    {
-    "title": "シェブロンのマイクロソフト向け発電所、テキサス州が承認",
-    "summary": "テキサス州の規制当局が、マイクロソフトのデータセンター向けにシェブロンが建てる発電所を**承認**した。",
-    "time": "2026-12-16T19:33:49Z",
+    "title": "米当局、JPモルガンなど大手銀への「口座凍結」調査を終える方向",
+    "summary": "ピロ連邦検事は、JPモルガンとキャピタル・ワンがトランプ氏らの口座を閉じたと批判する報告を出した。一方で**法律違反はなかった**とし、大手銀への調査は終わる方向と報じられた。",
+    "time": "2026-12-16T22:49:00Z",
     "tickers": [
-     "NYSE:CVX",
-     "NASDAQ:MSFT"
+     "NYSE:JPM"
     ],
     "sources": [
      {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTdBSjZLS3Y0c0Q2UzJYUEcyLXNwcW5Vbk96aFRGRDJPNFdLaWZBcThxY0c5UFkzcVY2S3IxZTRBN09jWW1LdkZlQXY0M0pxVU5fMGNyRVVYSGlUNnh0dWF6ZmRKY3kwY2tkTF9VUGc2MzdkT180eVlGSUZPWHpleGtGZ1hFbE0tTXNWNEtkNV91LWVTemNUUC05emwxZVhSSXpVQ2R4ZmM3V0x2Si1wQg?oc=5"
+      "name": "WSJ",
+      "url": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main"
      },
      {
-      "name": "Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4683473-chevron-wins-approval-from-texas-regulator-for-microsoft-data-center-power-plant?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html"
      }
     ]
    }
   ],
   "crypto": [
    {
-    "title": "ビットコインが4万3000ドル割れ、ETFから7.8億ドル流出",
-    "summary": "ビットコインが**4万3000ドルを下回った**。現物ETFから**7億8000万ドル**の資金が流出し、需要が続くかを疑う見方が出ている。",
+    "title": "SEC職員、一部のDeFi貸し付けは登録不要との見解",
+    "summary": "米SECの職員が、特定の分散型金融（DeFi）の貸し付け活動は**登録を必要としない**との見解を示した。",
+    "time": "2026-12-17T00:44:15Z",
+    "tickers": [],
+    "sources": [
+     {
+      "name": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     }
+    ]
+   },
+   {
+    "title": "ロビンフッド、米国の銀行免許を申請",
+    "summary": "ロビンフッドが、米国の全国銀行免許を求める暗号資産企業の列に加わった。",
+    "time": "2026-12-16T23:54:23Z",
+    "tickers": [
+     "NASDAQ:HOOD"
+    ],
+    "sources": [
+     {
+      "name": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     }
+    ]
+   },
+   {
+    "title": "ビットコイン、4万4000ドルの手前で足踏み",
+    "summary": "ビットコインは**4万4000ドルを下回った**まま伸び悩んでいる。ETFからの資金流出が続き、需要が続くかどうかに疑問が出ている。",
+    "time": "2026-12-16T15:15:00Z",
+    "tickers": [
+     "BITSTAMP:BTCUSD",
+     "NASDAQ:IBIT"
+    ],
+    "sources": [
+     {
+      "name": "The Block",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYWt6anc4RE9SWXowUG1UaEdfVmFSMWZIckxKRmJzaURmR25EdlJEUjRYMTRVS1UzTlhiV0xKOVFOeHo2TzFjcnlfNGtWNUZjWUpBWkVQLXg2bGJNSi1SOXZHOEpSbVR6X2N5TWRnQTZUdjJEampxSUYtQ3NDTUtXZmxKY29FWTloQ1VXanQ0TFRLTWhhWUFQOTZkVTBUVFlqdDgxZlYzVWdpcWxhbVdRX0ttM05GaDhGQm12akxRbm5hbm1hSl9jZA?oc=5"
+     },
+     {
+      "name": "Markets.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLbk8wSVh0c0lrSVhTallEcS1USUhyV1pNYmtybkpNLUdyd0FSQVFHTjNMSzhvNjJoNllMZGI3bEg1dzdPVDlqMi1ONC14SThPbzJVTDhzWlZfZmtfM0l5bWE2RmloWWF0ZHIzLUZhZjEzZ1VTVUE?oc=5"
+     },
+     {
+      "name": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQalpjLTBicVlqSkROYkk5cnFSU3hSbVN2bjFDVlJvYzNJdk90Wk0wckJiZE5zSS1mVTROZUxuV1VacXA1dE9TZmZlWUhzN0t6b3l1QTVXYW9QeDRYUkR1Vi1JMHdFSDRlNUxjNU9RckRFaVM2SnJMMzNOVUZNbFJwRmRxeGR5Tjg5bUloNDl3NXpZYVJTT3Jqa2xYTExmeWdwNDgtaTgyQnRYVW1JcngyNG9SeVZEZk5p?oc=5"
+     }
+    ]
+   }
+  ],
+  "private": [
+   {
+    "title": "OpenAI、追加融資で銀行の抵抗に直面",
+    "summary": "OpenAIが追加の信用枠を求めているが、**銀行側が難色を示している**と関係者の話として報じられた。",
+    "time": "2026-12-16T23:00:45Z",
+    "tickers": [],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHotY04xVXdXcWwzd3A1bjcxbUNBbGdNNzVFQ05kdmd5dU9YTUlVMGExbmhWYmR6YUZUY2xacDdYVVFiZnJwdFV3clJPT2ZZN2J2TTVWczdhb1BvYUdQend2Tl9vSzdRcmExcXNQbWRyS0hDbXNJaE9zdEJWMkVuS3FGWi1kLThheFVfWnk0TDUxME1wU1F2aFpCWHhpQXBZLXVnUWZDdEg?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "ガイドワイヤ、ハイパーエクスポネンシャルの買収を完了",
+    "summary": "保険向けソフトのガイドワイヤが、保険の価格設定ソフトを手がけるハイパーエクスポネンシャルの**買収を完了**した。",
+    "time": "2026-12-16T09:45:29Z",
+    "tickers": [],
+    "sources": [
+     {
+      "name": "Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQzFKbkdHejN2bHE5UnoyYUZleXlaeHFfMmxaSzFnZUI4aElSLTB3NG5ZSm5zcC1md3ZjUi03T3I2akZ2Z3RFLXY3THZKaVpfSFlPMW0yVEo5dmlIc0FrU2tJVW1tRDhrSWdObHRVTTFfVHhPUU1wM2dYWTNMaUxES2NnaHZmWHRDWHZFRy1NQ3pBc2tWamFFakg5TmRaazRFc2VDVmZzZld1UXJQcEVFbWh3?oc=5"
+     },
+     {
+      "name": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdUJ3YTNBcU42dlI4dWpsMUZWekJJZDhaRXB2amp3S2tZdWMzaUp3aTV5RUN2QzdpMHYtaUJwMlhUOTdINV9FaEktOUlid1IydnNidzB3R1hyaXBvY08xejJyTnZHRk0wdHBPVkV6Mk1Va1JuMFVtamZqT0VrMVdyUHJPT0t4ZXFEUjJBb1ZOaFcxQjVhNXI4Rg?oc=5"
+     },
+     {
+      "name": "Reinsurance News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN092LU9hNHVjZ2VYQnRQZy1qZFFKMlY3YklPWEs2YjRYdTlvVzY4Mm5mY0JXc3V6dE01LVNhSjFPcGRGYWFONXBNZGwxOTlxZk43RklrbWZtdUtOWEZmNUY0T2JBbWVkTEFSVGJlTExHUWkxd2FBRnJwbWphYWZ5QWZLZjFSclFYRWR5RE5YMm0?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "米政権、地熱発電のファーボに48億ドル融資",
+    "summary": "トランプ政権が、未上場の地熱発電企業ファーボのプロジェクトを**48億ドルの融資**で支援する。",
+    "time": "2026-12-17T00:20:21Z",
+    "tickers": [],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbUhwZnhRMzVnX256VUVGenJ4d2tINGJZLXhaUGhETGRSV0pEUnNxZU1ONGJKVnpzSVFIb1BYRTJMZl9XU2c1UG13dXV0VE1xU2lZdU1JYmlqTjIyV3NwQnF1TFppZllZVnRfYnY0bFdIR0VfTjRUd0ltYmthQkJxY2JrRThsU3BIZzNRblY4RlJ1U0dFbDhtQmtCcTBnTVM2VDlSdmpqTFJCNFJQVUlUc2xMa2l0Zw?oc=5"
+     }
+    ]
+   }
+  ],
+  "options": [
+   {
+    "title": "アクセンチュア決算、オプションは9％の変動を想定",
+    "summary": "アクセンチュアの決算を前に、オプション市場は株価が**9％前後動く**と織り込んでいる。",
+    "time": "2026-12-16T19:02:00Z",
+    "tickers": [
+     "NYSE:ACN"
+    ],
+    "sources": [
+     {
+      "name": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMTdYN2U5enN6eUJ5UUNDSnRvbWlGZnhSZzRmZUc1dVhsbnUtTEd2ZWNIVHZqTTFHRTNBekQ1X3FOblZXdkxZZ2VRdVgxamYya1QxMUx3MWZncGJ2NXFVS1dqeExXNUNKNzFjT01QTUNvSVVvTXgxMWU1R01Bem05VHhEVkdwTWU2NGE3NW9EZGtfYi1OWTJuRUZQMHVSMjlCWno1NlBtS1Z3VWhD?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "シュワブの取引画面で障害、オプション投資家が不満",
+    "summary": "シュワブの人気取引ソフト「シンクオアスイム」のデスクトップ版で障害が起きた。オプション投資家からは**ポジション管理が難しくなった**との声が出た。",
+    "time": "2026-12-16T23:27:00Z",
+    "tickers": [],
+    "sources": [
+     {
+      "name": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories"
+     }
+    ]
+   },
+   {
+    "title": "VIXが急上昇、投資家への警告か",
+    "summary": "最近の**VIXの急上昇**が投資家に何を示しているのかを分析した記事。",
+    "time": "2026-12-16T17:58:31Z",
+    "tickers": [
+     "TVC:VIX"
+    ],
+    "sources": [
+     {
+      "name": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbWtoVWtFUU01UG1rN2Y0Zk9iMVg0LUtwNXJFUzc5OWQzN0lCVVhXSEEzQjlMT24yZlc1WVNwT1dDUUFrMVlRNVRraXAzR1d5aWU2WHFteHViNkpRNncxdWdJT0tuTDRzblZRU2NrWloyN0xvSWFNLTRtOEpQb2ZlTGJPbnpDNVhTd0lCUlE1TDlYYXk1RzdhY1RTSVliTEpnam9XcGFQOA?oc=5"
+     }
+    ]
+   }
+  ],
+  "sectors": [
+   {
+    "title": "インドのIT株、アクセンチュア決算が試金石に",
+    "summary": "アジアの同業を上回ってきたインドのIT株は、アクセンチュアの決算で**優位が続くか試される**。",
+    "time": "2026-12-17T01:00:00Z",
+    "tickers": [
+     "NYSE:ACN",
+     "BSE:SENSEX"
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNemFBZHJrMHJNMnhsSWdBRFpPMTgtWWhFeGZVZmR0ejdXZzlXX3B6cVlKbkN2YUNWeDl6UXBLVVhRdjhKejlfOHBRbVBUa3ZEbExTQ0thQnhWb3ZhS1RCTVk1cHhGb21NRzdVWF9CT0VBQWg5dWJNYjJyVklpYUxSMkM2UGhfRXBXa2RfaXY4dVc3ZHY3cVA2UzdTSzJ2R29FZG9TZzdMd043V3o4WWFRVHhqRGJHQQ?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "トランプ氏はインドでのボーイング拡大を望むも航空会社に課題",
+    "summary": "インドは航空需要の伸びが大きい市場だが、事業環境は厳しい。トランプ氏はボーイング機の販売拡大を望むが、インドの航空会社は**受け入れ態勢が整っていない**可能性がある。",
+    "time": "2026-12-17T01:14:18Z",
+    "tickers": [
+     "NYSE:BA"
+    ],
+    "sources": [
+     {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html"
+     }
+    ]
+   },
+   {
+    "title": "セールスフォース株、AIへの予算移動で出遅れ懸念",
+    "summary": "あるアナリストは、IT部門がAIの資金を確保するためにセールスフォースへの支出を減らす恐れがあるとして、同社株が**競合に劣後する**可能性を指摘した。",
+    "time": "2026-12-16T22:48:00Z",
+    "tickers": [
+     "NYSE:CRM"
+    ],
+    "sources": [
+     {
+      "name": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories"
+     }
+    ]
+   }
+  ],
+  "bonds": [
+   {
+    "title": "米国債が下落、利回り曲線のスティープ化が進む",
+    "summary": "米国債は経済指標を受けて**下落**し、長短金利差が広がる**スティープ化**が一段と進んだ。",
+    "time": "2026-12-16T21:18:06Z",
+    "tickers": [
+     "TVC:US10Y"
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNjh0U08tTkFzdmI0V2tTV3ZPZXhfTDh1NkJJbEVkcEhMTFZkbjVTSkFuR3lEb180d2ZfSEhBLW4wWmpLTndRZmtubC1JYy1FNUh3QmpXN09OOHJ5T1VJVjR1eHVJTklibFZFaFQ2eTc2R0VKeFpxME5ha1hMd081M05hQXBpOUhnLWlRZFJBSGZjRmpKQjNFX2JPR0lWZ2E0ZkZrRERUQ1RLMndZOFJ1VQ?oc=5"
+     },
+     {
+      "name": "Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZnVsTmtLTm9VMWJKOTV5elo3UmM0U2xnX3NoMFlTSUYzTlM0dnV0V1hvcUdINHhfc3gyaU00a3pBcndYTWRsVENjLTliN05KbzZaZUcxd1c0TUZSUHNsMWFhLThENWZDc3dZR00wX1VDRG1CX3F2cTFpQS1LYm5wSEUtUDI?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "豪失業率が予想外に低下、利上げ後も雇用堅調",
+    "summary": "オーストラリアの**失業率が予想に反して低下**した。利上げを重ねた後でも雇用が崩れていないことを示した。",
+    "time": "2026-12-17T01:07:00Z",
+    "tickers": [
+     "FX:AUDUSD"
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2ozb2Vaa0N5UHNqeHk3bVVtNWNmaHpkV3hXS21tSUFqVEVKNE1OUEliOEtrRUNyMF9BTHNHSXlPT3BCUk9vNmQ0SS1CZzNWVlhkdWE1MTRKaTAyV0ZuRUZ4NGZ6TGs5ZFpoTWU5SjV2N21uLThHa0x3b2x2bGNVaXQwSmtfLU8zUXdKZGFjeWZMemV6UVdjZmUySlhhY3ZwdTA0TDJiamNFTWFpWG4wSkd5U2sxQQ?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "日本の地方銀行の債券発行が7倍に急増",
+    "summary": "日本の地方銀行による債券発行が**7倍に急増**した。資金調達の競争が激しくなっている。",
+    "time": "2026-12-17T03:50:03Z",
+    "tickers": [
+     "TVC:JP10Y"
+    ],
+    "sources": [
+     {
+      "name": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/bonds/japan-regional-banks-bond-issuance-soars-sevenfold-in-funding-race"
+     }
+    ]
+   }
+  ],
+  "forex": [
+   {
+    "title": "ドル、2025年の関税発表以来の高値に上昇",
+    "summary": "ドルが**急伸**し、トランプ氏が2025年に関税を打ち出して以来の**高値**を付けた。",
+    "time": "2026-12-16T21:52:01Z",
+    "tickers": [
+     "TVC:DXY"
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2xrRHdRaEI2ZnZRcnE4ejAxWnBGekF1M3BpUkFDaTluREVZN1NIS2pBMzIyWGFZdDc5UmdVeTBJMFVIdmNPSGkwYWxwTmEyNXJWTUQyZHRzcXM5U0pHVkhHcVZjd3d0c2R6VUdtYTZhd2RhUTU3b3B3a2hOM3gwME1vY3dIQWhWOVFLUnRmWnVHQU0wbUlKMlNaTUJ6ZlRkZnZCZkNwSEtBVEY5ZWg3TDhvUQ?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "東南アジア株が弱気相場入りの瀬戸際、半導体規制とドル高で",
+    "summary": "東南アジアの株式市場は半導体の輸出規制とドル高が重荷となり、**弱気相場入り**が迫っている。",
+    "time": "2026-12-17T02:40:00Z",
+    "tickers": [
+     "TVC:DXY"
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWkliakJJWFZXWFlBeFhRUkt5U0ZsSjlVVmRmeEw1QzZVdlBhWW43OHMyamdWNFdQNkxhcnJwMXNnVjFmYkZWMC14Q0VpV2pzb18yTTEycW13aXYtb1ZIQVFDWW1yWk9zMmI4RzFDZE5oMXc2eG9Zc085S1d3dHFnVXNLOTZYVDlXNEQ2Z2pIYU5rMFB5S2VlcUI2TkhubGJjdjhWSUI0YWRPUlMwVXBmRlB1Yw?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "カナダと米国、数日内に貿易協定の協議へ",
+    "summary": "カーニー首相は、カナダと米国が**数日以内に貿易協定の協議**を行うと述べた。",
+    "time": "2026-12-16T21:00:40Z",
+    "tickers": [
+     "FX:USDCAD"
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLUhIcmxGVjBFT1duamgyU1VZeVdWVnpQNldCQ1NYcGMzMDNYVHo2LTJNMGlQX0JaYzYzZ2kyNTZPWEZDeVdhTUhLY05EbVJtZVdpU3htQUNCWGQzd2VqQmJvbGtiem9ablFJQmY3aUJ1aG5Sc0sybWVmMUk1SUVKWTRBV0NfSnlRck9UcmxMM1E4X1JNMjdfbU4tcF82Zm5tNWd1aGlUWkFhdUk?oc=5"
+     },
+     {
+      "name": "Investing.com",
+      "url": "https://www.investing.com/news/commodities-news/carney-says-canada-us-will-have-talks-on-a-trade-deal-in-coming-days-5090871"
+     }
+    ]
+   }
+  ],
+  "world": [
+   {
+    "title": "世界のファンド、2027年は日本株を選好",
+    "summary": "2027年の運用方針でAI以外にも目を向ける動きが広がり、世界のファンドが**日本株を選好**している。",
+    "time": "2026-12-17T00:07:00Z",
+    "tickers": [
+     "TVC:NI225",
+     "TVC:TOPIX"
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYUhOdEVuc1BmNWp2QUtPNFJOWFkwWjNXQTB3Z3lMUFBnVElxYkpBOG12YkdHZEJHWWRKbGV1TG5OYWItYmFhVEFncGZ4TER5dlEzeGdfRGZ2S2VRQUNHVlRNTW41MjFsZEVFNVl0T3F6QnJfMXZXeFNTSGc1NzNCOU9Sc3poazJWT20zTGs2akpiRlhFeXVnRmtlRjA1MUpGQ056cUJ0WF9GcVhWM2tPaXNvUmN0Zw?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "インド閣僚、米国との5000億ドルの貿易協定は負担ではないと説明",
+    "summary": "インドの閣僚は、米国との**5000億ドル規模の貿易協定**がインドの必要に沿うもので、負担にはならないと述べた。",
+    "time": "2026-12-17T03:50:03Z",
+    "tickers": [
+     "BSE:SENSEX"
+    ],
+    "sources": [
+     {
+      "name": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/500bn-us-trade-deal-to-meet-india-s-needs-not-burden-it-minister"
+     }
+    ]
+   },
+   {
+    "title": "シンガポールの11月の非石油輸出、伸びが大きく鈍化",
+    "summary": "シンガポールの11月の非石油地場輸出は伸びが**急に鈍り**、ロイター調査の予想（51.1％増）を**大きく下回った**。",
+    "time": "2026-12-17T03:34:14Z",
+    "tickers": [],
+    "sources": [
+     {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
+     }
+    ]
+   }
+  ],
+  "commodities": [
+   {
+    "title": "ファースト・マジェスティック、エンデバー・シルバーの買収を計画",
+    "summary": "銀鉱山のファースト・マジェスティック・シルバーがエンデバー・シルバーの買収を計画している。金先物の動きとあわせて素材市場の話題となった。",
+    "time": "2026-12-16T21:56:00Z",
+    "tickers": [
+     "TVC:SILVER",
+     "TVC:GOLD"
+    ],
+    "sources": [
+     {
+      "name": "WSJ",
+      "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-082aa68a?mod=rss_markets_main"
+     },
+     {
+      "name": "WSJ",
+      "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-bca10add?mod=rss_markets_main"
+     }
+    ]
+   },
+   {
+    "title": "金がドル高と利上げ観測で1％超下落",
+    "summary": "ドル高とFRBの追加**利上げ**観測を受け、金は**1％超下落**した。",
+    "time": "2026-12-16T08:29:00Z",
+    "tickers": [
+     "TVC:GOLD",
+     "TVC:DXY"
+    ],
+    "sources": [
+     {
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5"
+     },
+     {
+      "name": "WSJ",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main"
+     },
+     {
+      "name": "Investing.com",
+      "url": "https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443"
+     }
+    ]
+   },
+   {
+    "title": "パイプライン各社、米議会に輸送規則の見直しを要請",
+    "summary": "パイプライン企業が米議会に対し、輸送に関する規則の**全面的な見直し**を求めている。",
+    "time": "2026-12-16T23:36:41Z",
+    "tickers": [],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUWY0RkVLd1g1YlIxRVAzMUp1Mk50djM0RjJjVW53NFBTUFVNYnR1NENpbVBKVTFEaTREeWtMeFJId1dYLWhlZFZoWkhpU2NuVmRYNi1zMHBkN3RQM3I4dUlMLVBTZ040UWJHVi1jeTZ3ejhBRVlYd0JWQWhlbllwS0xrT0ItU1RNTTZjRXgwaUVoaXhZNWRmaGdlU096YUtVVUJiZ1dPcUVzZTNweFVV?oc=5"
+     }
+    ]
+   }
+  ],
+  "etf": [
+   {
+    "title": "バンガード、アクティブ運用のクオンツETFを新たに投入",
+    "summary": "バンガードが、計量モデルで運用する**アクティブ型の新しいETF**を投入した。",
+    "time": "2026-12-16T21:00:00Z",
+    "tickers": [],
+    "sources": [
+     {
+      "name": "Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeERKZWpmamNKSVNQMmVuc0dYRThhZS1kZ2hfOGFhNFh4VXpKdHhaVVJjWTlVZDY1VURHckpOOTk1amZqT3A5WW1wcmZ0RWpwbHFrbkY1Y0t1TkZ2aTVkTF8zdXZ5Wk9ESlRrekFEOWZjM1MwZVpjZ3R5aXg?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "ビットコインETFから7.8億ドル流出、価格は4万3000ドル割れ",
+    "summary": "投資家がビットコインETFから**7億8000万ドルを引き揚げ**、ビットコインは**4万3000ドルを下回った**。",
     "time": "2026-12-16T16:24:15Z",
     "tickers": [
      "BITSTAMP:BTCUSD",
@@ -272,135 +652,19 @@
       "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
      },
      {
-      "name": "The Block",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYWt6anc4RE9SWXowUG1UaEdfVmFSMWZIckxKRmJzaURmR25EdlJEUjRYMTRVS1UzTlhiV0xKOVFOeHo2TzFjcnlfNGtWNUZjWUpBWkVQLXg2bGJNSi1SOXZHOEpSbVR6X2N5TWRnQTZUdjJEampxSUYtQ3NDTUtXZmxKY29FWTloQ1VXanQ0TFRLTWhhWUFQOTZkVTBUVFlqdDgxZlYzVWdpcWxhbVdRX0ttM05GaDhGQm12akxRbm5hbm1hSl9jZA?oc=5"
+      "name": "Mena FN",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOajhYTFpVdUtmTnJMMHB6dTdsZGJwX1BRa19mYjQxT2lRRzM4RTEzYVJ3QmlmVEU5a2R6QTljYkIyVUk1cWJBRHl2NmREa1hoVVlQTG5HaDJzTVZ0SGI2QUZzSE5Kazl0Y1hLVjhFMnp5alJHMlpEUWoxT1JIT3g1THF6MGg?oc=5"
      }
     ]
    },
    {
-    "title": "ビットコインの下落率50％、混乱の年でも突出",
-    "summary": "ビットコインは高値から**50％下落**しており、世界的に混乱が多かった今年の中でも下げの大きさが目立つ。",
-    "time": "2026-12-16T15:36:53Z",
-    "tickers": [
-     "BITSTAMP:BTCUSD"
-    ],
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0VmY29YYUZmYWdRTHQ5UkZlcFEzRXktZUFlYnQzWTFGS2tsdkpENG80dGdVcUlNdUVnTGw1Nm5CcnBQZ0Fxck9hU2tJcXU1ZmRLOUw4anZjOGUtUVRMTUdvaWRPeWxtTXEzMTJoTkUyNHNYemQtSGtPU3U5bkpjaWFoSWVaM1FWaGxvNHFXNWJ4NE1PX3g2RUN4U3hCZGNlenZZdV9rM2paVS1VYWU2TGFDYTM?oc=5"
-     }
-    ]
-   },
-   {
-    "title": "ビットコインは適正価値より31％安い、逆張りの買い場との声",
-    "summary": "ビットコインは適正価値の推計を**31％下回って**取引されている。下落をAIによる脅威とみるか一時的な揺れとみるかで見方が分かれ、逆張り投資家は買いの機会とみている。",
-    "time": "2026-12-16T18:30:00Z",
-    "tickers": [
-     "BITSTAMP:BTCUSD"
-    ],
-    "sources": [
-     {
-      "name": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories"
-     }
-    ]
-   }
-  ],
-  "private": [
-   {
-    "title": "OpenAI、早ければ2月にもIPO申請を協議",
-    "summary": "The Informationによると、OpenAIの幹部が**早ければ2月**にも新規株式公開（IPO）を申請することを話し合った。",
-    "time": "2026-12-16T17:35:59Z",
-    "tickers": [],
-    "sources": [
-     {
-      "name": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaS1fOWJCLUFNU1BfQUZmQ0JYU0VRMnhjZEc1all3RGM3VElKLWZISm5PUlZVS2JTb0hVRlV6ZlMtN2haT2h2alJOZW5GSW9ZQlVxazRCYU1IYmFjblJOaEJNM3pMQUI1MHlFQ2l5RXJtYUE2NWZBZVdHeWxOY21rVXhySzA3bUZqeVF4VGZ5aVdGeXVnQVE2VVJ6aUQ5eGpWYW9MQ2RMVHVpTmp1NVJUdXBpcXJBMHlQbGRYZ3ZIX0JEX2hERnNCRkk5STF1RnUyc1J5Ug?oc=5"
-     }
-    ]
-   },
-   {
-    "title": "シスコ、FTCの判断が割れる中レストラン・デポ買収を完了",
-    "summary": "米食品卸のシスコ（Sysco）が、米連邦取引委員会（FTC）の判断が**賛否同数で決まらない**まま、レストラン・デポの買収を完了した。",
-    "time": "2026-12-16T15:26:46Z",
-    "tickers": [],
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUDQ4b3kzRGoxN2NwWmZUbVFzSUNVUkQ4cUVEblZUaDBIbjFEdWMxZDBEejNxM2wyUDZXR0JMZU5vdk9PazdQcFN3d2t4Y1E0T09yUXhJcnJsb1hUS3lqSEFMMFVjNkhiZGlCU05SYVl3ZlZRcE5abV9PdHJ5VEdqZW1KRGs3bDRCY2E5Ynh2X3RTMFdIMHo4TDUtUWdXUFNoRVNoNXNsWWdBVzZaVEJyaEloWUdrUQ?oc=5"
-     },
-     {
-      "name": "GlobeNewswire",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdEFlclF5Ym1Hakd1aWNER1hoS0Z4SThiajVqLXN1aGZ3dXhLYllNcFJRd19ia3BQRlBRcnoxaXY2a3lQTmxvWjY2a3Zxb1U0OTdYdzNIb0JiNWd1NGJZZmYtSENKRDVzOFNPRWRVMldhNkhHR0g4QUdCWHhCbC0zNzFOallWVU9NaWxfV2FWME5GQWFFaThHMGJZajdqenF2eEJFOWNSLVVSSlpLbnE4SGljR0tacjgyZDhYbXdIVWRSeEs2R3hj?oc=5"
-     }
-    ]
-   },
-   {
-    "title": "カールスバーグ印子会社のIPO、SBIとブラックロックが出資",
-    "summary": "カールスバーグのインド子会社による**1億1970万ドル**規模のIPOで、事前に株を引き受ける投資家にSBIとブラックロックが加わった。",
-    "time": "2026-12-16T17:50:25Z",
-    "tickers": [
-     "NYSE:BLK"
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdHRmWjZ2NmVySm9HazNTWWdqdXJoWlVzb3RHR0hTYWlJOFRMSzE2UmxwSXhVOUdndW9kOE5jLTV6MDhTSjBNUGJDVjZrUVRQR2ltTHRPQklBVk5QUHZ6SG84OXdWQXNVSXFqUjVQaEZfWnVxSmxvU2VEOWtWOURzRE96S0d2d1doeTNKdGlDdU1uS0dQV2JjT3QycFdmenZOT3EyeGNGR2tkMktXNzhZRnBUOHJqUUJCQm9GdDVqUVRsZEZHdUpV?oc=5"
-     }
-    ]
-   }
-  ],
-  "options": [
-   {
-    "title": "アンソロピックで大口の強気オプション取引",
-    "summary": "この日最大級のオプション取引のひとつがアンソロピック関連で行われた。**強気のポジションを先の限月へ乗り換える**取引だった。",
-    "time": "2026-12-16T20:56:25Z",
-    "tickers": [],
-    "sources": [
-     {
-      "name": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html"
-     }
-    ]
-   },
-   {
-    "title": "VIXが急上昇、投資家への警告か",
-    "summary": "恐怖指数（VIX）が**急上昇**し、それが相場の先行きについて何を示しているかに注目が集まっている。",
-    "time": "2026-12-16T17:58:31Z",
-    "tickers": [
-     "TVC:VIX"
-    ],
-    "sources": [
-     {
-      "name": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbWtoVWtFUU01UG1rN2Y0Zk9iMVg0LUtwNXJFUzc5OWQzN0lCVVhXSEEzQjlMT24yZlc1WVNwT1dDUUFrMVlRNVRraXAzR1d5aWU2WHFteHViNkpRNncxdWdJT0tuTDRzblZRU2NrWloyN0xvSWFNLTRtOEpQb2ZlTGJPbnpDNVhTd0lCUlE1TDlYYXk1RzdhY1RTSVliTEpnam9XcGFQOA?oc=5"
-     }
-    ]
-   },
-   {
-    "title": "2027年に向けQQQで下落に備えるオプション戦略",
-    "summary": "オプション取引で、QQQを使って2027年に向けた**下落への備え**をする方法が紹介された。",
-    "time": "2026-12-16T18:19:23Z",
-    "tickers": [
-     "NASDAQ:QQQ"
-    ],
-    "sources": [
-     {
-      "name": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeUV3NGg5cWlTcVVDc21GMDNuTjdocWtIeHd1VWdqb3NaZ2FoTHFWRG10WmZ1U2UwSVZ3WEVwX3ZkcmxhaFl3bnJBOVhGMDhpYW5WUy16WFdoYXN3cUxJalhJRGdNM2ZRbU5IR016c1liX2FnZTFmNG8zZFVuMmdSelBxc0d6U1VOeE90MkYtSWpFUUxTYm9vSEpudFBCMXpFaGxsdEk3dEt2aUpKYjlCM1dRT2E?oc=5"
-     }
-    ]
-   }
-  ],
-  "sectors": [
-   {
-    "title": "バーリ氏がエヌビディアで方針転換、半導体ETFへの影響",
-    "summary": "マイケル・バーリ氏がエヌビディアについて**見方を転換**した。SMHやSOXXなど半導体ETFにとっての意味が注目されている。",
+    "title": "バーリ氏のエヌビディアでの方針転換、半導体ETFへの影響",
+    "summary": "マイケル・バーリ氏がエヌビディアへの姿勢を転換したことが、半導体ETFのSMHやSOXXに与える影響を解説した記事。",
     "time": "2026-12-16T20:44:35Z",
     "tickers": [
-     "NASDAQ:NVDA",
      "NASDAQ:SMH",
-     "NASDAQ:SOXX"
+     "NASDAQ:SOXX",
+     "NASDAQ:NVDA"
     ],
     "sources": [
      {
@@ -408,255 +672,40 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeUUtdU80TjAwMGlzRVJqNnVDcW9RanJuN2JmWXV1VGhyVTRSYTdSaWg4RXlmRTAwRV93cFBHWVQ2Tkg0MWFhRERmQUM3X25LQ2pXUGF4ZUpLaHVqVFAyZ1ZXa1Fwa2I0WkNLVTQzMnI3OFFKOUlOSEtrXzdUOXFwXzZZaHprWXVCWTFxZnVGRHlzb0JIRUVDUlZvbWhZZFFobzBoSmNhYWNCMFYtb18xcmdHWWl6UU12Q0tJNW9Jc09jdkxuSGp1U1ln?oc=5"
      }
     ]
-   },
-   {
-    "title": "テナリス、シェールのパイプ事業への100億ドルの賭けが奏功",
-    "summary": "鋼管大手テナリスの米シェール向け**100億ドル**の投資が大きな成果を上げている。同社は米石油産業と米国産鋼材への投資をさらに増やしている。",
-    "time": "2026-12-16T18:34:00Z",
-    "tickers": [
-     "NYSE:TS",
-     "TVC:USOIL"
-    ],
-    "sources": [
-     {
-      "name": "WSJ",
-      "url": "https://www.wsj.com/business/energy-oil/a-10-billion-bet-on-the-shale-booms-plumbing-is-paying-off-big-time-4e31f531?mod=rss_markets_main"
-     }
-    ]
-   },
-   {
-    "title": "エヌビディア製チップ2億ドル分、盗難トレーラーから発見",
-    "summary": "カリフォルニア州で盗まれたトレーラーから、**2億ドル相当**のエヌビディア製チップが見つかった。同社はAIチップの流通と販売について米議会から質問を受けている。",
-    "time": "2026-12-16T17:52:01Z",
-    "tickers": [
-     "NASDAQ:NVDA"
-    ],
-    "sources": [
-     {
-      "name": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
-     },
-     {
-      "name": "Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4683120-nvidia-chips-worth-more-than-200m-recovered-from-stolen-trucks-in-california?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-     }
-    ]
-   }
-  ],
-  "bonds": [
-   {
-    "title": "債券市場で景気減速の警告が強まる",
-    "summary": "社債の上乗せ金利（クレジットスプレッド）が**拡大**し、株式以外の市場にも痛みが広がっている。債券市場が景気減速を警告する動きが日ごとに強まっている。",
-    "time": "2026-12-16T18:49:00Z",
-    "tickers": [
-     "TVC:US10Y"
-    ],
-    "sources": [
-     {
-      "name": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories"
-     }
-    ]
-   },
-   {
-    "title": "米小売売上高、ガソリン安で伸び鈍る",
-    "summary": "ガソリン価格の下落が米小売売上高を押し下げた。ただ、個人消費は**底堅さを保った**。",
-    "time": "2026-12-16T17:31:11Z",
-    "tickers": [
-     "TVC:US10Y",
-     "SP:SPX"
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUV1UlhjSkVJem13WHpjY0JNY1VhR2RqaUw3RmNYT1lwVDRrSlpSaDNCV3k4c1ZwUVo4elhxaUN3eHh0azdDZnh4dFBicGY5Y0RlU3Jua1dVRl9xLTgwWXNBazBWUzBBWGZqWFk3ejVBMHB6am9BcWJwYXVHY29GS0lJVmNJZ3FEcVhCSjQyZjJCdw?oc=5"
-     }
-    ]
-   }
-  ],
-  "forex": [
-   {
-    "title": "ドル、2025年の関税ショックによる下落分をほぼ回復",
-    "summary": "ドルが上昇を続け、2025年のトランプ関税で失った分を**ほぼ取り戻す**水準に近づいている。",
-    "time": "2026-12-16T18:56:52Z",
-    "tickers": [
-     "TVC:DXY"
-    ],
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2xrRHdRaEI2ZnZRcnE4ejAxWnBGekF1M3BpUkFDaTluREVZN1NIS2pBMzIyWGFZdDc5UmdVeTBJMFVIdmNPSGkwYWxwTmEyNXJWTUQyZHRzcXM5U0pHVkhHcVZjd3d0c2R6VUdtYTZhd2RhUTU3b3B3a2hOM3gwME1vY3dIQWhWOVFLUnRmWnVHQU0wbUlKMlNaTUJ6ZlRkZnZCZkNwSEtBVEY5ZWg3TDhvUQ?oc=5"
-     }
-    ]
-   }
-  ],
-  "world": [
-   {
-    "title": "ドイツ株が下落、DAXは1.37％安で引け",
-    "summary": "ドイツ株式市場は下落して取引を終え、DAX指数は**1.37％安**だった。",
-    "time": "2026-12-16T17:15:00Z",
-    "tickers": [
-     "XETR:DAX"
-    ],
-    "sources": [
-     {
-      "name": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdjZyQ0VBYS1mRThYQW1IekhRMHlwa25zMVp3c3plZXE0NFFSYzlLTmZKdy1HbnVfdm0xa1pQRFN4bGZRY09Sc2o5VzlUcnZENHM1R215UHlGMEtnUU1mQ1pSb1Y1YVZjYU1zM2FlZjNaclFlTGt1dDdlNkt1QV9SNlMxY1l0Qk5IRE52aWZxRnZielpFTmNJdVd1MFhPN2pRWWo3RGlxWnpocWtv?oc=5"
-     },
-     {
-      "name": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNDZKYVU5d0lwT3I1bkJNdGZ2ODVnUXJ2VW5jTWVDdXZLeDl0SVFSbENtSnF5ekMtem9Ba2IzUFNYaE9Wa3Q5bUhQV0twcldfOWZpN09zZGxHVDVRanZpd25oMDJHVHJOM3ljUTJHeTJsbGp1a3F1dFU3NGtJYW5Hd2d6RmRraTBGb0I4cjhfb3ZjQUJKRE5jeF9KblA0U09uTENzZjdsal9lNVhs?oc=5"
-     }
-    ]
-   },
-   {
-    "title": "中国経済が失速、消費と投資が弱まる",
-    "summary": "中国では消費と投資が**ともに弱まり**、経済の勢いが落ちている。",
-    "time": "2026-12-16T21:00:08Z",
-    "tickers": [
-     "SSE:000001",
-     "FX_IDC:USDCNY"
-    ],
-    "sources": [
-     {
-      "name": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/economy/china-s-economy-falters-as-consumption-and-investment-weaken"
-     }
-    ]
-   },
-   {
-    "title": "EUとインドが自由貿易協定に署名",
-    "summary": "欧州連合（EU）とインドが**自由貿易協定に署名**した。",
-    "time": "2026-12-16T15:59:18Z",
-    "tickers": [
-     "FX:EURUSD",
-     "BSE:SENSEX"
-    ],
-    "sources": [
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTTB1V3dsTWJrMWlwSFJ2LVFRU19yS1FndklBQS1mNkFjbzdPVVpzZFlhTVl0MFBtZTZIak5MMUtqLVFqTzdCNkppVlhrUjA4ckJJeXhmbWxBWnpTZFRRbW5rZXNNOElwS0pEMWNjRldwSlZoYnFzQ2lDRWdveXBaR1oxZkxNZzU1amc?oc=5"
-     },
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZzdvOHBjTkgxT1Y5bE1STXNLYVhVTUpRNzB1dUNyeExUSEQtX0lSajhWcFVvWVRSRGc1WDdzbFZ4NmdtemxmSmdVcl80aVhhVjdGZW13NkJna09OcEhXY0pWdlh0ejdhUjNjMjZsRTMyTElqc21BSHhhRG0tclpIcU5GSWNvOHVfem1Ja1BFZTAyLUYzcUFkbm91QVQ4eW1kb0JXN3NwNGZrbTY2YXc?oc=5"
-     }
-    ]
-   }
-  ],
-  "commodities": [
-   {
-    "title": "金がドル高と利上げ観測で1％超下落",
-    "summary": "ドル高と米国の追加利上げ観測を受けて、金価格は**1％超下落**した。その後は原油安と根強い米インフレをにらんで落ち着いた動きとなった。",
-    "time": "2026-12-16T08:29:00Z",
-    "tickers": [
-     "TVC:GOLD",
-     "TVC:DXY"
-    ],
-    "sources": [
-     {
-      "name": "WSJ",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main"
-     },
-     {
-      "name": "Investing.com",
-      "url": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837"
-     },
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5"
-     }
-    ]
-   },
-   {
-    "title": "銅が1年ぶり安値から反発",
-    "summary": "銅価格が**1年ぶりの安値から反発**した。中国の輸入に関するリスクが材料になった。",
-    "time": "2026-12-16T18:41:05Z",
-    "tickers": [
-     "COMEX:HG1!"
-    ],
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFVIeVQxU2kzbDdZOWhWcVdiRmJmVWdSYTJhR25CSWIxeFduRjFuUzBuSE9aWFVVcXk5OTNHV3ViTFN0djVXYWpDdFJxOFc4MzBfMUpMZkJWbnROczE2d0dUNUkwaGU2QXdJT252NFdQMnFTRHhHaktGbUhmb3FURWcyd1Y1cFFNVHVlTFdtLUlSc0Z5amI2VnRkaHBRSG40eVVrTlFKRFp4Qzg0aTRjenZ3?oc=5"
-     }
-    ]
-   },
-   {
-    "title": "カナダの石油・ガスM&Aが2026年に急増",
-    "summary": "原油高と政策の変化を背景に、カナダの石油・ガス業界のM&Aが2026年に**急増**した。",
-    "time": "2026-12-16T11:09:38Z",
-    "tickers": [
-     "TVC:USOIL",
-     "FX:USDCAD"
-    ],
-    "sources": [
-     {
-      "name": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeTdhanZwUHdrQTI2SzFJUVNFUFFvVEsyN0lHRldIZDBiRV9HMHJWdnpwTEM3WWZ6QWJscVNtOUlJUFN3aGh1ZVFvdkxjU1lqcHpWalJEZ0pDSmNqd3VzLVF4SlQxZ0xPN1Bqb1ZmQW9HRWFza1lNUXotTDk3b2NwXzN6OUxHZkZCVDdxZ0RWLVRCSlUtVmtvR29MTUxhQ3pXYlJMXy1jZ1ZJRFZHdjZSTGJEY2NVam9yZlh6WFJZb0NJZjVERlFGc1hSdHJJWkdGRm52Yw?oc=5"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHFTRkVGcXlLMzhYcGdUMXhwcTZnQW9lNWd2YXN3akMzR01kSmZ6WmFIVXBXMTBEbmQxR05UbmtXaHVUbzZUWE1jYzdkalJFcXBMQm05dVIxUzNvLWlSNURILVQ0b0ljTkRuMjM5RGExTTQ0MlliVmJGbXF0NUQxb0ltR0VfWEJ3TzBkdEJCSnJJdzh5YjdWa0N0OFE3WTJiRFFDbTdxNUhQOFd4Qzl0MFpHMnA4TEVmUGpWVzA4TG5rTzBsZnc?oc=5"
-     }
-    ]
-   }
-  ],
-  "etf": [
-   {
-    "title": "野村やシュローダー、海外で日本株ETFを新たに提供",
-    "summary": "野村やシュローダーなどの運用会社が、海外の投資家向けに**日本株ETFを新たに提供**している。",
-    "time": "2026-12-16T21:00:08Z",
-    "tickers": [
-     "TVC:NI225",
-     "AMEX:EWJ"
-    ],
-    "sources": [
-     {
-      "name": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/finance/nomura-schroders-among-firms-offering-new-japan-stock-etfs-abroad"
-     }
-    ]
-   },
-   {
-    "title": "銀行株ETFが12日続落、弱気相場入り",
-    "summary": "銀行株のETF2本が火曜日まで**12営業日続けて下落**し、銀行セクターは弱気相場に入った。利回り曲線の平たん化などが懸念されている。",
-    "time": "2026-12-16T18:09:56Z",
-    "tickers": [
-     "NASDAQ:KBWB",
-     "NYSE:JPM"
-    ],
-    "sources": [
-     {
-      "name": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html"
-     }
-    ]
    }
   ],
   "funds": [
    {
     "title": "ファンドマネジャーの56％、大手ITのAI投資削減を予想",
-    "summary": "ファンドマネジャーの**56％**が、大手IT企業はAIへの支出を減らすと予想している。",
+    "summary": "調査で、ファンドマネジャーの**56％**が大手IT企業による**AI投資の削減**を予想していることがわかった。",
     "time": "2026-12-16T19:20:24Z",
-    "tickers": [
-     "NASDAQ:NVDA",
-     "NASDAQ:MSFT"
-    ],
+    "tickers": [],
     "sources": [
      {
       "name": "Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd1BRcnZhUFVEVU1TWXZWQzBnMWRKcE9QdkZXTG0zTmNMVGpYS09DRVdPNDZaUldXVDRMdkRsSW5LY3V0M2E2dFlvSXluSzRUVXNXaExWVVM3VHFOWkNfTm5DX2hGbU54QlF4TDlaRWI1WDJSNm9kWko5VV80M0lEN3VOcGdQTGptVG5oVmI2bGFzTzBiQ0t3?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "ヘッジファンドが買い増す高配当株5銘柄",
+    "summary": "セクターの入れ替えが進む中、ヘッジファンドが安定した**配当株**に資金を移している動きを取り上げた。",
+    "time": "2026-12-16T20:36:34Z",
+    "tickers": [],
+    "sources": [
+     {
+      "name": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNllPeWZYZ1Q2UTZPNXhyY3B4NU9ma1pjdkh1RnAxYnBydUJ5blBnc19XSFU0Smd1U1RGX1E2d2NwS1hKbVdwMlpVaExsVklWdUlPX2ptSVJJT20yNWV0NFpsdVhZVFgzTm11N2NESDZYcnh1NUJiUXZsM25rc0VHUUlUYmV6QlBpX1ZvMnZkU3ZrOFcyX0xZU3ZQcDVYZw?oc=5"
      },
      {
-      "name": "MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQalNJWlRLQ25IYURsRXBweXNOUEFtTkFxZi1iV19YZkppSkpqbVluQkFReExjUWxld2c2aTN4NHl4d1JGUlE1M0ZibHE3bjBTOURNRGlQOFNEVmpSTFZsTVlZLXJ4eERBQlN6MGRSUzdFOTc1czI1eHdNOHROTGVmR3BPelRTZWxWYUlWckxwcmc?oc=5"
+      "name": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSy1LMmhja1BFUV8wSTdKRFExYnB2c3AyU2N1a3M0XzlpandTaUNZYS02R0ZKN08zSXlRRzhJTlVwLWtpNGg1akxBenRuU3FiQ1dhQUV2OEdBT1NTcnI3Tk1MTFdGaC1nVDJ0cmhzcW5rZ1ZqV0RmWFpJUVpiMW5XS0xoRHd5VzlfUGd1clZZVzlnOVc2eHJ4M05ERjdMQk0?oc=5"
      }
     ]
    },
    {
     "title": "プリンシパルCEO、サイバー攻撃に「AIが関与」",
-    "summary": "プリンシパル・ファイナンシャルのCEOがCNBCに対し、同社へのサイバー攻撃に**AIが関わった兆候がある**と語った。",
+    "summary": "プリンシパル・ファイナンシャルのストレーブルCEOは、同社へのサイバー攻撃に**AIが関与した**形跡があると述べた。",
     "time": "2026-12-16T20:33:01Z",
     "tickers": [
      "NYSE:PFG"
