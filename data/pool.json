@@ -1,54 +1,61 @@
 {
- "updated": "2026-12-18T19:16:23Z",
+ "updated": "2026-12-18T21:50:24Z",
  "note": "CURATE.md の手順で Claude が digest.json を作るための素材",
  "topics": [
   {
-   "id": "04f2fce8f950",
-   "score": 15.48,
-   "nsrc": 7,
-   "published": "2026-12-18T10:08:16Z",
-   "source": "Yahoo Finance",
-   "title_en": "Oil Prices Head for Weekly Gains of More Than 5% Amid Middle East Supply Disruption Concerns",
-   "summary_en": "",
-   "title_ja": "中東での供給途絶への懸念を背景に、原油価格は週間で5％超の上昇に向かっている",
+   "id": "83a1fac7182f",
+   "score": 11.69,
+   "nsrc": 2,
+   "published": "2026-12-18T19:58:58Z",
+   "source": "CNBC",
+   "title_en": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+   "summary_en": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of…",
+   "title_ja": "NSAの警告を受け、マイクロソフトはポスト量子暗号への対応を2027年まで前倒しする",
    "cats": [
-    "commodities",
-    "stocks"
+    "crypto"
    ],
    "tickers": [
-    "TVC:USOIL"
+    "NASDAQ:MSFT"
    ],
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRERqLS1uWDdIWmg5Yk9xYkxEZnJQRjNlNm1EZGd0QjJxVEEybUFjNk9QX184N251Q2xLYzU0QTZVT2JoeDNXYS1qa2p4QXpsQXlNdDRsWWJhYkFGTHQ4MVR0RmdSVW00bkozaFBtWEtrRy1KWDRrU0xKWlFPQXRIT05SU1RyYUV2eC11OHRn?oc=5",
+   "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
    "related": [
     {
-     "source": "Marine Link",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWXFYeWoyZTZhZXVQbU5TSHhhWFlwOWRQaTJtU0lzOGh1R0FOSDY5RXBvWFZwMEtoQ1RwR1Z1Q29DYklDMzVYR0FUQ0JxaVgzaGVqVEtJekJwVFZhcTJsQXBkRGtDa3hjMHM2Z1p3UFJxeTFsSTdFQ1JJemVpTjQ3WlRxMHo?oc=5"
-    },
-    {
-     "source": "BusinessToday Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTkltY0FQcXVYWExwdnVlNVI0amFfX092WjZlcE01TkhqOFZRalBsMV9MSjBRT3lvOFlGNy0zWWNGMFJfUlhhWHBjZVRYeWZtbUV1bG96dTBxTWpfRGQxV0Nkalg2LTFRN1drTlJ2LTNPWk9fbjlOeE1SRmdWTUg5bXlfUEptcUN2Q2lDcEJVeU14d1hXaXQxT1FkOUJPWlhDZjNvREtCVE1TRUY5Rk0wLURKcw?oc=5"
-    },
-    {
      "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFBRLVIyUTU5LVM5blZGWDUxNWpyUHFSQ3p0bmlMV2FWSFM2aDE4ZUlncjczRDM3dHN5TVhhREtDdnhlWm1vQ3ljcDdpVy1YNkdoWlIwTklReEV4RWx5U1hpclZQOGVTVVZhMTQ4RUoybHhTc2puTEhsZGc0TXdUNjdqYlY0djVnN08zTlJ3enhVV1dZdEt1UW9nendnbGtSSjRtbXZHSkpCR0V3M3gwT2dFOG9pWGlzakp5Yg?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "04850e2c79a0",
+   "score": 11.1,
+   "nsrc": 3,
+   "published": "2026-12-18T11:11:53Z",
+   "source": "Reuters",
+   "title_en": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
+   "summary_en": "",
+   "title_ja": "株式市場が急騰、ハイテク株が上昇を牽引し、ナスダックは4％以上急伸した",
+   "cats": [
+    "stocks",
+    "sectors"
+   ],
+   "tickers": [
+    "NASDAQ:NDX"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
+   "related": [
+    {
+     "source": "Seeking Alpha",
+     "link": "https://seekingalpha.com/news/4684790-nasdaq-jumps-6-for-the-week-as-tech-stocks-lead-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
     },
     {
-     "source": "GV Wire",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdkFMVFVwTEJOd1Z2ckJoYkg3blp0X05xYWFodFI5N1pjbHUtVXR2X3l3aVRuSUNqSFhXUG1tV2JuV2xfN0RzRWcxSWlILW5PZW1mM2pUdlpGRi11eXFqZ2dETXpTcEloaXJjc3NEUjlFZUt2cmVOaGU1SUNCSHlHLWdtRzhqd2xqdHRCajlrY0diaG1KdU5YenE2Sm41WmVBeWpha1dOalVIUQ?oc=5"
-    },
-    {
-     "source": "NST Online",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOXNkenpMT1ZOU0ctUWY4ckZqU3lzb0NDNnpXcC10Wm9NcGNmMmhkV1lfYzNWdFc2N1lOYXB0LUpYQm51cHhxeDk0V2Q3QUtOT2JKbXNMUjBtckNublhiQ2lISC1vX21ZTUZrYzBBdzZteVplOXZYeUJaVUYxWG14V0U4Tnk4eWh0NEtSbFBIbDNfcW9MZHBXaUMxWlhOZTdKM29YUjJFX0Y5VWFUSXQ3aDVoYlBhNjN6NFdz0gHAAUFVX3lxTE5OOXBCVGRTeUk2dkc5ZzN2NGd2YlVMVVJ0VmIzdXpqWGhpSDZrWFVRTFF6algteHBHemIwWDhsV0p3dXRtWHZuWDA0d1YyTFNsN3JESFo4OGxqMEZzUTZDaXdubG5Dei15MTV6dW40TTBpOXFIZk5zLV9XcndvMHJOa2xtc3g4ZlJtWGNKRklSUGVjamsyb3Y5RGw1TEVNOFZsS3lTUmVVbUotMDNNdXdpTWVvYmc4OUpxQ0NlWXk3Nw?oc=5"
-    },
-    {
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcFRSNmY2ck9MczNjYXhOMktaWUgyZ0lTeDlJWnJiemVOanpfa2hkeldwd3BKWEQ3bXJObVl4SmJnMXdweDBHTnF6eFZsbE8xZFRGMDZIVmdVMTBfZ0pVSDQ3WG9adUZ2M2ZSVGp4Wmh6OXlLUUJ4em1DNFBWdmNnYnFtOGtrVHhMbmt3QkFIbWE?oc=5"
+     "source": "Livemint",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZzY1MzlqVTA0NDFNS1VyeWdSVEFhNG1kNWFQWkFOYTY5b0oyaDNaLWczcVlNZnJUb0VKa2lENVlUcDU3b1l6OHBEZTNpX1JHZjlzcUtSMy1uRzlxT0RRejBjdk1ZaHZRYm1pNlNyYnFsSmFUYlRLdUJZcGFiX1VQLXZPLTFNUFVkRlU0MlA1Z08yb1lfbnhGWFJSdG91OTRaaFdOTnVjRWg5Nm1xR1HSAbMBQVVfeXFMUFVCUkYzTVdpajNGR1RkcUZ3VnBYSGNvSk1oSVJkTldkTnlzRlZ2Smk4NHRnOEFyZVF5QXY4SnM1czhKR2JUTFloMGx3UlhzOTlYQlM0aGpOemlndHZlWWt6YVBmcHU3VkJLTTlXVDdEQ1kyMG1pY1FhV2dpcDhyVFJVZnNkM1RoczBBY2g5WW5XS0wzbDRaQkVGRlE4bVRiVVp1aHVuVHRKMW1OUTU0aTZuMFk?oc=5"
     }
    ]
   },
   {
    "id": "77cede7b790c",
-   "score": 11.76,
+   "score": 10.33,
    "nsrc": 2,
    "published": "2026-12-18T17:50:14Z",
    "source": "Bloomberg",
@@ -69,7 +76,7 @@
   },
   {
    "id": "06e6fb1d59a1",
-   "score": 11.55,
+   "score": 10.13,
    "nsrc": 2,
    "published": "2026-12-18T16:35:36Z",
    "source": "Bloomberg",
@@ -96,7 +103,7 @@
   },
   {
    "id": "bb9a01644810",
-   "score": 10.47,
+   "score": 10.04,
    "nsrc": 4,
    "published": "2026-12-18T05:35:00Z",
    "source": "WSJ",
@@ -132,7 +139,7 @@
   },
   {
    "id": "67d4466b681d",
-   "score": 10.43,
+   "score": 10.0,
    "nsrc": 2,
    "published": "2026-12-18T15:50:00Z",
    "source": "Seeking Alpha",
@@ -152,35 +159,8 @@
    ]
   },
   {
-   "id": "2a04ab59102b",
-   "score": 10.39,
-   "nsrc": 2,
-   "published": "2026-12-18T09:38:35Z",
-   "source": "Financial Times",
-   "title_en": "Bank of Japan raises rates amid inflation pressure and yen weakness",
-   "summary_en": "Policy rates at 1.5% mark a 31-year high following Friday’s move",
-   "title_ja": "インフレ圧力と円安を背景に、日本銀行が利上げを実施",
-   "cats": [
-    "forex"
-   ],
-   "tickers": [
-    "FX_IDC:USDJPY"
-   ],
-   "link": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
-   "related": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5"
-    },
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5"
-    }
-   ]
-  },
-  {
    "id": "614efbd2bd6b",
-   "score": 10.26,
+   "score": 9.83,
    "nsrc": 2,
    "published": "2026-12-18T14:48:16Z",
    "source": "CNBC",
@@ -202,7 +182,7 @@
   },
   {
    "id": "feb628de8e48",
-   "score": 10.16,
+   "score": 9.74,
    "nsrc": 3,
    "published": "2026-12-17T23:15:12Z",
    "source": "CNBC",
@@ -226,8 +206,86 @@
    ]
   },
   {
+   "id": "843d3c2b483f",
+   "score": 9.68,
+   "nsrc": 3,
+   "published": "2026-12-18T02:40:12Z",
+   "source": "Reuters",
+   "title_en": "South Korea approves $7.6 billion for US investment project in Texas",
+   "summary_en": "",
+   "title_ja": "韓国、テキサス州での米国投資プロジェクトに対し76億ドルの承認",
+   "cats": [
+    "world",
+    "commodities"
+   ],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRHQtaXh2LXlZOUxRNUxRUHhaUjVpTjU4a1loWGU3dFZ3R1JOR3JCRHlUMExEM0hCRFR2VDQxeFZUYTFMVUt6Z28zcDRISkI4RjFLcGRJcmFWSTJBSVdPQWQtS0N4dmE3MjF5NXdycWdZMHpTaWl0eHE0bzdZQ1V2U0ROcFZBamZkenJZX2IyZ3Izd1F2cE1pSTVYeTBwWlFKdmRMOUYtdFZDOTdTbk9RRw?oc=5",
+   "related": [
+    {
+     "source": "Nikkei Asia",
+     "link": "https://asia.nikkei.com/politics/international-relations/south-korea-approves-7.6bn-for-texas-power-plant-ahead-of-lee-trump-talks"
+    },
+    {
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS1FZRllpNEpteEp2d05HOHJ5THZjNzhTbm9JVjdVbWVhWE1lM1NXUkNwTkl6YjVsWUFLb21INkduT21lbHU2TlA4RG16Vl9ZRGZaTTFXM0poWnZkbFoxbGowNjIxSlc2OE1pOG9lTTAyM2l6OW9NUGk5ZTVfWUFxUHhnSGpBZHFDNk5pTVU4TzE1dkJEWFlDc2dROGU4TFY1ci1udWp0UllUQXhmTk1MLXpKal9Lb21GX1ozX0hWRlViaC1yUzV2N9IBzgFBVV95cUxNR2R6clMzWGNGY1pVYXVwMHhpTlBPRmVYM3VERzZKbHdVem0zZF9tSkRWcjJ1U0s2c2l3MWpFbXBLTFBSbElsVGV6U3hubGxfN0lfR0lpMHFjUGtWWHh1ZWlieU1QenFjekUwYmllRkZHRWVXTTZ4WURsem1zelR3VVktczg1MEtLa1NSRmExX3RJazN1SUs1bGczZW41RTFKLXZxNTZydXpjR19GYS1Ud0tsUkszUTFZSzUtX3NmWEZLLXdnLWFsZ0g0cE91QQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "31e25dba18ec",
+   "score": 9.63,
+   "nsrc": 1,
+   "published": "2026-12-18T22:39:00Z",
+   "source": "WSJ",
+   "title_en": "Housing Looks Awful. These Housing-Related Stocks Don’t.",
+   "summary_en": "Plus, the Santa Claus Rally came early",
+   "title_ja": "住宅市場は悲惨な状況だ。しかし、住宅関連株はそうではない。",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [],
+   "link": "https://www.wsj.com/finance/stocks/housing-looks-awful-these-housing-related-stocks-dont-b1e4a211?mod=rss_markets_main",
+   "related": []
+  },
+  {
+   "id": "7a98061cd206",
+   "score": 9.49,
+   "nsrc": 3,
+   "published": "2026-12-18T17:15:57Z",
+   "source": "Investing.com",
+   "title_en": "Germany stocks higher at close of trade; DAX up 1.21%",
+   "summary_en": "",
+   "title_ja": "ドイツ株式市場は引けにかけて上昇、DAXは1.21％高で取引を終えた",
+   "cats": [
+    "world",
+    "stocks"
+   ],
+   "tickers": [
+    "XETR:DAX"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR0NOUFlBLTNWYXlqS19mUndqZ2xnRkRBUURjQW5qX01jLU95QTlKNkpDZzVkdmxiMXZYMjQ2YlZWbGlRT0NWM0NNQlEtR2ttWW90eURrOERxcmdvN2dlckVhZkQyVGFSRlN3c3RHLU5aRkpLajd2TzB3R3FORTBHWFdmajNRWUI1eVJwN1MzSmdudzUzSnd5eU1jZTh3eU13SVN4N2FmMmpDTEU?oc=5",
+   "related": [
+    {
+     "source": "Investing.com India",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdmdLTjhJcWtvTG9PUUtRd0lSamRDLUxzSDEtTnVnenIxYnFlTS1jM2doVjI4STZZZTg0UDBSMDV6R3J6OFgxOEFqTk9FNzc4MXpadmhnV0RWRERxLVNZck04VFVVUTB0ZU1nbFppZ2RXdXRQWm5fSUN2b1lYQ0NlUWZOb0U5U1l2c1R6QkJPQ1BWUmRVZGt3ek16RlBlTVhDd0p4VUpfOUNBUQ?oc=5"
+    },
+    {
+     "source": "Investing.com",
+     "link": "https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-084-5095419"
+    },
+    {
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVExmV3hlcnVBVEVZZDJVNXp0bUwzN0pOZVdMenBZUU9ldUZYNXNSQXAwUk83X09Ib0NUNmtLNEY0OVNoeGhUSVJneDZuMzA2azN3NkZxQmd5WGRWeHYzTWxrQlM1NzdJRkFXTjBvN0VGLW1sYUtyWHRwMlhzSFJVbjFKLXItc2NWNG9fQXpCeHNQY2xRbEM0OFhIeTBWYU1yaE5iSnQ4cGdlNG8?oc=5"
+    },
+    {
+     "source": "Investing.com UK",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQmtFY2ZPTFk2YzEyaUxUanpwUGYxQ1JaZXlSRlVUTl9BLTk1T1hQSHFta2ZONGxGeXJDM1VGVnB5aWJnU1dDMlZmWXdqLTF4cmdOLU43bDRLRUhIb0RxSE8wMkJfdFRlTXFUWHdBb0paZjVMYTlwOUlmN0VjQl9yMFBsOGpabTV3QU1QZzZTQnRTbGxxVmo5TWs5SE5vSUJyVE9YX2lpbDR3dw?oc=5"
+    }
+   ]
+  },
+  {
    "id": "5838b0519ef5",
-   "score": 9.91,
+   "score": 9.49,
    "nsrc": 2,
    "published": "2026-12-18T12:45:25Z",
    "source": "Reuters",
@@ -256,8 +314,143 @@
    ]
   },
   {
+   "id": "d2841600c1ae",
+   "score": 9.49,
+   "nsrc": 1,
+   "published": "2026-12-18T21:47:00Z",
+   "source": "MarketWatch",
+   "title_en": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+   "summary_en": "Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
+   "title_ja": "",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [
+    "NASDAQ:NVDA"
+   ],
+   "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+   "related": []
+  },
+  {
+   "id": "008e0d3dd337",
+   "score": 9.48,
+   "nsrc": 1,
+   "published": "2026-12-18T21:44:21Z",
+   "source": "CNBC",
+   "title_en": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+   "summary_en": "",
+   "title_ja": "Anthropicの株価が12％急騰し、時価総額が初めて2兆ドルを突破して取引を終えた",
+   "cats": [],
+   "tickers": [],
+   "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+   "related": []
+  },
+  {
+   "id": "d8c123f5345e",
+   "score": 9.46,
+   "nsrc": 1,
+   "published": "2026-12-18T21:37:00Z",
+   "source": "MarketWatch",
+   "title_en": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+   "summary_en": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.",
+   "title_ja": "裁判官が娯楽用大麻の規制変更に反対する見解を示したことを受け、大麻関連株が下落した",
+   "cats": [
+    "etf",
+    "stocks"
+   ],
+   "tickers": [],
+   "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+   "related": []
+  },
+  {
+   "id": "d2afe787337a",
+   "score": 9.45,
+   "nsrc": 1,
+   "published": "2026-12-18T21:32:00Z",
+   "source": "WSJ",
+   "title_en": "How Two Citigroup Employees Pushed the Bank Into a $1 Billion Russian Scheme",
+   "summary_en": "Citi’s staffers led it to lend to a Czech steel mill secretly controlled by a Russian state lender…",
+   "title_ja": "",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [
+    "NYSE:C"
+   ],
+   "link": "https://www.wsj.com/finance/banking/how-two-citigroup-employees-pushed-the-bank-into-a-1-billion-russian-scheme-46e0bb5b?mod=rss_markets_main",
+   "related": []
+  },
+  {
+   "id": "f10827816b86",
+   "score": 9.45,
+   "nsrc": 1,
+   "published": "2026-12-18T21:31:00Z",
+   "source": "WSJ",
+   "title_en": "Stocks Gain To Close out the Week",
+   "summary_en": "Plus, Micron dips and consumer confidence improves",
+   "title_ja": "",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [
+    "NASDAQ:MU"
+   ],
+   "link": "https://www.wsj.com/finance/stocks/stocks-gain-to-close-out-the-week-88337bc6?mod=rss_markets_main",
+   "related": []
+  },
+  {
+   "id": "b9cbdf93cde2",
+   "score": 9.45,
+   "nsrc": 1,
+   "published": "2026-12-18T21:32:00Z",
+   "source": "WSJ",
+   "title_en": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
+   "summary_en": "U.S. stocks ended the week on a positive note, rallying on better consumer sentiment and renewed optimism…",
+   "title_ja": "",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [],
+   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b?mod=rss_markets_main",
+   "related": []
+  },
+  {
+   "id": "27f399f1e7f8",
+   "score": 9.44,
+   "nsrc": 1,
+   "published": "2026-12-18T21:27:34Z",
+   "source": "CNBC",
+   "title_en": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "summary_en": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that…",
+   "title_ja": "",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [
+    "NASDAQ:MU"
+   ],
+   "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+   "related": []
+  },
+  {
+   "id": "8547f165dde9",
+   "score": 9.43,
+   "nsrc": 1,
+   "published": "2026-12-18T21:26:06Z",
+   "source": "CNBC",
+   "title_en": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+   "summary_en": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout.",
+   "title_ja": "かつて、チョコレート、ビール、自動車部品がこの「ラストベルト」の一角を支えていた。今、マイクロンが1,000億ドル規模のAIチップへの大勝負に打って出た。",
+   "cats": [],
+   "tickers": [
+    "NASDAQ:MU"
+   ],
+   "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+   "related": []
+  },
+  {
    "id": "22f65d881591",
-   "score": 9.81,
+   "score": 9.39,
    "nsrc": 3,
    "published": "2026-12-18T16:39:18Z",
    "source": "Bloomberg",
@@ -273,8 +466,8 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOW4zOGxFME02OGxSSWFuLUhSMG1yLVcyUVpBMVg3U2t1WFV1bnRVRWJ6b3JoQ3dwd1o3UFR4dC1rX1Bjd3Znc0t0S0pENmZIZy1NbWNKQzhSQlhIM2RWNGVqNXVWR05WNEZlVDdPcjVsMkRlcTZ3ZDB4WE1USzZGRXVGU0lDekNCNldHejRHUW52Z3RjNUhDaGd4ajFGc3NUeGE1QnA2NVZpT1VyRVBCUElOZmg?oc=5",
    "related": [
     {
-     "source": "Messenger-Inquirer",
-     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQdUFibl9CVEtXaFZ2c0xqNVhueTRtVjg3NFYxLTZQOHdpWVVVS3FZcDhGajZXMDJweDlIcmxIWHVSY2lmbm9IQ0gwQVN2a3BmQ2pjOS1VNFFDSDdPSTA1OTlPZUpXR0oxekRYVE5qX1ZMekNfMjNJVHRPbDFpTzVMeDZFM2dCVUFkbFJyQmtiN25PWU1xa25nUklMUHZvbmxYLVNldTFUMjBYbnZ4RHV0MjNxM2VoYkxKbW41eG9kazdpQ3V2a3NWcWZITTcwOVBSR2pzR1JtMFdQTlBwQkJTdkd1cERHRUI3emdQSlcza0ZrWUxLaUt1UFYtUQ?oc=5"
+     "source": "Oskaloosa Herald",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdGtDclFlLXVKa01jSGNqNHhhUHdBWk92clFLRTJ2VEpEaDFFTHdMZEQtVmgyWkNGOVRmTEhHd0dKUlpXek1nUVBPUnV1WktRc1pUMzdEMjBfd1lUVS1abElscUM0RzRaNDF6QnVicjBqR3FWb1hUaDhJRGZmNnZkeUh1YW1rdjRjQkxLVEZUMThMVUVINDNBbHNvdkk1U05MMFk1MHhybGx0ZzNSV1lPT0RoR2h4amtVTVR4b0phOEVhYzdyOFNFWFNKOTJxSTlaZzhVTnE2Tk04ZzUwZkkxcHFLZ3NFbW9ST21fTXdCVDF0WnRwVE5R?oc=5"
     },
     {
      "source": "WPLG Local 10",
@@ -283,8 +476,80 @@
    ]
   },
   {
+   "id": "62be4a3022db",
+   "score": 9.38,
+   "nsrc": 1,
+   "published": "2026-12-18T21:06:23Z",
+   "source": "Investing.com",
+   "title_en": "Stocks rise for third day but Micron stalls chip rally",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [
+    "NASDAQ:MU"
+   ],
+   "link": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535",
+   "related": []
+  },
+  {
+   "id": "0f9bdf0b9b02",
+   "score": 9.34,
+   "nsrc": 1,
+   "published": "2026-12-18T20:52:00Z",
+   "source": "WSJ",
+   "title_en": "Oil Futures End Week Higher on Stepped-Up Middle East Tensions",
+   "summary_en": "Crude futures ended Friday’s session mixed but posted gains for the week after increased attacks on shipping…",
+   "title_ja": "",
+   "cats": [
+    "stocks",
+    "commodities"
+   ],
+   "tickers": [
+    "TVC:USOIL"
+   ],
+   "link": "https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4?mod=rss_markets_main",
+   "related": []
+  },
+  {
+   "id": "de67e123e146",
+   "score": 9.32,
+   "nsrc": 1,
+   "published": "2026-12-18T20:47:00Z",
+   "source": "MarketWatch",
+   "title_en": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
+   "summary_en": "You’ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run…",
+   "title_ja": "",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [],
+   "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
+   "related": []
+  },
+  {
+   "id": "6372f3c3bf09",
+   "score": 9.32,
+   "nsrc": 1,
+   "published": "2026-12-18T20:45:34Z",
+   "source": "Bloomberg",
+   "title_en": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen",
+   "summary_en": "",
+   "title_ja": "FRBのタカ派姿勢と円安を背景に、日銀は今後、より厳しい道筋に直面する",
+   "cats": [
+    "bonds",
+    "forex"
+   ],
+   "tickers": [
+    "FX_IDC:USDJPY"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGpTTG1OZWx6ZEFITlVIajU0UVhUTDVRLVVZQ0swLWNoTmJIX2NneHFPSzkyS1EwVTc4TXZfUDg4ckJxN3hMY2ZDajF3Um01TWFNMC02NTNXcExWbkpMblZQNlA0NC1Nd1Zzdno2NXpaaVhBc04xYWQyVXZnUG5QaG5rYTUwTVdwd2hyTjJJOGYwRFNrNnAzcnM2aDZUTGt4azZVa0lVMnRXdEdMNjdTNg?oc=5",
+   "related": []
+  },
+  {
    "id": "616441a57371",
-   "score": 9.74,
+   "score": 9.31,
    "nsrc": 2,
    "published": "2026-12-18T11:41:50Z",
    "source": "Reuters",
@@ -306,114 +571,244 @@
    ]
   },
   {
-   "id": "5e982965be2c",
-   "score": 9.5,
-   "nsrc": 3,
-   "published": "2026-12-17T08:28:40Z",
+   "id": "17d20a13bb86",
+   "score": 9.31,
+   "nsrc": 1,
+   "published": "2026-12-18T20:41:35Z",
    "source": "Reuters",
-   "title_en": "US Senate passes Chinese car ban through at least 2042",
+   "title_en": "EU gives conditional clearance to Boston Scientific's takeover of Penumbra",
    "summary_en": "",
-   "title_ja": "米上院、少なくとも2042年まで中国製自動車の輸入禁止法案を可決",
+   "title_ja": "EU、ボストン・サイエンティフィックによるペナムブラの買収を条件付きで承認",
    "cats": [
-    "stocks"
+    "private"
    ],
    "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNTg1ZlZWTGdhYVhMNWYwSXhSZU9VY1JvUDRza0N2MkhHVTBXcVBTdGpLbGRMbWJzN2lSUkFrX2VkWHNmZnJKdmY4R3JLOE1kMWZ2MmpjUTk3VnR3eXB1Wk9TUF9oeEoxZ20xWjlUSHJKc3dlTjJ6YjBYa0U3RDdMU0o5S295WXAwTXR4TUdiUHdQQnp6LTl6cHFHcEN1dmdxSHZMYmJNcDZYb2FPTVE?oc=5",
+   "related": []
+  },
+  {
+   "id": "6f2cf9ec5c19",
+   "score": 9.28,
+   "nsrc": 1,
+   "published": "2026-12-18T20:30:00Z",
+   "source": "WSJ",
+   "title_en": "U.S. Natural Gas Futures End Week With Losses",
+   "summary_en": "U.S. natural futures added to yesterday’s heavy losses, ending the week lower and wiping out the gains made…",
+   "title_ja": "",
+   "cats": [
+    "stocks",
+    "commodities"
+   ],
+   "tickers": [
+    "NYMEX:NG1!"
+   ],
+   "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-extend-selling-db3783e2?mod=rss_markets_main",
    "related": [
     {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaTNBb1ZjMUpVSEx6d2YwTXNPVGNTVFlmY29nMENQaWhNbTQxVWZkTk96Z0xla1hQWThXejlHa0ZEdjVJejFOZlhxdV82Zm5MNFF1cU1mMzdPdDF6RG00Qnh4b3BMMHNvTkpyeHpUcUZzWFNiUGtGeU5tMXk2TTBvY1NuRkVvX2tKV2dZaHFTUlM4NUg3UFdEWm5uWnRSRnVmdVhPamRGLXVBb2FmNkpzVg?oc=5"
-    },
-    {
-     "source": "Seeking Alpha",
-     "link": "https://seekingalpha.com/news/4683662-senate-passes-bill-to-ban-chinese-cars?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+     "source": "WSJ",
+     "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-extend-selling-db3783e2?mod=rss_markets_main"
     }
    ]
   },
   {
-   "id": "00fd126e6e64",
-   "score": 9.5,
-   "nsrc": 3,
-   "published": "2026-12-17T08:16:00Z",
-   "source": "WSJ",
-   "title_en": "Imperial Brands Rejects Latest $36 Billion Takeover Approach From Altria Consortium",
-   "summary_en": "The London-listed company said the latest takeover approach from Altria Group and Japan Tobacco significantly…",
-   "title_ja": "インペリアル・ブランズ、アルトリア・コンソーシアムによる最新の360億ドルの買収提案を拒否",
+   "id": "fb207c5a4912",
+   "score": 9.22,
+   "nsrc": 2,
+   "published": "2026-12-18T20:55:00Z",
+   "source": "Investing.com",
+   "title_en": "Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets",
+   "summary_en": "",
+   "title_ja": "FRBの利上げ観測が強まりドル高が進んだことを受け、今週の金価格は約2％下落した。",
+   "cats": [
+    "commodities",
+    "bonds",
+    "forex"
+   ],
+   "tickers": [
+    "TVC:GOLD",
+    "TVC:DXY"
+   ],
+   "link": "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025",
+   "related": [
+    {
+     "source": "FXEmpire",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWXNxelViS002T0FRczg2NWV4cXFQVF9qcjl0cVVFUTcwVFZreWJuc1lad0M1UzRWOURwYkRBM1dzQTJOdW96c1IwbVdQVmtuS0hIRllwZnFiZ20talpBNExnbTVzSVkxajZkY0o3MTJGVGYwMGZycDNKYTZhM1B3MWFvSjZMdERUYmQ2MHJUdE1Tb2QySEhPMWxHUGZOZE82X3dsYnhNd1EzaUFhOGlDNkJLeEZuMXJwMGVqcDV3?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "7c6b29fe20f6",
+   "score": 9.22,
+   "nsrc": 1,
+   "published": "2026-12-18T20:10:32Z",
+   "source": "Financial Times",
+   "title_en": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
+   "summary_en": "Czech steelmaker secretly owned by Russian state-run bank VEB approved as a borrower despite compliance…",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [
+    "NYSE:C"
+   ],
+   "link": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1",
+   "related": []
+  },
+  {
+   "id": "479b06c8ac87",
+   "score": 9.21,
+   "nsrc": 1,
+   "published": "2026-12-18T20:06:55Z",
+   "source": "CNBC",
+   "title_en": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "summary_en": "Iran's Revolutionary Guards Navy on Wednesday declared a \"new phase\" of management of the strategically vital…",
+   "title_ja": "",
+   "cats": [
+    "commodities"
+   ],
+   "tickers": [
+    "TVC:USOIL"
+   ],
+   "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+   "related": [
+    {
+     "source": "CNBC",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrdGcxRGszQmVzWG1EQ1MtMml5TVNsNzZOd3dDQ1YwalkzREtNTDhVeDhsZUVZcVhiUm5xNzZRbnZyZU9kdThmZWhQemdnb3FQSndOUmN0dGtOWU8tdDRUXzF0MjFkb0x6OW82OHJidWlvNF9vUzhqUG0xZVTSAYIBQVVfeXFMUFVTeHdfazNlRFZGUmoyWVczLVViSWJic2JlNUZVNF9yZF92Wl8teE15WkNOcWM5d190OFZ5ckt0Z0gzRThGRFFqbjg4MDZVR29BZUJZdXAwcFcyR0NMT0F6SVItWk5kN1FYSElZbVZNUTlvbEVyOUVHLUZWMG1scTBkZw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "a9cc8d904838",
+   "score": 9.16,
+   "nsrc": 1,
+   "published": "2026-12-18T19:49:23Z",
+   "source": "Reuters",
+   "title_en": "Hundreds attend funeral for Chinese immigrant killed on New York subway",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNkE2ZEg1dVlXdGt0eGNaNmNZcjlPNDA3cHVhTmJ5ajV2Zk1lSTRuVU5HdGNDaGVQWWpMSFVoUVU4VnhSWWJxWE81MXJ6LWowX2NSY1J2cWtxZGtDeUJNeENsN1duSHJBeW9wZlBMVU9MaGREbFc1VFpWaUlWa1Q4QzhfX0FsZVZpMkV3amthdTBPZWZwelpwS1BIWi1neU0tZTdfQ08wbWFReWNDMDFyT1V3?oc=5",
+   "related": []
+  },
+  {
+   "id": "50427ab3dd3c",
+   "score": 9.15,
+   "nsrc": 1,
+   "published": "2026-12-18T19:44:34Z",
+   "source": "Reuters",
+   "title_en": "'Dunesday' draws crowds to cinemas for epic box office battle",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORktwX0xDWmUtVmtFSGFPaDB1LXYtSEg5endDY0JURUE3RlRoNjlfUWp6dEFvTlh1aVFjUWExcmhvb0dZU1BhV1BFak9RaWJXZTZ4SVd0Rlk0Z0NRS1Z0aWYxZnUwUmx4ajBsaEQwYzF3ZkFNNVhkREh0WlYyY1RlUEFycVgtT3dTOEFzVzVRS1haQnVvTEdDRVBvWFZ0M0tjcXhDVlFQRVh6b2hRRXlETw?oc=5",
+   "related": []
+  },
+  {
+   "id": "96ef7c1266fb",
+   "score": 9.13,
+   "nsrc": 1,
+   "published": "2026-12-18T19:35:57Z",
+   "source": "Reuters",
+   "title_en": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
+   "related": []
+  },
+  {
+   "id": "7c06d89a3206",
+   "score": 9.11,
+   "nsrc": 1,
+   "published": "2026-12-18T19:31:31Z",
+   "source": "CNBC",
+   "title_en": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+   "summary_en": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for…",
+   "title_ja": "",
    "cats": [
     "private",
     "stocks"
    ],
    "tickers": [
-    "LSE:IMB",
-    "NYSE:MO",
-    "TSE:2914"
+    "NASDAQ:MU",
+    "NASDAQ:NDX"
    ],
-   "link": "https://www.wsj.com/finance/investing/imperial-brands-rejects-latest-36-billion-takeover-approach-from-altria-consortium-bbfa18e7?mod=rss_markets_main",
-   "related": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTV4YVZQQy1GU1gxbHh2ZGN4QkdSdnJ4dFBmQ3BNMnJYb2VuRGR6RkdVTEhGWlZZUE5ORS1lWS1Xcms0cExRaFJuNFBNQmRBelhsSlZXRkV6djNpUWpqWG1tS3NjaWVpSWVsc0JCSnFZaF9BNXZ3YlVNOXpzU09QVVBSZy05TDNwc0s4a01rZ3NyRDgtUFhpNHhDWjNPenhYV2YzZ1Y2SHBXNVNNSXRoandzUQ?oc=5"
-    },
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRm9LRS1oR1paam1wNDZPRTNCWVFNdjJiamZvRTFWUHg0SmZjbzR2T1hzdEgwbjNKcTNsMGhhYjFlRndGVVZveWVCWU43d2pLRjhCNXN4ZzVvbGJwY2ltS3hkTDNEZVdSaU5ZZ3Q5LS1qX3dNNGI3YWRjRko3Ql9tYkR5S1hVU2s2dDFCYy1VUmJETFl6RUlycXBQUHBrZUd4SVlyaVhoc2Y4bjBoS21TUS03dm9OZDAtSV9OV2Z4NC1uWXl6U1BCem54dw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "d7c9e90eaf43",
-   "score": 9.49,
-   "nsrc": 1,
-   "published": "2026-12-18T19:12:00Z",
-   "source": "WSJ",
-   "title_en": "Gold Gives Back Gains as Interest Rates Weigh",
-   "summary_en": "Gold futures gave back a chunk of the previous day’s gains as rising interest rates keep a lid on attempted…",
-   "title_ja": "金利上昇の重しとなり、金価格は上昇分を吐き出す",
-   "cats": [
-    "stocks",
-    "bonds",
-    "commodities"
-   ],
-   "tickers": [
-    "TVC:GOLD"
-   ],
-   "link": "https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9?mod=rss_markets_main",
+   "link": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
    "related": []
   },
   {
-   "id": "4048e4be111a",
-   "score": 9.46,
+   "id": "da9f2ead353a",
+   "score": 9.11,
    "nsrc": 1,
-   "published": "2026-12-18T19:01:45Z",
-   "source": "CNBC",
-   "title_en": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-   "summary_en": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump…",
-   "title_ja": "トランプ氏がオンタリオ湖の名称を「レイク・アメリカ」に変更したことを取り消すよう求める訴訟",
-   "cats": [],
+   "published": "2026-12-18T19:31:18Z",
+   "source": "Bloomberg",
+   "title_en": "CLO Mixes Private Credit, Syndicated Debt in First for US Market",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "bonds"
+   ],
    "tickers": [],
-   "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYlJ0S3N6QW1tNmtqaXVOMktOb3hyTkozNkQzOVpVdWMtMF9xTVBTd3Fnc2dpNHdRQk5CNlBBa25Ld1BxdVEwa2Q4N25MaGQtY3g1dE5YMDBWbnNIVEpuTVNIZnJacHV0Q2o3SVZJZEZiRlRJX1l1bzlNS0dBQ2RDWlQwZ1ZQdW9aS0Z3M0lOMUx3d1lzYnFIUzNiTk1qMlM0dUZtcS1GZHJHRV8zXy1sRF91MUM?oc=5",
    "related": []
   },
   {
-   "id": "e34353a7eff7",
-   "score": 9.46,
+   "id": "2a02b145eb89",
+   "score": 9.1,
    "nsrc": 1,
-   "published": "2026-12-18T19:01:28Z",
+   "published": "2026-12-18T19:25:48Z",
    "source": "CNBC",
-   "title_en": "Bank stocks show signs of life after a bruising sell-off. What happened — and what's next",
-   "summary_en": "Is the bottom in for bank stocks? One can only hope.",
-   "title_ja": "激しい売り浴びせを受けた後、銀行株に回復の兆しが見え始めている。何が起きたのか――そして今後はどうなるのか",
+   "title_en": "Amazon signs deal with rival Zipline to boost drone deliveries",
+   "summary_en": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [
+    "NASDAQ:AMZN"
+   ],
+   "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+   "related": []
+  },
+  {
+   "id": "0805560bc98b",
+   "score": 9.06,
+   "nsrc": 1,
+   "published": "2026-12-18T19:11:10Z",
+   "source": "Reuters",
+   "title_en": "Security group Verisure in talks with CVC over takeover approach",
+   "summary_en": "",
+   "title_ja": "",
    "cats": [
-    "sectors",
+    "private"
+   ],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcF9MLTZRUThHclViNjJHeHNBTnczdjBleFhBRnNueElyUjJOa2JjdVcybml4aFpPcEE3NW9fVVFuX3NyUmR3Q2RxXzV1cmM3T0QzaUgxMzQ2a01EZktDTlBFc1pVXzluMTZLbTNkOWF0VHBXVDkzSVNUcE52RmthQm5FV1ZPRXYxRDNoX20tR0VHRTF4SDJKWDFnb2x3d2o2cUVCdHNXWTdtc1I3UjJj?oc=5",
+   "related": []
+  },
+  {
+   "id": "c7e3e4840b2c",
+   "score": 9.05,
+   "nsrc": 1,
+   "published": "2026-12-18T19:09:37Z",
+   "source": "Bloomberg",
+   "title_en": "Copper Heads for Weekly Advance as AI Trade Spurs Profit-Taking",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "commodities",
     "stocks"
    ],
-   "tickers": [],
-   "link": "https://www.cnbc.com/investingclub/2026/12/18/bank-stocks-show-signs-of-life-after-a-bruising-sell-off-what-happened-and-whats-next.html",
+   "tickers": [
+    "COMEX:HG1!"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSnZkdjhlZ1lFZXoyLWVLNDhjaW9acF85d2JnOGVQRGVqTG1fdHdyM3JnT2lCUVh6TWVidUJCdVo0TGJlUHZ2dWJoNzNIYmRyOUJkcEJCR0tCTXNrX2tiRkpZNkdiaTB3dndFWVVrSC0zTklMU1dyZjlmQUF0ZktpN0tEdWJnX0JPaGVoZk5RV0ZVZUJpQ2pEaEQ4dFB1cDVuYklrVjZVTnRCelRKSUJQYV9MUm8?oc=5",
    "related": []
   },
   {
    "id": "09d31c693d95",
-   "score": 9.45,
+   "score": 9.03,
    "nsrc": 1,
    "published": "2026-12-18T19:00:00Z",
    "source": "WSJ",
@@ -430,8 +825,137 @@
    "related": []
   },
   {
+   "id": "aba66ee3e87e",
+   "score": 9.03,
+   "nsrc": 1,
+   "published": "2026-12-18T19:00:09Z",
+   "source": "Bloomberg",
+   "title_en": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
+   "summary_en": "",
+   "title_ja": "バイナンスで発生した過去最大の63億ドルの資金流出事件の背後に潜む謎の企業",
+   "cats": [
+    "crypto"
+   ],
+   "tickers": [
+    "BINANCE:BNBUSDT"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXYzOXNYNWxrdUZ3bWpIa3FBSVBkdDhxWm9CbDQwbnZjd2JkY3J2eWtub1NfV2lZcDdCOUUzMmxReWFHS3FlTlhjTzRXTHNwMmR5a3oySWlqaEM4LUZvN1hTZUZ3U2MyQ2stcnVVZGZXM2pzU3ZiYzd1bGFVSWFScnAwMElvUTJWeVpRamoya3M5ekhabFBNTUpzWjFCemZILTNEVlh2M1BaOGI1U3N6QzBR?oc=5",
+   "related": []
+  },
+  {
+   "id": "d59eb722e202",
+   "score": 9.01,
+   "nsrc": 4,
+   "published": "2026-12-18T09:09:16Z",
+   "source": "Reuters",
+   "title_en": "Crypto ETFs could struggle for inflows in 2027 as encryption risks loom, Citi says",
+   "summary_en": "",
+   "title_ja": "シティによると、暗号資産関連のETFは、暗号化リスクが懸念される中、2027年には資金流入の伸び悩みが見込まれるという",
+   "cats": [
+    "etf",
+    "crypto",
+    "funds"
+   ],
+   "tickers": [
+    "NYSE:C"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSzJlT2lmUTR2bkZMcUxhV0RpNHJNZHpVblJpVTVBM0RYZGsteml5dmJ0U3o1LW5fUkV0WUpxYVEtVHY4MnNFaGU0UmZoWlNnRF9aQ3Bsc1p6bzR2czBmX2pfWVpjeDZmUDM2QUNXRFRmbHZfdWt1eWkxM25QbzI0Q3FDOXJCWVZVenRMczNpb2E5X3I5REhDYzlGbzdlTDZlajVPUXk1SVFDbU92cHhnSEFxSzcyamFZclRnbWRBbkxKUQ?oc=5",
+   "related": [
+    {
+     "source": "PYMNTS.com",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUEs1Mm50NU5jUmdfVEo0YjBtYUFSVVRJR2Q4bS1ma214QjEwekhhalRwWklxOHBLemxNdDN3MlVVaEx3bUpYM2djck5Dd0hfVXN2NEtUbElneUdscFpsSEJFSjRuejY1Xy1vTjJyN1V5bkJWSkxlRU5XWFdOY29QYTVfNDNKYlZueC1pVHYyeDg3ME93Z3BPaHluSkdfcDVObk9pbXA0NFE?oc=5"
+    },
+    {
+     "source": "FinanceFeeds",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54MDZRZEh5MUNWU1pFelZqVk1DdmZMZkhzdjRveUU2MjhST3ZMYjRQNjd0VlUweFdLQkhyckFCdGhWSVFTLXh3ZlJIZy1hOXJXNDA2N2xJWTJtTjVtZ2FzUmtWRHJDX2NKcGdyYQ?oc=5"
+    },
+    {
+     "source": "Free Malaysia Today",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSDJSWXNKbjVxOHhQZE1OcVYxZWxmanRfNGtYY3BWb080YlFUT3NSc3htUVcxcUdTd3F2d0VVR3ZFaHBqN3pRX3owZjF2YmVHbE5wUERSbU80LWdJX255aWVKSzc5aW9sbVlfSzlZaHNFSnh6c1FpRU5RaDFlZmlRQTlEYm5WcE5vX1ctdEYwSWhEQVFVVldDR0FyMFBLVXJ2N2FpakRTbW83MGpLWHFtWnNiQllub0dUalQ0Z0NZWEM2a0dqcnJGbk1wWjVLRmFGSmU4VUo3VEVuQTNM?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "c3d8cc216e2b",
+   "score": 9.0,
+   "nsrc": 5,
+   "published": "2026-12-17T20:01:35Z",
+   "source": "Reuters",
+   "title_en": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "commodities"
+   ],
+   "tickers": [
+    "TVC:USOIL"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+   "related": [
+    {
+     "source": "Global Banking & Finance Review",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxON1QxZXBMWDFoOUp6RVZZbVhDUTdWQ0Vvc2tJS0wxUkk3Y2FvbGtNSzJZb1l6TTQ1WlNZd2ZCMERpdHIzVFZBYTJpS3Q1UERNYUotcGRXVHZRZkZUVTMtSTY4c2dNOE5HV2g1c3BBd1J4VVpaQVZCUlRvd21ZS2VWeldQcUl3eENGQXh3ZTRuRkRRdjMzbUxHa0hHZGdHZw?oc=5"
+    },
+    {
+     "source": "Business Post Nigeria",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWUpDbVNrR0tQM0loM2VjUFlvbkJ3SkN2VU9TLVVrekVTYjB3ZjJneXh1QmtiSFAxMEpSVlZyMkNVZG1jNkFpbEV4VTd4YXZMYV9IWlpBdEUyUElSaUZaYUt0RlR3cWl3YVF4aENmRzNvWGlDbWZqdzlnQ2NqSVd3Z0FRSUtNMEwzVDF4eUxB?oc=5"
+    },
+    {
+     "source": "BusinessToday Malaysia",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTkltY0FQcXVYWExwdnVlNVI0amFfX092WjZlcE01TkhqOFZRalBsMV9MSjBRT3lvOFlGNy0zWWNGMFJfUlhhWHBjZVRYeWZtbUV1bG96dTBxTWpfRGQxV0Nkalg2LTFRN1drTlJ2LTNPWk9fbjlOeE1SRmdWTUg5bXlfUEptcUN2Q2lDcEJVeU14d1hXaXQxT1FkOUJPWlhDZjNvREtCVE1TRUY5Rk0wLURKcw?oc=5"
+    },
+    {
+     "source": "GV Wire",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdkFMVFVwTEJOd1Z2ckJoYkg3blp0X05xYWFodFI5N1pjbHUtVXR2X3l3aVRuSUNqSFhXUG1tV2JuV2xfN0RzRWcxSWlILW5PZW1mM2pUdlpGRi11eXFqZ2dETXpTcEloaXJjc3NEUjlFZUt2cmVOaGU1SUNCSHlHLWdtRzhqd2xqdHRCajlrY0diaG1KdU5YenE2Sm41WmVBeWpha1dOalVIUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "db651a19fc92",
+   "score": 9.0,
+   "nsrc": 2,
+   "published": "2026-12-18T13:34:39Z",
+   "source": "Reuters",
+   "title_en": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "commodities",
+    "stocks",
+    "sectors"
+   ],
+   "tickers": [
+    "TVC:USOIL"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjloblotR184U1RHSWc4QWpZdW9IcmdrbTBTRXpQbmtoT29hazZZLTFuLUdUMVZOMWN4ZFlFbFZJV2pLYjZsMWJSV3ZUY3lrVFNSR1hsd2JVTFZtVjJzNEg3V3EtMGk5OU9qTmhMRGFJWGNscXNsSzhadGRpU1haNHhoTm40bVdMNjBfdVZKZTRBcXdQVXh4UW1RUnhFWEJldWY5X3FiZXNiRWR2YUZpd19sd21LY0dPdjA0?oc=5",
+   "related": [
+    {
+     "source": "Zawya",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWjV0eE9Id0h6QW5aeHZVVTlicDhMQ1JwbGJvbGlHMjY1UXYwRC1QMlpEbkU2TTJPTzRhUEZBdlFWLU0wLWtBdTk2X3JaWFpUSC1ZRUdyUTRLdFpxc2xGSGQxYkRTbjMxU2V4UWl6VEM3Tm9CbmZNNXFGcUw5UXhRMkpRb1I0T3pSdUt5OWZRNF9NdVlwN05EUlBfYmJyNkowOVNhVkUxOWZsNHE4TExsMlhnWDVSekFPQXJJcUc4LTZWQnZ6RnVROGlmZ3V4T1Z4R0E?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "03327a64a49f",
+   "score": 8.99,
+   "nsrc": 1,
+   "published": "2026-12-18T18:45:28Z",
+   "source": "Bloomberg",
+   "title_en": "Popular Treasuries Trade Targets 10-Year Yields Falling Below 4%",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "bonds"
+   ],
+   "tickers": [
+    "TVC:US10Y"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0xmTzIxSzMtZnM5cENBcEpyWmhIN1lNQllLRWlJSFN5X0hSQzZWdG43YUJuX0lsb0ZIazl1OHhSMmRCRVdqQTJjTkhwVEhfVW8xVnpqVVhCdWFJd0JybTZ4YnVKM3F0bWhQbFBkSmppSlJ4LWhjb1UtU0xwaTRHZ2podG4tRWhJem1QcGNseTdrLTZkOUpRdTFUX2JOZmF6VHUyQWtOUnFfa3VSNE5sTFhRZHU?oc=5",
+   "related": []
+  },
+  {
    "id": "451fb341758a",
-   "score": 9.41,
+   "score": 8.98,
    "nsrc": 2,
    "published": "2026-12-18T09:45:00Z",
    "source": "WSJ",
@@ -458,24 +982,35 @@
    ]
   },
   {
-   "id": "fd06bf6a22f7",
-   "score": 9.39,
-   "nsrc": 1,
-   "published": "2026-12-18T18:38:32Z",
-   "source": "CNBC",
-   "title_en": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-   "summary_en": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
-   "title_ja": "ルトニック氏の上院公聴会を受け、商務省がメガスピード・インドネシアおよびその他数十の事業体をブラックリストに登録",
-   "cats": [],
-   "tickers": [
-    "NASDAQ:NVDA"
+   "id": "2a04ab59102b",
+   "score": 8.97,
+   "nsrc": 2,
+   "published": "2026-12-18T09:38:35Z",
+   "source": "Financial Times",
+   "title_en": "Bank of Japan raises rates amid inflation pressure and yen weakness",
+   "summary_en": "Policy rates at 1.5% mark a 31-year high following Friday’s move",
+   "title_ja": "インフレ圧力と円安を背景に、日本銀行が利上げを実施",
+   "cats": [
+    "forex"
    ],
-   "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-   "related": []
+   "tickers": [
+    "FX_IDC:USDJPY"
+   ],
+   "link": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
+   "related": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5"
+    },
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5"
+    }
+   ]
   },
   {
    "id": "9fe9376bbf39",
-   "score": 9.39,
+   "score": 8.96,
    "nsrc": 1,
    "published": "2026-12-18T18:37:00Z",
    "source": "MarketWatch",
@@ -488,24 +1023,24 @@
    "related": []
   },
   {
-   "id": "8547f165dde9",
-   "score": 9.36,
+   "id": "1359d1dc7351",
+   "score": 8.96,
    "nsrc": 1,
-   "published": "2026-12-18T18:25:00Z",
-   "source": "CNBC",
-   "title_en": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-   "summary_en": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout.",
+   "published": "2026-12-18T18:34:38Z",
+   "source": "Financial Times",
+   "title_en": "Robinhood users trading with Grok AI can opt out of human controls",
+   "summary_en": "Retail-focused brokerages are competing to make AI available to traders",
    "title_ja": "",
    "cats": [],
    "tickers": [
-    "NASDAQ:MU"
+    "NASDAQ:HOOD"
    ],
-   "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+   "link": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
    "related": []
   },
   {
    "id": "6d12f277f0b8",
-   "score": 9.36,
+   "score": 8.93,
    "nsrc": 1,
    "published": "2026-12-18T18:25:00Z",
    "source": "MarketWatch",
@@ -520,22 +1055,8 @@
    "related": []
   },
   {
-   "id": "984fffd70b5e",
-   "score": 9.35,
-   "nsrc": 1,
-   "published": "2026-12-18T18:22:31Z",
-   "source": "Reuters",
-   "title_en": "Iran's economy is under siege, but resisting collapse",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5",
-   "related": []
-  },
-  {
    "id": "93623316bca9",
-   "score": 9.35,
+   "score": 8.93,
    "nsrc": 1,
    "published": "2026-12-18T18:24:00Z",
    "source": "MarketWatch",
@@ -548,26 +1069,22 @@
    "related": []
   },
   {
-   "id": "4cba7342f3a7",
-   "score": 9.35,
+   "id": "984fffd70b5e",
+   "score": 8.92,
    "nsrc": 1,
-   "published": "2026-12-18T18:22:14Z",
-   "source": "Bloomberg",
-   "title_en": "Bitcoin Paper Losses Top $400 Billion After Painful Rout",
+   "published": "2026-12-18T18:22:31Z",
+   "source": "Reuters",
+   "title_en": "Iran's economy is under siege, but resisting collapse",
    "summary_en": "",
-   "title_ja": "激しい暴落を受け、ビットコインの帳簿上の損失が4,000億ドルを突破",
-   "cats": [
-    "crypto"
-   ],
-   "tickers": [
-    "BITSTAMP:BTCUSD"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVExVU051Q1d2TTFOelBfV05RUVI1YkNnNlpaNlpOV25CRVMtaHQwOUU1ZWZtVFo0SU9NUG5nNmJ1U2RhSG5kUlZVeXBMLTktZTF3UjgzQVpSZ2xjRWxOTUZiZ3l0dFQ1UTJReGE1RkhaQ0RocG80dmhCTnFVTzFGRGR5ZVRIUXJMaGdiYzE4aTIzSTdKaGE2Y0E1WUlXNEplNXVEUGl1SDh5Zw?oc=5",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5",
    "related": []
   },
   {
    "id": "065fdbf4206b",
-   "score": 9.34,
+   "score": 8.91,
    "nsrc": 2,
    "published": "2026-12-18T09:19:00Z",
    "source": "WSJ",
@@ -589,7 +1106,7 @@
   },
   {
    "id": "41a984d34000",
-   "score": 9.34,
+   "score": 8.91,
    "nsrc": 1,
    "published": "2026-12-18T18:18:00Z",
    "source": "MarketWatch",
@@ -603,7 +1120,7 @@
   },
   {
    "id": "26fe1100f2f5",
-   "score": 9.33,
+   "score": 8.9,
    "nsrc": 2,
    "published": "2026-12-18T09:16:00Z",
    "source": "WSJ",
@@ -628,7 +1145,7 @@
   },
   {
    "id": "5638d8eccab0",
-   "score": 9.33,
+   "score": 8.9,
    "nsrc": 1,
    "published": "2026-12-18T18:14:00Z",
    "source": "MarketWatch",
@@ -651,13 +1168,13 @@
   },
   {
    "id": "8bffc7ab64dd",
-   "score": 9.33,
+   "score": 8.9,
    "nsrc": 1,
    "published": "2026-12-18T18:15:23Z",
    "source": "CNBC",
    "title_en": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
    "summary_en": "Financials have gone nowhere for a year. Pollyanna would see that glass as half full.",
-   "title_ja": "",
+   "title_ja": "銀行株は景気後退を織り込みつつあるようで、利益が見込める取引の好機が訪れようとしている",
    "cats": [
     "sectors",
     "stocks"
@@ -667,8 +1184,38 @@
    "related": []
   },
   {
+   "id": "e979c99370fe",
+   "score": 8.89,
+   "nsrc": 1,
+   "published": "2026-12-18T18:11:49Z",
+   "source": "Reuters",
+   "title_en": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmJPTjIxWmU2dDI3VzJOV2JURGM1TzZmdWJJVnZPZ1NMWWwxaGYzZm9sb3dDbHNHdTZHTWhhbXpYZmpFVHRMN0lsMXZxTWNRYUQ5NTYwNjdnSlNlOVo0cHBFMjNrNkt5bnQxZDZIbl9JUzFwSjE5NU1lWkJaSWJ1VE9sdmZ1aGZYVUtJNUFHaElrenFITDE1Y0VaeWE3UlBWb0F4Uncta2FXSkQ3RlNDYjdSRTl2MV9ScEQ1WVg2eVJSQ1R3ZjMwUA?oc=5",
+   "related": []
+  },
+  {
+   "id": "2bdbba3fcfb3",
+   "score": 8.88,
+   "nsrc": 1,
+   "published": "2026-12-18T18:07:04Z",
+   "source": "Bloomberg",
+   "title_en": "CFTC Prediction Market Plan Stirs Alarm in Derivatives Industry",
+   "summary_en": "",
+   "title_ja": "CFTCの予測市場計画がデリバティブ業界に警戒感を引き起こしている",
+   "cats": [
+    "options"
+   ],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc2czNDJkbGwtUFpGcFpDYjdiTEZXRG5DdFlKdzBtVzZ5bEJVSFRiWVNacGpDV1NLalI3UW9YS2FDQU5QaW5xVWh5cjNGcC03SmZPTXQ2cjl3emw0TFZlV1B6bXZINEl1SU1MUy1rR3p2SFJTUWNSR3lkNXF0RkhDMWdxcWxSRENrOXFEMU43c1p6MUdaaWc0aEUwMXY4S2tXd0tDdW5wSkdqWWhXZlNNeFQ3cGg?oc=5",
+   "related": []
+  },
+  {
    "id": "57cde4d35667",
-   "score": 9.3,
+   "score": 8.87,
    "nsrc": 2,
    "published": "2026-12-18T09:03:51Z",
    "source": "Financial Times",
@@ -690,26 +1237,24 @@
    ]
   },
   {
-   "id": "311fba318b84",
-   "score": 9.27,
+   "id": "9e919978698d",
+   "score": 8.45,
    "nsrc": 1,
-   "published": "2026-12-18T17:52:58Z",
-   "source": "Bloomberg",
-   "title_en": "Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop",
+   "published": "2026-12-18T21:31:21Z",
+   "source": "Cointelegraph",
+   "title_en": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
    "summary_en": "",
-   "title_ja": "トレーダーたちがさらなる下落に備える中、ビットコインは4万5000ドル付近で苦戦している",
+   "title_ja": "",
    "cats": [
     "crypto"
    ],
-   "tickers": [
-    "BITSTAMP:BTCUSD"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdmw5eXV6LWFkdk1ZZTdYaEVVQVh6akpfdE92RGliMk55ancwMUl1b25TOFRLckpMdS1MRFFVR0hkejZnU2l1R2htcUl6R0VWOUVRME9kNjBTd3UwMGFVT1h0NEY3dkdsQmZlREl1S1phYmdwbkdzQTUzM3d4bHhGY0k1blhKU3c2dV8zUmVKOEkzSGJWUDdDeHcxNWkxbWthZ1BWYmcwLUQtVzFVdGlxdlBHSUQ?oc=5",
+   "tickers": [],
+   "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "related": []
   },
   {
    "id": "63630998fc38",
-   "score": 9.27,
+   "score": 8.84,
    "nsrc": 2,
    "published": "2026-12-18T18:39:00Z",
    "source": "Business Insider",
@@ -729,559 +1274,27 @@
    ]
   },
   {
-   "id": "7af6074adf8c",
-   "score": 9.26,
+   "id": "730d6246f04c",
+   "score": 7.86,
    "nsrc": 1,
-   "published": "2026-12-18T17:50:02Z",
-   "source": "Bloomberg",
-   "title_en": "Czechs Fear JPMorgan Upgrade Would Backfire and Spur Bond Losses",
+   "published": "2026-12-18T17:59:34Z",
+   "source": "Business Insider",
+   "title_en": "2x Long VIX Futures ETF (UVIX) ETF Price and Holdings",
    "summary_en": "",
    "title_ja": "",
    "cats": [
-    "bonds"
+    "options",
+    "etf"
    ],
    "tickers": [
-    "NYSE:JPM"
+    "TVC:VIX"
    ],
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPajJZaDRDTjRhT2FrNU9iQVZsZzdhNEJFMzlnQVF6TGlPTGI5ZkJKaWE4TnhYckdJckk0NTNLNVJWOXFDZXdBZnJGT0VyWmhSZzRWb2JqQVVNWnR5MWNVSzJzSy1xSk91Y2FUR2MtZjBXc29mb1dZNy16bGt0SURlVFNTcGZNYmczYTJPdnpoVUpnLUh3TDBqbmFuRURKc2V5NTR1Tm5NSTRqUGVQVV80TWkwREpFZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tZkw2MmtrTUdvWWhpOXNScmU0Q2lMUm9ENFlvdk9ZckhrOFpocGtGNzRnZFJraEt5dkthWDBMV1o2T0lXTXh4QXRuMTBjQUxNdGFZSVBoM256Y2V5X0E?oc=5",
    "related": []
-  },
-  {
-   "id": "f6160a0381dd",
-   "score": 9.26,
-   "nsrc": 1,
-   "published": "2026-12-18T17:50:23Z",
-   "source": "CNBC",
-   "title_en": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
-   "summary_en": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a…",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [
-    "NYSE:DIS"
-   ],
-   "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
-   "related": []
-  },
-  {
-   "id": "d23aea6e604d",
-   "score": 9.26,
-   "nsrc": 1,
-   "published": "2026-12-18T17:51:00Z",
-   "source": "MarketWatch",
-   "title_en": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
-   "summary_en": "Bonds have shined since the stock market has tumbled from its early October high",
-   "title_ja": "市場が混乱しても、なぜ従来の60/40ポートフォリオは依然としてその役割を果たしているのか",
-   "cats": [
-    "bonds",
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
-   "id": "02a6f6249c0e",
-   "score": 9.26,
-   "nsrc": 1,
-   "published": "2026-12-18T17:49:00Z",
-   "source": "WSJ",
-   "title_en": "U.S. Growth Forecast Looks Rosier, CBO Says",
-   "summary_en": "The Congressional Budget Office said Friday that consumer spending and the AI build-out will keep boosting…",
-   "title_ja": "",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_markets_main",
-   "related": []
-  },
-  {
-   "id": "cbc6090235b1",
-   "score": 9.25,
-   "nsrc": 1,
-   "published": "2026-12-18T17:46:42Z",
-   "source": "Financial Times",
-   "title_en": "Germany’s MTU considers counter-offer for UK aerospace group Melrose",
-   "summary_en": "Group approaches FTSE 100 company as it threatens to gatecrash £8.8bn takeover by Bain and Advent",
-   "title_ja": "",
-   "cats": [
-    "private",
-    "world"
-   ],
-   "tickers": [
-    "LSE:MRO",
-    "TVC:UKX"
-   ],
-   "link": "https://www.ft.com/content/666cbe51-a150-4f6d-ba28-e54ff9235e17?syn-25a6b1a6=1",
-   "related": []
-  },
-  {
-   "id": "2026aa48bd89",
-   "score": 9.24,
-   "nsrc": 1,
-   "published": "2026-12-18T17:44:00Z",
-   "source": "MarketWatch",
-   "title_en": "Here’s the setup for tech stocks to rally through the end of the year",
-   "summary_en": "Also in Weekend Reads: IRA rules, tumbling bitcoin and gold, and advice from the Moneyist.",
-   "title_ja": "",
-   "cats": [
-    "crypto",
-    "sectors",
-    "commodities",
-    "stocks"
-   ],
-   "tickers": [
-    "BITSTAMP:BTCUSD",
-    "TVC:GOLD"
-   ],
-   "link": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
-   "id": "8edf0e1612ad",
-   "score": 9.21,
-   "nsrc": 2,
-   "published": "2026-12-18T18:18:36Z",
-   "source": "Bloomberg",
-   "title_en": "Pfizer-Backed Oncology Drugmaker Artios Pharma Files for US IPO",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "private",
-    "sectors",
-    "stocks"
-   ],
-   "tickers": [
-    "NYSE:PFE"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSEZOVkhUX0pkQlhpZHhnb1g4SjFJX2RkY3NSUlRRaXR1dGtuclhsX3VsM1c4MHpLbnkzbWw5ZVA2TVcyOHJLS0JXalJpVUZJWnpOSGxVS2ZMZ1UxVzlyTTA4cENLRlA3NnIzNWdxZFU4VnBMcUl0OEdreUd5Z0xMaWdSZ0tTRGNscmYyekdOdHBaUGlSVjJZUXdTazFObjFBUVJCZzVvSnZhVzhLSUdGRDBlS2k?oc=5",
-   "related": [
-    {
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2FBWVRYWUlBeWpYOEpCbThEV3hfZHA3TzVLQzRua2dnb05JcW1QVTdicHdCQWctRndQTUNibTF1SHZOSHFKQld4TG1hWEVFam96SnJwTGE0R29pVHJPVXBMb2draVhjTmNsQV9Ia3h4SjZLajJkeXhTQlVTR2hPU3V3ZlVhd3NrSFNZOFpLUW85a3BKdjRvc1BKc3JfYVhzTmJORTBxVWpYMmJiYmJTbXhtQXBEWFB5NU9yVVFtRVZwV3UyM05tdW40ckI5dzdB?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "8df363309b31",
-   "score": 9.16,
-   "nsrc": 2,
-   "published": "2026-12-18T08:13:33Z",
-   "source": "Reuters",
-   "title_en": "Fuel sales and Grand Theft Auto drive up UK retail sales",
-   "summary_en": "",
-   "title_ja": "燃料の販売と『グランド・セフト・オート』が英国の小売売上高を押し上げる",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM05IMVNKZFE5aG01RUk4dWFBbG5rX3NYdERaNUxOdjFRT2ZQbFdldnh0Sk5mUmpmbGFMWGpmREQ1NjVCRTlWamZyeWhUUmlyNlp2bkJQMzV5eHpEeWM4aVRiOFdFSFpfYkt4UDNWUnB6T1JHcU1QMERtbGhwS3FkNVJOdUNrSEVDRlpOUzJaejNPWGladUtxRV8zRjFoUjk5bDhQeUxJTnJpeXJCQnNzMERGUQ?oc=5",
-   "related": [
-    {
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "id": "9be7faebe893",
-   "score": 9.15,
-   "nsrc": 1,
-   "published": "2026-12-18T17:11:02Z",
-   "source": "CNBC",
-   "title_en": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "summary_en": "The central bank's famous \"dot plot\" faces an uncertain future.",
-   "title_ja": "",
-   "cats": [
-    "bonds",
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-   "related": []
-  },
-  {
-   "id": "50427ab3dd3c",
-   "score": 9.15,
-   "nsrc": 1,
-   "published": "2026-12-18T17:10:23Z",
-   "source": "Reuters",
-   "title_en": "'Dunesday' draws crowds to cinemas for epic box office battle",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORktwX0xDWmUtVmtFSGFPaDB1LXYtSEg5endDY0JURUE3RlRoNjlfUWp6dEFvTlh1aVFjUWExcmhvb0dZU1BhV1BFak9RaWJXZTZ4SVd0Rlk0Z0NRS1Z0aWYxZnUwUmx4ajBsaEQwYzF3ZkFNNVhkREh0WlYyY1RlUEFycVgtT3dTOEFzVzVRS1haQnVvTEdDRVBvWFZ0M0tjcXhDVlFQRVh6b2hRRXlETw?oc=5",
-   "related": []
-  },
-  {
-   "id": "0f4f5900b620",
-   "score": 9.15,
-   "nsrc": 1,
-   "published": "2026-12-18T17:10:31Z",
-   "source": "Reuters",
-   "title_en": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [
-    "NASDAQ:MSFT"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFBRLVIyUTU5LVM5blZGWDUxNWpyUHFSQ3p0bmlMV2FWSFM2aDE4ZUlncjczRDM3dHN5TVhhREtDdnhlWm1vQ3ljcDdpVy1YNkdoWlIwTklReEV4RWx5U1hpclZQOGVTVVZhMTQ4RUoybHhTc2puTEhsZGc0TXdUNjdqYlY0djVnN08zTlJ3enhVV1dZdEt1UW9nendnbGtSSjRtbXZHSkpCR0V3M3gwT2dFOG9pWGlzakp5Yg?oc=5",
-   "related": []
-  },
-  {
-   "id": "27f399f1e7f8",
-   "score": 9.13,
-   "nsrc": 1,
-   "published": "2026-12-18T17:02:45Z",
-   "source": "CNBC",
-   "title_en": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-   "summary_en": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that…",
-   "title_ja": "",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [
-    "NASDAQ:MU"
-   ],
-   "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-   "related": []
-  },
-  {
-   "id": "5714f17da194",
-   "score": 9.12,
-   "nsrc": 3,
-   "published": "2026-12-18T12:28:18Z",
-   "source": "Investing.com",
-   "title_en": "Oil set for weekly gain as tanker attacks heighten supply fears",
-   "summary_en": "",
-   "title_ja": "タンカー襲撃により供給懸念が高まり、原油価格は週間で上昇する見通し",
-   "cats": [
-    "commodities",
-    "stocks"
-   ],
-   "tickers": [
-    "TVC:USOIL"
-   ],
-   "link": "https://www.investing.com/news/commodities-news/oil-steady-after-twoday-rally-as-iran-tanker-attacks-threaten-supply-5094053",
-   "related": [
-    {
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-5094046"
-    },
-    {
-     "source": "The Globe and Mail",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeHhmV1NuRnFTbVdBNlZYX3NENnUydjEyWFNNY2xpMWg1NS1BdnIyRHZBeUU2TkFTZTRYN1JLakcwRTNXWGE0dm1wWmtYZ05Vck1PY2hqbVpSZlFaczF3MGhEd3loZU9jVEpzYTJrMU93MzJuOUJpSUhWSXUyTmpzN1h2dlh0RlpyT2R3dkktWXJtTFZFOWRaS1ZLUDVNVng2QUlidlpCWnVXdExVOWhQN1k5QQ?oc=5"
-    },
-    {
-     "source": "EnergyNow",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYkF0ZDJqLXpNYnd2SUN0LWl0V1A5YXdDSzMwUF9KU0EzZHE1QzZLLXpudkdSSmlmbkpmTlNpS3hDVE40R3lJcllEMEY3WTlsR2hJOGtqY3o3ZnhYdzExX2s4bU9wZ0xjb1ZRazVLT3hQMXBGSFJySlFNNWZCR2tjS0lMemx2Q1NWLVYzSFhhblVmZGZmMVlUSE5vSHQwT1pFRUNYeWV2bXJFdGJtLTQ4RFFLMEJpMVQ2QWV4UFZZWVd5SEMxU0JFbW5QQUsxLVViMVFJ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "962be9a6f2d5",
-   "score": 9.12,
-   "nsrc": 1,
-   "published": "2026-12-18T16:59:15Z",
-   "source": "CNBC",
-   "title_en": "We're buying again in a market still oversold even after Thursday's incredible rally",
-   "summary_en": "We first started putting money to work when the market tipped into oversold on Tuesday.",
-   "title_ja": "",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
-   "related": []
-  },
-  {
-   "id": "15368322b023",
-   "score": 9.11,
-   "nsrc": 1,
-   "published": "2026-12-18T16:57:46Z",
-   "source": "CNBC",
-   "title_en": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-   "summary_en": "Oil prices were mixed on Friday but remained on track for weekly gains of more than 5% as a surge in tanker…",
-   "title_ja": "",
-   "cats": [
-    "commodities"
-   ],
-   "tickers": [
-    "TVC:UKOIL",
-    "TVC:USOIL"
-   ],
-   "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-   "related": []
-  },
-  {
-   "id": "a7f6ada0fd26",
-   "score": 9.11,
-   "nsrc": 1,
-   "published": "2026-12-18T16:55:21Z",
-   "source": "Financial Times",
-   "title_en": "Today in market democratisation: uninhibited Grok day-trading",
-   "summary_en": "Because you’re not worth it",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://www.ft.com/content/b80438e8-2eab-4164-b85b-d9b5fb0b4fa6",
-   "related": []
-  },
-  {
-   "id": "aaff7d3d6052",
-   "score": 9.09,
-   "nsrc": 1,
-   "published": "2026-12-18T16:50:29Z",
-   "source": "Reuters",
-   "title_en": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
-   "related": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "2737976329bb",
-   "score": 9.09,
-   "nsrc": 1,
-   "published": "2026-12-18T16:49:43Z",
-   "source": "Reuters",
-   "title_en": "Yellow Cake and SPUT in talks to create $10 billion uranium fund",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "commodities"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVkwzRUF5SDEtN0Rrbnlselc2UVpqQWVlY042MUxLRDBfQkVqOGdmV040YkVpVXhXeTFZbjU4b3drc3VXLUwtb19WTlFmQnhIUk9WZVFSallRSVpxMGJMWkxFQnplTmJnQ2NnMFlHSFFKZjJacnRiWGpkeVdWdnhHVGdLN3VWOEllZVpYOUUxdGVTbXhidnk4LTZ1LUZKWHFTalRUdTdEZmdVeXYxbElfbFFYLTVPTVU?oc=5",
-   "related": []
-  },
-  {
-   "id": "0e9992c3dc6f",
-   "score": 9.06,
-   "nsrc": 4,
-   "published": "2026-12-17T21:09:00Z",
-   "source": "WSJ",
-   "title_en": "Tech Stocks Surge",
-   "summary_en": "Plus, Nvidia jumps while oil advances.",
-   "title_ja": "ハイテク株が急騰",
-   "cats": [
-    "stocks",
-    "sectors",
-    "commodities",
-    "bonds"
-   ],
-   "tickers": [
-    "NASDAQ:NVDA",
-    "TVC:USOIL"
-   ],
-   "link": "https://www.wsj.com/finance/stocks/tech-stocks-surge-5a3528f9?mod=rss_markets_main",
-   "related": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5"
-    },
-    {
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORlVJd293Z3lDb3lMb0NJajAtaWxYNG1FLXk1Ukd3Y1o0aEtVWkg0bm93R0MxTE85aktfX1F4cGs5XzViR0c4VFVlUWdBZndDQzQ0SDdpZjRZZ1NFOUw1ZW9XYjRSMTNHcnRBQTFDdkFJbnJWeE93OTJ1c0RpLVhQekRzMzc2OUVPUlNjNjJSR3FKQ0ZxZFYybHJ5UzdKSzBraGxIVUVUcGFDalZXQjdneUl6ZlV0QQ?oc=5"
-    },
-    {
-     "source": "Livemint",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZzY1MzlqVTA0NDFNS1VyeWdSVEFhNG1kNWFQWkFOYTY5b0oyaDNaLWczcVlNZnJUb0VKa2lENVlUcDU3b1l6OHBEZTNpX1JHZjlzcUtSMy1uRzlxT0RRejBjdk1ZaHZRYm1pNlNyYnFsSmFUYlRLdUJZcGFiX1VQLXZPLTFNUFVkRlU0MlA1Z08yb1lfbnhGWFJSdG91OTRaaFdOTnVjRWg5Nm1xR1HSAbMBQVVfeXFMUFVCUkYzTVdpajNGR1RkcUZ3VnBYSGNvSk1oSVJkTldkTnlzRlZ2Smk4NHRnOEFyZVF5QXY4SnM1czhKR2JUTFloMGx3UlhzOTlYQlM0aGpOemlndHZlWWt6YVBmcHU3VkJLTTlXVDdEQ1kyMG1pY1FhV2dpcDhyVFJVZnNkM1RoczBBY2g5WW5XS0wzbDRaQkVGRlE4bVRiVVp1aHVuVHRKMW1OUTU0aTZuMFk?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "6fffdeb61126",
-   "score": 9.06,
-   "nsrc": 1,
-   "published": "2026-12-18T16:36:29Z",
-   "source": "Reuters",
-   "title_en": "EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "sectors"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQjdEODdsME54c1ZFTWpIZnZTRGg0OFM1bTZfczYzN1JNQ2xpOXRWVlQ5REFOOTV1b2tqeW5kMFVIcWdZUkJfdWU3THNQal9MODZ6S0JkMVlKQmxXM2wybmhlTWZGdHNYQVNSWFBJc2pmdENGVl9McHhkWk1BaVQ5S2pxRGlBZldmZWsxWU5FcTJoSW5lQy04OGxHcnZHemdjVUk1SlE1QmRRUG9XRXo3MFY2Zw?oc=5",
-   "related": []
-  },
-  {
-   "id": "d4f4c39d41b6",
-   "score": 9.06,
-   "nsrc": 1,
-   "published": "2026-12-18T16:38:34Z",
-   "source": "Reuters",
-   "title_en": "Nike faces uphill battle in China to regain appeal in shifting sportswear market",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [
-    "NYSE:NKE"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSzZqWF9UU1JwUUM1R05hYWowTERJX2Q3WjFyS2pUdmkzMHB3aS1NRnViUXMxRFo5MnZXMmlRVUdyY0ZDVEFOdFpOSmx2cGEwUkc0Sl9KUVFOSm5fTlljQ1U1bTh4a1VMZEc5SzBzeFFQcy0zM2JKYlhPMklfUnVKOGlEWldVcFgtQmNlTlVVN29YWUY1ajdiVUt1ZXphSWV2clFhaHM0Qi10cVUyZFBNd0FKYVlvY25XeFhJT2QwV0o5bjlaVm4xaXFjZmU?oc=5",
-   "related": []
-  },
-  {
-   "id": "9e6b766135e7",
-   "score": 9.05,
-   "nsrc": 1,
-   "published": "2026-12-18T16:33:31Z",
-   "source": "Reuters",
-   "title_en": "India coal mine rescue resumes despite deadly gases, death toll hits 42",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5",
-   "related": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM1RHcEk2bHdrRUYtc2RQQXYza1RnSVRxVl9KX2dteEI4YVF6Ry1yUGhTZmZ6THBhYnpKTHhMSjBfcktIOFJtMWNvMG4wX1JmQW1XMDZrdFFmVnFEakRNaXB1elU1RHI5NmhpbVZYeVFtREFSMU5aQW5fS2lzZmFhQzc1c211b2s3VFplT2pMR0RHdzQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "7a98061cd206",
-   "score": 9.04,
-   "nsrc": 2,
-   "published": "2026-12-18T17:15:57Z",
-   "source": "Investing.com",
-   "title_en": "Germany stocks higher at close of trade; DAX up 1.21%",
-   "summary_en": "",
-   "title_ja": "ドイツ株式市場は引けにかけて上昇、DAXは1.21％高で取引を終えた",
-   "cats": [
-    "world",
-    "stocks"
-   ],
-   "tickers": [
-    "XETR:DAX"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR0NOUFlBLTNWYXlqS19mUndqZ2xnRkRBUURjQW5qX01jLU95QTlKNkpDZzVkdmxiMXZYMjQ2YlZWbGlRT0NWM0NNQlEtR2ttWW90eURrOERxcmdvN2dlckVhZkQyVGFSRlN3c3RHLU5aRkpLajd2TzB3R3FORTBHWFdmajNRWUI1eVJwN1MzSmdudzUzSnd5eU1jZTh3eU13SVN4N2FmMmpDTEU?oc=5",
-   "related": [
-    {
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-088-5095418"
-    },
-    {
-     "source": "Investing.com UK",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNHdWME5rTkhHOWw2bWhUSk5IbmU5Vkg1MlNUa0YxZ0tBOTNDckhwTFBzaWloTUJsdDZyVUgwOUFSNV9vanhBQTdfaGJYUW5zekZYcXpNdXdjMkZUNkVkLU5kOEdOcVRLQWJKSDdxWTlHa01FODRfNEhMZmhsdnB4eHBxNTZVT3U1UEhCVWtEcEFIdEx6cFVycm9lZlZDUGZWdWRQZGMzVWJlZw?oc=5"
-    },
-    {
-     "source": "Investing.com",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVExmV3hlcnVBVEVZZDJVNXp0bUwzN0pOZVdMenBZUU9ldUZYNXNSQXAwUk83X09Ib0NUNmtLNEY0OVNoeGhUSVJneDZuMzA2azN3NkZxQmd5WGRWeHYzTWxrQlM1NzdJRkFXTjBvN0VGLW1sYUtyWHRwMlhzSFJVbjFKLXItc2NWNG9fQXpCeHNQY2xRbEM0OFhIeTBWYU1yaE5iSnQ4cGdlNG8?oc=5"
-    },
-    {
-     "source": "Investing.com UK",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQmtFY2ZPTFk2YzEyaUxUanpwUGYxQ1JaZXlSRlVUTl9BLTk1T1hQSHFta2ZONGxGeXJDM1VGVnB5aWJnU1dDMlZmWXdqLTF4cmdOLU43bDRLRUhIb0RxSE8wMkJfdFRlTXFUWHdBb0paZjVMYTlwOUlmN0VjQl9yMFBsOGpabTV3QU1QZzZTQnRTbGxxVmo5TWs5SE5vSUJyVE9YX2lpbDR3dw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "93be7e5f2136",
-   "score": 9.02,
-   "nsrc": 1,
-   "published": "2026-12-18T16:23:34Z",
-   "source": "Reuters",
-   "title_en": "US consumer sentiment improves in December, but inflation concerns remain",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQlU1ZHQxdExLMkdmcmhpam5GZWYxU3hEZ0x4YWE0SFF3aTJ2VFBpOF9NazVHWU11N2N5TFJZYlNLcmFYS3Y1TWs5cEZxSUFJMlBXbkVHQUx0cGsyckl5NkxGbzFWaVlhWnRoWDRsTlZVeThHV2gwaEdxaEpkTjd6SVFmU2FUOUE2bmdWNQ?oc=5",
-   "related": []
-  },
-  {
-   "id": "018b13312c8e",
-   "score": 9.01,
-   "nsrc": 1,
-   "published": "2026-12-18T16:18:40Z",
-   "source": "Reuters",
-   "title_en": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [
-    "NASDAQ:NVDA"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5",
-   "related": []
-  },
-  {
-   "id": "2a51e00474d3",
-   "score": 9.0,
-   "nsrc": 1,
-   "published": "2026-12-18T16:15:02Z",
-   "source": "Reuters",
-   "title_en": "ECB policymakers sparred over higher inflation projections, sources say",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "bonds"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUNKSjhwMnJFaHltcTNuc2NERmE4YXR0RDkwN0ZZZTlSeDFQcXZSR1RVeGpyOE1wa2pmUjk2ZENfMzZ3anlPYzdHWnZQRm5qRGtwUHBueXc3aTg3TlI0QkQ2SVlUeFNQeUFENzltbmJZcjNxaEVzUGFzWWZpRUVYbjRiamhicVJWa1JBZEhaODhvc3BTV1RraHJLYTQ1NmN5SEc1SXc0RThnZmxvSjNaVzdIanZwOE1SVlBRVVdoaTk?oc=5",
-   "related": []
-  },
-  {
-   "id": "bd7758c38468",
-   "score": 9.0,
-   "nsrc": 1,
-   "published": "2026-12-18T16:17:49Z",
-   "source": "Reuters",
-   "title_en": "US funding markets face modest year-end stress, but debt ceiling risks loom",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "bonds"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYXR3RzdZX0ZVeUZJaVU5RlNSbS1nZUFDUmkwMXlfbDVVcjNkMkZqd01CZldpa2RCeWdyVEJ2ZFhpS1VoUlkzMndtNTBZbnBwZDB3aHAwc1czTVp3YXlTb0ZTbF9FUnVCbjIzWmFJWEp6N3htUjRFckp2N1d2MGNQSU9kdnFXeS16UTdBQUEzU1FjMk5SNWExU1Bmd0hhX3VlUnlVaWJLUGpYSVpvZVRmdXFzQmtUNldERjZVdXktRU5vSEtN?oc=5",
-   "related": []
-  },
-  {
-   "id": "d59eb722e202",
-   "score": 8.56,
-   "nsrc": 3,
-   "published": "2026-12-18T09:09:16Z",
-   "source": "Reuters",
-   "title_en": "Crypto ETFs could struggle for inflows in 2027 as encryption risks loom, Citi says",
-   "summary_en": "",
-   "title_ja": "シティによると、暗号資産関連のETFは、暗号化リスクが懸念される中、2027年には資金流入の伸び悩みが見込まれるという",
-   "cats": [
-    "etf",
-    "crypto",
-    "funds"
-   ],
-   "tickers": [
-    "NYSE:C"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSzJlT2lmUTR2bkZMcUxhV0RpNHJNZHpVblJpVTVBM0RYZGsteml5dmJ0U3o1LW5fUkV0WUpxYVEtVHY4MnNFaGU0UmZoWlNnRF9aQ3Bsc1p6bzR2czBmX2pfWVpjeDZmUDM2QUNXRFRmbHZfdWt1eWkxM25QbzI0Q3FDOXJCWVZVenRMczNpb2E5X3I5REhDYzlGbzdlTDZlajVPUXk1SVFDbU92cHhnSEFxSzcyamFZclRnbWRBbkxKUQ?oc=5",
-   "related": [
-    {
-     "source": "FinanceFeeds",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54MDZRZEh5MUNWU1pFelZqVk1DdmZMZkhzdjRveUU2MjhST3ZMYjRQNjd0VlUweFdLQkhyckFCdGhWSVFTLXh3ZlJIZy1hOXJXNDA2N2xJWTJtTjVtZ2FzUmtWRHJDX2NKcGdyYQ?oc=5"
-    },
-    {
-     "source": "Free Malaysia Today",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSDJSWXNKbjVxOHhQZE1OcVYxZWxmanRfNGtYY3BWb080YlFUT3NSc3htUVcxcUdTd3F2d0VVR3ZFaHBqN3pRX3owZjF2YmVHbE5wUERSbU80LWdJX255aWVKSzc5aW9sbVlfSzlZaHNFSnh6c1FpRU5RaDFlZmlRQTlEYm5WcE5vX1ctdEYwSWhEQVFVVldDR0FyMFBLVXJ2N2FpakRTbW83MGpLWHFtWnNiQllub0dUalQ0Z0NZWEM2a0dqcnJGbk1wWjVLRmFGSmU4VUo3VEVuQTNM?oc=5"
-    }
-   ]
   },
   {
    "id": "5ccae8085659",
-   "score": 7.83,
+   "score": 7.4,
    "nsrc": 1,
    "published": "2026-12-18T15:15:23Z",
    "source": "CNBC",
@@ -1296,24 +1309,8 @@
    "related": []
   },
   {
-   "id": "e4da6241e75a",
-   "score": 7.6,
-   "nsrc": 1,
-   "published": "2026-12-18T07:53:00Z",
-   "source": "Bloomberg",
-   "title_en": "El Niño Fuels Surge in Australia Weather Derivatives Trading",
-   "summary_en": "",
-   "title_ja": "エルニーニョ現象がオーストラリアの気象デリバティブ取引の急増を後押し",
-   "cats": [
-    "options"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTGlocVpDS0lwYjZxOUwyWUdhM0ZPbWx2X3VCa0VtcmhtdFNXQTRiZEZobnpkeVJNcWNROUVkbFA5dHFVQ0xrYkR4TFNPSHlTQ1MyQmpzX0VrYl9zQjB4b0NBd2JnaGlNVjc3dkU3QXVqVzdQenRfQUZmejFfcW5WOXpBN1RiMWhoeENsZWp6NDJOTV9VLWNlcDlQMldlbU9GTXYyellQeDRRTndYcGJVQ05IWQ?oc=5",
-   "related": []
-  },
-  {
    "id": "5388daf4cf15",
-   "score": 7.13,
+   "score": 6.7,
    "nsrc": 1,
    "published": "2026-12-18T11:03:17Z",
    "source": "Cointelegraph",
@@ -1326,23 +1323,6 @@
    ],
    "tickers": [],
    "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "related": []
-  },
-  {
-   "id": "82095605ba5e",
-   "score": 6.65,
-   "nsrc": 1,
-   "published": "2026-12-18T14:12:00Z",
-   "source": "Investing.com",
-   "title_en": "Wall Street faces record $7.6T options expiration on ’triple witching’ Friday",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "stocks",
-    "options"
-   ],
-   "tickers": [],
-   "link": "https://www.investing.com/news/stock-market-news/wall-street-faces-record-76t-options-expiration-on-triple-witching-friday-5095165",
    "related": []
   },
   {
@@ -1373,54 +1353,107 @@
    ]
   },
   {
-   "id": "de701f177780",
-   "score": 8.86,
-   "nsrc": 1,
-   "published": "2026-12-18T15:27:00Z",
-   "source": "WSJ",
-   "title_en": "Euro Could Stay Weak vs. Dollar in 2027",
-   "summary_en": "The euro fell against the dollar. The euro looked likely to remain weak against the dollar next year, Danske…",
+   "id": "8edf0e1612ad",
+   "score": 8.79,
+   "nsrc": 2,
+   "published": "2026-12-18T18:18:36Z",
+   "source": "Bloomberg",
+   "title_en": "Pfizer-Backed Oncology Drugmaker Artios Pharma Files for US IPO",
+   "summary_en": "",
    "title_ja": "",
    "cats": [
-    "stocks",
-    "forex"
+    "private",
+    "sectors",
+    "stocks"
    ],
    "tickers": [
-    "FX:EURUSD",
-    "TVC:DXY"
+    "NYSE:PFE"
    ],
-   "link": "https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf?mod=rss_markets_main",
-   "related": []
-  },
-  {
-   "id": "086381aa87de",
-   "score": 8.58,
-   "nsrc": 2,
-   "published": "2026-12-18T04:46:59Z",
-   "source": "Reuters",
-   "title_en": "Yen pares advance, Nikkei futures extend gains slightly after BOJ rate hike",
-   "summary_en": "",
-   "title_ja": "日銀の利上げを受け、円の上昇が鈍化し、日経平均先物は小幅に上昇幅を拡大した",
-   "cats": [
-    "forex",
-    "bonds",
-    "world"
-   ],
-   "tickers": [
-    "FX_IDC:USDJPY",
-    "TVC:NI225"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQU9BLWg5akctcnM2SmwwVURGTkZpWGNVZkJWOUVPZ2JxSmtGY0tyOGVvNFc5WDRKS2hvR0U1T3V5WHh6aElFUzJ0NGJZVDRhNHd5X2dMQUZoT2p0YmZzRU1Za3Y4NmNfdkZDUGFsV2hMSXE2Y212SmxQaU50OXZiTnpGM1FmT0cxT2RWeHJnM0VzdVJBOUIwcVJPMlFwOWJzQWJSQUxLaTZia3o5eVVta0ttZFJHNk5kNEd0blAxcjU?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSEZOVkhUX0pkQlhpZHhnb1g4SjFJX2RkY3NSUlRRaXR1dGtuclhsX3VsM1c4MHpLbnkzbWw5ZVA2TVcyOHJLS0JXalJpVUZJWnpOSGxVS2ZMZ1UxVzlyTTA4cENLRlA3NnIzNWdxZFU4VnBMcUl0OEdreUd5Z0xMaWdSZ0tTRGNscmYyekdOdHBaUGlSVjJZUXdTazFObjFBUVJCZzVvSnZhVzhLSUdGRDBlS2k?oc=5",
    "related": [
     {
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2FBWVRYWUlBeWpYOEpCbThEV3hfZHA3TzVLQzRua2dnb05JcW1QVTdicHdCQWctRndQTUNibTF1SHZOSHFKQld4TG1hWEVFam96SnJwTGE0R29pVHJPVXBMb2draVhjTmNsQV9Ia3h4SjZLajJkeXhTQlVTR2hPU3V3ZlVhd3NrSFNZOFpLUW85a3BKdjRvc1BKc3JfYVhzTmJORTBxVWpYMmJiYmJTbXhtQXBEWFB5NU9yVVFtRVZwV3UyM05tdW40ckI5dzdB?oc=5"
     }
    ]
   },
   {
+   "id": "48c28cbbf837",
+   "score": 8.74,
+   "nsrc": 1,
+   "published": "2026-12-18T17:15:09Z",
+   "source": "Bloomberg",
+   "title_en": "Quebec Asks Banks to Prevent Bond Deal Clashes With US Hyperscalers",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "sectors",
+    "bonds"
+   ],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUktFekZmZEl3YmdWMS1WNkhrekVSX3FKdWtXV09oRHBSSlFlbTdVTkd4by1RNjVfRnlBZHZMa2JnWGU4UTlFWkNocTJVSVBFM0JHZk1qTWZTNHRSdzdhWEFFQ29kc0V5ejJMbk9XY1I4Z2tLZFZONTY1NWp5TWw4YXhOSVB0d1JneERqczF3WWRDaFcwUHlmR1B1ZzFjZVNMVk1mRDBkUWRpX0drRjdpT3dZUmdlcnk5Q1RScTdB?oc=5",
+   "related": []
+  },
+  {
+   "id": "cbc6090235b1",
+   "score": 8.82,
+   "nsrc": 1,
+   "published": "2026-12-18T17:46:42Z",
+   "source": "Financial Times",
+   "title_en": "Germany’s MTU considers counter-offer for UK aerospace group Melrose",
+   "summary_en": "Group approaches FTSE 100 company as it threatens to gatecrash £8.8bn takeover by Bain and Advent",
+   "title_ja": "",
+   "cats": [
+    "private",
+    "world"
+   ],
+   "tickers": [
+    "LSE:MRO",
+    "TVC:UKX"
+   ],
+   "link": "https://www.ft.com/content/666cbe51-a150-4f6d-ba28-e54ff9235e17?syn-25a6b1a6=1",
+   "related": []
+  },
+  {
+   "id": "d3936b7a04db",
+   "score": 8.36,
+   "nsrc": 1,
+   "published": "2026-12-18T21:00:08Z",
+   "source": "Benzinga",
+   "title_en": "Bitcoin ETFs Face First-Ever $7B Annual Outflows: What Is Going On?",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "etf",
+    "crypto",
+    "funds"
+   ],
+   "tickers": [
+    "BITSTAMP:BTCUSD"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUnQ5dzluZ2UwbmJXTjAyVW1BUF9QT3BMZXdibmRaTnRYYlJTWTRzaVlHQ2oyQ21kLURMQ2FuZXBENEIyQWRleXp2cC1Sc3NXMVRzTUd3UVJGc1F3cEZIZDJWSGZSUFVoVjVuUkZFdmo1NEh4LXVWMVdiRnN0NGpiOGQySXBLX3JFNzdSa3k1NDcxaDI0dUtGOXJOVXpZb3VDWG5nOU5RS0lndE01eXd5RGRTcS05clplNFo1TlF0bmNSR1dO?oc=5",
+   "related": []
+  },
+  {
+   "id": "ded171e51abe",
+   "score": 8.32,
+   "nsrc": 1,
+   "published": "2026-12-18T20:46:51Z",
+   "source": "Benzinga",
+   "title_en": "Two More Fed Hikes in 2027? Bond ETFs Reveal Where Investors Are Placing Their Bets",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "bonds",
+    "etf"
+   ],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd25iRUNIZkt0TjdIdVVqZzhnUGwzMU9zRER2dnRfMXpaTHd2dWNtUnljZ1ZCc3NWM0hwTjR3LXRubzBvWWpELXBYUjVWS1d6azJ1TlhQSkJTNEFlQV9jNFZHNC11STVzbXhMWG5adzBjV3QyMHJqTThjaVhkaFNISWhOdTExdVdHYlo5WXpNQ3Z0QnFfajlOMEc0Y2NFaUJkYkU3eDNvd3dKWEFrZmFUTkdsUlRQZU94bWF6aFJDb2RlRFR3VVNLd2VxV3RGQQ?oc=5",
+   "related": []
+  },
+  {
    "id": "6202e76b493c",
-   "score": 8.65,
+   "score": 8.22,
    "nsrc": 2,
    "published": "2026-12-18T14:54:45Z",
    "source": "Seeking Alpha",
@@ -1444,146 +1477,39 @@
    ]
   },
   {
-   "id": "f9e3dcc592e2",
-   "score": 8.3,
+   "id": "aa9a8cd8e870",
+   "score": 8.31,
    "nsrc": 1,
-   "published": "2026-12-18T18:03:50Z",
-   "source": "Business Insider",
-   "title_en": "US Treasury 30 Year Bond ETF (UTHY) ETF Price and Holdings",
+   "published": "2026-12-18T20:42:03Z",
+   "source": "Cointelegraph",
+   "title_en": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
    "summary_en": "",
    "title_ja": "",
    "cats": [
-    "bonds",
-    "etf"
-   ],
-   "tickers": [
-    "TVC:US10Y"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMHFuai1ZN09FME1hUkxSSUFlMHZ3Y0MxMDJ5SFlRZERLZnJhYngtMkFQVFJsUE8xN0NhWG9wbjdhdTBxanVHa2pqak9hWlhqeVJHbkYwMFM4cmRWcHVaQ2NiUjJubXRwQTMtZ1lYWklnNEp1b2h6eTNRc1E4S3h4MTVocGE5OTJZSGNSc0dIaHoyZk5r?oc=5",
-   "related": [
-    {
-     "source": "Business Insider",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOXYxcmoxMy1FemxCUU1XOFVUbTBnX1pmWGc1NUQ1b3diSE9OZnY1eEJoXzU0cXVnM0d2Qk1VZEh4eE5pNjU4SnVGQjMyd2huclg0cXg0UFowOWZMUU5iS1Jnd2JGVExDSnFXNzJ4eDFlWmROUUtqNWd5Y1VLbnlfN0QtZ3l1OFZqdE5PMDNFbFBRU3JHSzN6SEVEc2J0ck1EYWVaWlJGemQ5VkFMNGFUUkRCaWV4cFhZWldvbGwyRmQ1WmFYWllR?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "333c08374fa8",
-   "score": 8.13,
-   "nsrc": 1,
-   "published": "2026-12-18T17:02:02Z",
-   "source": "Benzinga",
-   "title_en": "AI Chip Rally Has a New Driver: Why Micron’s Pricing Power Matters for Semiconductor and Memory ETFs",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "sectors",
-    "etf",
-    "stocks"
-   ],
-   "tickers": [
-    "NASDAQ:MU"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUk1ydFpPd2ZhR1QxSGdwTm5WbWpRRHgwU2ViR096Rk9DaDNUV3BXTzQxRHo4cTU2clhVT3M0ZXlTT2VybnY4cm1ibEFNOUpkbGUtbTlxdG1ZQnJ4bWxDN0lkVWdjZm9XUDdUeUp5Mk5ZTENMOTN1V3BuSTVCUWVweEVwSVNsSTV3MUk3S2YtQnY3ZGZFY2VpY056TGtUSGZrNUJDcjAyOS1jaklJYmlGZElzR2JKZw?oc=5",
-   "related": []
-  },
-  {
-   "id": "b703a1035128",
-   "score": 7.98,
-   "nsrc": 1,
-   "published": "2026-12-18T16:08:44Z",
-   "source": "Benzinga",
-   "title_en": "Ethereum Just Overtook USDT Again, But There’s a Bigger Story Hiding in ETF Flows",
-   "summary_en": "",
-   "title_ja": "イーサリアムが再びUSDTを追い抜いたが、ETFの資金動向にはさらに大きな動きが隠されている",
-   "cats": [
-    "etf",
-    "crypto"
-   ],
-   "tickers": [
-    "BITSTAMP:ETHUSD"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVFN1eE9RWDV4SkJqU21DaXRiVzhtYURLMUpCYjhRYWRYeTJabHZvdXlHWlZIS2FGRFVqejdqQ0JMaFRIYXpST2dLdFNrVXNyQng2U3ZBdExzcm1DWlc0enZUb19xc2ZNNlZMVWt5d0t6VUFPN09ReGFMcWJ5WjMxRTkzamkzUWxxdmVlZ2hNa0txdVpBUW9DbnQxTUVBdWxrbm5QbDNVRnBNR2l5bHdQbVV6aWpHRXJXMDVXTXQxLXpLUFJLb3VmZk9XcHNEaklUdkFpeDhB?oc=5",
-   "related": []
-  },
-  {
-   "id": "c5dd7a3e5083",
-   "score": 7.56,
-   "nsrc": 1,
-   "published": "2026-12-18T13:39:23Z",
-   "source": "CNBC",
-   "title_en": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
-   "summary_en": "Shares could pop despite expiring lock-ups and hedge fund dumping.",
-   "title_ja": "Anthropicはナスダック100に組み入れられる見通しだ。同社の株式には買い需要が見込まれるだろう",
-   "cats": [
-    "funds",
-    "stocks"
-   ],
-   "tickers": [
-    "NASDAQ:NDX"
-   ],
-   "link": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
-   "related": []
-  },
-  {
-   "id": "402527e56f1a",
-   "score": 7.5,
-   "nsrc": 1,
-   "published": "2026-12-18T13:15:02Z",
-   "source": "CNBC",
-   "title_en": "Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access",
-   "summary_en": "Alternative asset managers have long wanted to edge into 401(k)-type plans.",
-   "title_ja": "プライベート・エクイティ業界は長年にわたり401(k)プランに注目してきた。労働省が新たに定めた規則により、その利用が容易になる可能性がある。",
-   "cats": [
-    "private",
+    "crypto",
     "funds",
     "stocks"
    ],
    "tickers": [],
-   "link": "https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html",
+   "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "related": []
   },
   {
-   "id": "787e6b8b670f",
-   "score": 7.22,
-   "nsrc": 5,
-   "published": "2026-12-18T12:20:56Z",
-   "source": "Cryptopolitan",
-   "title_en": "Citi sees zero crypto ETF inflows in 2027, sets $72,597 Bitcoin target",
+   "id": "1935c57a04fe",
+   "score": 8.11,
+   "nsrc": 1,
+   "published": "2026-12-18T19:30:02Z",
+   "source": "ETF.com",
+   "title_en": "Fidelity's Ebeling on the Active ETF Boom",
    "summary_en": "",
-   "title_ja": "シティは2027年の暗号資産ETFへの資金流入がゼロになると見通し、ビットコインの目標価格を72,597ドルに設定した",
+   "title_ja": "フィデリティのエベリング氏、アクティブ型ETFブームについて語る",
    "cats": [
     "etf",
-    "crypto",
     "funds"
    ],
-   "tickers": [
-    "NYSE:C",
-    "BITSTAMP:BTCUSD"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc2Q1QzF2UjFydHVpTDJWV3RIZzhtbWk5VUFuaU93VndBOVRkRkZscEhBTlFyX0FmblcyVkhaRXc0OVVoZ19xSUhOTHJDVURQdWpkMktyQ2toM19VTk0xdkNqRFM0QmZzZWtIdldZSUxaS0hyTWNldXo4NjBqZFBiZw?oc=5",
-   "related": [
-    {
-     "source": "BigGo Finance",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMZHg2Vi1lb1FQWEtaR09ERGN4YzdNY1hpcFFUWkwzTjN5SUVOUDhzTFJ3VkpGN01nUlFOYjk3eXJNcU4xQXU3SzZpVE1KZnl6SFJDTG9QY3Q1ZjVGajk5eTlFUjRZTWN4WGhKMUljTVV2SGtyaXc?oc=5"
-    },
-    {
-     "source": "PrimeXBT",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONi1lTFMtTGFqeHlvTkE3VTl2dUE3ODRRUlRGcFJBTGFzeXFrck5yZ3lHZDNnb1l3YkI2MUY4UWpkaXgyTlJqRWpSeXlUSzIxc3FuN2dJX1hFSFVTV3VvVWJBN3ZMb3RLRzlUZHlVdDBQT0dUTWhiTVh5Ni04QUZZSGtMTE1pVlA5ellJeV9jV3Y4UDY3NVoycXUyLUdUUVlHR2RN?oc=5"
-    },
-    {
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTVN0bld1OFlRQVZnSmxqZTdwZ01NYlVZVTZYUTNkclZiQmpxaGMyOVlQRTMtVzJydnVCaWI3UGwzWHJTeVl3ajdzbkJTMHV3ZlJxdmtqUEgzTG41Mk9hdHppM0Q1cUJIeXdpR3JsTjRHN2wwSHdZaVhpZFJIaGxKYVp3cm1NVVplVDR2WWpYLXhuTEM3UTB0REdMWkpjSUdYMFVxZzdKNzVuVFEtSE9tbzh4bXFOV2U1U0Y3REtZUENCN0t1Ymc?oc=5"
-    },
-    {
-     "source": "KuCoin",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdU9leFpTSUhjSTJyUng1b2x1UjNfYjk0aXAzV0NaQ2JfWllaZG1MTnEyRWtuUnEwV3RCajllMWEzZjRya3RfQWVwS0pqUDZNalpmVy1hVEpmeTZUWi1xMlp1TktFVnFFQl83Y01wVW00eXhNSkNBam1WNVUzQUNIQng5a1VUekcxY0t1cUtjWF9FTUEteW9LWUp6X01iMzIyOVM3NzRBOUZJcm50eFlsTWJhN1o0cXZpRlZDaHNHMjN4YlZYaUFZLQ?oc=5"
-    },
-    {
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOFE0bzB1SW93cnFhQ3lVMktDbUUtOEoyTWlNTHl6dkx1VC1kRXdYTUg1MER0bmtMS0VuOFU3b1NtcG9fQUozeDh5bFBmTDAyUEk3OUt0b3JpQS1MSFM4aFhxbjVzN3hZcno4dzd3a3JLYzZsZExqWU05NHdPQkR0dm14dGl4ai00UWVGNExxMmxsbEpJQWMtUF9ySURqLTJVOVlYcmFPVEJ4bmE2MU9ROWItZjVWVE1ueDJnMjJSRVBnazNjV29QT1BhNXJZbXBFaDZ3czNsRVVULWkzMkRpWXhKbElmQVhW?oc=5"
-    }
-   ]
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHUXZwRm80S2g2Y1hQUVc5cUFHUUpiQUxhWER0bExkNW9aV3VDeWd4amhlb1pncThBRVQ4Ty15RTRIY3RITDdmRGpwby1xMXFUREVzNWlpOHQ4Q1BnQ2N1OHN2WVNNSEdJeUtDU0RHZ2I2RVpjdnhBNGhYeVR2X0U?oc=5",
+   "related": []
   }
  ]
 }
