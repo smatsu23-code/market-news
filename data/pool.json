@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T03:53:04Z",
+ "updated": "2026-12-19T05:43:24Z",
  "note": "CURATE.md の手順で Claude が digest.json を作るための素材",
  "topics": [
   {
    "id": "82b9f7f73eb8",
-   "score": 12.78,
+   "score": 12.48,
    "nsrc": 3,
    "published": "2026-12-18T23:35:23Z",
    "source": "CNBC",
@@ -29,7 +29,7 @@
   },
   {
    "id": "ca8c51f5dbd7",
-   "score": 12.66,
+   "score": 12.36,
    "nsrc": 3,
    "published": "2026-12-18T22:52:00Z",
    "source": "WSJ",
@@ -62,8 +62,59 @@
    ]
   },
   {
+   "id": "5376b36e6113",
+   "score": 10.57,
+   "nsrc": 3,
+   "published": "2026-12-18T06:10:04Z",
+   "source": "Reuters",
+   "title_en": "JPMorgan, BofA to help finance $21 billion Japan-backed US chip project",
+   "summary_en": "",
+   "title_ja": "JPモルガンとバンク・オブ・アメリカ、日本が支援する210億ドル規模の米国半導体プロジェクトの資金調達を支援へ",
+   "cats": [
+    "stocks",
+    "world"
+   ],
+   "tickers": [
+    "NYSE:JPM",
+    "NYSE:BAC"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSDhFY2R0bV9xbXNybHFNLU5jcXNXcUhXcGVOcGExRG9NYnlVVDJyVzNZU3Z3LVZHdlhkdGdLYnZkX0JfSWJ1amlqREotaXB6ZlA1SHFFWGxrMTZkSDg1akJhc2dsYnNGS0ZOa3A4MWpzNWxiT05XRG1IbVRTdGlFb3RBMl94MmN3TXVmcUVzb0dfRjBsc09UUW1YbGpGb0tnUVhXRnBraVBldndub21vYkE1WVZJV05vMkNv?oc=5",
+   "related": [
+    {
+     "source": "Seeking Alpha",
+     "link": "https://seekingalpha.com/news/4684350-jpmorgan-bank-of-america-help-finance-21b-japan-backed-us-chip-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+    },
+    {
+     "source": "Nikkei Asia",
+     "link": "https://asia.nikkei.com/business/finance/jpmorgan-bofa-to-finance-21bn-japan-backed-chip-fabs-in-new-york2"
+    }
+   ]
+  },
+  {
+   "id": "8a41bb8be333",
+   "score": 10.04,
+   "nsrc": 2,
+   "published": "2026-12-18T23:56:31Z",
+   "source": "Bloomberg",
+   "title_en": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO",
+   "summary_en": "",
+   "title_ja": "サノフィが支援するバイオテック企業「ダイアゴナル・セラピューティクス」が米国でのIPOを申請",
+   "cats": [
+    "private",
+    "sectors"
+   ],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlBab1ZRV21Xdk9rLVRGbFNtUDJ5dTBsNlJkWXUyM0pGZmV2aWVuaURvbzFoVHE0LVppNkRIQmk0Z0wxT1duS2Z0aFNjdnVNb1V4d25RcTZ3WkNkVlItUmVBT0ZHMmFlU0hUZWRJdURRWTQwbWowOXBqTDZIX2w2WjI3WE80OExpeEU3YUtwU3QzY1ZxeHVVTDhwSXJxNGs5T3VDUkxpMm5oWHZpWm5paw?oc=5",
+   "related": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNHRSdUh1MGFTTUtBY2w1OWlWUnVyYm9kLUR3dm5vNW1JekprUFZ4bE1CUzF6RUJjVHY4RlM4QmQ5MUx5aURtMXM1cnVHTHJlSllrYXh4TlBwUTRSaEltQ0hiVlhzSEJhMjIyNXhVUW0ySm9UUnplcG5NcW5hQWV1NGlXOTR6VkZoNjZ1YWdRTjVOelF4Y1lwVEZMMEZEQkF4NlplY0tKX29uOVhjRW5XWHFRamcyblk?oc=5"
+    }
+   ]
+  },
+  {
    "id": "6c34c89e1744",
-   "score": 10.13,
+   "score": 9.82,
    "nsrc": 2,
    "published": "2026-12-18T22:40:24Z",
    "source": "Reuters",
@@ -79,29 +130,6 @@
     {
      "source": "Nikkei Asia",
      "link": "https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year"
-    }
-   ]
-  },
-  {
-   "id": "83a1fac7182f",
-   "score": 9.68,
-   "nsrc": 2,
-   "published": "2026-12-18T19:58:58Z",
-   "source": "CNBC",
-   "title_en": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-   "summary_en": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of…",
-   "title_ja": "NSAの警告を受け、マイクロソフトはポスト量子暗号への対応を2027年まで前倒しする",
-   "cats": [
-    "crypto"
-   ],
-   "tickers": [
-    "NASDAQ:MSFT"
-   ],
-   "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-   "related": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFBRLVIyUTU5LVM5blZGWDUxNWpyUHFSQ3p0bmlMV2FWSFM2aDE4ZUlncjczRDM3dHN5TVhhREtDdnhlWm1vQ3ljcDdpVy1YNkdoWlIwTklReEV4RWx5U1hpclZQOGVTVVZhMTQ4RUoybHhTc2puTEhsZGc0TXdUNjdqYlY0djVnN08zTlJ3enhVV1dZdEt1UW9nendnbGtSSjRtbXZHSkpCR0V3M3gwT2dFOG9pWGlzakp5Yg?oc=5"
     }
    ]
   },
@@ -131,8 +159,107 @@
    ]
   },
   {
+   "id": "9fe064c5d204",
+   "score": 9.41,
+   "nsrc": 1,
+   "published": "2026-12-19T05:12:23Z",
+   "source": "Reuters",
+   "title_en": "Trump presses South Korea on trade gap, troop costs at summit",
+   "summary_en": "",
+   "title_ja": "トランプ大統領、首脳会談で韓国に貿易赤字と駐韓米軍経費の負担増を迫る",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5",
+   "related": []
+  },
+  {
+   "id": "83a1fac7182f",
+   "score": 9.38,
+   "nsrc": 2,
+   "published": "2026-12-18T19:58:58Z",
+   "source": "CNBC",
+   "title_en": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+   "summary_en": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of…",
+   "title_ja": "NSAの警告を受け、マイクロソフトはポスト量子暗号への対応を2027年まで前倒しする",
+   "cats": [
+    "crypto"
+   ],
+   "tickers": [
+    "NASDAQ:MSFT"
+   ],
+   "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+   "related": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFBRLVIyUTU5LVM5blZGWDUxNWpyUHFSQ3p0bmlMV2FWSFM2aDE4ZUlncjczRDM3dHN5TVhhREtDdnhlWm1vQ3ljcDdpVy1YNkdoWlIwTklReEV4RWx5U1hpclZQOGVTVVZhMTQ4RUoybHhTc2puTEhsZGc0TXdUNjdqYlY0djVnN08zTlJ3enhVV1dZdEt1UW9nendnbGtSSjRtbXZHSkpCR0V3M3gwT2dFOG9pWGlzakp5Yg?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "a623fc64e568",
+   "score": 9.38,
+   "nsrc": 1,
+   "published": "2026-12-19T05:00:41Z",
+   "source": "Financial Times",
+   "title_en": "Tidings from ‘A Christmas Carol’ for the IPO market",
+   "summary_en": "The two core objectives of a flotation — providing liquidity and broadening ownership — are increasingly…",
+   "title_ja": "IPO市場に向けた『クリスマス・キャロル』からのメッセージ",
+   "cats": [
+    "private"
+   ],
+   "tickers": [],
+   "link": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b",
+   "related": []
+  },
+  {
+   "id": "4d82bf60c853",
+   "score": 9.38,
+   "nsrc": 1,
+   "published": "2026-12-19T05:00:40Z",
+   "source": "Financial Times",
+   "title_en": "Car finance fiasco gives banks an unwanted Christmas gift",
+   "summary_en": "The nuanced problems with motor finance were ill-suited to a one-size-fits-all solution",
+   "title_ja": "自動車ローンの大失態が、銀行に望まぬクリスマスプレゼントをもたらした",
+   "cats": [
+    "sectors"
+   ],
+   "tickers": [],
+   "link": "https://www.ft.com/content/de3084d4-381c-4006-a98a-11d2fc3fd1ea?syn-25a6b1a6=1",
+   "related": []
+  },
+  {
+   "id": "114ed3bbdf53",
+   "score": 9.38,
+   "nsrc": 1,
+   "published": "2026-12-19T05:00:30Z",
+   "source": "Financial Times",
+   "title_en": "Anthropic analysts take many paths to non-enlightenment",
+   "summary_en": "The maker of the Claude chatbot’s value hangs on things no mortal can know",
+   "title_ja": "アンソロピックのアナリストたちは、悟りを得ないためにさまざまな道を進む",
+   "cats": [],
+   "tickers": [],
+   "link": "https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?syn-25a6b1a6=1",
+   "related": []
+  },
+  {
+   "id": "bd6edfe256a2",
+   "score": 9.38,
+   "nsrc": 1,
+   "published": "2026-12-19T05:00:21Z",
+   "source": "Financial Times",
+   "title_en": "The FT stock picking game reaches a thrilling conclusion",
+   "summary_en": "It was like the hare and the tortoise — if the hare won",
+   "title_ja": "FTの銘柄選定ゲームが、スリリングな結末を迎えた",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [],
+   "link": "https://www.ft.com/content/85a32ded-39cb-4f80-9375-9a19f7bc26a5?syn-25a6b1a6=1",
+   "related": []
+  },
+  {
    "id": "77cede7b790c",
-   "score": 9.33,
+   "score": 9.02,
    "nsrc": 2,
    "published": "2026-12-18T17:50:14Z",
    "source": "Bloomberg",
@@ -152,8 +279,22 @@
    ]
   },
   {
+   "id": "14449d5e4179",
+   "score": 8.98,
+   "nsrc": 1,
+   "published": "2026-12-19T02:34:43Z",
+   "source": "Reuters",
+   "title_en": "FAA imposes ground stop at Los Angeles airport over radar outage",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
+   "related": []
+  },
+  {
    "id": "06e6fb1d59a1",
-   "score": 9.12,
+   "score": 8.81,
    "nsrc": 2,
    "published": "2026-12-18T16:35:36Z",
    "source": "Bloomberg",
@@ -180,7 +321,7 @@
   },
   {
    "id": "04850e2c79a0",
-   "score": 9.09,
+   "score": 8.79,
    "nsrc": 3,
    "published": "2026-12-18T11:11:53Z",
    "source": "Reuters",
@@ -207,26 +348,8 @@
    ]
   },
   {
-   "id": "468da098af77",
-   "score": 9.07,
-   "nsrc": 1,
-   "published": "2026-12-19T01:18:22Z",
-   "source": "Investing.com",
-   "title_en": "Vietnam’s Vietjet to take delivery of 14 new Airbus, Boeing aircraft over 2 weeks",
-   "summary_en": "",
-   "title_ja": "ベトナムのベトジェット、2週間にわたりエアバスおよびボーイング製の新型機14機を受領へ",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [
-    "NYSE:BA"
-   ],
-   "link": "https://www.investing.com/news/stock-market-news/vietnams-vietjet-to-take-delivery-of-14-new-airbus-boeing-aircraft-over-2-weeks-5096029",
-   "related": []
-  },
-  {
    "id": "bb9a01644810",
-   "score": 9.03,
+   "score": 8.75,
    "nsrc": 4,
    "published": "2026-12-18T05:35:00Z",
    "source": "WSJ",
@@ -262,7 +385,7 @@
   },
   {
    "id": "67d4466b681d",
-   "score": 8.99,
+   "score": 8.68,
    "nsrc": 2,
    "published": "2026-12-18T15:50:00Z",
    "source": "Seeking Alpha",
@@ -282,51 +405,8 @@
    ]
   },
   {
-   "id": "11a42f138d5b",
-   "score": 8.98,
-   "nsrc": 3,
-   "published": "2026-12-18T20:15:38Z",
-   "source": "Yahoo Finance",
-   "title_en": "Crude Prices Slip as Middle East Oil Flows Remain Resilient",
-   "summary_en": "",
-   "title_ja": "中東からの原油供給が堅調に推移する中、原油価格が下落",
-   "cats": [
-    "commodities"
-   ],
-   "tickers": [
-    "TVC:USOIL"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSTVlQ2dXaEgxZ0VqczBYYUZXeGdrRl80dTBPbC1JY0pibFc1MThWMXhEMm5XTjFzQ0wtT0xtTE1ncHNHWERoSFFQTnptRWliQ0k3U2ZTaXZROE0xTDFoM1VQZE5sNDRoTDN4MURoN1AzMTFwMENLV05VRWp6aUR6cnZZakdxZXhGMHpVeDlwbw?oc=5",
-   "related": [
-    {
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY2tLU051T2tCLXJ4SmVJOVBVY3hfaGlvZG42OS0yNThVRnBiRzdLX3lwTnVrVmtzVTdHcDljQ1FnMHBVWHp3RmhKOHc4OGszZWMyYXBVZWRUUHdkbWstWnkxeTlqaHNZUEJ4eU5wcjQ0WWlHclo3MU9VcVBPb3NzZDZCb01SeWlpdGo0Sjh5eTE0SXk4SFdkeUNSLUx5cE5lSUZpOWFCd1h1dGVqNHl6N0tB?oc=5"
-    },
-    {
-     "source": "Barchart.com",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV1haTlVMeXJ4d3U3bWloR3BYM0l0REdOR3Fpa1RiTHNabUVNZGlHTktIYWg0blRKRF9Sa2FfZXBwM1ZHeWlOQUtLOW04NG5HUFRkRTduVllWRnpmYlY5OFc0bnotNnNnc2U4ei1HVFoydUdBRjlWYmRUanJGZHRYSHlwZzd6dmpQWERQU3JQWDhaQmNwcDA0MlFxMG1rMDZfYmhxUA?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "dc09fd372d2d",
-   "score": 8.96,
-   "nsrc": 1,
-   "published": "2026-12-19T00:37:00Z",
-   "source": "Bloomberg",
-   "title_en": "Wall Street Regulator Scraps Equities Trade-Through Rule",
-   "summary_en": "",
-   "title_ja": "ウォール街の規制当局、株式取引の「トレードスルー」規制を撤廃",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRVNfNk81NVhtWkx2SHZtYVVacVZGcng4ZGJfaXVLRkkyS281bWVNN3FXcFBBMmN4VktEbjNFYm5FUlNrUUF0dF90cklJZkwzWHc5ejZud1JFczIwWU5LRmZNZ0VKa2Z4YmFVUk0yaFZCYmlFTkxOUEtXazZOczNMdHFMa1RJeVg4WlpBWDh1aVFGMXFCQWI0YUVXTU1jSXRoeDdSbUVIeHZzcGs?oc=5",
-   "related": []
-  },
-  {
    "id": "1ef23a6b450f",
-   "score": 8.94,
+   "score": 8.63,
    "nsrc": 1,
    "published": "2026-12-19T00:30:21Z",
    "source": "Investing.com",
@@ -350,7 +430,7 @@
   },
   {
    "id": "46f435e8d3da",
-   "score": 8.85,
+   "score": 8.55,
    "nsrc": 1,
    "published": "2026-12-19T00:00:00Z",
    "source": "WSJ",
@@ -369,7 +449,7 @@
   },
   {
    "id": "a9eaf7504e36",
-   "score": 8.84,
+   "score": 8.53,
    "nsrc": 2,
    "published": "2026-12-19T00:40:09Z",
    "source": "Seeking Alpha",
@@ -399,7 +479,7 @@
   },
   {
    "id": "614efbd2bd6b",
-   "score": 8.82,
+   "score": 8.51,
    "nsrc": 2,
    "published": "2026-12-18T14:48:16Z",
    "source": "CNBC",
@@ -420,245 +500,14 @@
    ]
   },
   {
-   "id": "84dfde2143a9",
-   "score": 8.81,
-   "nsrc": 1,
-   "published": "2026-12-18T23:46:10Z",
-   "source": "Bloomberg",
-   "title_en": "Nvidia’s Madison Huang Turns on Charm to Rebuild Father’s Status",
-   "summary_en": "",
-   "title_ja": "NVIDIAのマディソン・ホアン、父の地位回復に向け魅力を発揮",
-   "cats": [],
-   "tickers": [
-    "NASDAQ:NVDA"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcjlueDBEajVqNXpFdkJ3d0dJVHpmWXlZMm4wSnJSOVpRYVpPX2ZyanNUTFJBUFgydnpBSmxPTUp6UENKWGpnc1FtaE9vMVN3bG9oUzExODFRNXpvZHpndkRuTlRjMU8tZWdQdEphU1pmTW5qZ19QZXNzaGUycldkZmVTcDhQazA4cnliOGhVRERvQnQ1dWpBMndwR25sNENMNUFFbm11YjBpRU5DMy1kZENxMWVXQQ?oc=5",
-   "related": []
-  },
-  {
-   "id": "e04f70a1186e",
-   "score": 8.8,
-   "nsrc": 1,
-   "published": "2026-12-18T23:42:20Z",
-   "source": "Investing.com",
-   "title_en": "UN to pick caretaker chief after no deal on secretary-general, diplomat says",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://www.investing.com/news/stock-market-news/un-to-pick-caretaker-chief-after-no-deal-on-secretarygeneral-diplomat-says-5095849",
-   "related": []
-  },
-  {
-   "id": "25c7a6bc1e6f",
-   "score": 8.77,
-   "nsrc": 1,
-   "published": "2026-12-18T23:30:37Z",
-   "source": "Investing.com",
-   "title_en": "Nvidia board consulted US national security officials before Huang’s return",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [
-    "NASDAQ:NVDA"
-   ],
-   "link": "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899",
-   "related": []
-  },
-  {
-   "id": "b1ef995367f7",
-   "score": 8.73,
-   "nsrc": 1,
-   "published": "2026-12-18T23:14:06Z",
-   "source": "CNBC",
-   "title_en": "Jim Cramer’s guide to investing: two lessons every investor should learn",
-   "summary_en": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
-   "title_ja": "",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
-   "related": []
-  },
-  {
-   "id": "8a41bb8be333",
-   "score": 8.72,
-   "nsrc": 2,
-   "published": "2026-12-18T23:56:31Z",
-   "source": "Bloomberg",
-   "title_en": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO",
-   "summary_en": "",
-   "title_ja": "サノフィが支援するバイオテック企業「ダイアゴナル・セラピューティクス」が米国でのIPOを申請",
-   "cats": [
-    "private",
-    "sectors"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlBab1ZRV21Xdk9rLVRGbFNtUDJ5dTBsNlJkWXUyM0pGZmV2aWVuaURvbzFoVHE0LVppNkRIQmk0Z0wxT1duS2Z0aFNjdnVNb1V4d25RcTZ3WkNkVlItUmVBT0ZHMmFlU0hUZWRJdURRWTQwbWowOXBqTDZIX2w2WjI3WE80OExpeEU3YUtwU3QzY1ZxeHVVTDhwSXJxNGs5T3VDUkxpMm5oWHZpWm5paw?oc=5",
-   "related": [
-    {
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSS12R1p1RE1EYVBLaUZhNHN6QlFBaGVaRlp0Q1dLMHFIamUtNjdFdXRtb1JscmpaenlKWGtWT1BCRmhVVktSTEJSNVcwUlhLVG9ZR2h5bTRfRE5kN09HMURsaHk0enRVYjBzQ0xIQ0RuT0d3QU11RnA3UmgwdjRIY2ljXzhiRk9lZXJLZmJnS2tyeE96NHM4NF9Ybjk2eUV4U2FQclJmeUtYY3dRYTRFR2RQZ3N2cDJDNm1tUlVERzNpMlg4NE0yQTBYUHZHYmRaRS1BZUJud0NWbWc?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "702e6ba23b4f",
-   "score": 8.72,
-   "nsrc": 1,
-   "published": "2026-12-18T23:12:00Z",
-   "source": "MarketWatch",
-   "title_en": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-   "summary_en": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
-   "title_ja": "",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
-   "id": "1090665e0aa3",
-   "score": 8.64,
-   "nsrc": 1,
-   "published": "2026-12-18T22:43:03Z",
-   "source": "CNBC",
-   "title_en": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-   "summary_en": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls.",
-   "title_ja": "",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-   "related": []
-  },
-  {
-   "id": "091b86a59107",
-   "score": 8.62,
-   "nsrc": 1,
-   "published": "2026-12-18T22:36:00Z",
-   "source": "WSJ",
-   "title_en": "WSJ Dollar Index Rises 0.69% This Week to 100.65",
-   "summary_en": "The WSJ Dollar Index rose 0.2%, up four of the past five trading days.",
-   "title_ja": "",
-   "cats": [
-    "stocks",
-    "forex"
-   ],
-   "tickers": [
-    "TVC:DXY"
-   ],
-   "link": "https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf?mod=rss_markets_main",
-   "related": []
-  },
-  {
-   "id": "33b358bc6cbb",
-   "score": 8.59,
-   "nsrc": 1,
-   "published": "2026-12-18T22:25:43Z",
-   "source": "Reuters",
-   "title_en": "Nike to limit hiring, travel in cost-cutting push as sales plunge",
-   "summary_en": "",
-   "title_ja": "売上高の急落を受け、ナイキはコスト削減の一環として採用と出張を制限へ",
-   "cats": [],
-   "tickers": [
-    "NYSE:NKE"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRDRiMFFrT3dBb2Y1dGlLbHpDWTUtTEdmNFZ1RzV6WGx3UTB2NUpUZnA5NlNaS0RSZHB5dlVmN1Vhbk1CY2oyTnlKekZxQXZjRVkzRnZLVGFRVHUxVnZEVkdrc0hjNjNYMXE4OUtaR3NfV1pRWGF5RzFQdDJubTNPRmF6MXpzNDZoMlRlcnhndjhPRVRwZkNxSTdyZFJ5WUlINDNnUlotZWJSYzhfbUFobnZac2swTkEyZ0NkZ1pGb1lNZw?oc=5",
-   "related": []
-  },
-  {
-   "id": "97ff40a3014c",
-   "score": 8.57,
-   "nsrc": 3,
-   "published": "2026-12-18T17:47:26Z",
-   "source": "Reuters",
-   "title_en": "Progressive to buy pet insurer Fetch for $1.2 billion from Warburg Pincus",
-   "summary_en": "",
-   "title_ja": "プログレッシブが、ウォーバーグ・ピンカスからペット保険会社フェッチを12億ドルで買収する",
-   "cats": [
-    "private"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUENDdURaWHhvVTNaRlZoUDNpQmdYaUFDU0h3Z1ItZmY4NnpZSnpHcVdzQ01lTVFQNEZiUUhhallYc3ZNeEhxUzZVM0RlLUtYREwxRnQxWHFhZFppT2ZhR1hGeHJ6cHl6NHg5bXR1LW9UYkZkQWtYOTI3aDFlN2pCSUVhZmxnQVJDejY4dHJEZElZYjMyYlZBVjZZU2dITUlh?oc=5",
-   "related": [
-    {
-     "source": "Crain's Cleveland Business",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcjhlM2tNLW1GdFdfbDNMdkVqZDdqWFJGSTNiSXFFdUFFLThUVXVWTnBvOWJDMUNjcmhGWmlZS2RkR0w5QUpFbXI1NkhaV28xVC1DM01hSjJTZzR6NmhLMmFFTmVwZmhiSW0xUUFITWhrbGUyQjNGQnNfQlY5bEZ5eWtuWHZqOGF5bzBFTg?oc=5"
-    },
-    {
-     "source": "Insurance Business",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVWE4U3Q3aHo4RUNIM19kS0VJTjZJVHdNdl9EVm5xd2o5enNVamc5ZEFsLTdWa1dWTmZ5TEVibzRVbncxWDlwaEtkU3lMeFJnM1pObF9aRmhEZ0p2RGNoekNMaEwyT0x6WjRLaUZtbG01LWU1WnFPVDJSaGk5SVZwd181Yk1wRHM0TE9kbnVXa0FfRk04ZWQ1OEM3TmZidENyUDBDdFczSlJsSHg5SEpscXFTVG1DdWF3SGp5ZXBlMnZFX2RPcTVFZ0doQ0ttRmFFVnRJV1Awdzg0b3F4OENZ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "fae00d54d837",
-   "score": 8.52,
-   "nsrc": 1,
-   "published": "2026-12-18T22:01:00Z",
-   "source": "MarketWatch",
-   "title_en": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-   "summary_en": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of…",
-   "title_ja": "",
-   "cats": [
-    "stocks",
-    "sectors"
-   ],
-   "tickers": [
-    "NYSE:BAC"
-   ],
-   "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
-   "id": "d6645613a919",
-   "score": 8.5,
-   "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
-   "source": "Nikkei Asia",
-   "title_en": "Huawei IP chief expects rapid growth in its AI data center patents",
-   "summary_en": "",
-   "title_ja": "ファーウェイのIP責任者、AIデータセンター関連特許の急速な増加を見込む",
-   "cats": [
-    "world"
-   ],
-   "tickers": [],
-   "link": "https://asia.nikkei.com/editor-s-picks/interview/huawei-ip-chief-expects-rapid-growth-in-its-ai-data-center-patents",
-   "related": []
-  },
-  {
-   "id": "419b42c5c6e2",
-   "score": 8.5,
-   "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
-   "source": "Nikkei Asia",
-   "title_en": "China's CXMT to buy 3% stake in telecom supplier ZTE",
-   "summary_en": "",
-   "title_ja": "中国のCXMTが、通信機器メーカーのZTEの株式3％を取得へ",
-   "cats": [
-    "world"
-   ],
-   "tickers": [],
-   "link": "https://asia.nikkei.com/business/china-tech/china-s-cxmt-to-buy-3-stake-in-telecom-supplier-zte",
-   "related": []
-  },
-  {
    "id": "2981982284ab",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "China's annual growth to slow to 2.4% in 2040: report",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "2040年には中国の年間成長率が2.4％に鈍化すると報告書が指摘",
    "cats": [
     "world"
    ],
@@ -670,7 +519,7 @@
    "id": "49d54fcf2b5d",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "Tech's AI roller coaster set to ride into '27",
    "summary_en": "",
@@ -686,7 +535,7 @@
    "id": "1e79203748f3",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "Philippines hikes interest rates even as economy keeps slowing",
    "summary_en": "",
@@ -703,7 +552,7 @@
    "id": "b938253983ab",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "Mitsubishi Heavy open to building nuclear subs, if Japan asks",
    "summary_en": "",
@@ -719,7 +568,7 @@
    "id": "5e43ba66822e",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "Columbia-Nikkei journalism scholarship awarded to Thisanka Siripala",
    "summary_en": "",
@@ -737,7 +586,7 @@
    "id": "6e3e6c93f385",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "Philippine Senate convicts Sara Duterte, removes her from office",
    "summary_en": "",
@@ -753,7 +602,7 @@
    "id": "5dd91f334e76",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "Foxconn says Nvidia AI chips stolen in Taiwan",
    "summary_en": "",
@@ -772,7 +621,7 @@
    "id": "2254999c475b",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "BYD loses out on Hong Kong next-gen smart mass transit project",
    "summary_en": "",
@@ -790,7 +639,7 @@
    "id": "837b151d9645",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "Japan shelves nuclear-armed US vessel exemptions in security documents",
    "summary_en": "",
@@ -806,7 +655,7 @@
    "id": "3358016428c7",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "Japan poised to impose new, higher tax on EVs and hybrids",
    "summary_en": "",
@@ -822,7 +671,7 @@
    "id": "c37d29619fe5",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "Japan startup uses laser to keep drone flying for 12 hours",
    "summary_en": "",
@@ -839,7 +688,7 @@
    "id": "10363b9518b6",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "China widens fight against auto price wars as margins erode",
    "summary_en": "",
@@ -855,7 +704,7 @@
    "id": "d056a1dd466e",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "Japan may allow sprinklers in AI data centers to put out fires",
    "summary_en": "",
@@ -871,7 +720,7 @@
    "id": "0e3386396fe0",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "US eyes new chip-tracking rules within weeks, Lutnick says",
    "summary_en": "",
@@ -887,7 +736,7 @@
    "id": "21487878c116",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "The yuan is chasing borrowers; the yen kept its investors",
    "summary_en": "",
@@ -907,7 +756,7 @@
    "id": "56354f3db6d5",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "Olympus to exit Iran as turmoil hampers medical device business",
    "summary_en": "",
@@ -923,7 +772,7 @@
    "id": "0e7a994244f0",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "Thailand's CP faces additional conditions for virtual bank license",
    "summary_en": "",
@@ -939,7 +788,7 @@
    "id": "9f801805e47e",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "Japan civilian control faces scrutiny after SDF officer's death",
    "summary_en": "",
@@ -955,7 +804,7 @@
    "id": "533f7da09579",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "Asian shares gain after Nvidia powers rise in US tech stocks",
    "summary_en": "",
@@ -975,7 +824,7 @@
    "id": "2082c0d76496",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "Through the Lens: The Year in Asia, January to June",
    "summary_en": "",
@@ -991,7 +840,7 @@
    "id": "1822f724eca5",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "Vietnam fast-tracks airport near Hanoi for APEC leaders",
    "summary_en": "",
@@ -1007,7 +856,7 @@
    "id": "2f481ff71c60",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "Myanmar military's fight for border trade puts Thailand in a bind",
    "summary_en": "",
@@ -1023,7 +872,7 @@
    "id": "18b8dc38987a",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "Seoul's Czech nuclear power plans advance but US royalties limit EU scope",
    "summary_en": "",
@@ -1039,7 +888,7 @@
    "id": "d992ae99c7be",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "Pakistan signals J-35 buy from China to gain stealth capability",
    "summary_en": "",
@@ -1055,7 +904,7 @@
    "id": "2e7f7478e138",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "US set to wall off market from Chinese cars as analysts warn of pitfalls",
    "summary_en": "",
@@ -1071,7 +920,7 @@
    "id": "3a1a7ed93744",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "'Time running out' as China bends Taiwan Strait status quo: think tank",
    "summary_en": "",
@@ -1087,7 +936,7 @@
    "id": "1d86107fb9bb",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027",
    "summary_en": "",
@@ -1104,7 +953,7 @@
    "id": "242465f937fe",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "Eurasia moves to center of US strategic competition with China",
    "summary_en": "",
@@ -1120,7 +969,7 @@
    "id": "1a90b83dde28",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "Sara Duterte's ouster raises questions over Philippines' next leader",
    "summary_en": "",
@@ -1136,7 +985,7 @@
    "id": "9ba3e58a9d67",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T05:43:24Z",
    "source": "Nikkei Asia",
    "title_en": "Japan overhauls its defense strategy: 5 things to know",
    "summary_en": "",
@@ -1149,8 +998,151 @@
    "related": []
   },
   {
+   "id": "1f5ee77e7688",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-19T05:43:24Z",
+   "source": "Nikkei Asia",
+   "title_en": "Editor's Choice: Singapore's tech hub status tested by U.S.-China rivalry",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "world"
+   ],
+   "tickers": [],
+   "link": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-singapore-s-tech-hub-status-tested-by-u.s.-china-rivalry",
+   "related": []
+  },
+  {
+   "id": "0d529935d462",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-19T05:43:24Z",
+   "source": "Nikkei Asia",
+   "title_en": "Kioxia to buy Toshiba's Philippine SSD assembly plant amid AI boom",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "world"
+   ],
+   "tickers": [
+    "TSE:285A"
+   ],
+   "link": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom",
+   "related": []
+  },
+  {
+   "id": "5f60389df0e8",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-19T05:43:24Z",
+   "source": "Nikkei Asia",
+   "title_en": "Japan to boost offshore wind power with financial support",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "world"
+   ],
+   "tickers": [],
+   "link": "https://asia.nikkei.com/business/energy/japan-to-boost-offshore-wind-power-with-financial-support",
+   "related": []
+  },
+  {
+   "id": "11d087b7ed9b",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-19T05:43:24Z",
+   "source": "Nikkei Asia",
+   "title_en": "SoftBank, Sony-backed venture develops sovereign physical AI models for Japan",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "world"
+   ],
+   "tickers": [
+    "TSE:9984",
+    "NYSE:SONY"
+   ],
+   "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan",
+   "related": []
+  },
+  {
+   "id": "4639a80b19a1",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-19T05:43:24Z",
+   "source": "Nikkei Asia",
+   "title_en": "Japan cooking oil maker Nisshin Oillio to buy US peer, build Italy factory",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "world",
+    "commodities"
+   ],
+   "tickers": [
+    "TVC:USOIL"
+   ],
+   "link": "https://asia.nikkei.com/business/business-deals/japan-cooking-oil-maker-nisshin-oillio-to-buy-us-peer-build-italy-factory",
+   "related": []
+  },
+  {
+   "id": "b4a194788772",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-19T05:43:24Z",
+   "source": "Nikkei Asia",
+   "title_en": "Japan developer lures price-shy condo buyers with robot vacuums, smart blinds",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "world"
+   ],
+   "tickers": [],
+   "link": "https://asia.nikkei.com/business/markets/property/japan-developer-lures-price-shy-condo-buyers-with-robot-vacuums-smart-blinds",
+   "related": []
+  },
+  {
+   "id": "d8f4f50575a1",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-19T05:43:24Z",
+   "source": "Nikkei Asia",
+   "title_en": "Kansai Electric buys Rihga Royal Hotel Osaka from property investor BGO",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "world"
+   ],
+   "tickers": [],
+   "link": "https://asia.nikkei.com/business/markets/property/kansai-electric-buys-rihga-royal-hotel-osaka-from-property-investor-bgo",
+   "related": []
+  },
+  {
+   "id": "27a59d588251",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-19T05:43:24Z",
+   "source": "Nikkei Asia",
+   "title_en": "Honda's young new CEO says bosses own mistakes. Soon, he'll be the boss",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "world"
+   ],
+   "tickers": [
+    "TSE:7267"
+   ],
+   "link": "https://asia.nikkei.com/business/automobiles/honda-s-young-new-ceo-says-bosses-own-mistakes.-soon-he-ll-be-the-boss",
+   "related": [
+    {
+     "source": "Nikkei Asia",
+     "link": "https://asia.nikkei.com/business/automobiles/honda-s-young-new-ceo-says-bosses-own-mistakes.-now-he-s-the-boss"
+    }
+   ]
+  },
+  {
    "id": "d59eb722e202",
-   "score": 8.0,
+   "score": 7.7,
    "nsrc": 4,
    "published": "2026-12-18T09:09:16Z",
    "source": "Reuters",
@@ -1183,7 +1175,7 @@
   },
   {
    "id": "57cde4d35667",
-   "score": 7.86,
+   "score": 7.56,
    "nsrc": 2,
    "published": "2026-12-18T09:03:51Z",
    "source": "Financial Times",
@@ -1206,7 +1198,7 @@
   },
   {
    "id": "1edbf58bf193",
-   "score": 7.54,
+   "score": 7.23,
    "nsrc": 1,
    "published": "2026-12-18T22:05:48Z",
    "source": "Cointelegraph",
@@ -1223,8 +1215,33 @@
    "related": []
   },
   {
+   "id": "97ff40a3014c",
+   "score": 8.26,
+   "nsrc": 3,
+   "published": "2026-12-18T17:47:26Z",
+   "source": "Reuters",
+   "title_en": "Progressive to buy pet insurer Fetch for $1.2 billion from Warburg Pincus",
+   "summary_en": "",
+   "title_ja": "プログレッシブが、ウォーバーグ・ピンカスからペット保険会社フェッチを12億ドルで買収する",
+   "cats": [
+    "private"
+   ],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUENDdURaWHhvVTNaRlZoUDNpQmdYaUFDU0h3Z1ItZmY4NnpZSnpHcVdzQ01lTVFQNEZiUUhhallYc3ZNeEhxUzZVM0RlLUtYREwxRnQxWHFhZFppT2ZhR1hGeHJ6cHl6NHg5bXR1LW9UYkZkQWtYOTI3aDFlN2pCSUVhZmxnQVJDejY4dHJEZElZYjMyYlZBVjZZU2dITUlh?oc=5",
+   "related": [
+    {
+     "source": "Crain's Cleveland Business",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcjhlM2tNLW1GdFdfbDNMdkVqZDdqWFJGSTNiSXFFdUFFLThUVXVWTnBvOWJDMUNjcmhGWmlZS2RkR0w5QUpFbXI1NkhaV28xVC1DM01hSjJTZzR6NmhLMmFFTmVwZmhiSW0xUUFITWhrbGUyQjNGQnNfQlY5bEZ5eWtuWHZqOGF5bzBFTg?oc=5"
+    },
+    {
+     "source": "Insurance Business",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVWE4U3Q3aHo4RUNIM19kS0VJTjZJVHdNdl9EVm5xd2o5enNVamc5ZEFsLTdWa1dWTmZ5TEVibzRVbncxWDlwaEtkU3lMeFJnM1pObF9aRmhEZ0p2RGNoekNMaEwyT0x6WjRLaUZtbG01LWU1WnFPVDJSaGk5SVZwd181Yk1wRHM0TE9kbnVXa0FfRk04ZWQ1OEM3TmZidENyUDBDdFczSlJsSHg5SEpscXFTVG1DdWF3SGp5ZXBlMnZFX2RPcTVFZ0doQ0ttRmFFVnRJV1Awdzg0b3F4OENZ?oc=5"
+    }
+   ]
+  },
+  {
    "id": "15df80b1de35",
-   "score": 8.41,
+   "score": 8.1,
    "nsrc": 1,
    "published": "2026-12-19T03:20:00Z",
    "source": "Seeking Alpha",
@@ -1240,30 +1257,8 @@
    "related": []
   },
   {
-   "id": "065fdbf4206b",
-   "score": 7.91,
-   "nsrc": 2,
-   "published": "2026-12-18T09:19:00Z",
-   "source": "WSJ",
-   "title_en": "Exclusive | Akzo Nobel Narrows in on Private Equity for Unit Sale",
-   "summary_en": "",
-   "title_ja": "【独占】アクゾノーベル、子会社売却に向けプライベート・エクイティを候補に絞り込む",
-   "cats": [
-    "private",
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMThoM1pWWlZUQmp0bm5LNnVQVXNpQ25YZ3BySWNWOUVkZ1oxcnhCclZwaGw2ZF9PWnR3c2YwaGozaURTbS1CeFBBLVhXWlZMT1ZXQ2VMbkRLcjVMcHV4R21hdExqUFJLc0lvTXlrWkJyZW5NZWkzeFhXTDVQaGVjZ3ZaNDJtRE5nMjAyaU5XOFZwekNtQlMwODlwNEU2QQ?oc=5",
-   "related": [
-    {
-     "source": "Investing.com",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeXZSU1FISzlyOEduRUVwMUFwbTM2RVlsMWJWTzRLY0k0eENVblJ6X3p1TTRPZWhaLWhtM1JuS0xoejdBTkx6UEsyVXNVclQyMkNtdGItdWg5MVNDREwyY2hPNk9LWWJKY0VTV2lxYVdkcHBmRXBZc25OUGFrYzZhUk9aTlZQTXlJcjBBZGtJcmdRaWxtOUJlamJlN2VLUTgyNkpkNmd5VnhFcURncUFYTDlZUUxUdWRJZlFEa2NLZFB4dGxObWVMaWV0R041bmhvX1B6anF3?oc=5"
-    }
-   ]
-  },
-  {
    "id": "2bdbba3fcfb3",
-   "score": 6.87,
+   "score": 6.57,
    "nsrc": 1,
    "published": "2026-12-18T18:07:04Z",
    "source": "Bloomberg",
@@ -1279,7 +1274,7 @@
   },
   {
    "id": "730d6246f04c",
-   "score": 6.85,
+   "score": 6.54,
    "nsrc": 1,
    "published": "2026-12-18T17:59:34Z",
    "source": "Business Insider",
@@ -1298,7 +1293,7 @@
   },
   {
    "id": "5ccae8085659",
-   "score": 6.4,
+   "score": 6.09,
    "nsrc": 1,
    "published": "2026-12-18T15:15:23Z",
    "source": "CNBC",
@@ -1314,7 +1309,7 @@
   },
   {
    "id": "5388daf4cf15",
-   "score": 5.7,
+   "score": 5.39,
    "nsrc": 1,
    "published": "2026-12-18T11:03:17Z",
    "source": "Cointelegraph",
@@ -1331,7 +1326,7 @@
   },
   {
    "id": "82095605ba5e",
-   "score": 5.22,
+   "score": 4.91,
    "nsrc": 1,
    "published": "2026-12-18T14:12:00Z",
    "source": "Investing.com",
@@ -1348,7 +1343,7 @@
   },
   {
    "id": "22f65d881591",
-   "score": 8.38,
+   "score": 8.07,
    "nsrc": 3,
    "published": "2026-12-18T16:39:18Z",
    "source": "Bloomberg",
@@ -1368,14 +1363,33 @@
      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdGtDclFlLXVKa01jSGNqNHhhUHdBWk92clFLRTJ2VEpEaDFFTHdMZEQtVmgyWkNGOVRmTEhHd0dKUlpXek1nUVBPUnV1WktRc1pUMzdEMjBfd1lUVS1abElscUM0RzRaNDF6QnVicjBqR3FWb1hUaDhJRGZmNnZkeUh1YW1rdjRjQkxLVEZUMThMVUVINDNBbHNvdkk1U05MMFk1MHhybGx0ZzNSV1lPT0RoR2h4amtVTVR4b0phOEVhYzdyOFNFWFNKOTJxSTlaZzhVTnE2Tk04ZzUwZkkxcHFLZ3NFbW9ST21fTXdCVDF0WnRwVE5R?oc=5"
     },
     {
-     "source": "WPLG Local 10",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSGljRWZKZlpiUE11Vnkybm1QdWRwMzhsYVBYUjRObzFmRl8zS25sUTFNblJlclE4azJ3UUlEdGZZNzVWaUhwRlRmYjdKR0FkUmg2Y2hCUnoybVVnb0wzbUdfMzZ1STI3UVBldjhHUmZCXzl1cEVTQWRyWThMaEZ3UFNWV3hiVnE2akFCNjZTV19TUTlnaVJudHhpWW1EbEhwdkR3cVAwQjA1Y0ZpTDc1RFNfN1dPRkRQVFE?oc=5"
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMVUtbWw0c2wza3NaQ1dWNU5yUElBLTJRZ09CWlUyanNmanFvMjVpeE5Ubk5sREx6eDdZeElJbTRHTXNQR2ZhaHN0dzZxSS10UXM2Z2NoRjdWY3pYbDVJVTBENndRS090NzFGNGpfRVY4TDRMUmZkMHFuZTVLSjhNQ19oSFFJSENfQTJvcVpJQ29BeXR3aFlvRV9Fbm5UQkZtM2tFYmdGUE9qT0JXMEYxazBwNGNMTDJwNDlTQWliSFVRZ2E0d0Rrc3A4b1l3clhPSjQ5aWtUSQ?oc=5"
     }
    ]
   },
   {
+   "id": "091b86a59107",
+   "score": 8.31,
+   "nsrc": 1,
+   "published": "2026-12-18T22:36:00Z",
+   "source": "WSJ",
+   "title_en": "WSJ Dollar Index Rises 0.69% This Week to 100.65",
+   "summary_en": "The WSJ Dollar Index rose 0.2%, up four of the past five trading days.",
+   "title_ja": "",
+   "cats": [
+    "stocks",
+    "forex"
+   ],
+   "tickers": [
+    "TVC:DXY"
+   ],
+   "link": "https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf?mod=rss_markets_main",
+   "related": []
+  },
+  {
    "id": "4228d22786de",
-   "score": 8.38,
+   "score": 8.07,
    "nsrc": 3,
    "published": "2026-12-18T22:40:19Z",
    "source": "Seeking Alpha",
@@ -1404,27 +1418,51 @@
    ]
   },
   {
-   "id": "4639a80b19a1",
-   "score": 8.5,
+   "id": "460eb4540c68",
+   "score": 8.19,
    "nsrc": 1,
-   "published": "2026-12-19T03:53:04Z",
+   "published": "2026-12-19T03:50:27Z",
    "source": "Nikkei Asia",
-   "title_en": "Japan cooking oil maker Nisshin Oillio to buy US peer, build Italy factory",
+   "title_en": "Energy giants greenlight $14bn Papua New Guinea LNG project",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "エネルギー大手各社、パプアニューギニアの140億ドル規模のLNGプロジェクトを承認",
    "cats": [
     "world",
     "commodities"
    ],
    "tickers": [
-    "TVC:USOIL"
+    "NYMEX:NG1!"
    ],
-   "link": "https://asia.nikkei.com/business/business-deals/japan-cooking-oil-maker-nisshin-oillio-to-buy-us-peer-build-italy-factory",
+   "link": "https://asia.nikkei.com/business/energy/energy-giants-greenlight-14bn-papua-new-guinea-lng-project",
    "related": []
   },
   {
+   "id": "a5fcf6143004",
+   "score": 7.23,
+   "nsrc": 1,
+   "published": "2026-12-19T04:07:24Z",
+   "source": "Seeking Alpha",
+   "title_en": "Xtrackers S&P 100 Ex Top 20 ETF declares $0.2391 dividend",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "stocks",
+    "etf"
+   ],
+   "tickers": [
+    "SP:SPX"
+   ],
+   "link": "https://seekingalpha.com/news/4684826-xtrackers-s-and-p-100-ex-top-20-etf-declares-0_2391-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "related": [
+    {
+     "source": "Seeking Alpha",
+     "link": "https://seekingalpha.com/news/4684602-xtrackers-europe-market-leaders-etf-declares-0_0523-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+    }
+   ]
+  },
+  {
    "id": "d8c123f5345e",
-   "score": 7.46,
+   "score": 7.15,
    "nsrc": 1,
    "published": "2026-12-18T21:37:00Z",
    "source": "MarketWatch",
@@ -1441,7 +1479,7 @@
   },
   {
    "id": "d3936b7a04db",
-   "score": 7.35,
+   "score": 7.05,
    "nsrc": 1,
    "published": "2026-12-18T21:00:08Z",
    "source": "Benzinga",
@@ -1460,25 +1498,8 @@
    "related": []
   },
   {
-   "id": "ded171e51abe",
-   "score": 7.32,
-   "nsrc": 1,
-   "published": "2026-12-18T20:46:51Z",
-   "source": "Benzinga",
-   "title_en": "Two More Fed Hikes in 2027? Bond ETFs Reveal Where Investors Are Placing Their Bets",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "bonds",
-    "etf"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd25iRUNIZkt0TjdIdVVqZzhnUGwzMU9zRER2dnRfMXpaTHd2dWNtUnljZ1ZCc3NWM0hwTjR3LXRubzBvWWpELXBYUjVWS1d6azJ1TlhQSkJTNEFlQV9jNFZHNC11STVzbXhMWG5adzBjV3QyMHJqTThjaVhkaFNISWhOdTExdVdHYlo5WXpNQ3Z0QnFfajlOMEc0Y2NFaUJkYkU3eDNvd3dKWEFrZmFUTkdsUlRQZU94bWF6aFJDb2RlRFR3VVNLd2VxV3RGQQ?oc=5",
-   "related": []
-  },
-  {
    "id": "aa9a8cd8e870",
-   "score": 7.3,
+   "score": 7.0,
    "nsrc": 1,
    "published": "2026-12-18T20:42:03Z",
    "source": "Cointelegraph",
@@ -1496,7 +1517,7 @@
   },
   {
    "id": "6202e76b493c",
-   "score": 7.21,
+   "score": 6.91,
    "nsrc": 2,
    "published": "2026-12-18T14:54:45Z",
    "source": "Seeking Alpha",
@@ -1521,7 +1542,7 @@
   },
   {
    "id": "1935c57a04fe",
-   "score": 7.1,
+   "score": 6.8,
    "nsrc": 1,
    "published": "2026-12-18T19:30:02Z",
    "source": "ETF.com",
