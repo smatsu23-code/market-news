@@ -2239,6 +2239,24 @@
     "ブイグ"
    ],
    "en": "bouygues"
+  },
+  {
+   "sym": "LSE:AAL",
+   "type": "stock",
+   "label": "AAL",
+   "ja": [
+    "アングロ・アメリカン"
+   ],
+   "en": "anglo american|\\banglo\\b(?=.{0,40}(copper|mine|chile))"
+  },
+  {
+   "sym": "NYSE:SHEL",
+   "type": "stock",
+   "label": "SHEL",
+   "ja": [
+    "シェル"
+   ],
+   "en": "shell plc|\\bshell\\b(?=.{0,30}(oil|stock|shares|lng|rating))"
   }
  ]
 }
