@@ -1,40 +1,22 @@
 {
- "generated": "2026-12-20T13:00:00Z",
+ "generated": "2026-12-20T22:00:00Z",
  "by": "Claude",
  "overview": [
   {
-   "time": "2026-12-20T12:30:21Z",
-   "tag": "米国株",
+   "time": "2026-12-20T17:30:07Z",
+   "tag": "原油",
    "tickers": [
-    "NYSE:BRK.B",
-    "NYSE:DAL"
+    "TVC:USOIL"
    ],
-   "text": "バークシャーがデルタ航空株を**500万株超買い増し**、保有10％超に"
+   "text": "中東でフーシ派やイランの攻撃が広がり**原油が急伸**、サウジのガス会社やイラクのタンカーが被害"
   },
   {
-   "time": "2026-12-20T05:00:00Z",
-   "tag": "中国",
+   "time": "2026-12-20T20:06:14Z",
+   "tag": "半導体",
    "tickers": [
-    "SSE:000001"
+    "NASDAQ:NVDA"
    ],
-   "text": "中国が2027年に**より積極的な財政政策**をとる計画"
-  },
-  {
-   "time": "2026-12-20T12:50:12Z",
-   "tag": "日銀",
-   "tickers": [
-    "TVC:JP10Y",
-    "FX_IDC:USDJPY"
-   ],
-   "text": "植田総裁が2027年は**賃上げ交渉と消費減税**に注目と表明"
-  },
-  {
-   "time": "2026-12-20T06:18:00Z",
-   "tag": "暗号資産",
-   "tickers": [
-    "BITSTAMP:BTCUSD"
-   ],
-   "text": "ビットコインはETFの**資金流出**の中で4万6000ドル台を維持"
+   "text": "米上院がAI半導体の**輸出規制法案を可決**、エヌビディアに逆風となる可能性"
   },
   {
    "time": "2026-12-23T13:30:00Z",
@@ -42,49 +24,103 @@
    "tickers": [
     "TVC:US10Y"
    ],
-   "text": "米コアPCE（予想**前月比0.2％**）とGDP確定値が発表"
+   "text": "米コアPCE前月比、予想**0.2％**（前回0.3％）。同時にGDP確定値も"
+  },
+  {
+   "time": "2026-12-24T01:05:00Z",
+   "tag": "金融政策",
+   "tickers": [
+    "FX_IDC:USDJPY"
+   ],
+   "text": "**植田日銀総裁が講演**、円買い介入後の円相場の材料に"
   }
  ],
  "top": [
   {
-   "title": "バークシャー、デルタ航空株の保有が10％超に",
-   "summary": "バークシャー・ハサウェイは金曜夜、デルタ航空株を**500万株超買い増した**と明らかにした。これで保有比率は**10％を超えた**。",
-   "time": "2026-12-20T12:30:21Z",
+   "title": "米上院、AI半導体の輸出規制法案を可決 下院へ",
+   "summary": "米上院は、AI向け半導体の輸出管理を強める法案を**可決し、下院に送った**。AI Overwatch Act、Chip Security Act、MATCH Act の内容を含む。エヌビディアをめぐる問題が背景にあると報じられた。",
+   "why": "成立すればエヌビディアなどの**対中販売に新たな制約**がかかる可能性",
+   "time": "2026-12-20T20:06:14Z",
    "tickers": [
-    "NYSE:BRK.B",
-    "NYSE:DAL"
+    "NASDAQ:NVDA"
    ],
    "sources": [
     {
      "name": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html"
+     "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ?oc=5"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233"
     }
    ],
-   "why": "大口投資家の買い増しは航空株の需給と評価に影響しやすい",
    "new": true
   },
   {
-   "title": "中国、2027年はより積極的な財政政策へ",
-   "summary": "中国国営テレビ（CCTV）によると、中国は2027年に**より積極的な財政政策**をとる計画だ。",
-   "time": "2026-12-20T05:00:00Z",
+   "title": "フーシ派の無人機、サウジ・ジッダのガス会社を攻撃",
+   "summary": "イエメンのフーシ派の無人機が、サウジアラビアのジッダにある**ガス会社を攻撃した**とサウジ主導の連合軍が明らかにした。中東での攻撃が広がっている。",
+   "why": "湾岸のエネルギー施設が標的となり、**原油・ガス価格の上振れ要因**",
+   "time": "2026-12-20T08:14:52Z",
    "tickers": [
-    "SSE:000001",
-    "TVC:HSI",
-    "FX_IDC:USDCNY"
+    "TVC:USOIL",
+    "TVC:UKOIL"
    ],
    "sources": [
     {
-     "name": "Bloomberg",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeTJWdWU5dm1wMVQ2c2JoYTZGWjBldks3aUFUWkI0QjJFcnp0Q2dRdG5aZ2lTbFRBNUhyTFhncWRwMHQzcTk1aUc4TGdsSmpTUkwyMFBfRXVxcEY0YlhFb2pKSDlZZXJCeDNGVVZlM1hyX2lua3dUTDRTMnkwMmp4enpNWTk5SjRDVnJwZXhrSDRQVUl5Y1ZhYjdKbUMzdm9fRHZjUnkxZlEzazJSS1ZV?oc=5"
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html"
     }
    ],
-   "why": "20％急落した中国株の下支え材料になるかが焦点",
    "new": true
   },
   {
-   "title": "ルネサス、米ソフト企業アラスを22.5億ドルで買収",
-   "summary": "ルネサスエレクトロニクスは、米国の半導体向けソフトウエア開発会社アラスを**22.5億ドル**で買収する。",
-   "time": "2026-12-20T12:50:12Z",
+   "title": "年末の短縮週、米PCE物価指数が最大の注目",
+   "summary": "クリスマスで取引日が短い今週は、FRBが重視する**PCE物価指数**の発表が控える。住宅や雇用の統計も出る。予定表ではコアPCE前月比の予想は**0.2％**（前回0.3％）。",
+   "why": "物価の鈍化が確認されれば、**利下げ観測**と米金利の動きに直結",
+   "time": "2026-12-20T18:18:35Z",
+   "tickers": [
+    "TVC:US10Y",
+    "SP:SPX"
+   ],
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "米国防予算法案が上院で停滞、次の議会に持ち越し",
+   "summary": "米国防支出の法案が上院で止まり、**民主党が多数を握る次の議会に判断が持ち越される**ことになった。国防総省の支出見通しが不透明になった。",
+   "why": "防衛関連株の**受注見通し**に影響しうる",
+   "time": "2026-12-20T18:43:18Z",
+   "tickers": [],
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5"
+    },
+    {
+     "name": "Seeking Alpha",
+     "url": "https://seekingalpha.com/news/4684868-senate-stalls-1_15t-defense-policy-bill-clouding-outlook-for-pentagon-spending?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+    }
+   ],
+   "new": true
+  },
+  {
+   "title": "ルネサス、米ソフト会社Arasを22.5億ドルで買収",
+   "summary": "ルネサスエレクトロニクスは、半導体向けソフトウエアを開発する米Arasを**22億5000万ドル**で買収する。",
+   "why": "日本企業による海外の**ソフト分野の大型買収**",
+   "time": "2026-12-20T21:50:18Z",
    "tickers": [
     "TSE:6723"
    ],
@@ -93,423 +129,66 @@
      "name": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal"
     }
-   ],
-   "why": "日本の半導体大手による大型の海外ソフト買収",
-   "new": true
+   ]
   },
   {
-   "title": "アクゾノーベルとアクサルタ、250億ドル合併の詳細",
-   "summary": "塗料大手のアクゾノーベルとアクサルタが、**250億ドル規模**の合併の詳細を示したとWSJが独自に報じた。",
-   "time": "2026-12-20T01:38:25Z",
+   "title": "アルファベット、欧州売上1000億ドルでも域内納税3.6億ドル",
+   "summary": "アルファベットは欧州で**約1000億ドル**を売り上げながら、アイルランド以外のEU諸国に納めた税は**3億6200万ドル**にとどまった。",
+   "why": "EUで**デジタル課税強化**の議論が再燃する可能性",
+   "time": "2026-12-20T19:05:22Z",
    "tickers": [
-    "EURONEXT:AKZA",
-    "NYSE:AXTA"
+    "NASDAQ:GOOGL"
    ],
    "sources": [
     {
-     "name": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX0U3MDF6bmNrN1hueHBmZ01QZWYwYWZObERzNHM3VS1xMW5UOXcwdVpsQjV4cVZTMjhnQ0czTUNaN01PcXVJVklRWlQyUTkta04tcEw1M3Z5cnRGbWF2UkdhZ0otWDdTb3BvSTZtbVFncEJwVldwQi0wMVU4MEpaQnNvM1BxcnJYX1VMYUlPSVh1TzZ6Ym1nOHdkanJpZTFJZjdrb1VHbHJUTjBTS3V3RnV1c1l2V3Fp?oc=5"
-    }
-   ],
-   "why": "塗料業界の再編が進むかを見極めたい",
-   "new": true
-  },
-  {
-   "title": "植田日銀総裁、2027年は賃上げ交渉と消費減税に注目",
-   "summary": "植田日銀総裁は、2027年の焦点として**賃上げ交渉**と**消費税の減税**を挙げた。",
-   "time": "2026-12-20T12:50:12Z",
-   "tickers": [
-    "TVC:JP10Y",
-    "FX_IDC:USDJPY"
-   ],
-   "sources": [
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTXFBNGJDZkRISTdwUURZRHFyTFAySHpXekU4eHlTcEs5SWQ0NGJzaElxc3FRZ0Q4Z3VER2Y3SEtuNHo5X2FiTXNQOWRwNlJ4Y2w5UnpzN2d0YjRkX3k2ZjdaNHFkSEJfVXlQRnc1eFczY0FpSjJ4SWVVdUVEcF9VdEU1b2NBajgzaE5XcHAtZ1VrVWY3eTdpMjlRakwtdElCR1ZGWU1DZ2lCX1V3UnI3cG1QRm5FREo3M3FubjVzN05zeVJlS1dRaVRtd0l1RktGVVE?oc=5"
+    },
     {
-     "name": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-chief-ueda-puts-wage-talks-consumption-tax-cut-in-focus-for-2027"
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-5097104"
     }
    ],
-   "why": "追加利上げの時期を占う材料。24日に総裁発言も予定"
-  },
-  {
-   "title": "ビットコイン、4万6000ドル台を維持",
-   "summary": "ビットコインは**4万6000ドル台**を保っている。ETFからの**資金流出**と2027年の弱気な予想が重しになっている。",
-   "time": "2026-12-20T06:18:00Z",
-   "tickers": [
-    "BITSTAMP:BTCUSD",
-    "NASDAQ:IBIT"
-   ],
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTk5qYWV3RlZXNzNUYTl1aDRrLTVxXy1SMXk5SFFScGJKWXVnOHZhSnQtOVBaUGxRTHVfMlQzdl8zeF9MWl90UEprWEVUeXdOeGxMZ09KQ1E4dkQ1OVRtdXpJOEcxTF9BR1RrdkxTVzgyMzYzX2daTHFUbkxmZmZVOXZpcFJyOUZEUnIyQ0UyZkFBSUxhQUtB?oc=5"
-    }
-   ],
-   "why": "ETFの資金動向が当面の値動きを左右しそう",
    "new": true
   }
  ],
  "sections": {
   "stocks": [
    {
-    "title": "エヌビディア主導の米ハイテク高でアジア株が上昇",
-    "summary": "米国でエヌビディアがハイテク株の**上昇**を引っ張り、その流れを受けてアジアの株式市場も**上昇**した。",
-    "time": "2026-12-20T03:52:32Z",
+    "title": "エヌビディア製品めぐり、共和党がラトニック長官を批判",
+    "summary": "エヌビディアの半導体の扱いをめぐり、ラトニック商務長官が共和党から**新たな批判**を受けている。",
+    "time": "2026-12-20T18:24:08Z",
     "tickers": [
-     "NASDAQ:NVDA",
-     "TVC:NI225",
-     "NASDAQ:NDX"
-    ],
-    "sources": [
-     {
-      "name": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/markets/asian-shares-gain-after-nvidia-powers-rise-in-us-tech-stocks"
-     }
-    ]
-   },
-   {
-    "title": "ハイテク株の売りは終わったのか、FTが来週を展望",
-    "summary": "FTは来週の相場の見どころとして、ハイテク株の売りが**一巡したかどうか**を取り上げた。",
-    "time": "2026-12-20T12:00:01Z",
-    "tickers": [
-     "NASDAQ:NDX"
-    ],
-    "sources": [
-     {
-      "name": "Financial Times",
-      "url": "https://www.ft.com/content/3ddbd7f4-b1d8-4caa-b22e-88fc77e8cd07?syn-25a6b1a6=1"
-     }
-    ]
-   },
-   {
-    "title": "ナイキの立て直し、計画はなお具体性に欠ける",
-    "summary": "ナイキは業績の立て直しを目指しているが、WSJは**計画の詳細が乏しい**と指摘した。",
-    "time": "2026-12-20T10:30:00Z",
-    "tickers": [
-     "NYSE:NKE"
-    ],
-    "sources": [
-     {
-      "name": "WSJ",
-      "url": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb?mod=rss_markets_main"
-     }
-    ]
-   }
-  ],
-  "crypto": [
-   {
-    "title": "マイクロソフト、耐量子暗号の開発を加速",
-    "summary": "ロイターによると、マイクロソフトは量子コンピューターでも破られにくい暗号への**移行作業を前倒し**している。",
-    "time": "2026-12-20T11:53:00Z",
-    "tickers": [
-     "NASDAQ:MSFT",
-     "BITSTAMP:BTCUSD"
-    ],
-    "sources": [
-     {
-      "name": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-     }
-    ]
-   },
-   {
-    "title": "イーサリアム、資金を動かさずに耐量子化を目指す",
-    "summary": "イーサリアムのウォレットを、利用者が資金を移さなくても**2027年に量子耐性を持たせる**べきだとの考えが示された。",
-    "time": "2026-12-20T09:05:00Z",
-    "tickers": [
-     "BITSTAMP:ETHUSD"
-    ],
-    "sources": [
-     {
-      "name": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-     }
-    ]
-   },
-   {
-    "title": "韓国の暗号資産投資家、量子リスクへの不安",
-    "summary": "引退が近い韓国の暗号資産投資家の間で、**量子コンピューターへの不安**が広がっていると報告された。",
-    "time": "2026-12-20T07:43:00Z",
-    "tickers": [
-     "BITSTAMP:BTCUSD"
-    ],
-    "sources": [
-     {
-      "name": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-     }
-    ]
-   }
-  ],
-  "private": [
-   {
-    "title": "香港のIPOブームが失速、600件が上場待ち",
-    "summary": "香港の新規株式公開（IPO）の勢いが鈍り、**約600件**の案件が上場を待っている。",
-    "time": "2026-12-20T01:00:00Z",
-    "tickers": [
-     "TVC:HSI"
+     "NASDAQ:NVDA"
     ],
     "sources": [
      {
       "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON3NxT0NCNDgzc21ER0JWaGx5OWhfampEZGNrOVhkMjdNcEZLdWdNNENUNThhSUZQMm5mTS1qdWNUUTlXRU9aWVNMVkV1ZjNBbF8wbV9EbjVxWjB1M1QwY0FMOUFjYk9pVXBocUxqZmJ1ZUMtNnVLdUlXLXh4Z0JoSjVoWm12YWdEMHJxRmdCZG1qV3FCT1pWTmh1bXFYZzBWQmN6QllTSUVjOW81VFE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQzBoOEhwU1U1anVYS2lGeEVYQU9fSzRzN2VyemlNUFhfbXZxa0M5STBzOFdISVBzTFV4RjliOTdDVlFPdWFnWHBRanRzM3MwT0pFWU1uZmVTM3NkRHNhZmJBdy0wSUJjeVJjQnBWdTRUa3pEMnI5cFB4ZDlVUnR1QnpOaWtRSlVGVVJUNF82RXBUVjZCRThqSjBVSmdNSkdtYW8yQm5NZFhHOHFRYmc?oc=5"
      }
     ]
    },
    {
-    "title": "スペースXとテスラの合併、27年に再浮上の見方",
-    "summary": "ゲイリー・ブラック氏は、スペースXとテスラの合併案が**2027年に再び浮上する可能性が高い**とみている。負担はスペースXの株主が負うと指摘した。",
-    "time": "2026-12-20T10:50:30Z",
+    "title": "エヌビディア、イスラエルの医療機関と研究センター開発",
+    "summary": "エヌビディアは、イスラエルのシェバ医療センターと**研究センターの開発**に協力する。",
+    "time": "2026-12-20T18:36:25Z",
     "tickers": [
-     "NASDAQ:TSLA"
+     "NASDAQ:NVDA"
     ],
-    "sources": [
-     {
-      "name": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWWNrZmNLMVdUSlB2Nm8ybVIwVnNiVXRFTFc4Y1NsUGJKT2hBN1RaX1J2UnRIUTRaTElRWHVraFZ3YXlsVDY2dHFhSS1zRGVnUkNOOTJrWC0wb1dlZEhENXlTMG9fSXBHY3NWOXdTcDA3ejU3dV9salMzSXV2VmdDLS1Pb0NfTTBMQXB6RzZidXJCTHlmWUF4a0kwdU1sd3FKWGt1eg?oc=5"
-     }
-    ]
-   },
-   {
-    "title": "キオクシア、東芝のフィリピンSSD工場を買収",
-    "summary": "キオクシアは、AI需要の拡大を背景に、東芝がフィリピンに持つ**SSD組み立て工場を買収**する。",
-    "time": "2026-12-20T12:50:12Z",
-    "tickers": [
-     "TSE:285A"
-    ],
-    "sources": [
-     {
-      "name": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
-     }
-    ]
-   }
-  ],
-  "options": [
-   {
-    "title": "日本、小さなオプション市場の立て直しへ",
-    "summary": "日本は、規模の小さいオプション市場の**復活に向けた準備**を進めている。個別株オプションの取引は**ほぼ倍増**している。",
-    "time": "2026-12-20T00:00:00Z",
-    "tickers": [
-     "TVC:NI225"
-    ],
-    "sources": [
-     {
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVEJNdS05dldzSl8yaTNra0ZDeEdvRzRPSTlRTFdSejhjbXNoSU5Sc2xEMWdXT0F6elhmNVhDQmc4S1RDajRWM0xmcERBaVAtZkVkSWhhOUlUMS10WkZLRlUwejFUUmxjbkNhb0QwVHVpOE1UXzVGUEdDbmdGblZNOFdQc0V0d0NqVzBTck5ueldwR1pzeTB5REpuN291OG5sbkJxV0NNOU5JMk11QVM5eg?oc=5"
-     }
-    ]
-   },
-   {
-    "title": "恐怖指数VIXが14.7％低下",
-    "summary": "恐怖指数（VIX）が**14.7％下落**し、11月以来の低い水準になった。",
-    "time": "2026-12-20T04:58:31Z",
-    "tickers": [
-     "TVC:VIX"
-    ],
-    "sources": [
-     {
-      "name": "CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5abDV3UDBHMVl4OWZueGd3b0NIby1FOHNscWc3a0cwZC1ER1h6Z1pveXRQN0owd1ZMdk4wRnZYRzIyanYwMDRGTzNDVkhQMzhjNlRpTWlNdnQ?oc=5"
-     }
-    ]
-   },
-   {
-    "title": "ビットコインのオプション、27年10万ドル回復の確率を示す",
-    "summary": "ビットコインのオプション市場の価格から、2027年に**10万ドルまで回復する確率**が読み取れると報じられた。",
-    "time": "2026-12-19T23:04:55Z",
-    "tickers": [
-     "BITSTAMP:BTCUSD"
-    ],
-    "sources": [
-     {
-      "name": "Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaU5IYWYzM0xQb1htTlY4RnpRenZKMTEzTlRpUTRWb2RVY2xzclNscHVqQzhxU1hVRzVJYlVyTlN6bTlwWG1IcGM2Q054cms1UnNTZUZVZjRxTG1xdU9HNWFsMHV4UWhXeHdiQ2NWM2J5TGt4eHFjU0lNOUZZSHQ5Tm5NODJhQ1BMc08wRUdWT245dFFsU2JfTXgxZ2g5UQ?oc=5"
-     }
-    ]
-   }
-  ],
-  "sectors": [
-   {
-    "title": "中国製AIハッキングツールで世界の銀行への攻撃が急増",
-    "summary": "WSJによると、中国製のAIハッキングツールが広まり、世界の銀行を狙った**攻撃が急増**している。",
-    "time": "2026-12-20T11:01:29Z",
-    "tickers": [],
     "sources": [
      {
       "name": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/chinese-ai-hacking-tool-fuels-surge-in-attacks-on-global-banks--wsj-5096982"
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center-5097202"
      }
     ]
    },
    {
-    "title": "米国、中国製の車を市場から締め出しへ",
-    "summary": "米国は中国製自動車を**市場から締め出す**構えだ。アナリストは落とし穴もあると警告している。",
-    "time": "2026-12-20T12:50:12Z",
-    "tickers": [],
-    "sources": [
-     {
-      "name": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/automobiles/us-set-to-wall-off-market-from-chinese-cars-as-analysts-warn-of-pitfalls"
-     }
-    ]
-   },
-   {
-    "title": "日本、洋上風力を資金面で後押し",
-    "summary": "日本政府は**資金支援**によって洋上風力発電を増やす方針だ。",
-    "time": "2026-12-20T12:50:12Z",
-    "tickers": [],
-    "sources": [
-     {
-      "name": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/energy/japan-to-boost-offshore-wind-power-with-financial-support"
-     }
-    ]
-   }
-  ],
-  "bonds": [
-   {
-    "title": "日本企業の外貨建て社債発行、過去最高の1600億ドル",
-    "summary": "日本企業による外貨建て社債の発行額が**1600億ドル**と過去最高になった。",
-    "time": "2026-12-20T12:50:12Z",
-    "tickers": [
-     "FX_IDC:USDJPY"
-    ],
-    "sources": [
-     {
-      "name": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds"
-     }
-    ]
-   },
-   {
-    "title": "来週のアジア、国会閉会・日銀総裁講演・タイ金利決定",
-    "summary": "来週のアジアは、日本の国会閉会、**日銀総裁の講演**、**タイの政策金利決定**が予定されている。",
-    "time": "2026-12-20T12:50:12Z",
-    "tickers": [
-     "TVC:JP10Y"
-    ],
-    "sources": [
-     {
-      "name": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision"
-     }
-    ]
-   },
-   {
-    "title": "ジャナス・ヘンダーソン先進国債券ファンドの7〜9月期解説",
-    "summary": "ジャナス・ヘンダーソンの先進国債券ファンドが、2026年7〜9月期の運用解説を公表した。",
-    "time": "2026-12-20T01:10:00Z",
-    "tickers": [],
-    "sources": [
-     {
-      "name": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOFlRVzJnazVfeTZMdGY5QnF6Q3BLdW5nb1g3R2dsMkt1VnJfTzZuQzk0bG0zM2RDZTU0THVub0hSbkdKUWh5aC1LSUR4aWFrS1Z0Sk82QmJSYkVEcElyaGhEaExua2w5ZFE4bXZ5OE1tbTBrZEpmUUdFa20yeDU2bEp4MU1qV0ZubVNZSlpGYTBnZHZ0MHJkSV9rZEgtem1tVkJR?oc=5"
-     }
-    ]
-   }
-  ],
-  "forex": [
-   {
-    "title": "ドルが8週続伸、ポンドに下押し圧力",
-    "summary": "ドルは**8週連続で上昇**し、英ポンドには売り圧力がかかっている。",
-    "time": "2026-12-20T12:09:13Z",
-    "tickers": [
-     "TVC:DXY",
-     "FX:GBPUSD"
-    ],
-    "sources": [
-     {
-      "name": "Daily Forex",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRFkxcWIyV0t4YWJOdDJKbFFkMW91UDF4QU80ZkxKVk9waXRNNFdySHNzS2RSUlo0VFdYUlh4TkdsT0ZodE1OR1BYSjlEdzgwUXNCM1NsMFN3b0hjaXpmcmNCV25idlljUnBNcHR3Tkt0LUo5MFhYTGt1dkEycWVWdGh4Z2dCWktvYlZtU2twaDZRcHQ0NXhWMG1RTXNQQ3hxMlpv?oc=5"
-     }
-    ]
-   },
-   {
-    "title": "ユーロ、対ドルで下押し圧力が強まる",
-    "summary": "ユーロドルの見通しとして、ユーロへの**下押し圧力が強まり続けている**と指摘された。",
-    "time": "2026-12-20T10:19:12Z",
-    "tickers": [
-     "FX:EURUSD"
-    ],
-    "sources": [
-     {
-      "name": "Forex.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ1d5TVFieVRRcnpEWkN4OGFGTm0tZWlFbmw3RGUtZmIxUWE1YXhZdnBDQndIaXRCam1NNl9NV3NaX2pIb3NkZldFS18yc2F6SDFPYnh4dmdZd1VGQ0dKcEQwdlE1Z3dLaXVSMVZJYThvWGdrMHYyZ043NldYOW0tMlR2WHBkRmtseC1qeGxHNFlyRDJFRlVLZFZJbkVwMGhXNkt1QlBR?oc=5"
-     },
-     {
-      "name": "www.stonex.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR3F3TU9WU08yZFJ6QW00Q2xxR1hLYVVpeVRqREtlQVBUUGhJa1dRRld1V1ZWZm5jRzF1U2x5aS13bUZaeDQwQW9XRUdzZ1VxSmdXQXYxZTVGNkhjd3VzaFQ5cnFzd1VFU0t2SDhaYjVFSDJPdVNUbkFJU2djalB1YkFjbVdqcXdPM0wwQTI3cXg4T2hTVFVzQ0VFMmVyeEpXUFE?oc=5"
-     }
-    ]
-   },
-   {
-    "title": "人民元は借り手を追い、円は投資家をつなぎとめた",
-    "summary": "日経アジアの論考は、人民元は借り手の獲得を目指し、円は投資家を保ってきたと比べた。",
-    "time": "2026-12-19T23:51:53Z",
-    "tickers": [
-     "FX_IDC:USDCNY",
-     "FX_IDC:USDJPY"
-    ],
-    "sources": [
-     {
-      "name": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/opinion/the-yuan-is-chasing-borrowers-the-yen-kept-its-investors"
-     }
-    ]
-   }
-  ],
-  "world": [
-   {
-    "title": "トヨタ労組、7年ぶりにグループ全体の賃上げ目標",
-    "summary": "トヨタ自動車の労働組合が、**7年ぶりにグループ全体の賃上げ目標**を定めた。",
-    "time": "2026-12-20T12:50:12Z",
-    "tickers": [
-     "TSE:7203"
-    ],
-    "sources": [
-     {
-      "name": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/spotlight/work/toyota-workers-union-sets-1st-group-wide-pay-raise-target-in-7-years"
-     }
-    ]
-   },
-   {
-    "title": "東証の新興企業数、JPX発足後で初の減少へ",
-    "summary": "東京証券取引所に上場する新興企業の数が、日本取引所グループ（JPX）発足後で**初めて減る**見通しだ。",
-    "time": "2026-12-20T12:50:12Z",
-    "tickers": [
-     "TVC:TOPIX"
-    ],
-    "sources": [
-     {
-      "name": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/markets/ipo/number-of-emerging-firms-on-tokyo-bourse-to-fall-for-1st-time-in-jpx-era"
-     }
-    ]
-   },
-   {
-    "title": "日清オイリオ、米同業を買収しイタリアに工場",
-    "summary": "日清オイリオグループは、米国の同業を**買収**し、イタリアに工場を建てる。",
-    "time": "2026-12-20T12:50:12Z",
-    "tickers": [
-     "TSE:2602"
-    ],
-    "sources": [
-     {
-      "name": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/business-deals/japan-cooking-oil-maker-nisshin-oillio-to-buy-us-peer-build-italy-factory"
-     }
-    ]
-   }
-  ],
-  "commodities": [
-   {
-    "title": "チリ、アングロの銅山に操業停止を命令",
-    "summary": "チリ当局は環境被害を理由に、アングロ・アメリカンのロス・ブロンセス銅山の**操業停止**を命じた。",
+    "title": "チリ、アングロ・アメリカンの銅山の操業停止を命令",
+    "summary": "チリ当局は環境被害を理由に、アングロ・アメリカンのロス・ブロンセス銅山の**操業停止**を命じた。規制当局は**30日間の停止**を求めた。",
     "time": "2026-12-19T22:42:47Z",
     "tickers": [
-     "COMEX:HG1!",
-     "LSE:AAL"
+     "LSE:AAL",
+     "COMEX:HG1!"
     ],
     "sources": [
      {
@@ -521,48 +200,343 @@
       "url": "https://www.investing.com/news/stock-market-news/chile-regulator-seeks-30day-halt-at-anglo-american-copper-mine-5096508"
      }
     ]
-   },
+   }
+  ],
+  "crypto": [
    {
-    "title": "中国、2023年以来初めて米国へガリウムを出荷",
-    "summary": "中国から米国へのガリウムの出荷が、**2023年以来初めて**記録された。",
-    "time": "2026-12-20T09:30:20Z",
-    "tickers": [],
+    "title": "ビットコインは4.6万ドル台を維持、ETF流出が重荷",
+    "summary": "ビットコインは**4万6000ドル**を上回る水準を保った。一方で現物ETFからの**資金流出**と、2027年の弱気予想が上値を抑えている。",
+    "time": "2026-12-20T06:18:00Z",
+    "tickers": [
+     "BITSTAMP:BTCUSD"
+    ],
     "sources": [
      {
-      "name": "Investing.com",
-      "url": "https://www.investing.com/news/commodities-news/china-records-first-shipment-of-gallium-to-the-us-since-2023-5096944"
+      "name": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTk5qYWV3RlZXNzNUYTl1aDRrLTVxXy1SMXk5SFFScGJKWXVnOHZhSnQtOVBaUGxRTHVfMlQzdl8zeF9MWl90UEprWEVUeXdOeGxMZ09KQ1E4dkQ1OVRtdXpJOEcxTF9BR1RrdkxTVzgyMzYzX2daTHFUbkxmZmZVOXZpcFJyOUZEUnIyQ0UyZkFBSUxhQUtB?oc=5"
      }
     ]
    },
    {
-    "title": "イラク、シェブロンとエクソンの油田案件を暫定承認",
-    "summary": "イラクは、原油価格に連動するシェブロンとエクソンモービルの油田開発案件を**暫定的に承認**したと報じられた。",
-    "time": "2026-12-19T16:05:45Z",
+    "title": "Ondo Finance創業者が急死、財産と会社の行方が不透明に",
+    "summary": "Ondo Finance創業者ネイト・オールマン氏の急死で、遺産をめぐり家族と元同僚らが争い、**財産と会社の先行きが宙に浮いている**。",
+    "time": "2026-12-20T14:00:00Z",
+    "tickers": [],
+    "sources": [
+     {
+      "name": "WSJ",
+      "url": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=rss_markets_main"
+     }
+    ]
+   },
+   {
+    "title": "マイクロソフト、耐量子暗号の開発を加速",
+    "summary": "マイクロソフトが、量子コンピューターでも破られにくい**耐量子暗号への移行**を早めているとロイターが報じた。",
+    "time": "2026-12-20T11:53:00Z",
     "tickers": [
-     "NYSE:CVX",
-     "NYSE:XOM",
+     "NASDAQ:MSFT"
+    ],
+    "sources": [
+     {
+      "name": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     }
+    ]
+   }
+  ],
+  "private": [
+   {
+    "title": "マスク氏の資産、再び1兆ドルに迫る",
+    "summary": "テスラとスペースXの合併を投資家が消化し、イーロン・マスク氏の純資産が再び**1兆ドル近く**に増えた。",
+    "time": "2026-12-20T21:20:05Z",
+    "tickers": [
+     "NASDAQ:TSLA"
+    ],
+    "sources": [
+     {
+      "name": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVzFiYktqVDh4RkxNNDRNSUdNR2I0X21uYWFFTmJYSFRsRUJXZ0gtNGhXWTkyOHBzYzBSWlRhWkFTR1lZbHFlcC0xeldoMGtnMmtLWnBrSU0yUWNsTDZfaG5TdjlYeVZnNGR3YWNhVXBhUElEcWZfYW56bXF3V0ZjWGoyMEVZQXNQVDJnR3RlU29fd2dGOFhCcVJnYzFKb2ZoTDZHejFxeFRsa2t1V3lTVjFISExXMEl4OTY1bnBBV2xVcHJ6TXZuRmdjZ3c1bDEzaHBvWi13?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "スペースX、スターシップの試験飛行を中止",
+    "summary": "スペースXは、地上側の推進剤供給系で**漏れが見つかった**ため、史上最大のロケット「スターシップ」の打ち上げを取りやめた。",
+    "time": "2026-12-20T21:30:01Z",
+    "tickers": [],
+    "sources": [
+     {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
+     }
+    ]
+   },
+   {
+    "title": "ブラジルのライゼン、燃料事業の売却検討 最大90億ドル",
+    "summary": "ブラジルのライゼンは、燃料事業の売却に向けモーリスとシティグループを起用した。売却額は**90億ドル**規模になる可能性がある。",
+    "time": "2026-12-20T19:34:05Z",
+    "tickers": [
+     "NYSE:C"
+    ],
+    "sources": [
+     {
+      "name": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdnlMU2RZWFJuSVFVVWRGNDdEYW9uNUlIMFBTb05ibUhobWw0MWZvUWxLNUNyTnNVYXAxclR0QXExR2pQQzJjNHdMSlhtT29pdTdBWUNYVlJfOF9kcDZudTQtOHYyZXU5M000WFBuTmlEcnRIenN3QlFzZElNRmR4TXM4SE41bFU4ZHAzZ3k5aElONU0yc05Oa3ZaZkt1LVMxUUo3anhSekR6bnBGSUhVSmU5UG4?oc=5"
+     },
+     {
+      "name": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684873-brazil-s-raizen-taps-moelis-citi-for-potential-9b-fuel-business-sale-reuters?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+     }
+    ]
+   }
+  ],
+  "options": [
+   {
+    "title": "日本、小さなオプション市場の立て直しに着手",
+    "summary": "個別株の売買が**ほぼ倍増**するなか、日本は規模の小さいオプション市場の**活性化に向けた準備**を進めている。",
+    "time": "2026-12-20T00:00:00Z",
+    "tickers": [
+     "TVC:NI225"
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVEJNdS05dldzSl8yaTNra0ZDeEdvRzRPSTlRTFdSejhjbXNoSU5Sc2xEMWdXT0F6elhmNVhDQmc4S1RDajRWM0xmcERBaVAtZkVkSWhhOUlUMS10WkZLRlUwejFUUmxjbkNhb0QwVHVpOE1UXzVGUEdDbmdGblZNOFdQc0V0d0NqVzBTck5ueldwR1pzeTB5REpuN291OG5sbkJxV0NNOU5JMk11QVM5eg?oc=5"
+     },
+     {
+      "name": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/japan-moves-to-revive-options-market-as-singlestock-trading-nearly-doubles-5096680"
+     }
+    ]
+   }
+  ],
+  "sectors": [
+   {
+    "title": "カナダのプロパン輸出基地、3か月のストが終結",
+    "summary": "カナダのプロパン輸出基地で続いた**3か月のストライキが終わり**、アジア向け供給への懸念が和らいだ。",
+    "time": "2026-12-20T14:49:42Z",
+    "tickers": [],
+    "sources": [
+     {
+      "name": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUVM1NmdpNUlzRkJEM0RnV1RZTTFBM09mZmVhb25WNnhiZG5XWE1KNnpTY29CdkVUVC1uWmJ1blJ3OXBoM3VldG1MTk1yblp5S1ZGajR0M3U5bG5BMG55elNWb19lWTVkUnN3YlZMUUQ4UFJ6ZHNFX3ZmNVhjaTFIekVsdGZSMFYxX0NFNzJoYUdFY2J0b1dPUFh4ZWV0NDJBbWFsUWtSNXltZnB4QXBlYnhtTnVrSUVl?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "キオクシア、東芝のフィリピンSSD組立工場を買収",
+    "summary": "キオクシアは、AI需要の拡大を受けて東芝のフィリピンにある**SSD組立工場を買収**する。",
+    "time": "2026-12-20T21:50:18Z",
+    "tickers": [
+     "TSE:285A"
+    ],
+    "sources": [
+     {
+      "name": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom"
+     }
+    ]
+   },
+   {
+    "title": "日本、洋上風力を資金面で後押し",
+    "summary": "日本政府は洋上風力発電を増やすため、**資金支援**を行う。",
+    "time": "2026-12-20T21:50:18Z",
+    "tickers": [],
+    "sources": [
+     {
+      "name": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/energy/japan-to-boost-offshore-wind-power-with-financial-support"
+     }
+    ]
+   }
+  ],
+  "bonds": [
+   {
+    "title": "債券市場、休暇明けの1月に試練を予想",
+    "summary": "債券トレーダーは年末休暇の先を見据え、**1月は相場が試される**展開になると予想している。",
+    "time": "2026-12-20T20:00:00Z",
+    "tickers": [
+     "TVC:US10Y"
+    ],
+    "sources": [
+     {
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaThlMndCTE8yR09HUGF5QmV0NlF4TnlXNENRY1JzY0NyUWZ6aVplZXZkY2lkeGYtdzZLSE01eXBjbGtyMUJXWmdRZF9UeENoREJhX3IwaHZKVWNHM2hiOGR5ZmtuTWw2ZmxxajdfU0pFbE1tYU1oamc3anJGQ0hpV1dlc3JzVjhJR0ZDT1JlUjZoRjZKRFpEWTUtS2tLRDFwcnhreEQ3UDdLcEh3eHFQNjNR?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "今週は日銀総裁の講演とタイの金利決定",
+    "summary": "今週のアジアでは、日本の国会閉会、**日銀総裁の講演**、**タイ中銀の金利決定**が予定されている。",
+    "time": "2026-12-20T21:50:18Z",
+    "tickers": [
+     "TVC:JP10Y",
+     "FX_IDC:USDJPY"
+    ],
+    "sources": [
+     {
+      "name": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision"
+     }
+    ]
+   },
+   {
+    "title": "WSJ社説、ウォーシュ氏の「FRBプット」拒否を評価",
+    "summary": "WSJの論説は、ケビン・ウォーシュ氏がウォール街の求める**「FRBプット」（相場下落時の支え）に応じない**姿勢を評価した。",
+    "time": "2026-12-20T21:44:00Z",
+    "tickers": [
+     "TVC:US10Y"
+    ],
+    "sources": [
+     {
+      "name": "WSJ",
+      "url": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_markets_main"
+     }
+    ]
+   }
+  ],
+  "forex": [
+   {
+    "title": "円買い介入、個人FX投資家「ミセス・ワタナベ」が勝ち組に",
+    "summary": "日本の**円買い介入**で、FX取引をする日本の個人投資家が思わぬ利益を得た。",
+    "time": "2026-12-20T21:50:18Z",
+    "tickers": [
+     "FX_IDC:USDJPY"
+    ],
+    "sources": [
+     {
+      "name": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-intervention-makes-mrs.-watanabe-an-unlikely-winner"
+     }
+    ]
+   },
+   {
+    "title": "日本企業の外貨建て債発行、過去最高の1600億ドル",
+    "summary": "日本企業による外貨建て社債の発行額が**過去最高の1600億ドル**に達した。",
+    "time": "2026-12-20T21:50:18Z",
+    "tickers": [
+     "FX_IDC:USDJPY"
+    ],
+    "sources": [
+     {
+      "name": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds"
+     }
+    ]
+   }
+  ],
+  "world": [
+   {
+    "title": "トヨタ労組、7年ぶりにグループ全体の賃上げ目標",
+    "summary": "トヨタ自動車の労働組合が、**7年ぶり**にグループ全体での賃上げ目標を設定した。",
+    "time": "2026-12-20T21:50:18Z",
+    "tickers": [
+     "TSE:7203"
+    ],
+    "sources": [
+     {
+      "name": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/spotlight/work/toyota-workers-union-sets-1st-group-wide-pay-raise-target-in-7-years"
+     }
+    ]
+   },
+   {
+    "title": "高市内閣の支持率、2ポイント低下の58％",
+    "summary": "日経の世論調査で、高市内閣の支持率は**2ポイント下がり58％**となった。",
+    "time": "2026-12-20T21:50:18Z",
+    "tickers": [
+     "TVC:NI225"
+    ],
+    "sources": [
+     {
+      "name": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/politics/takaichi-cabinet-approval-rating-falls-2-points-to-58-nikkei-poll"
+     }
+    ]
+   },
+   {
+    "title": "日本、防衛戦略を全面改定",
+    "summary": "日本が**防衛戦略を全面的に見直した**。米国防総省の当局者は「正しい方向への一歩」と評価した。",
+    "time": "2026-12-20T21:50:18Z",
+    "tickers": [],
+    "sources": [
+     {
+      "name": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/spotlight/explainer/japan-overhauls-its-defense-strategy-5-things-to-know"
+     },
+     {
+      "name": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/politics/international-relations/japan-s-defense-strategy-overhaul-a-step-in-right-direction-pentagon-official"
+     }
+    ]
+   }
+  ],
+  "commodities": [
+   {
+    "title": "原油急伸、イランが攻撃拡大 大手3行は27年下落予想",
+    "summary": "イランが攻撃を広げたことで**原油が急伸**した。一方、ゴールドマン・サックス、JPモルガン、バンク・オブ・アメリカは**2027年の原油安**を見込む。",
+    "time": "2026-12-20T17:30:07Z",
+    "tickers": [
+     "TVC:USOIL",
+     "NYSE:GS",
+     "NYSE:JPM",
+     "NYSE:BAC"
+    ],
+    "sources": [
+     {
+      "name": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdjhEYWRzTGVIVEJjZU1YVUtFSWZwUElMaEZtaVhiQlYyb2tscTlwVmVuUTZaNjQ0MWhkQVNVdXNTaE1BUkxXTFB1eDJmR3pWcm1vaTVIVUM0cTV6cnBvcDA5TllqZDZZUmlVcUdReEduWlp5LU9hSmM0ek5temRVaEtaSlpaakNhY1FhY3RndFZtYnc5amNLdXRsekNGRjVzNHRWdzc4VHZ1bUdSUlhKMmFOcFVCYjZUS3ljTFJOZW55allFdUsxc1NteFk3T1pMdnQ5aTBTWGplQ3Fma3VhNV91c0l4ZnFhYlNV?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "イラク・バスラ港で石油タンカー2隻に無人機攻撃",
+    "summary": "関係者によると、イラクのバスラ港で**石油タンカー2隻が無人機に攻撃された**。",
+    "time": "2026-12-20T15:02:52Z",
+    "tickers": [
      "TVC:USOIL"
     ],
     "sources": [
      {
-      "name": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbU5GOEJ2RHd1X1haUWJIOU5kTHpLWVZpMzg5eGw0UjlRY0NKaEhvNmNpejdRbTJHR2tjdnRqSnc3Vm9MUG5kZmVpSDIzazdlRHNTOUFDX0oxNkFyNUk2ZTZEajdMdG9yTFBCeTNjMURvdFNEMGpUSlVCY192OHJfaG9wd2VRLUpXTTR2ckstOFYyTWtpVHl3cm1aTTFEMmlSMkZfX0xaSWJEV1R1U003MkRxaTFsc2o1TFcxb3p5aUZBZ2NseHNYYVgwUWlzRDUxWWc?oc=5"
-     },
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "中国、銅輸入全体は減る中でロシア産の銅精鉱を拡大",
+    "summary": "中国は銅の輸入全体が**減る**なかで、ロシアからの銅精鉱の調達を**増やしている**。",
+    "time": "2026-12-20T10:37:50Z",
+    "tickers": [
+     "COMEX:HG1!"
+    ],
+    "sources": [
      {
-      "name": "TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQa1dlc2E0X29CTnM5N19ZbGplbzQ1a2IwblhxX25vc1ZfR3VSS1liSU05Y2Y4UlozYWM3ZGZKQ3ZOVkstX1hzMHE2TzlGbXExQmd1SGNJc3dqU1lMZGQ4SzFDeHlubXNDb2dKa1hBNlhzMEprMFVSQjVmQnQ3S2FsZXR5bW5lMVRQWW1WTEJLYktPdTM2MnE3ejJXRGNmcGktWWZvMVl1UHBXSERMR2ZzUWVrejJDV2h6Z0lDVzZ6YTRpLTR2WG92UnpaWHZQRURvaHJqOXRjeGRVNnVMR05jLVNSMGR5bG9HcVNCWnBJZGN0WGhwY1JlZmhtOWxHQ3RlQXZROG5MYzhwWXVxaG1yYXdhUQ?oc=5"
-     },
-     {
-      "name": "PrimeXBT",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQVZUX0lIYnF2bVM0WnFpWmM4d2k1REdkVzY3RjBCX1ZYbTNGRW5sS3ZLRFdHZUw2NzlfbUwtSm4zNFRqRXRzOW8zLXVlel9wUjRqX0ZFeFFhZEN4dU04aDNuNE1FR0ZnUEV5M3o2aU44LVhwUTJtQ0RfS0RNaVJfTUdqcUdoN295UjBvbW5Ea3RFZ1FhTnpYbHdHOFpHMExQRElORQ?oc=5"
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZVZ6czBITzFtLXVNbmRZQUdTYjhQOU80eXpVdXlQQ0RpVzQxTGp1a1VLMEFtdUF2OWdhZGtDeW84bnByYmJfNXhPRllRcVowTUhIeGd4Zm51elJ2X1JSV2R4ekNWNHBIS3ItMDRSQ0c4SE1TRDdsWk9JVTJOSFRQSHNWZXJHWWZxZmRFTzJVdDdGMUF2dk9wcl9DMTFXZXhqMzk5dDNIUUs1a3ZhWkJMWFJReE42dkZTLU5Wdmt3?oc=5"
      }
     ]
    }
   ],
   "etf": [
    {
-    "title": "VOO、2026年の資金流入が2000億ドルに迫る",
-    "summary": "VOOへの2026年の資金流入が**2000億ドル**に近づいた。SPYMは**860億ドル超**を集めた一方、SPYは資金を失い続けている。",
+    "title": "TLTに資金流入が急増、30年債利回り低下",
+    "summary": "米債務が**41兆ドル**に迫り、30年債利回りが**低下**するなか、長期米国債ETFのTLTに資金が急速に流れ込んでいる。",
+    "time": "2026-12-20T17:08:41Z",
+    "tickers": [
+     "NASDAQ:TLT",
+     "TVC:US10Y"
+    ],
+    "sources": [
+     {
+      "name": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdl9PQ3JpaDVodGE1a1Z3ckR6WGNkdVNoaWhqel91dE93SnlpeGoyenFSa0t3OWZ1YzdSSTBpQWtMRHg2b1Fsc0RIQ3NGalVFZnAzSkljRXNEby1yV0RfMnl0cXk3dHFqUjFkRWxsNjAxUWQ3cVpJWXYwT2NleVlmTU90bzFOMk5QNU5EQm1RWTVqWjhfQmU0bUlYU25ydFdINGVOcGx6Z2VlaHgwUnFaRlBYM0VIbTNWT1ZJQkNTNm9TZUg4UVlPZjVGb3ZKTkM1ckRiWkNR?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "VOOの年間流入2000億ドルに迫る、SPYは流出続く",
+    "summary": "VOOへの2026年の資金流入は**2000億ドル**に近づき、SPYMも**860億ドル**を超えた。SPYはシェアを失い続けている。",
     "time": "2026-12-19T20:30:05Z",
     "tickers": [
      "AMEX:VOO",
@@ -576,86 +550,52 @@
      {
       "name": "KuCoin",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTTdXQ1cwdmFQT0RUZnVmclpuWGZiQTlTbi1rVDFjcUFEX3lPTVpGR2UxZXRWMWtPRWN2SDI2QUh6SFB2QUxoZ3d0WExaMjJNZGYyb0FFRXFyVV9CZWdIVW9pY3Jfa1d6cmJndGFEMElGaTFuYmU4NU0xVUxjdG9DWE9xRGxFQmp2OG52cHcyYUVtLUpXZFAyR0Qyd185a0QwMU4yc3pNOWFIS1E?oc=5"
-     },
-     {
-      "name": "Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYm9HbXdrTVJkUE4xMEtMS0Z0TTBOMTl4U0xRUHRtLVhlUDB4X1lQX3k1em9xdHlCbUJGNVZ1N3BYWGF1T2hEWFJBWjJURGREWkZDdW5iaUZQWGVkZG5GQ1l4czZHVFpDd25UQkV3VDZ1YXptZ0JxdU1YeHBoZzhweGtLckRMOEoyM0pjUzZ1aEE0UjdIT2FJSERHamZQYUpDMHNfSUNFcElFT3dEd1NlSDdhUnJiWkRJZ3A2b0VwS2FyU2d5NTJGVURSMjZ1VkJlc2pKNVphZFkxY3pLNHlz?oc=5"
      }
     ]
    },
    {
-    "title": "XRPのETF、過去最悪の1か月",
-    "summary": "XRPのETFが、**過去最悪の月間成績**を記録した。",
-    "time": "2026-12-19T20:44:56Z",
+    "title": "米イーサリアム現物ETF、週間4783万ドルの純流入",
+    "summary": "米国のイーサリアム現物ETFは週間で**4783万ドルの純流入**となった。イーサリアムは反発したが、1675ドルの壁は超えられなかった。",
+    "time": "2026-12-20T20:26:41Z",
     "tickers": [
-     "BITSTAMP:XRPUSD"
+     "BITSTAMP:ETHUSD"
     ],
     "sources": [
      {
-      "name": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObTk4SlhQWGkxVTRmQUliMFF1VDhGbkRWYmZCU1R6V251aVktaTZoN0p1UWNPRjNMUFFNNE9KMUJtWlVianVkcEpCNmhWdFdaQXV2UFI4MVc4cWIyY254ajhjQ3JNWWxwZnBLTnBRMDNGeTh3WDRqU1gtaktSejRtSmhzbWhZWTJ6Z3poTUZ3elhJUU5GZ2lB?oc=5"
-     }
-    ]
-   },
-   {
-    "title": "iシェアーズ物価連動債ETF、四半期分配0.4079ドル",
-    "summary": "iシェアーズ iBonds 2028年10月満期TIPS ETFが、**1口0.4079ドル**の四半期分配を発表した。",
-    "time": "2026-12-20T03:07:35Z",
-    "tickers": [],
-    "sources": [
-     {
-      "name": "Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4684852-ishares-ibonds-oct-2028-term-tips-etf-declares-quarterly-distribution-of-04079?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-     },
-     {
-      "name": "Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4684851-ishares-ibonds-oct-2027-term-tips-etf-declares-quarterly-distribution-of-0364054?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+      "name": "Pluang",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR0VKb1BmUzZNdGkxc25VZkY0U0hudUI2U005WlRHOG9wNkNvdHJLMldJYlFEYTA3LUlTZzBlMnh6WE9fMTRESGdTX0k2VnRsOWV5dDRWMzZMNGdEbzVqSTR0X0RWdUhER1JrSXkxY2NFOEE1VmY5QmhGWlowTkhmN01xZw?oc=5"
      }
     ]
    }
   ],
   "funds": [
    {
-    "title": "AI関連の社債急増でヘッジファンドの発言力が増す",
-    "summary": "AI関連の借り入れが大量に増えるなか、債券市場で**ヘッジファンドの影響力が高まっている**とブルームバーグが報じた。",
-    "time": "2026-12-19T20:00:00Z",
-    "tickers": [],
+    "title": "ピムコやブラックロックが挙げる27年の新興国投資",
+    "summary": "ピムコやブラックロックなど大手運用会社が、**2027年の新興国市場**で有望とみる取引を示した。",
+    "time": "2026-12-20T13:30:00Z",
+    "tickers": [
+     "NYSE:BLK"
+    ],
     "sources": [
      {
       "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmFDYU52ZThZQ1NjdGdsYWFuZHRyMVE2ak9aVjJSVnI1dmlFRUV2bXNrNEVIZ2lBUVpGeEN1LUd6SGZyeklOREZ3eTBmc2RzWVV2RXdUTC1xU1FxREpUTmMyZlpQWnlvNjBTbnVmQlZ2UllmZ2FXTEFPTEJ5WjFkMk1RUlB1LXd0SkVScnZYekZtY3VhbDFNS0Z5SjcwbXpVZDZCZGVnSjZNb0Zza0JhOUdB?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2RrSUR2R25VZEVNTEN6Y3JNSExUMkdJNXduMWZFZzJvNE1DOV9Wd05QUDUzUUp6VnlvSzNQUlk3WDRIVzNQb0JuTDAyakp6OFRRMWcxSHVPMlJrZEs0MmJxdHdUWnREaTk3VFVFTHctRzlLSVc0T2g3VFN4QmJLc2VTWjVXZDZPeFVEeUZyNmsySDlVZmtkREdmQlNTbDhhRi1iM1RycFVGclI5OHJqcU9jYmk?oc=5"
      }
     ]
    },
    {
-    "title": "ブラックロックNY州地方債ファンドの7〜9月期解説",
-    "summary": "ブラックロックのニューヨーク州地方債ファンドが、2026年7〜9月期の運用解説を公表した。",
-    "time": "2026-12-20T03:25:00Z",
+    "title": "PEファンド株が26年に低迷、27年の反発はあるか",
+    "summary": "ブラックストーン、アポロ、KKRなどプライベート・エクイティ大手の株価は**2026年に低迷**した。2027年に持ち直せるかが焦点になっている。",
+    "time": "2026-12-20T18:15:05Z",
     "tickers": [
-     "NYSE:BLK"
+     "NYSE:BX",
+     "NYSE:APO",
+     "NYSE:KKR"
     ],
     "sources": [
      {
-      "name": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV21xc2Q2Z21XQm1MeENwTEc4TGhzUnhiNzF0bTZqVFlNWkJzT2RxZV9NNDdGbnhZNHd5UWdfYkJxYU9OREJpZVN3dGdkQnIyRTFpc2k3cHhuN1dJTnVTTkxCbnhhZEZtLW5fV29VTFJnbGM2NmFUZGlyR1htOGl3WTdncFFwandHOXdZaXJsVUotanZ2VkdZUGdPNDh0Z1JDVG1pcW1aZkZGUkU?oc=5"
-     }
-    ]
-   },
-   {
-    "title": "ブラックロック中型バリュー株ファンドの7〜9月期解説",
-    "summary": "ブラックロックの中型バリュー株ファンドが、2026年7〜9月期の運用解説を公表した。",
-    "time": "2026-12-19T16:10:00Z",
-    "tickers": [
-     "NYSE:BLK"
-    ],
-    "sources": [
-     {
-      "name": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOHVBRFo5ZUxCSUV4OEJNa0syNXRQc0ZUQ0dtWUtVcGlYOXhaZ0h0eTk2UVpCd21iWE9wNUMwSmxUSG9obkoydDljN0NMODd3ZDAyTWdBbDlpYko3ZmNtTi1VdWFacEFOVWx0TVpRLVpmRjhoRFJ1emZ5VUlnOUtmZnNIeHVoZWUydlRabFN2OXZDUQ?oc=5"
-     },
-     {
-      "name": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWxWd0pGSjVFZXJ1SFh0R2xnZGotYktCTElOc1hzRHNpd2tMWm9KYWJsN3VuRXNhZ3NxVjdEeEQtOXgyakdtbTJPREVFamw0bV9vWnFDbWtvaG1QaU9qTFlreUdxWkY2SEVCWlB4bE1vbmVVMkhxdi1wTnp6NHhCd2tyaVhBU1ltdnZLMXZ0QTkxU181RGdFeUh4MA?oc=5"
+      "name": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc2NFX0NIQ2dQMVpBdnBNbFNMTGFDNUNIQXhQRjVJZFBsXzVTWDh6ajd0RzBPTUFYLVY0RWpDUmgwUGppbGEyeEhhT0dRMHgzcXNQUHJteWZKeE53LUxOcWk3VExsejF2OWg0QWRHSkpTQ21DREtOdTNFNzJHaHp4Q1RXUWZldzRCVWc5QnJIZU9icVk1MWJSWHZsRDhqcFo5TmlXc25PXzlYOG9SWEZYYTU1RHUwNDh0VlVLd2VRWFduWFFsNEp1R1BWWmZsalpGVGNTUnVaMXhDUjhu?oc=5"
      }
     ]
    }
