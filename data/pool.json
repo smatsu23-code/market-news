@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:50:06Z",
+ "updated": "2026-12-24T21:52:03Z",
  "note": "CURATE.md の手順で Claude が digest.json を作るための素材",
  "topics": [
   {
@@ -45,7 +45,7 @@
   },
   {
    "id": "376c436ede44",
-   "score": 14.48,
+   "score": 14.47,
    "nsrc": 4,
    "published": "2026-12-24T12:42:22Z",
    "source": "Investing.com",
@@ -118,7 +118,7 @@
   },
   {
    "id": "617fecb50254",
-   "score": 12.58,
+   "score": 12.57,
    "nsrc": 5,
    "published": "2026-12-24T15:34:00Z",
    "source": "WSJ",
@@ -201,7 +201,7 @@
   },
   {
    "id": "f7bd066e3d56",
-   "score": 11.84,
+   "score": 11.83,
    "nsrc": 4,
    "published": "2026-12-24T16:21:08Z",
    "source": "Reuters",
@@ -230,7 +230,7 @@
   },
   {
    "id": "840e16d627e3",
-   "score": 11.51,
+   "score": 11.5,
    "nsrc": 3,
    "published": "2026-12-24T09:53:00Z",
    "source": "WSJ",
@@ -299,7 +299,7 @@
   },
   {
    "id": "57d9ae33ce22",
-   "score": 10.63,
+   "score": 10.62,
    "nsrc": 3,
    "published": "2026-12-24T04:36:00Z",
    "source": "Bloomberg",
@@ -333,31 +333,8 @@
    ]
   },
   {
-   "id": "b4f86458c0ac",
-   "score": 10.42,
-   "nsrc": 2,
-   "published": "2026-12-24T12:22:53Z",
-   "source": "Reuters",
-   "title_en": "US plans $45 billion in LNG sales to Europe over next 13 years, FT says",
-   "summary_en": "",
-   "title_ja": "FT紙によると、米国は今後13年間で欧州向けに450億ドル相当のLNGを販売する計画だという",
-   "cats": [
-    "commodities"
-   ],
-   "tickers": [
-    "NYMEX:NG1!"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZDFObHpGTUt3ZmhNQ0RILUlfNWhnQ1duSzBWekNYVnBmVVZkajdUbHl6c29IS1gyeUFOZE92b1J4TlhKclBlZ0x6a3l4bWJKVHpESVB3N2lCT3lueS1pMG5mWXdSMkRQcUR0OGVWdS1nYTVVQXpFTUVDUXZHakdSZS1MRTVneTEyeThuMF9kR2h4c212TnViTzBTWENnS2lDcHBNOWE3b0dzSGtfU2NYWlhIQVoxeUNOdEE?oc=5",
-   "related": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVXo3bE1RUk9TMUhrZkdhTEZPalRtTFA5SzI0UlNJc0RlUEpWdjYyNmxkQUNkckhFaXYzS2lZazdNT3l5TEF2SUg0VFhlSGlkV1J2R0QwTXQtX2xzd1JOOEh3MVRqRlVxanB6ZURhS1BGQzdGWEt6dE90TWhiTl9Calg3Q3BZQ3hDZFpPUkdJRmMxbWVjWkE1RXJSd3JSSmY1NTRUM25XWHA1Vm5iNUdmVS1R?oc=5"
-    }
-   ]
-  },
-  {
    "id": "d8c493bf8561",
-   "score": 10.29,
+   "score": 10.28,
    "nsrc": 3,
    "published": "2026-12-24T02:32:54Z",
    "source": "Reuters",
@@ -395,7 +372,10 @@
    "cats": [
     "private"
    ],
-   "tickers": [],
+   "tickers": [
+    "NYSE:ARES",
+    "NYSE:XIFR"
+   ],
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0tYanJMaGdoNi1ReTlhZkgyaFY0Ti1DYi0xaktRUnVkWmlxMmdzcHk3aEU3SE9VUEgwbHJ1ck1DM3dFdEFuTXZxcUJwenZ5QnhrOTVZSllvaThUM0hNSlVXYXFmZ3lHakRrRjcxd0VXYU5oLXFFLUNwMHhucVZKbWpWSXZER1dBUEhCaHYxNUhUbHpqMnZFZGg3bFdpZVFyNUhTa1BmQUEtT0Y2VlRrcEh3?oc=5",
    "related": [
     {
@@ -429,7 +409,7 @@
   },
   {
    "id": "7c154ed66190",
-   "score": 10.01,
+   "score": 10.0,
    "nsrc": 3,
    "published": "2026-12-24T00:52:20Z",
    "source": "Reuters",
@@ -452,30 +432,6 @@
     {
      "source": "Bloomberg",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZEwxR3p2MFdZeXhnamRwSWRnejBoRFo4a19VcnhCVDNnQzh4RERuVncxa2lrT1dKN1pQVnhhZlAxT2dhUncwY2VlVmZfdmNCbFozaDdyVzM4UmMtanJhUXhlM1JjdWNkRDh5aFdhRE5aelprSkxLR2JCUnFhU29xUFlPdXd4djljemRYTEpGSFpiMHp6S0hya29jaG1aSklLZXczcU5kZHo?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "71a4e6d78bc7",
-   "score": 9.89,
-   "nsrc": 2,
-   "published": "2026-12-24T18:56:25Z",
-   "source": "Reuters",
-   "title_en": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
-   "summary_en": "",
-   "title_ja": "FRBの利上げ見通しを背景に、ドルは2022年以来の最高水準を目指す。人民元は上昇した。",
-   "cats": [
-    "forex"
-   ],
-   "tickers": [
-    "TVC:DXY",
-    "FX_IDC:USDCNY"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
-   "related": [
-    {
-     "source": "Devdiscourse",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLVZydnBMWUJnaW00WVRzWlFCSGNreDdYVm5LbzBnUnNDZmNaUmxBZGV3VnZjdjJEcHQ3WjI2WThJWU9sUnZuQkM3OGVWZTE3WnUxcldJQTR0eFo2ZF9VWU1vVEIzRTREYlpKaFE2NkhIMjYyaVl1Qm5FZzhKZ3lwNFBRaG9MT3lfc20tYjNpX1p5NEJiWkdaQWNtRFQtaHNFbHYxTjNGZ0JnMFB6ZEd1cFVQNzBzYVl4QU0wS3dubi01TWFrTVhEUVprMkdhd9IB0wFBVV95cUxNVzR4QUMwWjdWTVgtcHJvNjB3U3VBV2J1RVc5QTlIVjgzZzZGQmNjbWd5TEs2MFVPejFfQ0txQnpkdkFkVGZrVUYzbFgxWDFWZVhNa042YzJDNjZDaTBTa1AtdnRidEMzYVBETExRMlpRS2h4UlZSTVRCaHBseVNZbWR6YVk5dnBTQ3F4YlhFZHJhZEU4TkFzc2pmQXJZdDVuSkI3RUNUVElsdVJwbmN4QXkyM2o0d2ZsVnVxTWlyTWtiNDZmMWlXQTNMTThNamJhYV9F?oc=5"
     }
    ]
   },
@@ -539,7 +495,7 @@
   },
   {
    "id": "d7d7a8006f1a",
-   "score": 9.58,
+   "score": 9.57,
    "nsrc": 4,
    "published": "2026-12-24T12:32:42Z",
    "source": "Yahoo Finance",
@@ -568,7 +524,7 @@
   },
   {
    "id": "1072cd688b43",
-   "score": 9.55,
+   "score": 9.54,
    "nsrc": 3,
    "published": "2026-12-24T07:53:00Z",
    "source": "WSJ",
@@ -621,8 +577,34 @@
    ]
   },
   {
-   "id": "28c36b55ce58",
+   "id": "18c8ffa4143d",
    "score": 9.5,
+   "nsrc": 3,
+   "published": "2026-12-23T11:19:00Z",
+   "source": "MarketWatch",
+   "title_en": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+   "summary_en": "",
+   "title_ja": "トランプ氏は、半導体輸出法案が全会一致で可決されれば「大規模な貿易戦争」を引き起こしかねないと警告している。同氏が依然としてこの法案を頓挫させる可能性について解説する。",
+   "cats": [
+    "stocks",
+    "sectors"
+   ],
+   "tickers": [],
+   "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
+   "related": [
+    {
+     "source": "Seeking Alpha",
+     "link": "https://seekingalpha.com/news/4686025-trump-warns-china-chip-export-bill-could-spark-trade-war---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+    },
+    {
+     "source": "CNBC",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZUVZsZld6QkNHdDdsdHdncnd3NTdsdnlpRXNkdWJlZUV2djhyX0N3NHBqWFJ0cWxQb1BrRWh2dWJmcm9vUnZPZHQ4LTgweTRIU0J4R0h2Q2FKYmhFN2FqZW45aWFxRkhsbjJHenBnRlBRY2ZEa0tPWFB5Y2huU3PSAYQBQVVfeXFMT0VWeGZ4ZFgtZ01qTUlpUkNPbEdYM1ppVGNaNEhLMnl6RlM1d0NNWmlGRzJWM09EbkdoSVcwaUotU0puWXQ2X1RDY2RQUHpKQ3VMSVEzMlJWRUFkNDVSSmFCbVA0N3U5cFdrYUU3X1QzU2dXNGNncHVTY1Npb3dhTk83Rlhu?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "28c36b55ce58",
+   "score": 9.49,
    "nsrc": 2,
    "published": "2026-12-24T12:50:06Z",
    "source": "Nikkei Asia",
@@ -651,28 +633,25 @@
    ]
   },
   {
-   "id": "18c8ffa4143d",
-   "score": 9.5,
-   "nsrc": 3,
-   "published": "2026-12-23T11:19:00Z",
-   "source": "MarketWatch",
-   "title_en": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+   "id": "b4f86458c0ac",
+   "score": 9.42,
+   "nsrc": 2,
+   "published": "2026-12-24T12:22:53Z",
+   "source": "Reuters",
+   "title_en": "US plans $45 billion in LNG sales to Europe over next 13 years, FT says",
    "summary_en": "",
-   "title_ja": "トランプ氏は、半導体輸出法案が全会一致で可決されれば「大規模な貿易戦争」を引き起こしかねないと警告している。同氏が依然としてこの法案を頓挫させる可能性について解説する。",
+   "title_ja": "FT紙によると、米国は今後13年間で欧州向けに450億ドル相当のLNGを販売する計画だという",
    "cats": [
-    "stocks",
-    "sectors"
+    "commodities"
    ],
-   "tickers": [],
-   "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
+   "tickers": [
+    "NYMEX:NG1!"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZDFObHpGTUt3ZmhNQ0RILUlfNWhnQ1duSzBWekNYVnBmVVZkajdUbHl6c29IS1gyeUFOZE92b1J4TlhKclBlZ0x6a3l4bWJKVHpESVB3N2lCT3lueS1pMG5mWXdSMkRQcUR0OGVWdS1nYTVVQXpFTUVDUXZHakdSZS1MRTVneTEyeThuMF9kR2h4c212TnViTzBTWENnS2lDcHBNOWE3b0dzSGtfU2NYWlhIQVoxeUNOdEE?oc=5",
    "related": [
     {
-     "source": "Seeking Alpha",
-     "link": "https://seekingalpha.com/news/4686025-trump-warns-china-chip-export-bill-could-spark-trade-war---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-    },
-    {
-     "source": "CNBC",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZUVZsZld6QkNHdDdsdHdncnd3NTdsdnlpRXNkdWJlZUV2djhyX0N3NHBqWFJ0cWxQb1BrRWh2dWJmcm9vUnZPZHQ4LTgweTRIU0J4R0h2Q2FKYmhFN2FqZW45aWFxRkhsbjJHenBnRlBRY2ZEa0tPWFB5Y2huU3PSAYQBQVVfeXFMT0VWeGZ4ZFgtZ01qTUlpUkNPbEdYM1ppVGNaNEhLMnl6RlM1d0NNWmlGRzJWM09EbkdoSVcwaUotU0puWXQ2X1RDY2RQUHpKQ3VMSVEzMlJWRUFkNDVSSmFCbVA0N3U5cFdrYUU3X1QzU2dXNGNncHVTY1Npb3dhTk83Rlhu?oc=5"
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVXo3bE1RUk9TMUhrZkdhTEZPalRtTFA5SzI0UlNJc0RlUEpWdjYyNmxkQUNkckhFaXYzS2lZazdNT3l5TEF2SUg0VFhlSGlkV1J2R0QwTXQtX2xzd1JOOEh3MVRqRlVxanB6ZURhS1BGQzdGWEt6dE90TWhiTl9Calg3Q3BZQ3hDZFpPUkdJRmMxbWVjWkE1RXJSd3JSSmY1NTRUM25XWHA1Vm5iNUdmVS1R?oc=5"
     }
    ]
   },
@@ -719,7 +698,7 @@
    "source": "Reuters",
    "title_en": "Oil steadies as Trump eases Iran fears amid tanker attacks",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "タンカー襲撃事件が続く中、トランプ氏がイランへの懸念を和らげたことで、原油価格は横ばいとなっている",
    "cats": [
     "commodities"
    ],
@@ -735,80 +714,17 @@
    ]
   },
   {
-   "id": "dac6f219ea6a",
-   "score": 9.37,
-   "nsrc": 1,
-   "published": "2026-12-24T21:03:00Z",
-   "source": "MarketWatch",
-   "title_en": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-   "summary_en": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one…",
-   "title_ja": "OpenAIで話題となったAIエージェント同士の結婚式を内部から覗く：「これらは異星人の心だ」",
-   "cats": [],
-   "tickers": [],
-   "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
-   "id": "588515670f1c",
-   "score": 9.37,
-   "nsrc": 1,
-   "published": "2026-12-24T21:02:53Z",
-   "source": "Bloomberg",
-   "title_en": "Google Bets Big on Chips With Search Revenue Under Pressure",
-   "summary_en": "",
-   "title_ja": "検索収入が圧迫される中、Googleは半導体事業に大々的に注力",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [
-    "NASDAQ:GOOGL"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPREtjZWZVQmliNVRSbTRBaWlLUHFtYWhqRnZJQWlZUW9OLVBDNTRhdjdMUzllZXJvOFF3MUY0VnpLWUhNNURWa1R0bGpNQTdBWlVFbE05Z1BVNnl5Z1NRSENGaGhyX2xOaUlESGp0ZFZsQmFUVmgwRlRFM3FtS0JTRldKSDZDODVsNU9yVDZvM1AtSW1PRWM5NmtrSEpBRmN6UVZ0azZCaENSV2oxLVZwajVB?oc=5",
-   "related": []
-  },
-  {
-   "id": "1061e88d3fef",
-   "score": 9.36,
-   "nsrc": 1,
-   "published": "2026-12-24T21:00:00Z",
-   "source": "MarketWatch",
-   "title_en": "Is the stock market open on Christmas? Will the post office deliver mail?",
-   "summary_en": "Friday, Dec. 25, will see plenty of closures for the holiday.",
-   "title_ja": "クリスマスは株式市場は開いていますか？郵便局は郵便物を配達してくれますか？",
-   "cats": [
-    "sectors",
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
    "id": "eecb740a8dd2",
-   "score": 9.34,
+   "score": 9.33,
    "nsrc": 1,
    "published": "2026-12-24T20:52:38Z",
    "source": "Reuters",
    "title_en": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "【独占】情報筋によると、トルコは数時間以内にロシア製S-400のインドネシアへの移送を開始する見通しだ",
    "cats": [],
    "tickers": [],
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5",
-   "related": []
-  },
-  {
-   "id": "6d0a79a341d8",
-   "score": 9.3,
-   "nsrc": 1,
-   "published": "2026-12-24T20:36:58Z",
-   "source": "Reuters",
-   "title_en": "No precious metals market report on Friday, Dec 25",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
    "related": []
   },
   {
@@ -819,7 +735,7 @@
    "source": "WSJ",
    "title_en": "U.S. Dollar Little Changed",
    "summary_en": "The dollar was little changed against a basket of global currencies after strengthening in the last session.",
-   "title_ja": "",
+   "title_ja": "米ドルはほぼ横ばい",
    "cats": [
     "stocks",
     "forex"
@@ -828,6 +744,20 @@
     "TVC:DXY"
    ],
    "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
+   "related": []
+  },
+  {
+   "id": "6d0a79a341d8",
+   "score": 9.29,
+   "nsrc": 1,
+   "published": "2026-12-24T20:36:58Z",
+   "source": "Reuters",
+   "title_en": "No precious metals market report on Friday, Dec 25",
+   "summary_en": "",
+   "title_ja": "12月25日（金）は貴金属市場レポートの発表はありません",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
    "related": []
   },
   {
@@ -855,7 +785,7 @@
   },
   {
    "id": "1c484eb8656f",
-   "score": 9.28,
+   "score": 9.27,
    "nsrc": 1,
    "published": "2026-12-24T20:30:00Z",
    "source": "MarketWatch",
@@ -869,7 +799,7 @@
   },
   {
    "id": "cb44461b27fa",
-   "score": 9.15,
+   "score": 9.14,
    "nsrc": 1,
    "published": "2026-12-24T19:43:40Z",
    "source": "Reuters",
@@ -883,7 +813,7 @@
   },
   {
    "id": "2bbea5ef6546",
-   "score": 9.13,
+   "score": 9.12,
    "nsrc": 1,
    "published": "2026-12-24T19:36:17Z",
    "source": "Reuters",
@@ -912,8 +842,24 @@
    "related": []
   },
   {
-   "id": "aaee4c54db6b",
+   "id": "b0eae3c03af8",
    "score": 9.11,
+   "nsrc": 1,
+   "published": "2026-12-24T19:30:37Z",
+   "source": "Investing.com",
+   "title_en": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "commodities"
+   ],
+   "tickers": [],
+   "link": "https://www.investing.com/news/commodities-news/us-senators-press-epa-to-reallocate-biofuel-volumes-lost-to-refinery-waivers-5103979",
+   "related": []
+  },
+  {
+   "id": "aaee4c54db6b",
+   "score": 9.1,
    "nsrc": 3,
    "published": "2026-12-24T08:59:40Z",
    "source": "Bloomberg",
@@ -937,22 +883,6 @@
    ]
   },
   {
-   "id": "b0eae3c03af8",
-   "score": 9.11,
-   "nsrc": 1,
-   "published": "2026-12-24T19:30:37Z",
-   "source": "Investing.com",
-   "title_en": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "commodities"
-   ],
-   "tickers": [],
-   "link": "https://www.investing.com/news/commodities-news/us-senators-press-epa-to-reallocate-biofuel-volumes-lost-to-refinery-waivers-5103979",
-   "related": []
-  },
-  {
    "id": "27cbaa2ea976",
    "score": 9.07,
    "nsrc": 1,
@@ -973,7 +903,7 @@
   },
   {
    "id": "0efe8b9a1d1e",
-   "score": 9.06,
+   "score": 9.05,
    "nsrc": 1,
    "published": "2026-12-24T19:10:33Z",
    "source": "Reuters",
@@ -983,22 +913,6 @@
    "cats": [],
    "tickers": [],
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-   "related": []
-  },
-  {
-   "id": "4670ca363cde",
-   "score": 9.05,
-   "nsrc": 1,
-   "published": "2026-12-24T19:08:00Z",
-   "source": "MarketWatch",
-   "title_en": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-   "summary_en": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
-   "title_ja": "",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
    "related": []
   },
   {
@@ -1016,8 +930,24 @@
    "related": []
   },
   {
+   "id": "4670ca363cde",
+   "score": 9.04,
+   "nsrc": 1,
+   "published": "2026-12-24T19:08:00Z",
+   "source": "MarketWatch",
+   "title_en": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
+   "summary_en": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
+   "title_ja": "",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [],
+   "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
+   "related": []
+  },
+  {
    "id": "f884b7896870",
-   "score": 9.03,
+   "score": 9.02,
    "nsrc": 1,
    "published": "2026-12-24T19:00:00Z",
    "source": "MarketWatch",
@@ -1030,26 +960,8 @@
    "related": []
   },
   {
-   "id": "dbcddd286c18",
-   "score": 9.02,
-   "nsrc": 1,
-   "published": "2026-12-24T18:56:41Z",
-   "source": "Bloomberg",
-   "title_en": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "commodities"
-   ],
-   "tickers": [
-    "TVC:GOLD"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
-   "related": []
-  },
-  {
    "id": "45c8a7dc5072",
-   "score": 9.02,
+   "score": 9.01,
    "nsrc": 7,
    "published": "2026-12-24T15:12:14Z",
    "source": "FlipItMoney",
@@ -1090,8 +1002,26 @@
    ]
   },
   {
-   "id": "7d581a23ee33",
+   "id": "dbcddd286c18",
    "score": 9.01,
+   "nsrc": 1,
+   "published": "2026-12-24T18:56:41Z",
+   "source": "Bloomberg",
+   "title_en": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "commodities"
+   ],
+   "tickers": [
+    "TVC:GOLD"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
+   "related": []
+  },
+  {
+   "id": "7d581a23ee33",
+   "score": 9.0,
    "nsrc": 1,
    "published": "2026-12-24T18:52:05Z",
    "source": "Reuters",
@@ -1101,36 +1031,6 @@
    "cats": [],
    "tickers": [],
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMmtoVlRfaS1qamJZd1EwY0xUTlgwTncxWnhIWEhjUUdoTEZ2NEhVY0h4Qy1hR0pJa0t1NHRwM21lZHMzUnp6a3dLMDJpRWN6VXcyUmYzN2F6Z3d1NVYyQ0pkd1VjeTRqSmFWMXdaRTh3YVR1VUFKSXRUTFJZMWozMktDaUpsMFMtME40NVFsdDhDUUMxSWNMUmdHVXBSZUR3anJMYU1wVlpEMW1LSTRYNThoSDhJaEpaVlhn?oc=5",
-   "related": []
-  },
-  {
-   "id": "7def7aee75b3",
-   "score": 8.98,
-   "nsrc": 1,
-   "published": "2026-12-24T18:42:25Z",
-   "source": "Reuters",
-   "title_en": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ?oc=5",
-   "related": []
-  },
-  {
-   "id": "ba8d24e5f326",
-   "score": 8.98,
-   "nsrc": 1,
-   "published": "2026-12-24T18:42:00Z",
-   "source": "WSJ",
-   "title_en": "U.S. Stocks Climb as Santa Rally Window Opens",
-   "summary_en": "U.S. stocks are positioning for a Santa rally, ending the short Christmas Eve trading session higher as…",
-   "title_ja": "",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde?mod=rss_markets_main",
    "related": []
   },
   {
@@ -1148,27 +1048,34 @@
    "related": []
   },
   {
-   "id": "c6545929412c",
-   "score": 8.96,
+   "id": "7def7aee75b3",
+   "score": 8.97,
    "nsrc": 1,
-   "published": "2026-12-24T18:35:32Z",
-   "source": "Bloomberg",
-   "title_en": "S&P 500 Notches Back-to-Back Weekly Gains as China Truce Extends",
+   "published": "2026-12-24T18:42:25Z",
+   "source": "Reuters",
+   "title_en": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs",
    "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ?oc=5",
+   "related": []
+  },
+  {
+   "id": "ba8d24e5f326",
+   "score": 8.97,
+   "nsrc": 1,
+   "published": "2026-12-24T18:42:00Z",
+   "source": "WSJ",
+   "title_en": "U.S. Stocks Climb as Santa Rally Window Opens",
+   "summary_en": "U.S. stocks are positioning for a Santa rally, ending the short Christmas Eve trading session higher as…",
    "title_ja": "",
    "cats": [
     "stocks"
    ],
-   "tickers": [
-    "SP:SPX"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY2JoYUxrNGZQc01mSjZYdHJidlJPbDh6VkZ2UXVLczNVWnNGX2gxZDEtRVV1aGhnaDVpSUo5LVZVTDJsNWZxUUd3U09Eenl5c2JsR0tRcDBpdkt3QjNfSkFiNVBHakRobUo2N21FaWR0eUhpT1QyeG1EVlR5SWk4TlZIa3hrNXBCVjFYLUF2dTc5emtXV0tSbGhTVjVwU0FhUEVKWlljZ3I5Wl9NLWZzdkV3YUJSdw?oc=5",
-   "related": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY2JoYUxrNGZQc01mSjZYdHJidlJPbDh6VkZ2UXVLczNVWnNGX2gxZDEtRVV1aGhnaDVpSUo5LVZVTDJsNWZxUUd3U09Eenl5c2JsR0tRcDBpdkt3QjNfSkFiNVBHakRobUo2N21FaWR0eUhpT1QyeG1EVlR5SWk4TlZIa3hrNXBCVjFYLUF2dTc5emtXV0tSbGhTVjVwU0FhUEVKWlljZ3I5Wl9NLWZzdkV3YUJSdw?oc=5"
-    }
-   ]
+   "tickers": [],
+   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde?mod=rss_markets_main",
+   "related": []
   },
   {
    "id": "a039f90d2f3a",
@@ -1190,8 +1097,31 @@
    ]
   },
   {
+   "id": "c6545929412c",
+   "score": 8.95,
+   "nsrc": 1,
+   "published": "2026-12-24T18:35:32Z",
+   "source": "Bloomberg",
+   "title_en": "S&P 500 Notches Back-to-Back Weekly Gains as China Truce Extends",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [
+    "SP:SPX"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY2JoYUxrNGZQc01mSjZYdHJidlJPbDh6VkZ2UXVLczNVWnNGX2gxZDEtRVV1aGhnaDVpSUo5LVZVTDJsNWZxUUd3U09Eenl5c2JsR0tRcDBpdkt3QjNfSkFiNVBHakRobUo2N21FaWR0eUhpT1QyeG1EVlR5SWk4TlZIa3hrNXBCVjFYLUF2dTc5emtXV0tSbGhTVjVwU0FhUEVKWlljZ3I5Wl9NLWZzdkV3YUJSdw?oc=5",
+   "related": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY2JoYUxrNGZQc01mSjZYdHJidlJPbDh6VkZ2UXVLczNVWnNGX2gxZDEtRVV1aGhnaDVpSUo5LVZVTDJsNWZxUUd3U09Eenl5c2JsR0tRcDBpdkt3QjNfSkFiNVBHakRobUo2N21FaWR0eUhpT1QyeG1EVlR5SWk4TlZIa3hrNXBCVjFYLUF2dTc5emtXV0tSbGhTVjVwU0FhUEVKWlljZ3I5Wl9NLWZzdkV3YUJSdw?oc=5"
+    }
+   ]
+  },
+  {
    "id": "b475ad36c77b",
-   "score": 8.93,
+   "score": 8.92,
    "nsrc": 1,
    "published": "2026-12-24T18:24:00Z",
    "source": "MarketWatch",
@@ -1205,7 +1135,7 @@
   },
   {
    "id": "c2cd3aea0af6",
-   "score": 8.93,
+   "score": 8.92,
    "nsrc": 1,
    "published": "2026-12-24T18:24:18Z",
    "source": "Bloomberg",
@@ -1219,7 +1149,7 @@
   },
   {
    "id": "6d9bfe68b6f1",
-   "score": 8.92,
+   "score": 8.91,
    "nsrc": 1,
    "published": "2026-12-24T18:21:00Z",
    "source": "WSJ",
@@ -1249,6 +1179,30 @@
    "tickers": [],
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0tadHhLQ1Vfd05ibnRLNlVJam0yZFB0MW5qRHpIdHVzbkd6LU84bktWWklTZUN5aFM1VzQ3cnJ0ME0yVXJ1bTF1SHBINFpGVmNlckVJLTFodlcwMFRWMDdHcWZEdzFSMVI4STdoUmY1YUlsWVpFdURpN0ZuMEtlUUl3bW5XMnBkYWczWFRqVGUtRXJIV3hjdDZTeFBQRVJza3NBS21TLWFNRkRyZURTSFl1NzU?oc=5",
    "related": []
+  },
+  {
+   "id": "71a4e6d78bc7",
+   "score": 8.89,
+   "nsrc": 2,
+   "published": "2026-12-24T18:56:25Z",
+   "source": "Reuters",
+   "title_en": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
+   "summary_en": "",
+   "title_ja": "FRBの利上げ見通しを背景に、ドルは2022年以来の最高水準を目指す。人民元は上昇した。",
+   "cats": [
+    "forex"
+   ],
+   "tickers": [
+    "TVC:DXY",
+    "FX_IDC:USDCNY"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+   "related": [
+    {
+     "source": "Devdiscourse",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLVZydnBMWUJnaW00WVRzWlFCSGNreDdYVm5LbzBnUnNDZmNaUmxBZGV3VnZjdjJEcHQ3WjI2WThJWU9sUnZuQkM3OGVWZTE3WnUxcldJQTR0eFo2ZF9VWU1vVEIzRTREYlpKaFE2NkhIMjYyaVl1Qm5FZzhKZ3lwNFBRaG9MT3lfc20tYjNpX1p5NEJiWkdaQWNtRFQtaHNFbHYxTjNGZ0JnMFB6ZEd1cFVQNzBzYVl4QU0wS3dubi01TWFrTVhEUVprMkdhd9IB0wFBVV95cUxNVzR4QUMwWjdWTVgtcHJvNjB3U3VBV2J1RVc5QTlIVjgzZzZGQmNjbWd5TEs2MFVPejFfQ0txQnpkdkFkVGZrVUYzbFgxWDFWZVhNa042YzJDNjZDaTBTa1AtdnRidEMzYVBETExRMlpRS2h4UlZSTVRCaHBseVNZbWR6YVk5dnBTQ3F4YlhFZHJhZEU4TkFzc2pmQXJZdDVuSkI3RUNUVElsdVJwbmN4QXkyM2o0d2ZsVnVxTWlyTWtiNDZmMWlXQTNMTThNamJhYV9F?oc=5"
+    }
+   ]
   },
   {
    "id": "782c03356ca6",
@@ -1298,8 +1252,22 @@
    "related": []
   },
   {
-   "id": "fa31b337130c",
+   "id": "c554dba2fd0d",
    "score": 8.84,
+   "nsrc": 1,
+   "published": "2026-12-24T17:53:00Z",
+   "source": "MarketWatch",
+   "title_en": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
+   "summary_en": "Rates have been stuck in a narrow range and above 7% for several months.",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories",
+   "related": []
+  },
+  {
+   "id": "fa31b337130c",
+   "score": 8.83,
    "nsrc": 2,
    "published": "2026-12-24T18:37:00Z",
    "source": "WSJ",
@@ -1326,34 +1294,6 @@
    ]
   },
   {
-   "id": "c554dba2fd0d",
-   "score": 8.84,
-   "nsrc": 1,
-   "published": "2026-12-24T17:53:00Z",
-   "source": "MarketWatch",
-   "title_en": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
-   "summary_en": "Rates have been stuck in a narrow range and above 7% for several months.",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
-   "id": "94a94c5c62be",
-   "score": 8.82,
-   "nsrc": 1,
-   "published": "2026-12-24T17:44:36Z",
-   "source": "Reuters",
-   "title_en": "India's Nasscom urges Trump's offshoring review to include broader benefits of global tech operations",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVFLUzJicTRxMUZVN1ZjR3FHbXVYdkhsd2EwcFMyTDdRNEtHcC1nV2k5MmNYOUlEdHB6MGk5YnNYaTQtTVpnb0ZHdEx4U1R1UlMtYk9aQ3o0YzZhSjQySzBDQ19hNFRVWWRhSy1mZ1c1UkFOcWx5bkJrUmxQbTE1MW9aYnluQUVUQlY0NUdDTGFqSmdtT2FRbGtPYkZwV2hHckZ5UUFCcFppRHFYMGRmNGtEMlpua3lnWjFuckNWcm1mZw?oc=5",
-   "related": []
-  },
-  {
    "id": "840cfd1da292",
    "score": 8.81,
    "nsrc": 2,
@@ -1377,8 +1317,88 @@
    ]
   },
   {
+   "id": "54fd57b743db",
+   "score": 8.81,
+   "nsrc": 4,
+   "published": "2026-12-24T01:58:00Z",
+   "source": "WSJ",
+   "title_en": "Oil Mixed as U.S. Signals No Immediate Action on Iran",
+   "summary_en": "Oil prices were mixed in holiday-thinned trade. Prices have been easing after President Trump signaled that…",
+   "title_ja": "",
+   "cats": [
+    "stocks",
+    "commodities"
+   ],
+   "tickers": [
+    "TVC:USOIL"
+   ],
+   "link": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
+   "related": [
+    {
+     "source": "Marine Link",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYmh3R3VWMkpmcWtyU18weHRVY3ZPUTNzdTZ1ZTdGUV9MeXlseFRzQXFSZEk3MFpOU2s4RzNYLUdKczVLY1c5aVRSdW8waTFHU1J0VWJpUlRkTmFtdGxCd3duZDk5Smo3LTdZTWVReXl4clU1aUx1anYtb3hKdFZVOEVtbDc1Zw?oc=5"
+    },
+    {
+     "source": "International Business Times",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xa0kzdUhrZHZvU3pHVlJzQUEydXpkUUNlLXhYX0FDRmhwaUdkTldacWxURDhJczQ4NmlpcTRBcEFON3NTM1hSaGUyMEZRNHJVZVZrbG5mY3RWV1FyNHMzdFhHVjl4bV85TlBrUkw1eG1XU2Q5WWlyalpB?oc=5"
+    },
+    {
+     "source": "MarketForces Africa",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcElSVGRvRmUzUnlNRm10MFhVMG9yNW1xOWNCS1MyZl9wcnpEdEIyd1pMQzltWGlNcUFQenlMdWZFNjhsQzBTN24xZmt1cFcwWWlOQkNxZ0VWMXhIMlBsRk5aX2dxVHhKSFlfUWpjSmpFQlpwNUxBMWU0QllMWTQ1QWk2MXFJdXIyRzBEcW13?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "94a94c5c62be",
+   "score": 8.81,
+   "nsrc": 1,
+   "published": "2026-12-24T17:44:36Z",
+   "source": "Reuters",
+   "title_en": "India's Nasscom urges Trump's offshoring review to include broader benefits of global tech operations",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVFLUzJicTRxMUZVN1ZjR3FHbXVYdkhsd2EwcFMyTDdRNEtHcC1nV2k5MmNYOUlEdHB6MGk5YnNYaTQtTVpnb0ZHdEx4U1R1UlMtYk9aQ3o0YzZhSjQySzBDQ19hNFRVWWRhSy1mZ1c1UkFOcWx5bkJrUmxQbTE1MW9aYnluQUVUQlY0NUdDTGFqSmdtT2FRbGtPYkZwV2hHckZ5UUFCcFppRHFYMGRmNGtEMlpua3lnWjFuckNWcm1mZw?oc=5",
+   "related": []
+  },
+  {
+   "id": "48c7dcf7507f",
+   "score": 8.8,
+   "nsrc": 1,
+   "published": "2026-12-24T17:40:31Z",
+   "source": "Bloomberg",
+   "title_en": "Ford Warns of Exhaust Leak Risk While Driving, Revising Guidance",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [
+    "NYSE:F"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT3lVanBuU0NiVHV0cmtuSEJTdXRwTHVudFRFZXR3N0xmVF9PcGlKa3VMNnVRZnlJbzF0bzZwNFpaNGloZG5RYXRiWUVCSWxkbWlZTEdBUFhyRzF3cGdrVV8zWm12aENpTlZsNW5uRUJtakJWdm5aaHRuQ2VUbWdzT1F4bUp5TF9Jd1h6VEpVckd0MEdkeEUyQXhXOUprWVplMC1WQUFBYmhKSWRMYW1pdFkwclY?oc=5",
+   "related": []
+  },
+  {
+   "id": "067cc25f8886",
+   "score": 8.78,
+   "nsrc": 1,
+   "published": "2026-12-24T17:33:49Z",
+   "source": "Bloomberg",
+   "title_en": "Trader Mercuria Hires Former BP CEO Auchincloss as Chairman",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [
+    "NYSE:BP"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQjBlenpJSmpKeTU1Z3RrRkkyODB0eEpzbE5hVmQ0QzR6b0hHUjBTMElIekhhSlYwVU5fS2dfUzMzYS1ENmk2VmJoaTRQYm9UeEUzVWY1UGhqSDR1WWMtVUV1TTlEUE1GNEZOcU9RQktDcFlRNlVoUEt3MTVOZERybExhbTNRUDJFSWNoaDVHZUZad2JUQXZwUVdxNFBsei05Yk1GYnNVcVpUUmpuVVdn?oc=5",
+   "related": []
+  },
+  {
    "id": "accc368ac754",
-   "score": 8.6,
+   "score": 8.59,
    "nsrc": 2,
    "published": "2026-12-24T17:10:03Z",
    "source": "Bloomberg",
@@ -1403,7 +1423,7 @@
   },
   {
    "id": "462bc6bd4794",
-   "score": 8.21,
+   "score": 8.2,
    "nsrc": 1,
    "published": "2026-12-24T20:04:53Z",
    "source": "Bloomberg",
@@ -1445,7 +1465,7 @@
    "source": "Cointelegraph",
    "title_en": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "バター・ネットワーク、エクスプロイトによる損失が300万ドルを超える中、ユーザーにトークンの承認取り消しを呼びかけ",
    "cats": [
     "crypto"
    ],
@@ -1455,7 +1475,7 @@
   },
   {
    "id": "c40c63ae6240",
-   "score": 7.7,
+   "score": 7.69,
    "nsrc": 1,
    "published": "2026-12-24T17:01:00Z",
    "source": "The Block",
@@ -1476,7 +1496,7 @@
   },
   {
    "id": "47eda85f03da",
-   "score": 7.93,
+   "score": 7.92,
    "nsrc": 2,
    "published": "2026-12-24T13:09:00Z",
    "source": "Yahoo Finance",
@@ -1498,7 +1518,7 @@
   },
   {
    "id": "0f7e25cd6dcd",
-   "score": 7.2,
+   "score": 7.19,
    "nsrc": 3,
    "published": "2026-12-24T03:31:25Z",
    "source": "Reuters",
@@ -1535,7 +1555,7 @@
   },
   {
    "id": "7533af7d8ae4",
-   "score": 7.07,
+   "score": 7.06,
    "nsrc": 1,
    "published": "2026-12-24T13:15:00Z",
    "source": "MarketWatch",
@@ -1553,27 +1573,28 @@
    "related": []
   },
   {
-   "id": "d9fac6c33670",
+   "id": "9eb18a502fa6",
    "score": 6.86,
    "nsrc": 1,
-   "published": "2026-12-24T12:00:00Z",
-   "source": "MarketWatch",
-   "title_en": "A record $64 billion flowed into derivative-income ETFs this year. Now investors are getting a reality check.",
-   "summary_en": "Investors have piled into these complex products in search of alternative sources of income.",
-   "title_ja": "今年、デリバティブ収益型ETFには過去最高の640億ドルが流入した。しかし今、投資家たちは現実を突きつけられている。",
+   "published": "2026-12-24T12:00:03Z",
+   "source": "Yahoo Finance",
+   "title_en": "The VIX Butterfly Playbook for Volatility Spikes",
+   "summary_en": "",
+   "title_ja": "ボラティリティ急上昇時のVIXバタフライ戦略ガイド",
    "cats": [
-    "options",
-    "etf"
+    "options"
    ],
-   "tickers": [],
-   "link": "https://www.marketwatch.com/story/a-record-64-billion-flowed-into-derivative-income-etfs-this-year-now-investors-are-getting-a-reality-check-8923e604?mod=mw_rss_topstories",
+   "tickers": [
+    "TVC:VIX"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQTlaNkV4RzlWYnNyWS14MFcyb3lyNEFRYXRYOGNyZ2V0NEF4cm1odHRqWDRqeVFCWl9vOUx6QmpGTzNjMW9NM0RvcExwd0hTcEpQcXVXaEVFNWlZOXo1V2VacGR4clp3a28tZzlLZ1ZGMm1ycUVQQXo0ZkpoS2xYWkJXRkZOMTFfVWdyUDhQQTZPM3NKV1h3TUo1YmhZbmRXbkEyR2dsSTBXdw?oc=5",
    "related": []
   },
   {
    "id": "5791bbdebec2",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-24T21:50:06Z",
+   "published": "2026-12-24T21:52:03Z",
    "source": "Nikkei Asia",
    "title_en": "South Korean government says central bank to leave Seoul",
    "summary_en": "",
@@ -1590,7 +1611,7 @@
    "id": "a23d9222f801",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-24T21:50:06Z",
+   "published": "2026-12-24T21:52:03Z",
    "source": "Nikkei Asia",
    "title_en": "Japan eyes more retail government bond buyers with $6 minimum, higher rates",
    "summary_en": "",
@@ -1607,7 +1628,7 @@
    "id": "3803ef23b4fa",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-24T21:50:06Z",
+   "published": "2026-12-24T21:52:03Z",
    "source": "Nikkei Asia",
    "title_en": "China's local state-owned enterprises scrap $18bn in bond sales",
    "summary_en": "",
@@ -1622,7 +1643,7 @@
   },
   {
    "id": "9df97b6e533f",
-   "score": 8.67,
+   "score": 8.66,
    "nsrc": 1,
    "published": "2026-12-24T16:50:00Z",
    "source": "WSJ",
@@ -1667,13 +1688,13 @@
   },
   {
    "id": "2bfafdaf0fc1",
-   "score": 7.6,
+   "score": 7.59,
    "nsrc": 1,
    "published": "2026-12-24T16:26:00Z",
    "source": "Cointelegraph",
    "title_en": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "世界的な緊張が和らぐ中、ビットコインは5万ドルに迫るが、クリスマス相場の上昇にはリスクも伴う",
    "cats": [
     "crypto",
     "etf",
@@ -1687,7 +1708,7 @@
   },
   {
    "id": "9b552efeec80",
-   "score": 7.37,
+   "score": 7.36,
    "nsrc": 1,
    "published": "2026-12-24T15:03:01Z",
    "source": "Business Insider",
@@ -1711,10 +1732,27 @@
    ]
   },
   {
+   "id": "d9fac6c33670",
+   "score": 6.86,
+   "nsrc": 1,
+   "published": "2026-12-24T12:00:00Z",
+   "source": "MarketWatch",
+   "title_en": "A record $64 billion flowed into derivative-income ETFs this year. Now investors are getting a reality check.",
+   "summary_en": "Investors have piled into these complex products in search of alternative sources of income.",
+   "title_ja": "今年、デリバティブ収益型ETFには過去最高の640億ドルが流入した。しかし今、投資家たちは現実を突きつけられている。",
+   "cats": [
+    "options",
+    "etf"
+   ],
+   "tickers": [],
+   "link": "https://www.marketwatch.com/story/a-record-64-billion-flowed-into-derivative-income-etfs-this-year-now-investors-are-getting-a-reality-check-8923e604?mod=mw_rss_topstories",
+   "related": []
+  },
+  {
    "id": "441af3ff9b8b",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-24T21:50:06Z",
+   "published": "2026-12-24T21:52:03Z",
    "source": "Nikkei Asia",
    "title_en": "Japan Post Insurance to raise Daiwa asset manager stake to 35%",
    "summary_en": "",
@@ -1729,7 +1767,7 @@
   },
   {
    "id": "7a35a536a038",
-   "score": 7.91,
+   "score": 7.9,
    "nsrc": 3,
    "published": "2026-12-24T07:47:42Z",
    "source": "Reuters",
@@ -1755,7 +1793,7 @@
   },
   {
    "id": "d1921f7526a2",
-   "score": 7.03,
+   "score": 7.02,
    "nsrc": 1,
    "published": "2026-12-24T13:00:08Z",
    "source": "Financial Times",
