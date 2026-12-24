@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:50:06Z",
+ "updated": "2026-12-24T12:52:18Z",
  "note": "CURATE.md の手順で Claude が digest.json を作るための素材",
  "topics": [
   {
@@ -45,8 +45,8 @@
   },
   {
    "id": "aa4d3a84d7a9",
-   "score": 13.05,
-   "nsrc": 6,
+   "score": 15.54,
+   "nsrc": 7,
    "published": "2026-12-24T04:06:38Z",
    "source": "Investing.com",
    "title_en": "Oil falls on Trump comments ruling out immediate Iran action",
@@ -89,7 +89,7 @@
   },
   {
    "id": "840e16d627e3",
-   "score": 13.01,
+   "score": 13.0,
    "nsrc": 3,
    "published": "2026-12-24T09:53:00Z",
    "source": "WSJ",
@@ -115,7 +115,7 @@
   },
   {
    "id": "99ff380f6f9d",
-   "score": 12.75,
+   "score": 12.74,
    "nsrc": 4,
    "published": "2026-12-23T17:19:48Z",
    "source": "Reuters",
@@ -160,29 +160,8 @@
    ]
   },
   {
-   "id": "376c436ede44",
-   "score": 11.98,
-   "nsrc": 2,
-   "published": "2026-12-24T12:42:22Z",
-   "source": "Investing.com",
-   "title_en": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-   "summary_en": "",
-   "title_ja": "オランダの裁判所、Metaに対しオランダ国内でのスマートグラスの販売停止を命じる",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755",
-   "related": [
-    {
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
    "id": "0dee6d417d76",
-   "score": 11.93,
+   "score": 11.92,
    "nsrc": 7,
    "published": "2026-12-24T01:54:21Z",
    "source": "Investing.com",
@@ -225,7 +204,7 @@
   },
   {
    "id": "d8c493bf8561",
-   "score": 11.79,
+   "score": 11.78,
    "nsrc": 3,
    "published": "2026-12-24T02:32:54Z",
    "source": "Reuters",
@@ -253,7 +232,7 @@
   },
   {
    "id": "8ab70e954574",
-   "score": 11.62,
+   "score": 11.61,
    "nsrc": 6,
    "published": "2026-12-23T19:32:00Z",
    "source": "The Guardian",
@@ -299,7 +278,7 @@
    "source": "Bloomberg",
    "title_en": "Anglo Says Chile Copper Mine Will Be Halted for 15 More Days",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "アングロ社、チリの銅鉱山の操業をさらに15日間停止すると発表",
    "cats": [
     "commodities",
     "stocks"
@@ -318,7 +297,7 @@
   },
   {
    "id": "1072cd688b43",
-   "score": 11.05,
+   "score": 11.04,
    "nsrc": 3,
    "published": "2026-12-24T07:53:00Z",
    "source": "WSJ",
@@ -349,7 +328,7 @@
   },
   {
    "id": "28c36b55ce58",
-   "score": 11.0,
+   "score": 10.99,
    "nsrc": 2,
    "published": "2026-12-24T12:50:06Z",
    "source": "Nikkei Asia",
@@ -378,6 +357,27 @@
    ]
   },
   {
+   "id": "376c436ede44",
+   "score": 10.97,
+   "nsrc": 2,
+   "published": "2026-12-24T12:42:22Z",
+   "source": "Investing.com",
+   "title_en": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "summary_en": "",
+   "title_ja": "オランダの裁判所、Metaに対しオランダ国内でのスマートグラスの販売停止を命じる",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [],
+   "link": "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755",
+   "related": [
+    {
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
    "id": "d037d19c25a6",
    "score": 10.77,
    "nsrc": 2,
@@ -385,7 +385,7 @@
    "source": "WSJ",
    "title_en": "Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill",
    "summary_en": "Investors are hoping for a so-called “Santa Claus” rally, a seasonal trend where equities typically climb in…",
-   "title_ja": "",
+   "title_ja": "トランプ大統領が米国の半導体輸出法案に拒否権を行使するとの期待から、アジアの株式市場が上昇した",
    "cats": [
     "stocks"
    ],
@@ -400,13 +400,13 @@
   },
   {
    "id": "f80d10da1649",
-   "score": 10.76,
+   "score": 10.75,
    "nsrc": 3,
    "published": "2026-12-24T09:52:07Z",
    "source": "Reuters",
    "title_en": "FTSE 100 set to end two-week losing streak as miners, banks gain",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "鉱業株や銀行株が上昇し、FTSE 100は2週間続いた下落傾向に終止符を打つ見通し",
    "cats": [
     "world",
     "sectors"
@@ -428,13 +428,13 @@
   },
   {
    "id": "57d9ae33ce22",
-   "score": 10.63,
+   "score": 10.62,
    "nsrc": 2,
    "published": "2026-12-24T04:36:00Z",
    "source": "Bloomberg",
    "title_en": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "米中貿易休戦期間の延長を受け、レアアース株が下落",
    "cats": [
     "stocks"
    ],
@@ -506,8 +506,8 @@
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRTRHZmlta2xFTDVJMkZDQTl1eXZnNmZKMlpTb0ZGWlhxSy1UOWhlM1J4aC15dzlIWS0wUDFJSXU3QlhJMEs2ZC1weEw2dF9mMHV4cURUUUc4QnhwVWpNcFRhZXl0YzBBN1pjeXV6ek1CUXN4OE5rZkxsU0VkTUxZR1I0bkdUdEc2VWJTTzE0SW42N1dfaVhTQnVXUkFZeWFMdUpuRUNFTmZQUXN1T1E?oc=5"
     },
     {
-     "source": "Inner East Review",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGE4a09HT1BOY1N2dDZLSGI1eGszQnNJMmVhMWkxckwydEYyWXNwc3RaSzFDX3gzcmpTQk1PamZDZ3pvdGV4dWU3S3d4V2x6Z29CcU9MZXEwNjdJUlpraU9HZkFPQjNNOEpyOG1naXFWNGJ5TllKd3BNdzl4dU1xaWJLR0hPclQ1Rzk4YTBsd0FGVDZEdG4zTUI3d2R3N0JfSWlteUgyNmE?oc=5"
+     "source": "The Canberra Times",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaWlkZ2FUNUNJZEg0NjlpRE5XN2xZdmdEUGY0U1F0YXZSQmRqX2JJeXJqUHZDREE4TGtMR1dIY01mamllUDFtYWU4VTNVZzdlYzBfWlpLWGVMOGpESnJuelU5M2VxaHliQ3FlVzlxTl80MVAwNEdFNkxmU01zeV9MRTkyWktmZXZ6eTNUaF95YVJON3lTcnlER0tzUnczS2EwcXYwLTBn?oc=5"
     }
    ]
   },
@@ -545,7 +545,7 @@
   },
   {
    "id": "2ced601129a9",
-   "score": 10.19,
+   "score": 10.18,
    "nsrc": 2,
    "published": "2026-12-24T07:57:50Z",
    "source": "Reuters",
@@ -592,7 +592,7 @@
   },
   {
    "id": "9617a7cd377a",
-   "score": 9.86,
+   "score": 9.85,
    "nsrc": 2,
    "published": "2026-12-24T06:00:00Z",
    "source": "Bloomberg",
@@ -610,27 +610,6 @@
     {
      "source": "Investing.com",
      "link": "https://www.investing.com/news/stock-market-news/toyota-global-sales-fall-for-10th-straight-month-on-china-weakness-5103663"
-    }
-   ]
-  },
-  {
-   "id": "4ec3676e5b22",
-   "score": 9.51,
-   "nsrc": 2,
-   "published": "2026-12-24T03:52:13Z",
-   "source": "Nikkei Asia",
-   "title_en": "US-China trade truce extended 6 months to July 10, Bessent says",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "world"
-   ],
-   "tickers": [],
-   "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says",
-   "related": [
-    {
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
@@ -712,30 +691,35 @@
    ]
   },
   {
-   "id": "11e61dde0b72",
-   "score": 9.49,
-   "nsrc": 1,
-   "published": "2026-12-24T12:46:00Z",
-   "source": "MarketWatch",
-   "title_en": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-   "summary_en": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’",
-   "title_ja": "もう友達とホリデーギフトを交換するのはやめたい。どうすればこの習慣から抜け出せるだろうか？",
-   "cats": [],
-   "tickers": [
-    "NASDAQ:AMZN"
+   "id": "4ec3676e5b22",
+   "score": 9.5,
+   "nsrc": 2,
+   "published": "2026-12-24T03:52:13Z",
+   "source": "Nikkei Asia",
+   "title_en": "US-China trade truce extended 6 months to July 10, Bessent says",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "world"
    ],
-   "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
-   "related": []
+   "tickers": [],
+   "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says",
+   "related": [
+    {
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
   },
   {
    "id": "7e2e9d7843b7",
-   "score": 9.43,
+   "score": 9.42,
    "nsrc": 1,
    "published": "2026-12-24T12:23:49Z",
    "source": "Reuters",
    "title_en": "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "戦争に疲弊したウクライナで「クリスマス休戦」が定着、西側諸国は停戦の延長を要請",
    "cats": [],
    "tickers": [],
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
@@ -784,7 +768,7 @@
    "source": "MarketWatch",
    "title_en": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
    "summary_en": "“Her employer does not offer any retirement plan.”",
-   "title_ja": "",
+   "title_ja": "39歳の私の娘は年収11万5000ドルで、家賃はかからず、老後の貯蓄は3万ドルしかありません。今から追いつくのは手遅れでしょうか？",
    "cats": [],
    "tickers": [],
    "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
@@ -792,7 +776,7 @@
   },
   {
    "id": "5023c35872ad",
-   "score": 9.4,
+   "score": 9.39,
    "nsrc": 1,
    "published": "2026-12-24T12:12:24Z",
    "source": "Investing.com",
@@ -809,45 +793,22 @@
    "related": []
   },
   {
-   "id": "3c84d03cf696",
-   "score": 9.38,
-   "nsrc": 1,
-   "published": "2026-12-24T12:06:00Z",
-   "source": "MarketWatch",
-   "title_en": "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?",
-   "summary_en": "Plus, check out who tops Citi’s list of internet stocks for 2027, how retailers could use your data to set…",
-   "title_ja": "「サンタクロース・ラリー」が今日から始まる。S&P 500指数の休場期間中の歴史的な連敗記録を打ち破ることができるだろうか？",
-   "cats": [
-    "sectors",
-    "stocks"
-   ],
-   "tickers": [
-    "NYSE:C",
-    "SP:SPX"
-   ],
-   "link": "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
-   "id": "d9fac6c33670",
+   "id": "5e58fdb681d1",
    "score": 9.36,
    "nsrc": 1,
-   "published": "2026-12-24T12:00:00Z",
-   "source": "MarketWatch",
-   "title_en": "A record $64 billion flowed into derivative-income ETFs this year. Now investors are getting a reality check.",
-   "summary_en": "Investors have piled into these complex products in search of alternative sources of income.",
-   "title_ja": "今年、デリバティブ収益型ETFには過去最高の640億ドルが流入した。しかし今、投資家たちは現実を突きつけられている。",
-   "cats": [
-    "options",
-    "etf"
-   ],
+   "published": "2026-12-24T12:00:41Z",
+   "source": "Reuters",
+   "title_en": "Fire destroys several hundred homes in Cape Town settlement",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
    "tickers": [],
-   "link": "https://www.marketwatch.com/story/a-record-64-billion-flowed-into-derivative-income-etfs-this-year-now-investors-are-getting-a-reality-check-8923e604?mod=mw_rss_topstories",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd0FMajJrcndGNTZTX0dEWVowWTlaNGEtcWxEWEROZGY0amFoaHJ0MGZHOFBZM25OdjNscG1JVVdHMWdaaF81czRkdnZOajRVNXJleWpzTlRVSDFTTXlSREFiT0RDcDdxdVpIV2Z0TGI0Sml2YVVmNW13UjFETFQxWnRIVFlZNHc0X0k2Y3BQOGIxeDRLUXdsb25DRkYtX3ZWdnhzTlppSjJKNVcxV0x1S05Kdw?oc=5",
    "related": []
   },
   {
    "id": "2fdfeb10e253",
-   "score": 9.32,
+   "score": 9.31,
    "nsrc": 1,
    "published": "2026-12-24T11:43:43Z",
    "source": "Reuters",
@@ -865,27 +826,8 @@
    ]
   },
   {
-   "id": "e1d1d9c99df2",
-   "score": 9.31,
-   "nsrc": 1,
-   "published": "2026-12-24T11:42:00Z",
-   "source": "MarketWatch",
-   "title_en": "Davidoff maker warms to fifth offer from Marlboro owner and partner. Here’s what changed their minds.",
-   "summary_en": "Davidoff maker Imperial Brands said it would be “minded to recommend” a takeover offer from Altria and Japan…",
-   "title_ja": "ダビドフのメーカーが、マールボロの親会社および提携先からの5度目の提案に前向きな姿勢を示した。彼らの考えを変えた要因は以下の通りだ。",
-   "cats": [
-    "private"
-   ],
-   "tickers": [
-    "LSE:IMB",
-    "NYSE:MO"
-   ],
-   "link": "https://www.marketwatch.com/story/davidoff-maker-warms-to-fifth-offer-from-marlboro-owner-and-partner-heres-what-changed-their-minds-4d42a5ed?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
    "id": "a5225c665d83",
-   "score": 9.28,
+   "score": 9.27,
    "nsrc": 1,
    "published": "2026-12-24T11:31:13Z",
    "source": "Bloomberg",
@@ -901,7 +843,7 @@
   },
   {
    "id": "b363e0a2d74b",
-   "score": 9.28,
+   "score": 9.27,
    "nsrc": 1,
    "published": "2026-12-24T11:30:34Z",
    "source": "CNBC",
@@ -932,27 +874,6 @@
    "related": []
   },
   {
-   "id": "884c1757bd37",
-   "score": 9.26,
-   "nsrc": 1,
-   "published": "2026-12-24T11:22:00Z",
-   "source": "WSJ",
-   "title_en": "Japanese Yen Falls as Fed Rate-Rise Bets Outpace BOJ",
-   "summary_en": "The dollar rose to 161.98 yen. The Japanese currency fell to a one-week low against the dollar as investors…",
-   "title_ja": "",
-   "cats": [
-    "stocks",
-    "bonds",
-    "forex"
-   ],
-   "tickers": [
-    "FX_IDC:USDJPY",
-    "TVC:DXY"
-   ],
-   "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
-   "related": []
-  },
-  {
    "id": "44782c6625cc",
    "score": 9.25,
    "nsrc": 1,
@@ -969,38 +890,24 @@
    "related": []
   },
   {
-   "id": "6154c70dc816",
-   "score": 9.24,
+   "id": "884c1757bd37",
+   "score": 9.25,
    "nsrc": 1,
-   "published": "2026-12-24T11:15:00Z",
-   "source": "MarketWatch",
-   "title_en": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-   "summary_en": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to…",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [
-    "NYSE:WMT"
-   ],
-   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
-   "id": "045dcba50f59",
-   "score": 9.24,
-   "nsrc": 1,
-   "published": "2026-12-24T11:15:00Z",
+   "published": "2026-12-24T11:22:00Z",
    "source": "WSJ",
-   "title_en": "FTSE 100 Set for Sixth Straight Year of Gains",
-   "summary_en": "The FTSE 100 index is set for a sixth straight year of gains, a feat achieved just once before, according to…",
+   "title_en": "Japanese Yen Falls as Fed Rate-Rise Bets Outpace BOJ",
+   "summary_en": "The dollar rose to 161.98 yen. The Japanese currency fell to a one-week low against the dollar as investors…",
    "title_ja": "",
    "cats": [
     "stocks",
-    "world"
+    "bonds",
+    "forex"
    ],
    "tickers": [
-    "TVC:UKX"
+    "FX_IDC:USDJPY",
+    "TVC:DXY"
    ],
-   "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-1-led-by-chip-related-stocks-d43a1f8a?mod=rss_markets_main",
+   "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
    "related": []
   },
   {
@@ -1023,6 +930,41 @@
    ]
   },
   {
+   "id": "6154c70dc816",
+   "score": 9.23,
+   "nsrc": 1,
+   "published": "2026-12-24T11:15:00Z",
+   "source": "MarketWatch",
+   "title_en": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "summary_en": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to…",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [
+    "NYSE:WMT"
+   ],
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "related": []
+  },
+  {
+   "id": "045dcba50f59",
+   "score": 9.23,
+   "nsrc": 1,
+   "published": "2026-12-24T11:15:00Z",
+   "source": "WSJ",
+   "title_en": "FTSE 100 Set for Sixth Straight Year of Gains",
+   "summary_en": "The FTSE 100 index is set for a sixth straight year of gains, a feat achieved just once before, according to…",
+   "title_ja": "",
+   "cats": [
+    "stocks",
+    "world"
+   ],
+   "tickers": [
+    "TVC:UKX"
+   ],
+   "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-1-led-by-chip-related-stocks-d43a1f8a?mod=rss_markets_main",
+   "related": []
+  },
+  {
    "id": "51c770150d04",
    "score": 9.19,
    "nsrc": 1,
@@ -1034,24 +976,6 @@
    "cats": [],
    "tickers": [],
    "link": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
-   "id": "03b538507c43",
-   "score": 9.17,
-   "nsrc": 1,
-   "published": "2026-12-24T10:49:41Z",
-   "source": "Bloomberg",
-   "title_en": "Imperial Brands Says It’s Ready to Agree to a Takeover",
-   "summary_en": "",
-   "title_ja": "インペリアル・ブランズ、買収提案を受け入れる用意があると表明",
-   "cats": [
-    "private"
-   ],
-   "tickers": [
-    "LSE:IMB"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa0VQaVZkZEVhM3dpUDJEZDlqV1cyOXNVUVpTbGZ0RnVYaGZ0SkdnTHRfVHlTRnJLZWpCYWlfRHdzRjZOeVB4SUctajZReWE2bl9GcmJDVlNjczIwMGhFRVl4SVJpZGtSMGJvbUVuUW84SjZmSHpBRjR2ODdvLW15VnlrQVkxNDZYYjBxeFhMUUNqZ05RVEp0aGRrdXpBeTRKbnM3OGtYUEg5ZVl5QThqTTJQOA?oc=5",
    "related": []
   },
   {
@@ -1082,7 +1006,7 @@
   },
   {
    "id": "9eab567083b5",
-   "score": 9.15,
+   "score": 9.14,
    "nsrc": 1,
    "published": "2026-12-24T10:44:00Z",
    "source": "WSJ",
@@ -1105,7 +1029,7 @@
   },
   {
    "id": "a21d8ec74fa7",
-   "score": 9.12,
+   "score": 9.11,
    "nsrc": 1,
    "published": "2026-12-24T10:32:13Z",
    "source": "Reuters",
@@ -1125,7 +1049,7 @@
   },
   {
    "id": "28fa0d31637c",
-   "score": 9.12,
+   "score": 9.11,
    "nsrc": 1,
    "published": "2026-12-24T10:32:04Z",
    "source": "Bloomberg",
@@ -1139,7 +1063,7 @@
   },
   {
    "id": "0d7fdaeebfd8",
-   "score": 9.11,
+   "score": 9.1,
    "nsrc": 1,
    "published": "2026-12-24T10:30:00Z",
    "source": "WSJ",
@@ -1156,7 +1080,7 @@
   },
   {
    "id": "0a89a9c4f364",
-   "score": 9.11,
+   "score": 9.1,
    "nsrc": 1,
    "published": "2026-12-24T10:30:00Z",
    "source": "WSJ",
@@ -1172,7 +1096,7 @@
   },
   {
    "id": "7a624e51842f",
-   "score": 9.08,
+   "score": 9.07,
    "nsrc": 2,
    "published": "2026-12-24T11:03:23Z",
    "source": "Fortune",
@@ -1232,46 +1156,6 @@
    "related": []
   },
   {
-   "id": "35d49ec35f3e",
-   "score": 9.03,
-   "nsrc": 1,
-   "published": "2026-12-24T10:01:22Z",
-   "source": "Reuters",
-   "title_en": "ECB likely to pause rate hikes at next meeting, Stournaras says",
-   "summary_en": "",
-   "title_ja": "ストゥルナラス氏、「ECBは次回の会合で利上げを一時停止する見通し」と述べる",
-   "cats": [
-    "bonds"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdkc3ejIyYk85alpraENzbFh5QWhtVE5SbWxTbjVFSHNtMjRPSjd5Mk9UNWZJcHlGdlNqb2ZwY2tPTjVmSU1RMUM4bXBUc1huRElWaFYwUkhqUV8zdlVvN1NwNTZEUi1PUlM0eVdMT0Z2RllHeF9JUGdqVHM3d3M1MU8wMHdSTGJFZ1B1cW9YNmZ5QUNJN0tMTzVPZ0dfMU9ydXhvSW9Sa3RPb0phYkE?oc=5",
-   "related": []
-  },
-  {
-   "id": "7c154ed66190",
-   "score": 9.01,
-   "nsrc": 2,
-   "published": "2026-12-24T00:52:20Z",
-   "source": "Reuters",
-   "title_en": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-   "summary_en": "",
-   "title_ja": "SKハイニックスは、AIと半導体分野に100億ドルを投資すると発表した",
-   "cats": [
-    "sectors",
-    "stocks"
-   ],
-   "tickers": [
-    "KRX:000660"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczZlUjlKajdLaWZrQmN2QXh3WjFLcFM5cnZhQ21vN3pMaEZVbmEyRjBOSGtwWDhsRTRJSmVlTlMyVl9MZEJqUjR3cTBobmhDdXQtelAteG5tcmE3Tm8zc3VEZE9yQjhuNHJ2QjJMbFZ3TVN4YUQ2Qm1JNU45aFJ3MVlkRVZveUFzTVIxRlVxUWNrbC11MnQ2SWtaQTFfUEFheXBSdjVaUQ?oc=5",
-   "related": [
-    {
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/stock-market-news/sk-hynix-to-invest-10-billion-in-ai-semiconductor-fund-5103379"
-    }
-   ]
-  },
-  {
    "id": "de3c6a70c0f9",
    "score": 9.01,
    "nsrc": 4,
@@ -1308,6 +1192,30 @@
    ]
   },
   {
+   "id": "7c154ed66190",
+   "score": 9.0,
+   "nsrc": 2,
+   "published": "2026-12-24T00:52:20Z",
+   "source": "Reuters",
+   "title_en": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+   "summary_en": "",
+   "title_ja": "SKハイニックスは、AIと半導体分野に100億ドルを投資すると発表した",
+   "cats": [
+    "sectors",
+    "stocks"
+   ],
+   "tickers": [
+    "KRX:000660"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczZlUjlKajdLaWZrQmN2QXh3WjFLcFM5cnZhQ21vN3pMaEZVbmEyRjBOSGtwWDhsRTRJSmVlTlMyVl9MZEJqUjR3cTBobmhDdXQtelAteG5tcmE3Tm8zc3VEZE9yQjhuNHJ2QjJMbFZ3TVN4YUQ2Qm1JNU45aFJ3MVlkRVZveUFzTVIxRlVxUWNrbC11MnQ2SWtaQTFfUEFheXBSdjVaUQ?oc=5",
+   "related": [
+    {
+     "source": "Investing.com",
+     "link": "https://www.investing.com/news/stock-market-news/sk-hynix-to-invest-10-billion-in-ai-semiconductor-fund-5103379"
+    }
+   ]
+  },
+  {
    "id": "64a4c6224ddc",
    "score": 8.98,
    "nsrc": 1,
@@ -1321,22 +1229,6 @@
     "NASDAQ:NVDA"
    ],
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5",
-   "related": []
-  },
-  {
-   "id": "2e85f3d55c80",
-   "score": 8.97,
-   "nsrc": 1,
-   "published": "2026-12-24T09:38:48Z",
-   "source": "Reuters",
-   "title_en": "Greece needs to cut debt and boost competitiveness to regain A rating, says Stournaras",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "bonds"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ1kzMkxOQkswZEJ3QmNlNmpyVlljZjVYRU5MaDhSUVlqU3pZRGhOc1k1cnE3ZVQ0LUlvQW9yUWY2SXRKSzY0RFdxQ3VTNENVVnFmVDdWTS1MazJrS0h4Zkp0NDZ1cmc2ZVQtQ3ZnMkhfdWtsTTdXenpMNWtES3RxbGZEYzFDbGEtUDJuSURsUG51RWU5V0wwXzNXWHBfZF9zS24yeHdZcVh6NDBheWliSU9YaUFESnVLRmlaYlhYTi1sZGM5QTQxbg?oc=5",
    "related": []
   },
   {
@@ -1354,8 +1246,24 @@
    "related": []
   },
   {
-   "id": "81016d4aa2c4",
+   "id": "2e85f3d55c80",
    "score": 8.96,
+   "nsrc": 1,
+   "published": "2026-12-24T09:38:48Z",
+   "source": "Reuters",
+   "title_en": "Greece needs to cut debt and boost competitiveness to regain A rating, says Stournaras",
+   "summary_en": "",
+   "title_ja": "ストゥルナラス氏は、「ギリシャがA格付けを取り戻すには、債務を削減し、競争力を高める必要がある」と述べた。",
+   "cats": [
+    "bonds"
+   ],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ1kzMkxOQkswZEJ3QmNlNmpyVlljZjVYRU5MaDhSUVlqU3pZRGhOc1k1cnE3ZVQ0LUlvQW9yUWY2SXRKSzY0RFdxQ3VTNENVVnFmVDdWTS1MazJrS0h4Zkp0NDZ1cmc2ZVQtQ3ZnMkhfdWtsTTdXenpMNWtES3RxbGZEYzFDbGEtUDJuSURsUG51RWU5V0wwXzNXWHBfZF9zS24yeHdZcVh6NDBheWliSU9YaUFESnVLRmlaYlhYTi1sZGM5QTQxbg?oc=5",
+   "related": []
+  },
+  {
+   "id": "81016d4aa2c4",
+   "score": 8.95,
    "nsrc": 4,
    "published": "2026-12-23T23:48:58Z",
    "source": "Investing.com",
@@ -1408,8 +1316,102 @@
    ]
   },
   {
+   "id": "9fe292093227",
+   "score": 8.93,
+   "nsrc": 1,
+   "published": "2026-12-24T09:27:55Z",
+   "source": "Reuters",
+   "title_en": "Bank of Japan highlights AI as key factor affecting rate-hike schedule",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTEhZRTR3VTRLSTdDWHlFcUdNVms5NWxuRWhOWnNsMnF5Z2FfaUkzUUpHbGZjMGRKWDRsbnJXeXdzbjlOZWFrc2FKTXZjMlBBTjRxUkhCYmpwLVBfRlZWemt2bFQxNUpwUW9oQVFWd1ZlN3I5Yzc2NTk3c0tRRXdjckVzMXYxbmhmb2NzLS1HajI1SWJDdzQzUXVpZlA0RUlwNUw5djBsZlBOYXVVTmVVQ0RCZ1c2UQ?oc=5",
+   "related": []
+  },
+  {
+   "id": "349cc61d4f2e",
+   "score": 8.93,
+   "nsrc": 1,
+   "published": "2026-12-24T09:28:17Z",
+   "source": "Reuters",
+   "title_en": "India presents bill to hike FDI limit in state-run banks to 49%",
+   "summary_en": "",
+   "title_ja": "インド、国営銀行への外国直接投資（FDI）上限を49％に引き上げる法案を提出",
+   "cats": [
+    "sectors"
+   ],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQk9BaGdlRC1Ed0VrRlJYRDY3ZUJOM2VxMHB6aHpCNUc5em0yXzVpdzd3X0RRdXFjWVpnRzR6cklTRU4zSzFQNnFDNVpWRFFMWjRSYnd2RWttZGxzcUtteDRISk9CbE80cVY2Y1h2S2VjYzdMOWdUNUpZc0dtUzlKbWFPV3lvVTVEY1l0STZ6bEl2MVJ6YkRMcHQyRldkTkJON0Vz?oc=5",
+   "related": []
+  },
+  {
+   "id": "b694eda1eb41",
+   "score": 8.91,
+   "nsrc": 1,
+   "published": "2026-12-24T09:20:21Z",
+   "source": "Reuters",
+   "title_en": "EXCLUSIVE: How China's Dreame went from $2 billion in state pledges to bailout",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONFRVLTBXMUk1azRtd0xJdXZMZFhZb1lIaFFwUGxkb3M1UmM5YU9XVlFiZnlwUnFPMTlMVzRBcWZMNVlFOWlKMnhYY3MwMUx6cjlWdjVsVEZadU9mQzhDSmpUbmV4SE1aSld0T0FndHZSMGNnWVB6ekJzSWJtbUp2Tm5KTzhrVTVnVnNoX0lxY3V1NHZ3OGdWb0dEOW1HSHUtWFU3cDc1cFp1ZW9fd29sS1UxZTRYZw?oc=5",
+   "related": []
+  },
+  {
+   "id": "a1f1685a0598",
+   "score": 8.89,
+   "nsrc": 1,
+   "published": "2026-12-24T09:13:00Z",
+   "source": "WSJ",
+   "title_en": "Euro Stays Weak Against Dollar on Expectations of January Fed Rate Hike",
+   "summary_en": "The euro was flat against the dollar, after hitting a 21-month low of $1.0661 on Wednesday.",
+   "title_ja": "",
+   "cats": [
+    "stocks",
+    "bonds",
+    "forex"
+   ],
+   "tickers": [
+    "FX:EURUSD",
+    "TVC:DXY"
+   ],
+   "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
+   "related": []
+  },
+  {
+   "id": "782c03356ca6",
+   "score": 8.88,
+   "nsrc": 3,
+   "published": "2026-12-23T12:00:07Z",
+   "source": "Financial Times",
+   "title_en": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
+   "summary_en": "Analysts expect greater supplies of crude but a continuing shortage of refining capacity",
+   "title_ja": "",
+   "cats": [
+    "commodities",
+    "sectors",
+    "stocks"
+   ],
+   "tickers": [
+    "TVC:USOIL"
+   ],
+   "link": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
+   "related": [
+    {
+     "source": "WSJ",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOE95TlZNZHJDdm1xUEZ5YW1NeXJyQ05Da2NDNmtOTkRGWm91aHpYdGxnRkh0bGlIS3pGaEFDcVloUUE2RDlUVnFDTW44T1ZleC1jT2FDYldjZl9WaFJqNEx2VlAyYTdJQ0doWTZxekJHRVFUVnR5b3JYMHBOZlJ5Nnp5d2dBR01xVTlYR1hjNFZMaEZpRnV4NmtWQjNlZjVEblFLYjluTm9yNzhkaXJ4NzR1aGwwZmIxMlpQNA?oc=5"
+    },
+    {
+     "source": "Crypto Briefing",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRDJTS1BvVDNtSFQ5blhhc3hhMTAySFZsTjFsNFNKQkF0MWdDZHZYV3RhRXM1S1V6Y3BmaHlJWkVlSFlHamVpWUN3V1pvcEZmb052MGNXOGI0aFFUcGJkUHMza0JrUzAwU19MOVROZ3lkbTczNnd6WkVTN3kxWUhBLXVnWGwzT0w3a2NSTDdHVnRGRU5yQnItVWRmMmFXQQ?oc=5"
+    }
+   ]
+  },
+  {
    "id": "3c9536d72a3f",
-   "score": 8.43,
+   "score": 8.42,
    "nsrc": 1,
    "published": "2026-12-24T12:24:16Z",
    "source": "Cointelegraph",
@@ -1431,7 +1433,7 @@
    "source": "Cointelegraph",
    "title_en": "US Treasury finalizes rules for state oversight of stablecoins",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "米財務省、ステーブルコインに対する州による監督に関する規則を最終決定",
    "cats": [
     "crypto",
     "bonds"
@@ -1444,7 +1446,7 @@
   },
   {
    "id": "958c258793da",
-   "score": 7.96,
+   "score": 7.95,
    "nsrc": 1,
    "published": "2026-12-24T09:34:08Z",
    "source": "Yahoo Finance",
@@ -1483,8 +1485,25 @@
    "related": []
   },
   {
+   "id": "d9fac6c33670",
+   "score": 8.35,
+   "nsrc": 1,
+   "published": "2026-12-24T12:00:00Z",
+   "source": "MarketWatch",
+   "title_en": "A record $64 billion flowed into derivative-income ETFs this year. Now investors are getting a reality check.",
+   "summary_en": "Investors have piled into these complex products in search of alternative sources of income.",
+   "title_ja": "今年、デリバティブ収益型ETFには過去最高の640億ドルが流入した。しかし今、投資家たちは現実を突きつけられている。",
+   "cats": [
+    "options",
+    "etf"
+   ],
+   "tickers": [],
+   "link": "https://www.marketwatch.com/story/a-record-64-billion-flowed-into-derivative-income-etfs-this-year-now-investors-are-getting-a-reality-check-8923e604?mod=mw_rss_topstories",
+   "related": []
+  },
+  {
    "id": "a26810e03501",
-   "score": 5.2,
+   "score": 5.19,
    "nsrc": 1,
    "published": "2026-12-23T17:00:25Z",
    "source": "ETF Trends",
@@ -1501,7 +1520,7 @@
   },
   {
    "id": "77f122532ee1",
-   "score": 5.09,
+   "score": 5.08,
    "nsrc": 1,
    "published": "2026-12-23T16:22:33Z",
    "source": "CNBC",
@@ -1518,7 +1537,7 @@
   },
   {
    "id": "89450d677cf0",
-   "score": 4.82,
+   "score": 4.81,
    "nsrc": 1,
    "published": "2026-12-24T12:29:18Z",
    "source": "The Economic Times",
@@ -1539,13 +1558,13 @@
   },
   {
    "id": "a8997c061e44",
-   "score": 4.77,
+   "score": 4.76,
    "nsrc": 1,
    "published": "2026-12-24T12:11:57Z",
    "source": "AD HOC NEWS",
    "title_en": "VIX Closed Wednesday at 15.68, Down 9.63% on Stock Gains",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "VIXは水曜日の終値が15.68となり、株価の上昇を受けて9.63％下落した。",
    "cats": [
     "options",
     "stocks"
@@ -1557,47 +1576,10 @@
    "related": []
   },
   {
-   "id": "349cc61d4f2e",
-   "score": 8.94,
-   "nsrc": 1,
-   "published": "2026-12-24T09:28:17Z",
-   "source": "Reuters",
-   "title_en": "India presents bill to hike FDI limit in state-run banks to 49%",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "sectors"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQk9BaGdlRC1Ed0VrRlJYRDY3ZUJOM2VxMHB6aHpCNUc5em0yXzVpdzd3X0RRdXFjWVpnRzR6cklTRU4zSzFQNnFDNVpWRFFMWjRSYnd2RWttZGxzcUtteDRISk9CbE80cVY2Y1h2S2VjYzdMOWdUNUpZc0dtUzlKbWFPV3lvVTVEY1l0STZ6bEl2MVJ6YkRMcHQyRldkTkJON0Vz?oc=5",
-   "related": []
-  },
-  {
-   "id": "a1f1685a0598",
-   "score": 8.9,
-   "nsrc": 1,
-   "published": "2026-12-24T09:13:00Z",
-   "source": "WSJ",
-   "title_en": "Euro Stays Weak Against Dollar on Expectations of January Fed Rate Hike",
-   "summary_en": "The euro was flat against the dollar, after hitting a 21-month low of $1.0661 on Wednesday.",
-   "title_ja": "",
-   "cats": [
-    "stocks",
-    "bonds",
-    "forex"
-   ],
-   "tickers": [
-    "FX:EURUSD",
-    "TVC:DXY"
-   ],
-   "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
-   "related": []
-  },
-  {
    "id": "a23d9222f801",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-24T12:50:06Z",
+   "published": "2026-12-24T12:52:18Z",
    "source": "Nikkei Asia",
    "title_en": "Japan eyes more retail government bond buyers with $6 minimum, higher rates",
    "summary_en": "",
@@ -1611,8 +1593,25 @@
    "related": []
   },
   {
+   "id": "3803ef23b4fa",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-24T12:52:18Z",
+   "source": "Nikkei Asia",
+   "title_en": "China's local state-owned enterprises scrap $18bn in bond sales",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "world",
+    "bonds"
+   ],
+   "tickers": [],
+   "link": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-s-local-state-owned-enterprises-scrap-18bn-in-bond-sales",
+   "related": []
+  },
+  {
    "id": "8d6d33f69ff3",
-   "score": 8.33,
+   "score": 8.32,
    "nsrc": 2,
    "published": "2026-12-24T06:33:59Z",
    "source": "Reuters",
@@ -1641,7 +1640,7 @@
   },
   {
    "id": "2dacf2cf6c4d",
-   "score": 8.64,
+   "score": 8.63,
    "nsrc": 2,
    "published": "2026-12-24T08:25:00Z",
    "source": "The Block",
@@ -1663,7 +1662,7 @@
   },
   {
    "id": "5163c2ca35a4",
-   "score": 7.44,
+   "score": 7.43,
    "nsrc": 1,
    "published": "2026-12-24T12:28:48Z",
    "source": "Seeking Alpha",
@@ -1680,7 +1679,7 @@
   },
   {
    "id": "1341841aa69b",
-   "score": 6.69,
+   "score": 6.68,
    "nsrc": 2,
    "published": "2026-12-23T20:43:26Z",
    "source": "Benzinga",
@@ -1727,7 +1726,7 @@
    "id": "441af3ff9b8b",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-24T12:50:06Z",
+   "published": "2026-12-24T12:52:18Z",
    "source": "Nikkei Asia",
    "title_en": "Japan Post Insurance to raise Daiwa asset manager stake to 35%",
    "summary_en": "",
@@ -1758,13 +1757,13 @@
   },
   {
    "id": "f04ea0082645",
-   "score": 5.46,
+   "score": 5.45,
    "nsrc": 2,
    "published": "2026-12-24T11:04:51Z",
    "source": "BigGo Finance",
    "title_en": "Bitcoin Reclaims $47,000 as ETF Outflows Slow; Zhao Calls Weakness a Cycle Low",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "ETFからの資金流出が鈍化する中、ビットコインが4万7000ドル台を回復；趙氏は下落を「サイクルの底」と指摘",
    "cats": [
     "etf",
     "crypto",
@@ -1783,7 +1782,7 @@
   },
   {
    "id": "3d12bc8cabfc",
-   "score": 5.31,
+   "score": 5.3,
    "nsrc": 1,
    "published": "2026-12-23T17:40:18Z",
    "source": "Cointelegraph",
