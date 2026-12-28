@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T22:55:52Z",
+ "updated": "2026-12-28T23:57:41Z",
  "note": "CURATE.md の手順で Claude が digest.json を作るための素材",
  "topics": [
   {
    "id": "4e51c5a7b682",
-   "score": 12.43,
+   "score": 12.26,
    "nsrc": 4,
    "published": "2026-12-28T01:30:37Z",
    "source": "Investing.com",
@@ -38,7 +38,7 @@
   },
   {
    "id": "b52376c9009d",
-   "score": 12.39,
+   "score": 12.22,
    "nsrc": 3,
    "published": "2026-12-28T16:18:00Z",
    "source": "WSJ",
@@ -66,7 +66,7 @@
   },
   {
    "id": "87d4440e72e6",
-   "score": 12.3,
+   "score": 12.13,
    "nsrc": 4,
    "published": "2026-12-28T00:43:58Z",
    "source": "Reuters",
@@ -109,7 +109,7 @@
   },
   {
    "id": "024481fdc439",
-   "score": 12.07,
+   "score": 11.9,
    "nsrc": 3,
    "published": "2026-12-28T14:21:13Z",
    "source": "CNBC",
@@ -136,7 +136,7 @@
   },
   {
    "id": "e162f809ddde",
-   "score": 11.66,
+   "score": 11.49,
    "nsrc": 3,
    "published": "2026-12-28T21:39:00Z",
    "source": "WSJ",
@@ -168,8 +168,136 @@
    ]
   },
   {
+   "id": "7759c0cb87f2",
+   "score": 10.81,
+   "nsrc": 2,
+   "published": "2026-12-28T16:47:57Z",
+   "source": "Reuters",
+   "title_en": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
+   "summary_en": "",
+   "title_ja": "「ハッカーがサプライヤーに潜入し、サムスン電子のシステムに侵入した」と国会議員が指摘",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [
+    "KRX:005930"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC10RXJ3TWtUNjg3MG5SSnh4NFBidVM0QWNhSHJGWDFhRm04QmtpQmVoVXZzcTF3MUZMQjc5WU5VcHZkdEJocUc2a2VveGF4eEdMcWNmS1ZWVzBpeW1yY0FOU3pQVUxFVmQwcDNFel9NRmE2bU85a0lSNXYtWk1hLW1ZS3NuX3lJcVczM3pXaHRKU2duc2lvcncwVWxyTTVUcWhkQnEwaDU4NlBPZjItSEFmRWpaVGNOMjVUOEptR3JINVV5NVlF?oc=5",
+   "related": [
+    {
+     "source": "Investing.com",
+     "link": "https://www.investing.com/news/stock-market-news/samsung-cloud-systems-breached-through-hacked-vendor-lawmaker-says-5104244"
+    }
+   ]
+  },
+  {
+   "id": "0bd0362034e2",
+   "score": 10.7,
+   "nsrc": 4,
+   "published": "2026-12-28T21:26:29Z",
+   "source": "Investing.com",
+   "title_en": "Ambros Therapeutics completes merger, raises $150M in PIPE",
+   "summary_en": "",
+   "title_ja": "アンブロス・セラピューティクス、合併を完了し、PIPEで1億5000万ドルを調達",
+   "cats": [
+    "private"
+   ],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0NnZUwtSVZVSm1icEdCZUVsWUhaLWZjOEJMSTgtazJQRGZ5VkdIOXJmMVMzakFxdDdJV2pDMmxtTDkwd2hKOEtxOWM3eTVwd1kwcjM0cVIzSXhWQXN2X3JPTDctNnVwb3ZkQWpVV1VRMWstb0N6UDhwenE4aUJ1YVBIMGpick8xVXBHWmsyNWV0enVNZFR6aGEwQTEzRmpOakRpbFFSRkthZ0ZKWjhwOVpuVQ?oc=5",
+   "related": [
+    {
+     "source": "Contract Pharma",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmduaHBiUU8xTFgxMlZ2ZVMyWnBjVkxrR3JWTWdXWngybmpRU1BDaktGbnpHSUdpWlU0UHZkTEF0Sk1xcE1JMFZpeENOZUV0RlFqZFk2TkkycmpWbi1INU9DUHpHVW9FS3p4Tm10UG8tWGNDVUtXQzVheHVEaS12cHZQUjdhbFh2eEJqSkw2eVpKRm5GT1ZjRThaWmdkam1DV1dYLU1iSGowZw?oc=5"
+    },
+    {
+     "source": "StreetInsider",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRjNVTjY4WGRCRlFBc2d5WWZPam9VVXA3RkxOTmRTdU02ZFhoZWs0SEdJMG5DYTVSbFhISjljak5XREpXYzlUUEVsODA2andZQVcybTZTbEY3OUNhc002OWdpR3hidmVGV3BiVEhIbmItT1R3eW5OalhRdU9kODZTREtVNFhkbjFzSW1ScHJSc2dqQmhqZ2lRcmdHZUU4aXJ5Q0liZmI5RkQ3akNURGxQNkxoUFhoMGpXREotX2JuNURiUTVw?oc=5"
+    },
+    {
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTnZ1Tk5pYVFDd3FuMGZLSEZPOGlKZG5iSklzNUdJTVJ4RUROZGtkclVfZGU2Y0xjLVRsMVJTc2xCbWFnR0cyQjFwTW5LSWpXQWs0ZmVrR3V3b1pPVEJFZVRoVjNRZ2VDUXBHbktKaHBwNW5GVVFiUXBEb2VfRXVfcDJWY3JvLUdUSlBuVEhDd29VdlhHSkQwa2F6WDd3ZW5PM1ZHeWtNc2RLVHVTWk9fX1RzdW8?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "b0954ef436f4",
+   "score": 10.53,
+   "nsrc": 2,
+   "published": "2026-12-28T21:10:02Z",
+   "source": "Bloomberg",
+   "title_en": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment",
+   "summary_en": "",
+   "title_ja": "中国の規制措置やキューバでのストライキが市場心理を冷やし、米国株先物が下落",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXFuMkUxR1dGNHNhaUVzODdCbHpid0Mwcm92Z3J5dTNReEh3S2ZERHlXRGY5VG9rUzJ5TlF1eGg0OFV1Q1FCUFk3ZDNBUlFlc1VkMEh3RmlIQ2VlR25HTGYxemlBbXFNdEd5LXYtRDBsejdOQWU0SVowUlNwTGlJdkRpbnJPcERwZ3hJN09kQkxmTUtlZnpyVFdxYktLT0ZqVVFfNnNGUlhTLWtNeS1XT1Rrdw?oc=5",
+   "related": [
+    {
+     "source": "Investing.com",
+     "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218"
+    }
+   ]
+  },
+  {
+   "id": "26fe2913b3d7",
+   "score": 10.5,
+   "nsrc": 2,
+   "published": "2026-12-28T20:59:00Z",
+   "source": "MarketWatch",
+   "title_en": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+   "summary_en": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening?",
+   "title_ja": "トランプ氏はFRBを「米国最大の敵」と呼んでいる。その理由と、なぜ彼が利上げを止められないのかについて解説する。",
+   "cats": [
+    "bonds",
+    "stocks"
+   ],
+   "tickers": [],
+   "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+   "related": [
+    {
+     "source": "Seeking Alpha",
+     "link": "https://seekingalpha.com/news/4686758-trump-calls-the-fed-americas-biggest-and-most-dangerous-enemy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+    }
+   ]
+  },
+  {
+   "id": "3bddc8296d0a",
+   "score": 10.36,
+   "nsrc": 3,
+   "published": "2026-12-28T14:51:43Z",
+   "source": "Reuters",
+   "title_en": "Dollar climbs on chip curbs, Cuba strikes",
+   "summary_en": "",
+   "title_ja": "半導体供給制限やキューバでのストライキを受け、ドル高が進む",
+   "cats": [
+    "forex",
+    "bonds",
+    "stocks"
+   ],
+   "tickers": [
+    "TVC:DXY"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5",
+   "related": [
+    {
+     "source": "Investing.com",
+     "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237"
+    },
+    {
+     "source": "Forex Factory",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdmltQkE4TWdlVHBIaUxUMjdmOWpzODduejA0cUN6M2NwN1hpTFpEOTNIN1o1Z0s2dHFIcHp3NmMxcEw2aVRhRi1Qd3dleDNBTnc1TjVFMk9RcW5xb0tncFNHLVRoemFWci01Y3Z4cHRKQkYwRXBLLWFjaXhPWldVWGlzVzZqcjdEeWNqcmR3?oc=5"
+    },
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5"
+    }
+   ]
+  },
+  {
    "id": "bdbd9aa5556a",
-   "score": 11.48,
+   "score": 10.31,
    "nsrc": 2,
    "published": "2026-12-28T19:49:00Z",
    "source": "WSJ",
@@ -201,103 +329,8 @@
    ]
   },
   {
-   "id": "7759c0cb87f2",
-   "score": 10.98,
-   "nsrc": 2,
-   "published": "2026-12-28T16:47:57Z",
-   "source": "Reuters",
-   "title_en": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [
-    "KRX:005930"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC10RXJ3TWtUNjg3MG5SSnh4NFBidVM0QWNhSHJGWDFhRm04QmtpQmVoVXZzcTF3MUZMQjc5WU5VcHZkdEJocUc2a2VveGF4eEdMcWNmS1ZWVzBpeW1yY0FOU3pQVUxFVmQwcDNFel9NRmE2bU85a0lSNXYtWk1hLW1ZS3NuX3lJcVczM3pXaHRKU2duc2lvcncwVWxyTTVUcWhkQnEwaDU4NlBPZjItSEFmRWpaVGNOMjVUOEptR3JINVV5NVlF?oc=5",
-   "related": [
-    {
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/stock-market-news/samsung-cloud-systems-breached-through-hacked-vendor-lawmaker-says-5104244"
-    }
-   ]
-  },
-  {
-   "id": "0bd0362034e2",
-   "score": 10.88,
-   "nsrc": 4,
-   "published": "2026-12-28T21:26:29Z",
-   "source": "Investing.com",
-   "title_en": "Ambros Therapeutics completes merger, raises $150M in PIPE",
-   "summary_en": "",
-   "title_ja": "アンブロス・セラピューティクス、合併を完了し、PIPEで1億5000万ドルを調達",
-   "cats": [
-    "private"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0NnZUwtSVZVSm1icEdCZUVsWUhaLWZjOEJMSTgtazJQRGZ5VkdIOXJmMVMzakFxdDdJV2pDMmxtTDkwd2hKOEtxOWM3eTVwd1kwcjM0cVIzSXhWQXN2X3JPTDctNnVwb3ZkQWpVV1VRMWstb0N6UDhwenE4aUJ1YVBIMGpick8xVXBHWmsyNWV0enVNZFR6aGEwQTEzRmpOakRpbFFSRkthZ0ZKWjhwOVpuVQ?oc=5",
-   "related": [
-    {
-     "source": "Contract Pharma",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmduaHBiUU8xTFgxMlZ2ZVMyWnBjVkxrR3JWTWdXWngybmpRU1BDaktGbnpHSUdpWlU0UHZkTEF0Sk1xcE1JMFZpeENOZUV0RlFqZFk2TkkycmpWbi1INU9DUHpHVW9FS3p4Tm10UG8tWGNDVUtXQzVheHVEaS12cHZQUjdhbFh2eEJqSkw2eVpKRm5GT1ZjRThaWmdkam1DV1dYLU1iSGowZw?oc=5"
-    },
-    {
-     "source": "StreetInsider",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRjNVTjY4WGRCRlFBc2d5WWZPam9VVXA3RkxOTmRTdU02ZFhoZWs0SEdJMG5DYTVSbFhISjljak5XREpXYzlUUEVsODA2andZQVcybTZTbEY3OUNhc002OWdpR3hidmVGV3BiVEhIbmItT1R3eW5OalhRdU9kODZTREtVNFhkbjFzSW1ScHJSc2dqQmhqZ2lRcmdHZUU4aXJ5Q0liZmI5RkQ3akNURGxQNkxoUFhoMGpXREotX2JuNURiUTVw?oc=5"
-    },
-    {
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTnZ1Tk5pYVFDd3FuMGZLSEZPOGlKZG5iSklzNUdJTVJ4RUROZGtkclVfZGU2Y0xjLVRsMVJTc2xCbWFnR0cyQjFwTW5LSWpXQWs0ZmVrR3V3b1pPVEJFZVRoVjNRZ2VDUXBHbktKaHBwNW5GVVFiUXBEb2VfRXVfcDJWY3JvLUdUSlBuVEhDd29VdlhHSkQwa2F6WDd3ZW5PM1ZHeWtNc2RLVHVTWk9fX1RzdW8?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "b0954ef436f4",
-   "score": 10.71,
-   "nsrc": 2,
-   "published": "2026-12-28T21:10:02Z",
-   "source": "Bloomberg",
-   "title_en": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment",
-   "summary_en": "",
-   "title_ja": "中国の規制措置やキューバでのストライキが市場心理を冷やし、米国株先物が下落",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXFuMkUxR1dGNHNhaUVzODdCbHpid0Mwcm92Z3J5dTNReEh3S2ZERHlXRGY5VG9rUzJ5TlF1eGg0OFV1Q1FCUFk3ZDNBUlFlc1VkMEh3RmlIQ2VlR25HTGYxemlBbXFNdEd5LXYtRDBsejdOQWU0SVowUlNwTGlJdkRpbnJPcERwZ3hJN09kQkxmTUtlZnpyVFdxYktLT0ZqVVFfNnNGUlhTLWtNeS1XT1Rrdw?oc=5",
-   "related": [
-    {
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218"
-    }
-   ]
-  },
-  {
-   "id": "26fe2913b3d7",
-   "score": 10.68,
-   "nsrc": 2,
-   "published": "2026-12-28T20:59:00Z",
-   "source": "MarketWatch",
-   "title_en": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-   "summary_en": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening?",
-   "title_ja": "トランプ氏はFRBを「米国最大の敵」と呼んでいる。その理由と、なぜ彼が利上げを止められないのかについて解説する。",
-   "cats": [
-    "bonds",
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-   "related": [
-    {
-     "source": "Seeking Alpha",
-     "link": "https://seekingalpha.com/news/4686758-trump-calls-the-fed-americas-biggest-and-most-dangerous-enemy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-    }
-   ]
-  },
-  {
    "id": "7b7445e6925c",
-   "score": 10.39,
+   "score": 10.22,
    "nsrc": 2,
    "published": "2026-12-28T13:17:07Z",
    "source": "Reuters",
@@ -318,7 +351,7 @@
   },
   {
    "id": "b308c4277381",
-   "score": 10.34,
+   "score": 10.17,
    "nsrc": 2,
    "published": "2026-12-28T22:43:11Z",
    "source": "Reuters",
@@ -340,7 +373,7 @@
   },
   {
    "id": "7a6e8e078261",
-   "score": 10.17,
+   "score": 10.0,
    "nsrc": 4,
    "published": "2026-12-28T07:28:45Z",
    "source": "Seeking Alpha",
@@ -369,8 +402,27 @@
    ]
   },
   {
+   "id": "30e368b8a1e8",
+   "score": 9.98,
+   "nsrc": 2,
+   "published": "2026-12-28T11:50:30Z",
+   "source": "Bloomberg",
+   "title_en": "India’s Factory Output Growth Hits Over One-Year Low in November",
+   "summary_en": "",
+   "title_ja": "11月のインドの工業生産の伸び率が1年ぶりの低水準を記録",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRjRXY2NHR3NKdnZ1eS0yZXBEd2pza1dxR0I1OTgwQWJucV9PZWV0Q2RFSmxDTW1RbEt2alNnTkswcllpdklCVUE0NjdWS0hfYlNzOTZRUGQ4elQ4dWdST3dJVldYUHl0RTBpT1N3YjQ3NmFubmdfdEtHLWRPQVduUU9nZUcwYzBGVUd0T3B1cGJDQ2VoZ192U2FGYUVwNHRrTTNNWXZRQXU3QkxQRWlvTG9heVVJZw?oc=5",
+   "related": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUm9ucmVXOTFsUmxSV3VrSTR5b2Rub2F0bEF3TjBiM1RBVDZrVTlKRmEyTW5ULUdremZZdEdSZEJjSEtxNU13YW9tUnJYOXZhWXFBVE5QVkZ4T3FwODRhSVRDY3FDYkpRVUYyNkZXT0NrZno3X1htQS13MEVVWE1namR2NFJnRkxicVpVM3gxbGQ1RkFOS1lZTg?oc=5"
+    }
+   ]
+  },
+  {
    "id": "ec9a0d10eb46",
-   "score": 10.06,
+   "score": 9.89,
    "nsrc": 2,
    "published": "2026-12-28T11:17:12Z",
    "source": "Bloomberg",
@@ -394,7 +446,7 @@
   },
   {
    "id": "2962d5cf4794",
-   "score": 9.93,
+   "score": 9.76,
    "nsrc": 3,
    "published": "2026-12-28T15:01:00Z",
    "source": "WSJ",
@@ -425,14 +477,14 @@
    ]
   },
   {
-   "id": "ce38f1323431",
-   "score": 9.88,
+   "id": "542c4fb4f39b",
+   "score": 9.71,
    "nsrc": 7,
    "published": "2026-12-28T21:28:00Z",
-   "source": "Enidnews.com",
-   "title_en": "U.S. stocks slip following strikes on Cuba, pullback in Big Tech stocks | Associated Press | syndication news",
+   "source": "Bozeman Daily Chronicle",
+   "title_en": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "米国によるキューバへの空爆や大手ハイテク株の下落を受け、米国株式市場は小幅に下落した",
    "cats": [
     "world",
     "sectors",
@@ -441,23 +493,23 @@
     "bonds"
    ],
    "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQR1M4N3lmb3ZMMHVSYWc2NTJ0TWQ4YzNRTUQ5ajZRbm90NmpndFd2Ykl4cXFfcWQzbVF6X0x0M09RM29wV3g2LTJtSnRGc0V0Q3JJQ2xreHY1QjdaU2x0UGpRcU1seDdoS05TSUxSYW9aY2dMZmJUazh3NDMtOU5hWmk0TEZBWndtUzRGWXN3SVN4TkE1cWNKcnVxdzhNaFk4cXRDbGJUVHJYTTZCX29OQlNRcEJWZ3pyTTdNYktmck9VbEZvVGhtRDdNWTFGcldhV2ZIdFFtbmVUanotNWhxUWhhT3l1dw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPczBuRDQ3YWVRbVFpNHhXOTJyc3R5OU91RVdTTGF1dEpyQmE0aGtOVGpZQ2ZuUGU0eDlNdlVYWmZGVHF1bk9kR2U1TUN3MmJrT0pFMms1eFBvV1A4WF9fSVpRTHhXN0Izc2dfVDFTMjFjQjgzaUFkaXdOZ3Z1UXpORlJoUzVHNGJhdFQxWndvVE9vVlIyX3JXd1FjNk1pN2VyeFg1dnVyLUtVVVdfejI5OTM5djNfRGxaSDdYdDMwSF9zY2t4bTNOZ2ZPWHd1aVQ0cDdFdUI1bVpuTldMOEY2ejBFbmlMOGpyRUFaT2JsUElTZ3J4Mm5EZ1IwWGUwSHJLUW5R?oc=5",
    "related": [
     {
-     "source": "Idaho State Journal",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRlFza01LSUtnWG53MTZDUjRBMWRfYXV4empueUFJSE9fTDJ0eVJMTldzdmI0OTJ2TEJObDJUZEdDZXBzV3JUTjUzajJNMHpkV194Q3BOc1BKeDRpblJuMGZFX0hiLW1yM0swcEVBcHk2TVFFbkVHbDR6SE5ZT3RIT09PRTNHYmdoNmxNTXJxTk53UEp6cWtLM0FhbGdaU2U4a2g1MDV4bTZGNVdfTmx0RVVneGRRQXNtbkI2OXpJMGpzTWlNWEdyYXc0ejNVLUZvdVdmM2llY2ZpT3pLdXdEclNSSGg3RGEwRmNqb1JmSEpwZDg?oc=5"
+     "source": "Enidnews.com",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQR1M4N3lmb3ZMMHVSYWc2NTJ0TWQ4YzNRTUQ5ajZRbm90NmpndFd2Ykl4cXFfcWQzbVF6X0x0M09RM29wV3g2LTJtSnRGc0V0Q3JJQ2xreHY1QjdaU2x0UGpRcU1seDdoS05TSUxSYW9aY2dMZmJUazh3NDMtOU5hWmk0TEZBWndtUzRGWXN3SVN4TkE1cWNKcnVxdzhNaFk4cXRDbGJUVHJYTTZCX29OQlNRcEJWZ3pyTTdNYktmck9VbEZvVGhtRDdNWTFGcldhV2ZIdFFtbmVUanotNWhxUWhhT3l1dw?oc=5"
     },
     {
-     "source": "KFOR",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ1NhVU9haS1jV2RIaDB0dHNqRnpRRUc5cHFvSm9Kbmg1MXpXNVJvS3M5TlpndmFzMlp3WVZwWkhxRHNZc3dJMWw5QUxOVlYyVndJMmxtTjQ4aWJVd2FGQWFyaWwyV0FPWWFybGFoakphMXByRHh3a1N3RTlIZzYzRU5WSzM1dl9wTzducVJWdDdrd01odmZwXzZqb0U3dWo5TlVLQ1B0TVNycUFOMEw1WGx30gG3AUFVX3lxTE1TRjJXZ19hYUZWdXlJOFk0M0Q4QnpQMnZrNU1ZRzFBcGxORjlLeTNJekNnTmhGM3FSUmNQREM4QTR1VUF2UUgxT2VjaU9ORlRKckdCTkJjMHRxSzNEY2g4Z1F0bTVFSGdSTlo4bmlRT01NSGc3X2U5a2tvVTVZVm1jQ253bHl1bGRFLS1hd0tmSE45bl9RZWMwYmY4MWRfcGoyd2JURlExQUpEQmRrY1l4aEdJOWdnOA?oc=5"
+     "source": "WCTV",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSmplX0pTT0huTmdMMmhIdEtQbWp1QUczbTRKQzE5SE5VWE96Q0s1UUVPV1RmcEZaTXRLak1XdUptLXdZZ1FSRUYza0pVSlhoSGFORElJbnBMeEdUUDlHXzZLRC1EVk9KOWJCM1RvMWI3a1lOa3gxalBDVXREdzFEZEZsbXhneUtlb1pYekpKb2JZTnpGTDBtS3p3N3NKb2ItR1JWcVVNNTdpSHJRVEtJQ05ja9IBswFBVV95cUxOSmplX0pTT0huTmdMMmhIdEtQbWp1QUczbTRKQzE5SE5VWE96Q0s1UUVPV1RmcEZaTXRLak1XdUptLXdZZ1FSRUYza0pVSlhoSGFORElJbnBMeEdUUDlHXzZLRC1EVk9KOWJCM1RvMWI3a1lOa3gxalBDVXREdzFEZEZsbXhneUtlb1pYekpKb2JZTnpGTDBtS3p3N3NKb2ItR1JWcVVNNTdpSHJRVEtJQ05jaw?oc=5"
     },
     {
      "source": "Sun Sentinel",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90Q2FuNGxGR2t4cE05UXNLaEVNdjJUbW1lZHNOTHVQWVpfM0xET0dFLXd3RjUwVW5mM1F1TnNsR3kyZFVXZUQ0c09mWThGX2FUaXZfaGVkQ0I3N0k1dXRmd0Z4c3ZMRXFBY1Nia1V3LXdQZG5rXy1fTW1XWQ?oc=5"
     },
     {
-     "source": "Oskaloosa Herald",
-     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONHhWZzI5OEE2alRpQUdmZ29EbVBHNTR0TGZQa09HdHZoN3c4Ti1la0lkQXRjVVk1eUlIVldlN3ZxTWZGeGtvbEJXWlQtbDNpeVJXLXBnaGZQa0NLWWUtSWdiY2YtdXFiY2JRbkpNSUh2VDA0OEs3VXBIRzM1V0RTWW1Cclpqa0tzQTdlM2U3R2E0eVBRS1A4NkhDY3pSOFBKYnA1VGZiSnk2TjlDUC13dFIyZ1pOMUxqeWlvYnRlcTBMaDcyTnprSWtvOGFQNWhBaW50QkpmRmE3RXRJUHgxT2RLRnFKYklrQlNzLTR3Z1hZRXJKSXpsWDgtdw?oc=5"
+     "source": "Post Register",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSXo0SVFMZ09wT1ZZZVFsd3FUdmh1RkpKenc5T0lMdjNPeHlNS1NKZ19sMmpubkp1bC1VMnJWazZXNVR5Ry1ZYjNHY08xV3VOVkFaZVM4dFJzZ2FtaTVhWlQ3SjhWbEo4NWtlM0F3NDNJZy1ucTV5cU16RnhTd2swWVJjLUY0TGltN1k5a2JLR1RJT3dxeWF5VGV1Nld3WTg5a0toVVFTTFQ5aC1NVHJUSUtEcmZOeWJmLVd3QXVBM21JNXpldVlmUU1vcVJFUEFlWENqSWpORTB2U2dLcFdocDFmT2s3U2lQUER3WGxDYk9pRF9tUEdfR21HSURxUQ?oc=5"
     },
     {
      "source": "kcentv.com",
@@ -471,7 +523,7 @@
   },
   {
    "id": "05fc74c4437e",
-   "score": 9.77,
+   "score": 9.6,
    "nsrc": 2,
    "published": "2026-12-28T15:33:09Z",
    "source": "Reuters",
@@ -492,7 +544,7 @@
   },
   {
    "id": "3b485855e18d",
-   "score": 9.72,
+   "score": 9.54,
    "nsrc": 2,
    "published": "2026-12-28T15:13:19Z",
    "source": "Reuters",
@@ -508,35 +560,6 @@
     {
      "source": "Nikkei Asia",
      "link": "https://asia.nikkei.com/economy/us-goods-trade-deficit-hits-record-on-ai-led-imports-surge"
-    }
-   ]
-  },
-  {
-   "id": "3bddc8296d0a",
-   "score": 9.66,
-   "nsrc": 2,
-   "published": "2026-12-28T14:51:43Z",
-   "source": "Reuters",
-   "title_en": "Dollar climbs on chip curbs, Cuba strikes",
-   "summary_en": "",
-   "title_ja": "半導体供給制限やキューバでのストライキを受け、ドル高が進む",
-   "cats": [
-    "forex",
-    "bonds",
-    "stocks"
-   ],
-   "tickers": [
-    "TVC:DXY"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5",
-   "related": [
-    {
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237"
-    },
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5"
     }
    ]
   },
@@ -571,22 +594,22 @@
    ]
   },
   {
-   "id": "9c613e5e69d6",
-   "score": 9.48,
+   "id": "27d6cba64729",
+   "score": 9.34,
    "nsrc": 1,
-   "published": "2026-12-28T22:49:48Z",
-   "source": "CNBC",
-   "title_en": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-   "summary_en": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S.",
-   "title_ja": "トランプ氏は、米国がキューバを攻撃した後、同国が「わが国の本土に対する直接的な脅威」であったと述べた",
+   "published": "2026-12-28T22:59:44Z",
+   "source": "Reuters",
+   "title_en": "European Union urges de-escalation on Cuba",
+   "summary_en": "",
+   "title_ja": "欧州連合（EU）、キューバ情勢の緊張緩和を要請",
    "cats": [],
    "tickers": [],
-   "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQk9EMkRORnB6aXdzeVNnTWFVbk1sOFVFRFdNYkFsWDFNOS1LN2ZkNno3MnEyeWtDSnJGTVJ2UjI4UWdrVmxUTW1nQkt3STg5MDZtdGRfZEFKV3I5QVQ5SFp3c2dGd2lWQjhkVVIwS0FBb1dIZDFER0NSZUd5R2tqTG9rZlhWZGhG?oc=5",
    "related": []
   },
   {
    "id": "e99e11f53806",
-   "score": 9.4,
+   "score": 9.23,
    "nsrc": 4,
    "published": "2026-12-28T12:34:36Z",
    "source": "Investing.com",
@@ -615,7 +638,7 @@
   },
   {
    "id": "639d2961a395",
-   "score": 9.4,
+   "score": 9.23,
    "nsrc": 1,
    "published": "2026-12-28T22:20:42Z",
    "source": "Reuters",
@@ -638,7 +661,7 @@
   },
   {
    "id": "5d61469c7dc8",
-   "score": 9.29,
+   "score": 9.12,
    "nsrc": 3,
    "published": "2026-12-28T17:10:17Z",
    "source": "Investing.com",
@@ -655,8 +678,8 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdGdnZTFNWWg0cEVnVThlNmZkQjVZejJLMXU0UEdHaHVnd1VhR2xTNnktQnpPWHRFdEJjRm9nVGF0MVpzVlVOdFJGd2ttamNubjl0Rno1ZE5LcER1TmRHOWVJRDE3Um1Fb2cwNXBSU0xyNUNwemhoWlFOQXZndW9HaGZXU2dfM3ZtVEFpakJHUXRHWW9UZmQydFBGc2VLX3daRU1kakxOdGV1TVk?oc=5",
    "related": [
     {
-     "source": "Investing.com UK",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNWhaMHgwamVKUXdKOW9uQWxVVldDYWlLcjltMTRtaXdoaGdGWHRUaS04VWNVWGF0NGh6S1Fyc1JfeE9NYWpMV2lpZi1kR0FNXzNIOFJ6WXd1eDRKd20zMVdYNFk0QnVlWFlJbnJHeFU4QXBxNkhQb2w5T3ozdFpSanhlWkh3V3A1UFN2YXA5NE4tSThJLXNpWTJXSk85YUo3aENyNi1HQ0lodw?oc=5"
+     "source": "Investing.com India",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeXBnYmVYZWk0Z19yVkZOaGd6MEFXenQzQk8wanIyYUFYeC1aZ0pmTTk0aGRVRjN3TWVrU0Y2UmlrNVNtbElWVWZLYVZkRjhwbzRITEF3ZVRjWjVyanZJMkxkbFlhYmhFd0MtdzI5YWl4TXpsZmd0dUVjYnRDRUlja2k3VURlYzlTQ3JhLTltQkpzTVM2TjJ1ektucEZ6aFFVOVBrY2EtUzlDQQ?oc=5"
     },
     {
      "source": "TOKENPOST",
@@ -665,40 +688,22 @@
    ]
   },
   {
-   "id": "137b7b6c3e4f",
-   "score": 9.26,
+   "id": "d0f573bab922",
+   "score": 9.09,
    "nsrc": 1,
-   "published": "2026-12-28T21:28:19Z",
+   "published": "2026-12-28T21:29:16Z",
    "source": "Bloomberg",
-   "title_en": "Dollar Extends Gain as US Strike on Cuba Triggers Haven Demand",
-   "summary_en": "",
-   "title_ja": "米国によるキューバへの空爆が安全資産への需要を喚起し、ドル高がさらに進む",
-   "cats": [
-    "forex"
-   ],
-   "tickers": [
-    "TVC:DXY"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ0pOVmFya2ZjWW14VlN1VUNrZWR0alRGcmZLNWR5SXN6bkJyNEZ1SmVwM002cFpYX1h5akw4S0drSzVlRU93U2NCMnk4SlpHRFpZZGVFZUttWkdqbWtERzE1bGxsSzNXV0U3Mm9SWXpaQWhkOGNLX19qSnJpLXBjN2t3R1c3Z01icGVJbFdNdENEcm0zYW0zdFVnbjFKd2dsSlVxRVY3bW5SSkJGamU4a1lubw?oc=5",
-   "related": []
-  },
-  {
-   "id": "72b69730cd65",
-   "score": 9.26,
-   "nsrc": 1,
-   "published": "2026-12-28T21:27:56Z",
-   "source": "Reuters",
-   "title_en": "Gunmen kill at least 18 in Nigeria village, lawmaker and residents say",
+   "title_en": "Trump’s Cuba Strikes Test US Primacy and Split the Hemisphere",
    "summary_en": "",
    "title_ja": "",
    "cats": [],
    "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUlzdXVoT3BpZk9BbnVIeEdYNGhGTURZT2s1MXhMaHNaUXdwM1JzX2theE5XQ0NCUnVZNG5kM202R1VHWjF5UGhFRmxZWV9iMGRPZ0tlSTdnZGlxbVVHVjA0c3pqYkFPbDJZaEZJYWxwcGZIdHBXLW1mdXJqdmEyY3daQWE1WlJFZERZZy1FZlcyTTJDU1hDTTZ2dHhtUEozd2hTX1liRm9NTTVM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNc19vb1RRTlh4YmdnY1JLR2FIUkpfOUFXcGliT0pVakFsLXp4VlpmZUJ2UFoyZ1ZmRm1admFzcTlidUk0RW4xam5HR080OU84OW1ON2E1T2tUenFFeHhFcjkwbzdpbTVUSy0xV1JvWjc1dFVwZWZlUUtuX2hzTXJGcHpMZzBTZEpOdzVaX2xXS2RTejAwOTd4WGc4Nmx5WGZ3Uk95WFpVbDJvdWhHd2JvMk5n?oc=5",
    "related": []
   },
   {
    "id": "f0c1d0eea514",
-   "score": 9.25,
+   "score": 9.08,
    "nsrc": 1,
    "published": "2026-12-28T21:26:38Z",
    "source": "Reuters",
@@ -718,8 +723,22 @@
    ]
   },
   {
+   "id": "72b69730cd65",
+   "score": 9.08,
+   "nsrc": 1,
+   "published": "2026-12-28T21:27:56Z",
+   "source": "Reuters",
+   "title_en": "Gunmen kill at least 18 in Nigeria village, lawmaker and residents say",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUlzdXVoT3BpZk9BbnVIeEdYNGhGTURZT2s1MXhMaHNaUXdwM1JzX2theE5XQ0NCUnVZNG5kM202R1VHWjF5UGhFRmxZWV9iMGRPZ0tlSTdnZGlxbVVHVjA0c3pqYkFPbDJZaEZJYWxwcGZIdHBXLW1mdXJqdmEyY3daQWE1WlJFZERZZy1FZlcyTTJDU1hDTTZ2dHhtUEozd2hTX1liRm9NTTVM?oc=5",
+   "related": []
+  },
+  {
    "id": "9fcdeff3195e",
-   "score": 9.22,
+   "score": 9.05,
    "nsrc": 1,
    "published": "2026-12-28T21:14:00Z",
    "source": "WSJ",
@@ -737,14 +756,28 @@
    "related": []
   },
   {
+   "id": "b6c718f32c4f",
+   "score": 9.05,
+   "nsrc": 1,
+   "published": "2026-12-28T21:16:25Z",
+   "source": "Bloomberg",
+   "title_en": "Cuban President Denies US Talks, Warns of Being Dragged Into War",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMTRkaVpuc3YteVpHVHVNYThobTZNc0hmdGZkRy1qSlpzNlVEQnFFaU9LRlVLTmRnd3ZldEZxWWFqZmRXTVBQS3h3ZWxvQS1DLXVZQ082dUNpSFRTQ25SUWJHRjhhVk10QlFMaVUyR0FNcGRXTmxqenVPNnVVUmtBdkJnOW91a0xocHFJOUVHOHh2dGc4eDBlWFRreTFkaE94Ylg4c09ncnNMZVRid3Q2VU5KbEI?oc=5",
+   "related": []
+  },
+  {
    "id": "cc2522319fb8",
-   "score": 9.18,
+   "score": 9.01,
    "nsrc": 1,
    "published": "2026-12-28T21:01:02Z",
    "source": "Bloomberg",
    "title_en": "Toxic Water in Chile Lays Bare Copper Mining’s Ecological Threat",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "チリの有毒な水――銅鉱業がもたらす生態系への脅威を浮き彫りに",
    "cats": [
     "commodities"
    ],
@@ -755,8 +788,36 @@
    "related": []
   },
   {
+   "id": "cf0e103424dd",
+   "score": 9.0,
+   "nsrc": 3,
+   "published": "2026-12-28T16:28:40Z",
+   "source": "Yahoo Finance",
+   "title_en": "Crude Oil Prices Dip on US-Iran Peace Hopes",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "commodities",
+    "forex"
+   ],
+   "tickers": [
+    "TVC:USOIL"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRkQwQWRLTF84WVYyaGpKSDBvR2ZZcjRxVGNRM01lZWlYUUY2QThwcmt3REV1RkVrbXd0N243YWY5NFVUNXVlamVEcHkyWE1fem1nejNFRkd2Umc1LWJzZ1ktdURyM1BVUDA3YXdyZ2J6NG9JSUY5V3Voc19kVGJpbTJrSUpoLWs?oc=5",
+   "related": [
+    {
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWnZ2bGxpcURKNE54b1dhNGpmQXlFamtjM180NFdPcnRUQ3V1YXZCMUhad3lfcWlNQlZXM3FzVDdHUU81OUVQMGZzTjNkei1DNUlISi1mdHU4bGtHcHhnNGZIbVBtQnljNUxiSFpnRnlKeEFjWXlJci00SU1FeEpPVGhsSi1nYXJfN1ZIVWs5UlNwZlZ6UEVmRFZwcEY?oc=5"
+    },
+    {
+     "source": "Daily Observer",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9oWmVKbnpvQi1XU1NROUpaai1ScV9Za3pSTG0tX1NPZ3FIUXhCNmU1X1Q0aW5GQ1hMbXJfQldTQ3E0MFNYbEJCcG13?oc=5"
+    }
+   ]
+  },
+  {
    "id": "7c45950104a9",
-   "score": 9.16,
+   "score": 8.99,
    "nsrc": 1,
    "published": "2026-12-28T20:55:00Z",
    "source": "MarketWatch",
@@ -773,7 +834,7 @@
   },
   {
    "id": "4bae382b3cad",
-   "score": 9.1,
+   "score": 8.93,
    "nsrc": 2,
    "published": "2026-12-28T11:31:55Z",
    "source": "Reuters",
@@ -798,7 +859,7 @@
   },
   {
    "id": "b747eecfdc1f",
-   "score": 9.08,
+   "score": 8.91,
    "nsrc": 1,
    "published": "2026-12-28T20:24:00Z",
    "source": "WSJ",
@@ -817,7 +878,7 @@
   },
   {
    "id": "2264df22088b",
-   "score": 9.07,
+   "score": 8.9,
    "nsrc": 3,
    "published": "2026-12-28T06:06:19Z",
    "source": "Reuters",
@@ -859,7 +920,7 @@
   },
   {
    "id": "b8931ebeb561",
-   "score": 9.07,
+   "score": 8.9,
    "nsrc": 1,
    "published": "2026-12-28T20:22:00Z",
    "source": "WSJ",
@@ -877,8 +938,26 @@
    "related": []
   },
   {
+   "id": "dc0026865399",
+   "score": 8.9,
+   "nsrc": 1,
+   "published": "2026-12-28T20:21:17Z",
+   "source": "Bloomberg",
+   "title_en": "Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term",
+   "summary_en": "",
+   "title_ja": "ブラジル財務省、ルラ大統領の4期目における総債務の増加を予測",
+   "cats": [
+    "bonds"
+   ],
+   "tickers": [
+    "TVC:US10Y"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLUdXYklfSGJpeDdqX3hNQndFeTMweXZCNUJHTmxyckdyb2wxSTkwRXd3NXRSbmF0V3VuSmZ4eXp2N1FxZXRzRjNNeGJSdHZUM09RRnZKaGxYeE1iWjktdzNEcmN1WFloODNwOEZ1VV9HOFpweUpiWTRwT3JIcHAyMWx1S05xUjJwRXYtRjRkbVlldG9qYnNfMjNjRzAxNHVuZVVTOGxyLW9NN3pVbkkwUUN2bTdIQQ?oc=5",
+   "related": []
+  },
+  {
    "id": "869f7115d91e",
-   "score": 9.06,
+   "score": 8.89,
    "nsrc": 1,
    "published": "2026-12-28T20:17:35Z",
    "source": "Reuters",
@@ -892,7 +971,7 @@
   },
   {
    "id": "ad93d9f71d4e",
-   "score": 9.06,
+   "score": 8.89,
    "nsrc": 1,
    "published": "2026-12-28T20:19:14Z",
    "source": "Reuters",
@@ -906,7 +985,7 @@
   },
   {
    "id": "4e058ae25ce1",
-   "score": 9.05,
+   "score": 8.88,
    "nsrc": 1,
    "published": "2026-12-28T20:13:10Z",
    "source": "Bloomberg",
@@ -919,8 +998,22 @@
    "related": []
   },
   {
+   "id": "de259163d89e",
+   "score": 8.86,
+   "nsrc": 1,
+   "published": "2026-12-28T20:07:10Z",
+   "source": "Reuters",
+   "title_en": "China's JD in talks to buy minority stake in Brazil's Magazine Luiza, Valor reports",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPalpYS2dCbTJVeVFTV2YtakNreElOS1JrbXEzLVk1VHR0ZVladXN1cXJ2eUxialNQU1otN1l4MmVXZ2xjdzl5RWJfSzhoSVNCUHNBNF9jdmZfN3V4bUlrMG9sZi1tVU8tY0hidHVkbkVyWEdscG52N2QyRXlRdjNFZnlKYjd6TGExb1hzTlVsN0VFNE5XTnUtY2d0WEd0RlhyZHpwd2ZZa3N2UzRBdlo4RC1ZU0RoejVZS00xV2ZaelRBSzR5MzlCR1ppRE8?oc=5",
+   "related": []
+  },
+  {
    "id": "ebf49e6879fb",
-   "score": 9.02,
+   "score": 8.85,
    "nsrc": 1,
    "published": "2026-12-28T20:02:19Z",
    "source": "CNBC",
@@ -936,7 +1029,7 @@
   },
   {
    "id": "35fe2ae26f8d",
-   "score": 9.01,
+   "score": 8.84,
    "nsrc": 2,
    "published": "2026-12-28T11:01:00Z",
    "source": "WSJ",
@@ -962,7 +1055,7 @@
   },
   {
    "id": "2af1ebefa5f4",
-   "score": 9.0,
+   "score": 8.83,
    "nsrc": 1,
    "published": "2026-12-28T19:56:55Z",
    "source": "CNBC",
@@ -976,7 +1069,7 @@
   },
   {
    "id": "e12b543b0d53",
-   "score": 8.99,
+   "score": 8.82,
    "nsrc": 2,
    "published": "2026-12-28T10:53:00Z",
    "source": "WSJ",
@@ -1002,7 +1095,7 @@
   },
   {
    "id": "135f5651e568",
-   "score": 8.98,
+   "score": 8.81,
    "nsrc": 1,
    "published": "2026-12-28T19:49:20Z",
    "source": "CNBC",
@@ -1016,7 +1109,7 @@
   },
   {
    "id": "984317ecf0a8",
-   "score": 8.96,
+   "score": 8.79,
    "nsrc": 1,
    "published": "2026-12-28T19:42:17Z",
    "source": "Bloomberg",
@@ -1034,7 +1127,7 @@
   },
   {
    "id": "3edba96903af",
-   "score": 8.94,
+   "score": 8.77,
    "nsrc": 1,
    "published": "2026-12-28T19:35:21Z",
    "source": "Reuters",
@@ -1052,8 +1145,22 @@
    ]
   },
   {
+   "id": "0e38f371bb34",
+   "score": 8.74,
+   "nsrc": 1,
+   "published": "2026-12-28T19:23:52Z",
+   "source": "Reuters",
+   "title_en": "Macron calls US strikes on Cuba a violation of international law",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdURYUDd4Yk05YlZhSUphUE9tUEtmaDdZbGxwSno1cXZiRzVMQ011T1hDNG1Vbnd4NExRVU1jYy1fM2hNazAycUF0em5VclBHWVdqZzJncEVhWXJoTVdmWHFEeG5ORURiT05IUDluTlVGLW1HRXB5Z09oR3BjTG9fSTJHdmJBSVZoRmJjWVZNZ005akRNQ1V1RVl3SHBibEpSTVlJeEwtTHdtR0U?oc=5",
+   "related": []
+  },
+  {
    "id": "87ff96b9a69c",
-   "score": 8.91,
+   "score": 8.73,
    "nsrc": 1,
    "published": "2026-12-28T19:22:00Z",
    "source": "WSJ",
@@ -1074,36 +1181,22 @@
    "related": []
   },
   {
-   "id": "0e38f371bb34",
-   "score": 8.91,
+   "id": "8ac655438e91",
+   "score": 8.73,
    "nsrc": 1,
-   "published": "2026-12-28T19:23:52Z",
+   "published": "2026-12-28T19:21:40Z",
    "source": "Reuters",
-   "title_en": "Macron calls US strikes on Cuba a violation of international law",
+   "title_en": "Zelenskiy says Russia gearing up for new mass attacks on infrastructure",
    "summary_en": "",
    "title_ja": "",
    "cats": [],
    "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdURYUDd4Yk05YlZhSUphUE9tUEtmaDdZbGxwSno1cXZiRzVMQ011T1hDNG1Vbnd4NExRVU1jYy1fM2hNazAycUF0em5VclBHWVdqZzJncEVhWXJoTVdmWHFEeG5ORURiT05IUDluTlVGLW1HRXB5Z09oR3BjTG9fSTJHdmJBSVZoRmJjWVZNZ005akRNQ1V1RVl3SHBibEpSTVlJeEwtTHdtR0U?oc=5",
-   "related": []
-  },
-  {
-   "id": "112a2cbfe78e",
-   "score": 8.89,
-   "nsrc": 1,
-   "published": "2026-12-28T19:15:00Z",
-   "source": "MarketWatch",
-   "title_en": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
-   "summary_en": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGxrYmZYYmpJV2tFNGxKanhDZGt2VVdfX0Q1ZlRxYjN0bFBlNExyTUJvdXQ2ZTlPMzdKeTNURzJjRTJHdU1fdFNCaXJqVzZCSmNHQVNieGxjZVU4cW9FQ1RPclBUbDFiX2JNbWV1QnBiYmpjSTY4WjJjOUU1S2JsczVoOGJZMTFxX2pHYW9EQlJoX0pGQzdpUW1VWWFFMEQzdGVsckJTWTlLZzB1dkJ2SkJqbw?oc=5",
    "related": []
   },
   {
    "id": "ffbd27281d82",
-   "score": 8.88,
+   "score": 8.71,
    "nsrc": 2,
    "published": "2026-12-28T19:56:39Z",
    "source": "Bloomberg",
@@ -1125,8 +1218,22 @@
    ]
   },
   {
+   "id": "112a2cbfe78e",
+   "score": 8.71,
+   "nsrc": 1,
+   "published": "2026-12-28T19:15:00Z",
+   "source": "MarketWatch",
+   "title_en": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+   "summary_en": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+   "related": []
+  },
+  {
    "id": "04b7354b987b",
-   "score": 8.88,
+   "score": 8.7,
    "nsrc": 2,
    "published": "2026-12-28T10:10:57Z",
    "source": "Reuters",
@@ -1152,7 +1259,7 @@
   },
   {
    "id": "8d86b51650de",
-   "score": 8.84,
+   "score": 8.67,
    "nsrc": 1,
    "published": "2026-12-28T19:00:00Z",
    "source": "MarketWatch",
@@ -1166,7 +1273,7 @@
   },
   {
    "id": "f604d96eb9d4",
-   "score": 8.84,
+   "score": 8.67,
    "nsrc": 1,
    "published": "2026-12-28T19:00:00Z",
    "source": "WSJ",
@@ -1195,7 +1302,7 @@
   },
   {
    "id": "e748f9bbcfdb",
-   "score": 8.8,
+   "score": 8.63,
    "nsrc": 1,
    "published": "2026-12-28T18:44:05Z",
    "source": "Bloomberg",
@@ -1209,7 +1316,7 @@
   },
   {
    "id": "87fbf7e7df7b",
-   "score": 8.8,
+   "score": 8.62,
    "nsrc": 1,
    "published": "2026-12-28T18:42:19Z",
    "source": "Bloomberg",
@@ -1223,7 +1330,7 @@
   },
   {
    "id": "61978113786e",
-   "score": 8.78,
+   "score": 8.61,
    "nsrc": 1,
    "published": "2026-12-28T18:36:39Z",
    "source": "Reuters",
@@ -1236,100 +1343,25 @@
    "related": []
   },
   {
-   "id": "8707d5585363",
-   "score": 8.78,
+   "id": "006f5509c349",
+   "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-28T18:34:57Z",
-   "source": "Reuters",
-   "title_en": "Turkey stands against US attacks on Cuba, ruling party spokesman says",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajA0WFRPbEEtaGM5Rnd3MTlNVU4xX3ZMdWhCdC1FVmQ4a2U1cEQ4TVU1M1hJQWx6Q0hSMkZmYlFQaE01M1drWVJNd2kwZ3MybHNpUlpZejFQMzZ3eHYzcWhROS1pOTV0MTJseTRQU2JMdUxVclNHNjI2WmJuWTNOV2tHZDVpUWxMNzJ5MnRpY1hOdVhKOWNJa3hmRVBFSmdfUkhDcV9tUXhBb0k?oc=5",
-   "related": []
-  },
-  {
-   "id": "4a8cffaa6f2d",
-   "score": 8.78,
-   "nsrc": 1,
-   "published": "2026-12-28T18:35:03Z",
-   "source": "Reuters",
-   "title_en": "Reuters | Breaking International News & Views",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
-   "related": []
-  },
-  {
-   "id": "9c57d579d351",
-   "score": 8.76,
-   "nsrc": 1,
-   "published": "2026-12-28T18:31:00Z",
-   "source": "WSJ",
-   "title_en": "Trump to Appoint Puerto Rico Board Members as Utility Bankruptcy Lingers",
-   "summary_en": "The president is expected to make appointments to the U.S.",
-   "title_ja": "",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://www.wsj.com/pro/bankruptcy/trump-to-appoint-puerto-rico-board-members-as-utility-bankruptcy-lingers-9afb3321?mod=rss_markets_main",
-   "related": []
-  },
-  {
-   "id": "a61777fffdd1",
-   "score": 8.75,
-   "nsrc": 1,
-   "published": "2026-12-28T18:24:16Z",
-   "source": "Reuters",
-   "title_en": "Lufthansa cabin crew reject proposed labour deal, union says",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [
-    "XETR:LHA"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0dqNm5ncHV5RWRiYU9BQmlZODNuTS1YbUxDLXpqV1lwTWVmUVotMFFPYzlDODh6RDIwQXVXN1V3ZEZYYlV4YTlLeHFwNkJLaTlxV3I2UzA0TDhkYkFIWUUwaWFiVnhEYThJTDl4eFVCMEF4aXJJZll1alRNbWxoLXB2M3pTYXo2MTROU2cta3hrZnNLNThwWl9lNXp3djNGUFRERUFON1g4T2gzY2FBZGFR?oc=5",
-   "related": []
-  },
-  {
-   "id": "7f59ac9eb387",
-   "score": 8.74,
-   "nsrc": 1,
-   "published": "2026-12-28T18:21:00Z",
-   "source": "Bloomberg",
-   "title_en": "Mercuria Set to Bring First Oil Imports to Argentina Since 2018",
+   "published": "2026-12-28T23:57:41Z",
+   "source": "Nikkei Asia",
+   "title_en": "Stronger cryptography is key to building US alliances in Asia and beyond",
    "summary_en": "",
    "title_ja": "",
    "cats": [
-    "commodities"
+    "world",
+    "crypto"
    ],
-   "tickers": [
-    "TVC:USOIL"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRDhkTkQ3WVV1YlVsRVFOSXhMNWk1RE5LNS1nRkszNTNaTUNTSnU3Y2JiaE1ZdmN5bWZlX21JbVVxNjhRZmFIeTNvU2FybzRkS1UtWEo0OGhxVHh1R0gxV0RwSkZtTFlOemJtRFI1Tk9wR1dGbUhfVkZRREhiSGEzN3JIWlFhNkJzWGVzbG5NNmNiVDU5ZDJOSEYtYzFzRWFqSU5zQnppbXI4Nl9tcWJfWGpBTXQ?oc=5",
-   "related": []
-  },
-  {
-   "id": "32158da8004a",
-   "score": 8.72,
-   "nsrc": 1,
-   "published": "2026-12-28T18:13:39Z",
-   "source": "Bloomberg",
-   "title_en": "Muni Losses Mark Worst December Since ‘81 as Investors Yank Cash",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
    "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWQtb3owSUljMm5MeXNQTjJ4Y3cwdFBobDB4OWV6dGZaRG9wUTgzc2c1YklmNGZtS0VZS0hTSVUwVWlSUnJzODBWdXUzRmZiLTdjcnJSZjlINElwc3VqUnVGcEVmaUJjM1hjbnRTSmd4eDE1anRsWklVczc2OEdNdWhJZUpxcjduNnJ2NmF4QXJJZTBsb2hsTzRhQkcwZThVdHBYbmU2cnV1NDY4T0RF?oc=5",
+   "link": "https://asia.nikkei.com/spotlight/comment/stronger-cryptography-is-key-to-building-us-alliances-in-asia-and-beyond",
    "related": []
   },
   {
    "id": "18a6d4884a73",
-   "score": 8.65,
+   "score": 8.48,
    "nsrc": 1,
    "published": "2026-12-28T17:51:00Z",
    "source": "WSJ",
@@ -1350,7 +1382,7 @@
   },
   {
    "id": "357344d9c540",
-   "score": 8.6,
+   "score": 8.43,
    "nsrc": 1,
    "published": "2026-12-28T17:31:00Z",
    "source": "WSJ",
@@ -1368,25 +1400,8 @@
    "related": []
   },
   {
-   "id": "006f5509c349",
-   "score": 8.5,
-   "nsrc": 1,
-   "published": "2026-12-28T22:55:52Z",
-   "source": "Nikkei Asia",
-   "title_en": "Stronger cryptography is key to building US alliances in Asia and beyond",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "world",
-    "crypto"
-   ],
-   "tickers": [],
-   "link": "https://asia.nikkei.com/spotlight/comment/stronger-cryptography-is-key-to-building-us-alliances-in-asia-and-beyond",
-   "related": []
-  },
-  {
    "id": "b8d54b8da395",
-   "score": 8.45,
+   "score": 8.28,
    "nsrc": 2,
    "published": "2026-12-28T07:39:00Z",
    "source": "Bloomberg",
@@ -1409,7 +1424,7 @@
   },
   {
    "id": "7362cc75a21c",
-   "score": 8.22,
+   "score": 8.05,
    "nsrc": 1,
    "published": "2026-12-28T21:14:45Z",
    "source": "Cointelegraph",
@@ -1424,31 +1439,14 @@
    "related": []
   },
   {
-   "id": "88ff12d74d6e",
-   "score": 8.45,
-   "nsrc": 1,
-   "published": "2026-12-28T16:39:30Z",
-   "source": "CNBC",
-   "title_en": "We’re starting positions in what Jim Cramer calls two generational stocks",
-   "summary_en": "Here's why Jim wanted to pull the trigger on this year's two largest IPOs on Monday morning.",
-   "title_ja": "ジム・クレイマーが「2つの世代をまたぐ銘柄」と呼ぶ銘柄への投資を開始しています",
-   "cats": [
-    "private",
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html",
-   "related": []
-  },
-  {
    "id": "453676decfb2",
-   "score": 8.18,
+   "score": 8.01,
    "nsrc": 1,
    "published": "2026-12-28T21:01:39Z",
    "source": "Seeking Alpha",
    "title_en": "MiMedx: Why The Sanara MedTech Merger Leaves Little Margin Of Safety (NASDAQ:MDXG)",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "MiMedx：サナラ・メドテックとの合併が安全マージンをほとんど残さない理由（NASDAQ:MDXG）",
    "cats": [
     "private",
     "stocks"
@@ -1460,8 +1458,24 @@
    "related": []
   },
   {
+   "id": "e06f9c5daa83",
+   "score": 7.88,
+   "nsrc": 1,
+   "published": "2026-12-28T20:15:00Z",
+   "source": "Morningstar",
+   "title_en": "Summary Notice to Stockholders of Big Rock Partners Acquisition Corp. as of June 8, 2021",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "private"
+   ],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSzRiV3h6dk5ocXZFWm5tbVJsQmNqMThCX21QWVRRb19VN2wxTUtGNmNuQ29ZTDFvOGh3MjVtY1pxMDlDUUozUUxGZnB3eGJzdV9jRXRuRTBrWHNTY0M3ZU9oOU4xamswWkhVNU5LZ0hzdGR5MWpaUnM4c0h4QmpDT3BNNVBFRHk5X2xtU0ZRSTJ2NmR2V2dnTHNqazZmalQzMi02bHdZa0RWNG5Ja0RMVlZrX2wzcWpJc2t0WVd4LW1yTlZ3N1A2QVZJU2FtVlZBSmlWWVI2UHBSamhoV3NiMg?oc=5",
+   "related": []
+  },
+  {
    "id": "e8c856bf3484",
-   "score": 7.3,
+   "score": 7.13,
    "nsrc": 2,
    "published": "2026-12-28T10:29:48Z",
    "source": "Reuters",
@@ -1488,7 +1502,7 @@
   },
   {
    "id": "97c9bc96e64b",
-   "score": 6.92,
+   "score": 6.75,
    "nsrc": 1,
    "published": "2026-12-28T13:26:07Z",
    "source": "Barron's",
@@ -1507,7 +1521,7 @@
   },
   {
    "id": "4c63721ccb93",
-   "score": 5.69,
+   "score": 5.52,
    "nsrc": 4,
    "published": "2026-12-28T02:18:11Z",
    "source": "kaohoon international",
@@ -1538,29 +1552,8 @@
    ]
   },
   {
-   "id": "a3b2a740bccb",
-   "score": 5.38,
-   "nsrc": 2,
-   "published": "2026-12-27T11:24:02Z",
-   "source": "Reuters",
-   "title_en": "China completes US trade barrier probes, holds back findings",
-   "summary_en": "",
-   "title_ja": "中国、米国の貿易障壁に関する調査を完了、調査結果の公表を見合わせる",
-   "cats": [
-    "options"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
-   "related": [
-    {
-     "source": "Rich Picks Daily",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTF9ra3YyanB0N0ZDUlg3MDNLNWJ3NUJ4UUNWZl9FRkhtQklOUVExMUZubmp4eVBZZlZhUkpLLXhvMHdfVUVVZWdJU3VrRzEwZllzNngzNmVNTU5zNVduUWZfVlM3UVREQVIxSGlBdTNCcWRNRkJzYlN6Umhtd3RraEhCUQ?oc=5"
-    }
-   ]
-  },
-  {
    "id": "c6d82372465d",
-   "score": 4.77,
+   "score": 4.6,
    "nsrc": 1,
    "published": "2026-12-28T22:19:12Z",
    "source": "富途牛牛",
@@ -1578,14 +1571,34 @@
    "related": []
   },
   {
+   "id": "410477944eb4",
+   "score": 4.55,
+   "nsrc": 1,
+   "published": "2026-12-28T22:00:22Z",
+   "source": "TOKENPOST",
+   "title_en": "Bitcoin’s year-end rebound is a relief rally as volatility is seen staying elevated",
+   "summary_en": "",
+   "title_ja": "ビットコインの年末の反発は、ボラティリティが高止まりすると見られる中での安堵感による反発である",
+   "cats": [
+    "options",
+    "crypto",
+    "stocks"
+   ],
+   "tickers": [
+    "BITSTAMP:BTCUSD"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkUEJrZXhQUWhxUUNNY3I4SGk5UVNXTjk5ZHdOYU94V2lWbW55T3JZWmhoaWdxYzRpSEJvelQwQlJXZFpUY0tuQXVwR1V2Q1hOWnBlRkcxWmxxZw?oc=5",
+   "related": []
+  },
+  {
    "id": "5f900a4846ea",
-   "score": 7.89,
+   "score": 7.72,
    "nsrc": 1,
    "published": "2026-12-28T19:17:10Z",
    "source": "Cointelegraph",
    "title_en": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "金は2013年以来最悪の年となる見通し、ビットコインは2年連続の年間下落に備える",
    "cats": [
     "crypto",
     "bonds",
@@ -1601,7 +1614,7 @@
   },
   {
    "id": "80511df12220",
-   "score": 7.72,
+   "score": 7.55,
    "nsrc": 1,
    "published": "2026-12-28T18:14:42Z",
    "source": "ETF.com",
@@ -1618,7 +1631,7 @@
   },
   {
    "id": "e20b4e7e9feb",
-   "score": 7.23,
+   "score": 7.06,
    "nsrc": 1,
    "published": "2026-12-28T21:19:30Z",
    "source": "Seeking Alpha",
@@ -1635,7 +1648,7 @@
   },
   {
    "id": "a99d2eecc0fc",
-   "score": 7.23,
+   "score": 7.06,
    "nsrc": 1,
    "published": "2026-12-28T21:18:52Z",
    "source": "Seeking Alpha",
@@ -1657,7 +1670,7 @@
   },
   {
    "id": "cb0375488176",
-   "score": 6.87,
+   "score": 6.69,
    "nsrc": 1,
    "published": "2026-12-28T13:07:17Z",
    "source": "Yahoo Finance",
@@ -1675,7 +1688,7 @@
   },
   {
    "id": "e10b7fb1c472",
-   "score": 8.22,
+   "score": 8.05,
    "nsrc": 1,
    "published": "2026-12-28T15:15:10Z",
    "source": "CNBC",
@@ -1691,7 +1704,7 @@
   },
   {
    "id": "23488b7c6832",
-   "score": 7.54,
+   "score": 7.37,
    "nsrc": 1,
    "published": "2026-12-28T17:10:19Z",
    "source": "Bloomberg",
@@ -1707,7 +1720,7 @@
   },
   {
    "id": "807045859e7a",
-   "score": 6.62,
+   "score": 6.45,
    "nsrc": 1,
    "published": "2026-12-28T11:38:00Z",
    "source": "Seeking Alpha",
@@ -1726,7 +1739,7 @@
   },
   {
    "id": "65e3cdfa5d96",
-   "score": 6.58,
+   "score": 6.41,
    "nsrc": 1,
    "published": "2026-12-28T05:25:53Z",
    "source": "Reuters",
@@ -1747,7 +1760,7 @@
   },
   {
    "id": "613b0266fdbf",
-   "score": 6.53,
+   "score": 6.36,
    "nsrc": 1,
    "published": "2026-12-28T11:06:05Z",
    "source": "Yahoo Finance",
