@@ -1,42 +1,10 @@
 {
- "updated": "2026-12-30T20:54:13Z",
+ "updated": "2026-12-30T21:51:46Z",
  "note": "CURATE.md の手順で Claude が digest.json を作るための素材",
  "topics": [
   {
-   "id": "7af4700e620f",
-   "score": 12.76,
-   "nsrc": 3,
-   "published": "2026-12-30T20:12:57Z",
-   "source": "CNBC",
-   "title_en": "Short-term Treasury yields inch lower as investors assess Fed minutes",
-   "summary_en": "Investors weighed the minutes from the Federal Reserve's December meeting.",
-   "title_ja": "投資家がFRBの議事録を分析する中、短期国債利回りは小幅に低下した",
-   "cats": [
-    "bonds",
-    "forex"
-   ],
-   "tickers": [
-    "TVC:US10Y"
-   ],
-   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "related": [
-    {
-     "source": "CNBC",
-     "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
-    },
-    {
-     "source": "Briefs Finance",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZMExzVjk2TkdmVFZ4ZGh0T05XVldHREtabU93MTJMU2xZdmEtbFY3aGZubjkzLWlEczZuMGZmVmFDZFRhdUJkSklWYnEtcWl2Q05sWVNGYzV0d09CLTZuTEkyRmJYOTVQNVRCTjlWT2FtVkVPTTlqdG9CSHo?oc=5"
-    },
-    {
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/forex-news/euro-yields-hover-near-1month-highs-capping-inflationscarred-2026-5107181"
-    }
-   ]
-  },
-  {
    "id": "ecb085f59249",
-   "score": 12.63,
+   "score": 12.47,
    "nsrc": 4,
    "published": "2026-12-30T10:26:54Z",
    "source": "Reuters",
@@ -78,7 +46,7 @@
   },
   {
    "id": "a9ab72df7464",
-   "score": 12.52,
+   "score": 12.36,
    "nsrc": 3,
    "published": "2026-12-30T15:02:21Z",
    "source": "Reuters",
@@ -88,7 +56,9 @@
    "cats": [
     "stocks"
    ],
-   "tickers": [],
+   "tickers": [
+    "EURONEXT:KER"
+   ],
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVURXZkZ3RkJwUGtyaGR5cGpDVGQ0OTlLYmpVWG1kYXRkQjJ1eDltTFZsdlNHVTFPZnk4VHBsbk9tZGJPMG5vaDlfRHBrd2l3MWt1VktkRXlIdnctTmM5NEdQWnJ6T0s0cjUtZkVkdU8yRkJzbHJMai1rMEh3SUJ4U3o3NHVZTkMzT3pvUzVKdHJ2eXd6UTRvSlk0VDVBWHF5QXUzWkhwUzRZSkxMb3p2Zm1taldjWmx5WDhOZGxhNS1WSUJrRE5DZVV1UHZwcUxn?oc=5",
    "related": [
     {
@@ -111,7 +81,7 @@
   },
   {
    "id": "ed7ed3ef8a82",
-   "score": 11.93,
+   "score": 11.77,
    "nsrc": 4,
    "published": "2026-12-30T15:59:00Z",
    "source": "Yahoo Finance",
@@ -143,7 +113,7 @@
   },
   {
    "id": "42ee83f77512",
-   "score": 11.81,
+   "score": 11.65,
    "nsrc": 4,
    "published": "2026-12-30T15:14:26Z",
    "source": "Reuters",
@@ -160,6 +130,10 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
    "related": [
     {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5"
+    },
+    {
      "source": "Forex Factory",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVXNlNjFBMjNGaW8zX0JSYnBMTzBuYzJDZzItRFlsanM2U2R2YVhtMW82aXIzRVhpX0pEZDJGQWI1M1E4UU1UMDUxVUtuVDFkTlVNRzNmbldLakdxZjZRSGRMX3VGcjFiS09mUHJtNmxTYnQ4RV8yNS03dHRybTVMNHhYeHdHSTRqVEtwctIBkgFBVV95cUxNS0xCSmFMUWhfNHlmYV9lZl9qbG0wbDdsWF9mUTNEWUs3c2FnM3hHcmJ3MTZsV3ZYYnFKeGJFRkE0VVEzUU56N1IydURpZ2NMN0UyVXhZSlkxbVo5d215akpYRE9MU0k5MWlZUEpRT0cwbE9OVjdaaU5BTC1ZRWNhdTg3bEZ4OTJremtiTU1NNW5xZw?oc=5"
     },
@@ -174,48 +148,40 @@
    ]
   },
   {
-   "id": "fe1a949e328a",
-   "score": 11.67,
-   "nsrc": 2,
-   "published": "2026-12-30T18:55:12Z",
-   "source": "Bloomberg",
-   "title_en": "Russia Touts New Peace Talks With Ukraine After Trump Call",
-   "summary_en": "",
-   "title_ja": "トランプ大統領との電話会談を受け、ロシアがウクライナとの新たな和平交渉をアピール",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLVdrUmFnS0lITWNESTRjLVhRcTRycjY3dUszUFplUnB3VlA3UG9xcUpJRmdTamdtZ0g5ajVIN0owTjNGYnZCcUVyeEgwTXFnMHNJZVZCdjBxN2xWTG5YZ1FxWVhWbm5NSklid25SaHhVZlA1cU1KYWFncm1FeWVsU0pZQkV0WGFuYWJHTXFOUjhfWlZjczRreWxTbEZKRFpvSjk3NjgzX3Fsd0VUS1gtbHh5UlNIUQ?oc=5",
-   "related": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnhzWF9PNVRHTnlQeDhIYTU2Q2JKMHVuZDk5WlJmODdJeDBvYWFYeEg4QjF6UjdnamhQNDZXSUlodFk1NFl0WnlTWU1nOThqRTNDYXlhMkVVOEZkSTh4UTJReTZDZEtEUS11QlZNcEJtUHB4ckthOXVZTXhVT3Zzc2xYWDVRYTRRTUZYa0tKN3NXTzRtX3FnU3hJMFpxSUFaY2xDS3lYS1NyNUpqbWNlZE5kNEdLYmhp?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "ac4de9e70c65",
-   "score": 11.57,
-   "nsrc": 2,
-   "published": "2026-12-30T18:18:00Z",
-   "source": "Reuters",
-   "title_en": "Swiss bank Julius Baer settles Madoff-linked legal dispute",
-   "summary_en": "",
-   "title_ja": "スイスの銀行ユリウス・ベア、マドフ事件に関連する法的紛争で和解",
+   "id": "7af4700e620f",
+   "score": 11.6,
+   "nsrc": 3,
+   "published": "2026-12-30T20:12:57Z",
+   "source": "CNBC",
+   "title_en": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+   "summary_en": "Investors weighed the minutes from the Federal Reserve's December meeting.",
+   "title_ja": "投資家がFRBの議事録を分析する中、短期国債利回りは小幅に低下した",
    "cats": [
-    "stocks"
+    "bonds",
+    "forex"
    ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb1RnR2d3SV8tUjRPcHFVTFBtYmJjalktRlItb2lpWmpLV1AtOXVqS3BKVnNxYnZUZFhpT3FneXVyZndWLTFuSERfWFhnREV2SjNid3Z2bVR1YTF0OWxOTS13aE5mbHRab3VvRFFyMEs2VWNWX1kwblYxbUR1OGd4NkZhUVBJaFpQcjhFLW1pbnJUYlB6ZnhKNExfMTVUNjhPbmFJWFhjb3d0UXFCc2JVQQ?oc=5",
+   "tickers": [
+    "TVC:US10Y"
+   ],
+   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
    "related": [
     {
-     "source": "Seeking Alpha",
-     "link": "https://seekingalpha.com/news/4687709-julius-baer-group-settles-dispute-over-bernie-madoff-scheme-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+     "source": "CNBC",
+     "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+    },
+    {
+     "source": "Briefs Finance",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZMExzVjk2TkdmVFZ4ZGh0T05XVldHREtabU93MTJMU2xZdmEtbFY3aGZubjkzLWlEczZuMGZmVmFDZFRhdUJkSklWYnEtcWl2Q05sWVNGYzV0d09CLTZuTEkyRmJYOTVQNVRCTjlWT2FtVkVPTTlqdG9CSHo?oc=5"
+    },
+    {
+     "source": "Investing.com",
+     "link": "https://www.investing.com/news/forex-news/euro-yields-hover-near-1month-highs-capping-inflationscarred-2026-5107181"
     }
    ]
   },
   {
    "id": "ba79ae45184b",
-   "score": 11.2,
+   "score": 11.04,
    "nsrc": 3,
    "published": "2026-12-30T07:06:23Z",
    "source": "Investing.com",
@@ -247,8 +213,57 @@
    ]
   },
   {
+   "id": "92972af7089e",
+   "score": 10.67,
+   "nsrc": 2,
+   "published": "2026-12-30T19:54:30Z",
+   "source": "Investing.com",
+   "title_en": "Musk says he cut off Anthropic at SpaceX, Tesla over ’tainted data’ dispute",
+   "summary_en": "",
+   "title_ja": "マスク氏は、「不適切なデータ」をめぐる争いを理由に、スペースXとテスラにおけるアンソロピックとの関係を断ったと述べている",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [
+    "NASDAQ:TSLA"
+   ],
+   "link": "https://www.investing.com/news/stock-market-news/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports-5107637",
+   "related": [
+    {
+     "source": "Seeking Alpha",
+     "link": "https://seekingalpha.com/news/4687601-anthropic-cuts-off-spacex-tesla-access-to-ai-models-over-alleged-misuse-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+    },
+    {
+     "source": "Seeking Alpha",
+     "link": "https://seekingalpha.com/news/4687701-musk-says-he-not-anthropic-cut-off-spacex-tesla-access-to-ai-models?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+    }
+   ]
+  },
+  {
+   "id": "ec878d126dc4",
+   "score": 10.64,
+   "nsrc": 2,
+   "published": "2026-12-30T19:42:00Z",
+   "source": "MarketWatch",
+   "title_en": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+   "summary_en": "The Federal Reserve was so worried about unyielding U.S.",
+   "title_ja": "インフレ対策が「行き詰まった」ことを受け、FRB当局者は2027年のより積極的な利上げを支持した",
+   "cats": [
+    "crypto",
+    "bonds"
+   ],
+   "tickers": [],
+   "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+   "related": [
+    {
+     "source": "Cointelegraph",
+     "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ]
+  },
+  {
    "id": "31d742aa21b0",
-   "score": 10.71,
+   "score": 10.55,
    "nsrc": 2,
    "published": "2026-12-30T19:10:00Z",
    "source": "MarketWatch",
@@ -268,8 +283,27 @@
    ]
   },
   {
+   "id": "fe1a949e328a",
+   "score": 10.51,
+   "nsrc": 2,
+   "published": "2026-12-30T18:55:12Z",
+   "source": "Bloomberg",
+   "title_en": "Russia Touts New Peace Talks With Ukraine After Trump Call",
+   "summary_en": "",
+   "title_ja": "トランプ大統領との電話会談を受け、ロシアがウクライナとの新たな和平交渉をアピール",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLVdrUmFnS0lITWNESTRjLVhRcTRycjY3dUszUFplUnB3VlA3UG9xcUpJRmdTamdtZ0g5ajVIN0owTjNGYnZCcUVyeEgwTXFnMHNJZVZCdjBxN2xWTG5YZ1FxWVhWbm5NSklid25SaHhVZlA1cU1KYWFncm1FeWVsU0pZQkV0WGFuYWJHTXFOUjhfWlZjczRreWxTbEZKRFpvSjk3NjgzX3Fsd0VUS1gtbHh5UlNIUQ?oc=5",
+   "related": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnhzWF9PNVRHTnlQeDhIYTU2Q2JKMHVuZDk5WlJmODdJeDBvYWFYeEg4QjF6UjdnamhQNDZXSUlodFk1NFl0WnlTWU1nOThqRTNDYXlhMkVVOEZkSTh4UTJReTZDZEtEUS11QlZNcEJtUHB4ckthOXVZTXhVT3Zzc2xYWDVRYTRRTUZYa0tKN3NXTzRtX3FnU3hJMFpxSUFaY2xDS3lYS1NyNUpqbWNlZE5kNEdLYmhp?oc=5"
+    }
+   ]
+  },
+  {
    "id": "931cabddceb0",
-   "score": 10.58,
+   "score": 10.42,
    "nsrc": 2,
    "published": "2026-12-30T18:23:57Z",
    "source": "Bloomberg",
@@ -289,8 +323,31 @@
    ]
   },
   {
+   "id": "ac4de9e70c65",
+   "score": 10.41,
+   "nsrc": 2,
+   "published": "2026-12-30T18:18:00Z",
+   "source": "Reuters",
+   "title_en": "Swiss bank Julius Baer settles Madoff-linked legal dispute",
+   "summary_en": "",
+   "title_ja": "スイスの銀行ユリウス・ベア、マドフ事件に関連する法的紛争で和解",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [
+    "SIX:BAER"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb1RnR2d3SV8tUjRPcHFVTFBtYmJjalktRlItb2lpWmpLV1AtOXVqS3BKVnNxYnZUZFhpT3FneXVyZndWLTFuSERfWFhnREV2SjNid3Z2bVR1YTF0OWxOTS13aE5mbHRab3VvRFFyMEs2VWNWX1kwblYxbUR1OGd4NkZhUVBJaFpQcjhFLW1pbnJUYlB6ZnhKNExfMTVUNjhPbmFJWFhjb3d0UXFCc2JVQQ?oc=5",
+   "related": [
+    {
+     "source": "Seeking Alpha",
+     "link": "https://seekingalpha.com/news/4687709-julius-baer-group-settles-dispute-over-bernie-madoff-scheme-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+    }
+   ]
+  },
+  {
    "id": "fe7deaefff77",
-   "score": 10.48,
+   "score": 10.32,
    "nsrc": 4,
    "published": "2026-12-30T17:00:56Z",
    "source": "Investing.com",
@@ -325,7 +382,7 @@
   },
   {
    "id": "38a1096c03df",
-   "score": 10.44,
+   "score": 10.28,
    "nsrc": 3,
    "published": "2026-12-30T02:33:58Z",
    "source": "Reuters",
@@ -355,7 +412,7 @@
   },
   {
    "id": "166e35ed6239",
-   "score": 10.08,
+   "score": 9.92,
    "nsrc": 3,
    "published": "2026-12-30T10:08:56Z",
    "source": "WSJ",
@@ -383,7 +440,7 @@
   },
   {
    "id": "7bae974e7e28",
-   "score": 9.86,
+   "score": 9.7,
    "nsrc": 3,
    "published": "2026-12-30T18:33:00Z",
    "source": "WSJ",
@@ -399,6 +456,10 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
    "related": [
     {
+     "source": "WSJ",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5"
+    },
+    {
      "source": "kalkine.ca",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZWQtRlU2TU9PaTh0cUd5WlZtQVFCbFU4bXNZS0xGZXdNd0RBTUhTS1FrSHhlY1B5U3NWSzhTVXBSemdFb3dpMkc3Q0NKaXVYZXRWcEstU2xSbVdZT3llcWkxa2UwaFZvdEpWRC1QUTJhQngwRlhOOUdHRmhNdGMySEdLSTZ4Q2NKRlFrMmtqWFdLWkt6elBLZEF0andscmo0YUlCWjEwUXByV3FPd3BVOVBzRjZsWUhX?oc=5"
     },
@@ -410,7 +471,7 @@
   },
   {
    "id": "953871a957f9",
-   "score": 9.86,
+   "score": 9.7,
    "nsrc": 3,
    "published": "2026-12-29T23:02:55Z",
    "source": "Financial Times",
@@ -435,7 +496,7 @@
   },
   {
    "id": "ae87ca3ff050",
-   "score": 9.85,
+   "score": 9.69,
    "nsrc": 2,
    "published": "2026-12-30T14:00:03Z",
    "source": "Financial Times",
@@ -455,97 +516,101 @@
    ]
   },
   {
-   "id": "92972af7089e",
-   "score": 9.83,
-   "nsrc": 2,
-   "published": "2026-12-30T19:54:30Z",
-   "source": "Investing.com",
-   "title_en": "Musk says he cut off Anthropic at SpaceX, Tesla over ’tainted data’ dispute",
-   "summary_en": "",
-   "title_ja": "マスク氏は、「不適切なデータ」をめぐる争いを理由に、スペースXとテスラにおけるアンソロピックとの関係を断ったと述べている",
+   "id": "b3d715fecd4e",
+   "score": 9.42,
+   "nsrc": 1,
+   "published": "2026-12-30T21:23:00Z",
+   "source": "WSJ",
+   "title_en": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
+   "summary_en": "U.S. stocks fell sharply after the Federal Reserve’s latest meeting minutes confirmed expectations of more…",
+   "title_ja": "年末の反発への期待が薄れる中、米国株は下落幅を拡大",
+   "cats": [
+    "stocks",
+    "bonds"
+   ],
+   "tickers": [],
+   "link": "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main",
+   "related": []
+  },
+  {
+   "id": "2ed819813f6d",
+   "score": 9.4,
+   "nsrc": 1,
+   "published": "2026-12-30T21:14:13Z",
+   "source": "Financial Times",
+   "title_en": "US stocks slip after Fed minutes hint at further rate rises",
+   "summary_en": "Tech shares come under selling pressure as worries over high borrowing costs prevail in thin year-end trading",
+   "title_ja": "FRBの議事録がさらなる利上げを示唆したことを受け、米国株は小幅に下落した",
    "cats": [
     "stocks"
    ],
-   "tickers": [
-    "NASDAQ:TSLA"
+   "tickers": [],
+   "link": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
+   "related": []
+  },
+  {
+   "id": "7c52b0eddda0",
+   "score": 9.36,
+   "nsrc": 1,
+   "published": "2026-12-30T21:01:41Z",
+   "source": "Reuters",
+   "title_en": "Stocks drop as AI uncertainty mounts",
+   "summary_en": "",
+   "title_ja": "AIをめぐる不透明感が高まる中、株価が下落",
+   "cats": [
+    "stocks",
+    "sectors"
    ],
-   "link": "https://www.investing.com/news/stock-market-news/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports-5107637",
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+   "related": []
+  },
+  {
+   "id": "99c3fdb4e1eb",
+   "score": 9.34,
+   "nsrc": 1,
+   "published": "2026-12-30T20:55:00Z",
+   "source": "WSJ",
+   "title_en": "U.S. Dollar Getting Santa Rally Instead of Stocks",
+   "summary_en": "The U.S. dollar is on track to appreciate for a fourth consecutive month, driven by dangers of the Federal…",
+   "title_ja": "株式ではなく米ドルが「サンタ・ラリー」を見せている",
+   "cats": [
+    "stocks",
+    "bonds",
+    "forex"
+   ],
+   "tickers": [
+    "TVC:DXY"
+   ],
+   "link": "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main",
+   "related": []
+  },
+  {
+   "id": "dc6e4aadf364",
+   "score": 9.24,
+   "nsrc": 1,
+   "published": "2026-12-30T20:19:19Z",
+   "source": "Reuters",
+   "title_en": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says",
+   "summary_en": "",
+   "title_ja": "ウクライナのドローン攻撃により、ロシア国境沿いのクルスク州で18人が死亡したと、同州知事が述べた",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
    "related": [
     {
-     "source": "Seeking Alpha",
-     "link": "https://seekingalpha.com/news/4687601-anthropic-cuts-off-spacex-tesla-access-to-ai-models-over-alleged-misuse-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5"
     },
     {
-     "source": "Seeking Alpha",
-     "link": "https://seekingalpha.com/news/4687701-musk-says-he-not-anthropic-cut-off-spacex-tesla-access-to-ai-models?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5"
     }
    ]
   },
   {
-   "id": "9d5afbf973fa",
-   "score": 9.41,
-   "nsrc": 1,
-   "published": "2026-12-30T20:21:00Z",
-   "source": "MarketWatch",
-   "title_en": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
-   "summary_en": "Surprisingly, the stock market became more overvalued this year despite posting a decent gain",
-   "title_ja": "2026年、株価は下落することなく割安になった。しかし、まだあまり期待しすぎないほうがいい。",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
-   "id": "9ba2e0818f1d",
-   "score": 9.4,
-   "nsrc": 1,
-   "published": "2026-12-30T20:17:40Z",
-   "source": "Bloomberg",
-   "title_en": "US Futures Steady After Two Days of Losses Spurred ‘Death Cross’",
-   "summary_en": "",
-   "title_ja": "「デスカロス」をきっかけに2日連続で下落した米国先物は、横ばいで推移している",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0l1U0dsTjBQWjlqUVdRWWF4aHpXQ0FvNDNfMy1Za1lDeWhPczlNQU1yeENMYXZHR1ZxMURWcGkzU3JscmlTYW9LeXNQZUxtbWUtMVd1Z3ozNTdtUGpSRlFweVFVaU9yN05fb21waXFwWHpHNzBGMnM3T0lwX2h2Qk1mRnNXcTQ2bXB3SDJjRlZPX2JkZmI5SXo3bS1hc24xQjBLZ0lrZE5TY2pjN0JxVXJKWQ?oc=5",
-   "related": []
-  },
-  {
-   "id": "858d9643c5df",
-   "score": 9.39,
-   "nsrc": 1,
-   "published": "2026-12-30T20:15:00Z",
-   "source": "MarketWatch",
-   "title_en": "‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
-   "summary_en": "“Sometimes I wonder whether wealthier Americans should trade places with people like me.”",
-   "title_ja": "「経済的な安全網がない」：私は66歳で、社会保障に頼って生活しており、貯金はたったの500ドルしかない。私にはまだ希望があるのだろうか？",
-   "cats": [],
-   "tickers": [],
-   "link": "https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
-   "id": "511068f21445",
-   "score": 9.38,
-   "nsrc": 1,
-   "published": "2026-12-30T20:11:00Z",
-   "source": "MarketWatch",
-   "title_en": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
-   "summary_en": "Annualized revenue run-rate for Palantir’s Mavin AI battlefield-management system has crossed $1 billion, and…",
-   "title_ja": "アナリストによると、パラントアは米国防総省との提携関係を強化しており、2027年には国防総省向けAI関連の売上高が倍増する見通しだという",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [
-    "NYSE:PLTR"
-   ],
-   "link": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
    "id": "36d844fb205c",
-   "score": 9.37,
+   "score": 9.21,
    "nsrc": 2,
    "published": "2026-12-30T11:09:00Z",
    "source": "WSJ",
@@ -568,46 +633,28 @@
    ]
   },
   {
-   "id": "603d67c32729",
-   "score": 9.36,
+   "id": "05d531200b76",
+   "score": 9.21,
    "nsrc": 1,
-   "published": "2026-12-30T20:02:36Z",
-   "source": "Reuters",
-   "title_en": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+   "published": "2026-12-30T20:08:19Z",
+   "source": "Bloomberg",
+   "title_en": "What’s Behind the US Attack on Cuba",
    "summary_en": "",
-   "title_ja": "FRBの12月の会合議事録は、さらなる利上げへの強い姿勢と、インフレへの懸念の高まりを示している",
-   "cats": [
-    "bonds"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-   "related": []
-  },
-  {
-   "id": "3d4455e3cfab",
-   "score": 9.35,
-   "nsrc": 1,
-   "published": "2026-12-30T19:59:09Z",
-   "source": "Reuters",
-   "title_en": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
-   "summary_en": "",
-   "title_ja": "【独占】情報筋によると、AnthropicではGoogleのAIシステムへの不正アクセス事件とほぼ同時期に、ハッキングの試みがあったが、いずれも未遂に終わったという",
+   "title_ja": "米国によるキューバ攻撃の背景とは",
    "cats": [],
-   "tickers": [
-    "NASDAQ:GOOGL"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS1oxVWdZLU1Yejc5MDBQTTU0amh4ZkJCZldWMTl1cllGLXUwQWgzaEphUDV0bkN6Yl9PZURmTkJhcFBQS3hOcDhJbjVMTGFDSFhvTkFFM1p1bjZSSEpELWk0MFd5MHBmajVwRmRJTVlEcFNyRUhMb2xFWl9OTmNSTzVlcmdIUmJtVmx1cHo2eDJMVkVKSzVRSm9maDdHOWgx?oc=5",
    "related": []
   },
   {
    "id": "e9fc1f1a6ca6",
-   "score": 9.32,
+   "score": 9.16,
    "nsrc": 1,
    "published": "2026-12-30T19:47:49Z",
    "source": "CNBC",
    "title_en": "Prediction market traders are split on rate outlook for 2027",
    "summary_en": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
-   "title_ja": "",
+   "title_ja": "2027年の金利見通しをめぐり、予測市場のトレーダーたちの見方は二分されている",
    "cats": [
     "stocks"
    ],
@@ -617,7 +664,7 @@
   },
   {
    "id": "5170998255cb",
-   "score": 9.3,
+   "score": 9.14,
    "nsrc": 2,
    "published": "2026-12-30T10:42:19Z",
    "source": "Investing.com",
@@ -639,27 +686,8 @@
    ]
   },
   {
-   "id": "0dca66ad82da",
-   "score": 9.3,
-   "nsrc": 1,
-   "published": "2026-12-30T19:41:00Z",
-   "source": "MarketWatch",
-   "title_en": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
-   "summary_en": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
-   "title_ja": "10年物国債利回りは、2001年以来初めて、年末時点で5％を上回る水準で推移する見通しだ。こうした状況下で、株式市場は通常どのような動きを見せるのか。",
-   "cats": [
-    "bonds",
-    "stocks"
-   ],
-   "tickers": [
-    "TVC:US10Y"
-   ],
-   "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
    "id": "f5ab795b11c9",
-   "score": 9.3,
+   "score": 9.14,
    "nsrc": 1,
    "published": "2026-12-30T19:43:26Z",
    "source": "CNBC",
@@ -676,43 +704,8 @@
    "related": []
   },
   {
-   "id": "ec878d126dc4",
-   "score": 9.3,
-   "nsrc": 1,
-   "published": "2026-12-30T19:42:00Z",
-   "source": "MarketWatch",
-   "title_en": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
-   "summary_en": "The Federal Reserve was so worried about unyielding U.S.",
-   "title_ja": "インフレ対策が「行き詰まった」ことを受け、FRB当局者は2027年のより積極的な利上げを支持した",
-   "cats": [
-    "bonds"
-   ],
-   "tickers": [],
-   "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
-   "id": "92930a103078",
-   "score": 9.3,
-   "nsrc": 1,
-   "published": "2026-12-30T19:43:16Z",
-   "source": "Reuters",
-   "title_en": "World shares stay down after Fed minutes, oil drops as US inventories rise",
-   "summary_en": "",
-   "title_ja": "FRBの議事録発表後も世界の株式相場は下落したまま、米国の在庫増加を受けて原油価格が下落した",
-   "cats": [
-    "commodities",
-    "stocks"
-   ],
-   "tickers": [
-    "TVC:USOIL"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-   "related": []
-  },
-  {
    "id": "358a27286b02",
-   "score": 9.28,
+   "score": 9.12,
    "nsrc": 2,
    "published": "2026-12-30T10:34:16Z",
    "source": "Reuters",
@@ -735,13 +728,13 @@
   },
   {
    "id": "f38b05ff698f",
-   "score": 9.27,
+   "score": 9.11,
    "nsrc": 1,
    "published": "2026-12-30T19:30:00Z",
    "source": "MarketWatch",
    "title_en": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "summary_en": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security…",
-   "title_ja": "",
+   "title_ja": "「これのせいで夜も眠れない」：悪意のあるAIエージェントが、私の銀行口座や生涯の貯蓄を空にしてしまう可能性はあるのか？",
    "cats": [],
    "tickers": [],
    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
@@ -749,7 +742,7 @@
   },
   {
    "id": "2aade7b694ed",
-   "score": 9.27,
+   "score": 9.11,
    "nsrc": 1,
    "published": "2026-12-30T19:31:21Z",
    "source": "Reuters",
@@ -765,60 +758,22 @@
    "related": []
   },
   {
-   "id": "f3488f02fc7c",
-   "score": 9.26,
-   "nsrc": 1,
-   "published": "2026-12-30T19:28:00Z",
-   "source": "MarketWatch",
-   "title_en": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
-   "summary_en": "Handling high housing costs and annoying co-workers were prominent themes in this year’s questions",
-   "title_ja": "35歳の人がモバイルホームを購入すべきか？　エレベーターの修理を大家が怠った場合、訴訟を起こせるのか？　これらは、2026年に最も多く読まれた「Dollar Signs」コラムの記事です。",
-   "cats": [
-    "forex"
-   ],
-   "tickers": [
-    "TVC:DXY"
-   ],
-   "link": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
    "id": "791b96018113",
-   "score": 9.25,
+   "score": 9.08,
    "nsrc": 1,
-   "published": "2026-12-30T19:24:23Z",
-   "source": "Investing.com",
+   "published": "2026-12-30T19:22:15Z",
+   "source": "Reuters",
    "title_en": "Kia to recall about 93,000 US vehicles over instrument panel display failure",
    "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "stocks"
-   ],
+   "title_ja": "キア、計器盤ディスプレイの不具合により米国で販売した車両約9万3000台をリコールへ",
+   "cats": [],
    "tickers": [],
-   "link": "https://www.investing.com/news/stock-market-news/kia-to-recall-about-93000-us-vehicles-over-instrument-panel-display-failure-5107134",
-   "related": []
-  },
-  {
-   "id": "3ab08e50bcea",
-   "score": 9.24,
-   "nsrc": 1,
-   "published": "2026-12-30T19:22:22Z",
-   "source": "Bloomberg",
-   "title_en": "Mexico Pushes to Revive Cuba Oil Shipments Despite Trump Threat",
-   "summary_en": "",
-   "title_ja": "トランプ氏の脅しにもかかわらず、メキシコはキューバへの石油輸出の再開を推進している",
-   "cats": [
-    "commodities"
-   ],
-   "tickers": [
-    "TVC:USOIL"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYk8teVZtQk9uWk4xaDBCTGN3d1hndnIyc01LVlp2VXNEVHM2WnFtWERidTVieVotcE5iemphajE0VExvakdDb0pnbzQ3VGNrMUk1THdQVDBUMWdubExMUWVEa2NOWFR5ODRQOFlYUENmNGphd2toYktzamhOWHZ4Y0o2SkdKSDhMX0pBRXBTdThyWkdORVoyaUoydUt3ZmRkSWtnU2ptUi1TaEF1b3ozMnJ1NHE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0RBUU5pakFENm5pOHlPakY1WTExbjl5aFpTUU5Hd1BvLThWTW9OeFcyNU50SUtISzYzdWdYS1VER05wVmtTeUhsR1NDcjAwUERRVllkamM4UVJ6Yk40ejNIOVhjT243V1dYRmxPUW45OS1GV0JEQjZ6YTZhd3VwR2xPVmhYZXZwU2J6aUhOSDZKQm9JVU1uOHdIR3RQZ21PLXFPTENGY3FHU19kWEJvNFRCN2cyaGJORFFoY1VoTkxvM1E?oc=5",
    "related": []
   },
   {
    "id": "c7725df4236f",
-   "score": 9.22,
+   "score": 9.06,
    "nsrc": 2,
    "published": "2026-12-30T10:12:20Z",
    "source": "Investing.com",
@@ -843,7 +798,7 @@
   },
   {
    "id": "112a2cbfe78e",
-   "score": 9.17,
+   "score": 9.01,
    "nsrc": 1,
    "published": "2026-12-30T18:54:00Z",
    "source": "MarketWatch",
@@ -857,7 +812,7 @@
   },
   {
    "id": "6cea4ba47d9f",
-   "score": 9.17,
+   "score": 9.01,
    "nsrc": 1,
    "published": "2026-12-30T18:53:50Z",
    "source": "Reuters",
@@ -870,8 +825,22 @@
    "related": []
   },
   {
+   "id": "572706cb8f1d",
+   "score": 9.01,
+   "nsrc": 1,
+   "published": "2026-12-30T18:54:51Z",
+   "source": "Reuters",
+   "title_en": "Chess-Norway's Carlsen claims 10th world blitz title with dominant win over Gurel",
+   "summary_en": "",
+   "title_ja": "チェス・ノルウェーのカールセンが、グレルを圧倒して10度目の世界ブリッツ王座を獲得した",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOFRuZ0JJbnhXaExGTUZzd3dnd2lHMWJ4eWUycVh3WkNUZXNaa3BBVGo2WW56cmcwTldtMTdNVFV6cWF0RHNtbnhvQ0h5OXl1cDZpWHM5b05nSGRUQXpqUzdVV2l3b1ZQcHpfcDFzVUNrd0NqeFJFc2NYX2x4SE9nM1hVRzFOSVY5bGxSbloyX2p4NDBsdk1IODRrQ0ZqVWVTeVBJVmJRSnZDRnFqNEY3SWt1WFZ0bk5PbnJld0JqR0Zmcnd2ZGNF?oc=5",
+   "related": []
+  },
+  {
    "id": "39e51988b7a7",
-   "score": 9.12,
+   "score": 8.96,
    "nsrc": 2,
    "published": "2026-12-30T09:36:00Z",
    "source": "WSJ",
@@ -895,7 +864,7 @@
   },
   {
    "id": "64588e9e147a",
-   "score": 9.12,
+   "score": 8.96,
    "nsrc": 1,
    "published": "2026-12-30T18:36:27Z",
    "source": "Bloomberg",
@@ -909,7 +878,7 @@
   },
   {
    "id": "8c924200ec37",
-   "score": 9.11,
+   "score": 8.95,
    "nsrc": 1,
    "published": "2026-12-30T18:35:23Z",
    "source": "Reuters",
@@ -923,7 +892,7 @@
   },
   {
    "id": "262df6877b71",
-   "score": 9.1,
+   "score": 8.94,
    "nsrc": 2,
    "published": "2026-12-30T09:31:00Z",
    "source": "WSJ",
@@ -947,7 +916,7 @@
   },
   {
    "id": "6791825f2ff9",
-   "score": 9.08,
+   "score": 8.92,
    "nsrc": 1,
    "published": "2026-12-30T18:24:15Z",
    "source": "CNBC",
@@ -963,7 +932,7 @@
   },
   {
    "id": "3d3e62a4c13d",
-   "score": 9.06,
+   "score": 8.9,
    "nsrc": 1,
    "published": "2026-12-30T18:14:38Z",
    "source": "CNBC",
@@ -977,7 +946,7 @@
   },
   {
    "id": "5ec240d54b44",
-   "score": 9.04,
+   "score": 8.88,
    "nsrc": 1,
    "published": "2026-12-30T18:08:49Z",
    "source": "Bloomberg",
@@ -990,8 +959,22 @@
    "related": []
   },
   {
+   "id": "f80e381bea9c",
+   "score": 8.88,
+   "nsrc": 1,
+   "published": "2026-12-30T18:09:29Z",
+   "source": "Reuters",
+   "title_en": "More than 25 feared dead after Mediterranean migrant shipwreck, charity says",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbHg5N3ZoYXVVOS10cm5zR2hxWnBXZzVtR3I1X0ZMSjlvcThoeFVhVHRNT3VEVGJCWUFuOWtCZzVKR2Z6eWdBRUxPMFpRMnA2czhBZ1RKTVpjYTcxckVCdGZYdm02LVd0TDk1NWR5NG96UWRGZkZDQ09mNUdFM1c3Ujh2QkFqWFZZUmRibzZEbU9KT1gxaFpDZ0VKYnc0V3NUWHpua1JWeFFjTDhIT2wwZ1BNVXdRcS16?oc=5",
+   "related": []
+  },
+  {
    "id": "3e1cda1db744",
-   "score": 9.02,
+   "score": 8.86,
    "nsrc": 2,
    "published": "2026-12-30T09:02:19Z",
    "source": "Bloomberg",
@@ -1012,7 +995,7 @@
   },
   {
    "id": "f0a71ee58d53",
-   "score": 9.02,
+   "score": 8.86,
    "nsrc": 4,
    "published": "2026-12-30T08:18:00Z",
    "source": "WSJ",
@@ -1043,7 +1026,7 @@
   },
   {
    "id": "9881fd5c51e8",
-   "score": 9.02,
+   "score": 8.86,
    "nsrc": 1,
    "published": "2026-12-30T18:01:43Z",
    "source": "Reuters",
@@ -1057,7 +1040,7 @@
   },
   {
    "id": "dee9a61667da",
-   "score": 9.0,
+   "score": 8.84,
    "nsrc": 2,
    "published": "2026-12-30T18:39:00Z",
    "source": "WSJ",
@@ -1079,7 +1062,7 @@
   },
   {
    "id": "5214fbfbb445",
-   "score": 8.98,
+   "score": 8.82,
    "nsrc": 1,
    "published": "2026-12-30T17:46:28Z",
    "source": "Reuters",
@@ -1095,7 +1078,7 @@
   },
   {
    "id": "3cbfd407af46",
-   "score": 8.97,
+   "score": 8.81,
    "nsrc": 1,
    "published": "2026-12-30T17:45:03Z",
    "source": "Reuters",
@@ -1109,7 +1092,7 @@
   },
   {
    "id": "008a257fcb65",
-   "score": 8.96,
+   "score": 8.8,
    "nsrc": 1,
    "published": "2026-12-30T17:39:45Z",
    "source": "Reuters",
@@ -1124,27 +1107,8 @@
    "related": []
   },
   {
-   "id": "39b8e5a5291b",
-   "score": 8.91,
-   "nsrc": 1,
-   "published": "2026-12-30T17:20:10Z",
-   "source": "Reuters",
-   "title_en": "Ukrainian drone attack kills 15 in Russia's border Kursk region, governor says",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
-   "related": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5"
-    }
-   ]
-  },
-  {
    "id": "c934ec11accf",
-   "score": 8.91,
+   "score": 8.75,
    "nsrc": 1,
    "published": "2026-12-30T17:22:54Z",
    "source": "Reuters",
@@ -1164,37 +1128,27 @@
    ]
   },
   {
-   "id": "59ffefdbe21a",
-   "score": 8.87,
-   "nsrc": 2,
-   "published": "2026-12-30T02:06:12Z",
-   "source": "Reuters",
-   "title_en": "Dollar perched near 22-month high ahead of Fed minutes",
+   "id": "5dd8eeef8836",
+   "score": 8.74,
+   "nsrc": 1,
+   "published": "2026-12-30T17:18:57Z",
+   "source": "Bloomberg",
+   "title_en": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months",
    "summary_en": "",
-   "title_ja": "FRBの議事録発表を控え、ドルは22カ月ぶりの高値付近で推移した",
+   "title_ja": "南アフリカ・ランド、1ドル＝18ランドを突破、16カ月ぶりの安値",
    "cats": [
-    "commodities",
-    "bonds",
     "forex"
    ],
    "tickers": [
+    "FX_IDC:USDZAR",
     "TVC:DXY"
    ],
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
-   "related": [
-    {
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998"
-    },
-    {
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083"
-    }
-   ]
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdThoNmVhcE43Mk5BV3Q5elhoTnFfQzFvQXNpVGpxX1VwQkFsekdpNFJidDd2YmFXWG5OSC1rVFhHdDM3Z3JXNTBtUHZTT2dHaTV3d21sTU5ZcjQ1bjRtX3VTRm5MMzRST2NIZTduMVZRa0dzX0l1VkZ3U1lZaGwwTldYUjlzeHVyelBOaUFGajhFQ0E0cGRTbmJFZGdkd3lTTV9sZTN3MHBKdHFnR1FMVA?oc=5",
+   "related": []
   },
   {
    "id": "728168d06744",
-   "score": 8.85,
+   "score": 8.69,
    "nsrc": 1,
    "published": "2026-12-30T17:01:00Z",
    "source": "MarketWatch",
@@ -1210,7 +1164,7 @@
   },
   {
    "id": "920cb3576b83",
-   "score": 8.84,
+   "score": 8.68,
    "nsrc": 1,
    "published": "2026-12-30T16:58:00Z",
    "source": "WSJ",
@@ -1236,8 +1190,27 @@
    ]
   },
   {
+   "id": "d2c5d27c4718",
+   "score": 8.65,
+   "nsrc": 1,
+   "published": "2026-12-30T16:45:46Z",
+   "source": "Reuters",
+   "title_en": "Emerging market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows",
+   "summary_en": "",
+   "title_ja": "HSBCの調査によると、FRBやAIへの懸念が高まる中、新興市場への投資家の心理は2年ぶりの低水準に",
+   "cats": [
+    "bonds",
+    "world"
+   ],
+   "tickers": [
+    "LSE:HSBA"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRGJhdGY1NlZXMFpDb2Y1M2R4aG04TmxmRExPeENMUGVGcGZaSWVrZ1U1aU1CblRNWktfUzBYSEJVS2pMdUphazhybjdNUHg1anZ3NURzUXNxbnh5SjhBMXdMRHdVWXRzQmxVS1dpU2NkTWlxeWRrWVJZR0lqU1RHQ0lnRGN4ZUJJMWY0Z0xqNDZsb1NFaDBQTDVEd3V2SlRsUUlVSGg1ODM3bUpnb3pxQ3hzSVVqTEJUUkRRZnRWMHEzenhzcFFr?oc=5",
+   "related": []
+  },
+  {
    "id": "60bc46be7987",
-   "score": 8.8,
+   "score": 8.64,
    "nsrc": 1,
    "published": "2026-12-30T16:43:50Z",
    "source": "CNBC",
@@ -1254,7 +1227,7 @@
   },
   {
    "id": "07b51065744a",
-   "score": 8.79,
+   "score": 8.63,
    "nsrc": 2,
    "published": "2026-12-30T07:39:00Z",
    "source": "Reuters",
@@ -1274,8 +1247,39 @@
    ]
   },
   {
+   "id": "9cff24507a4f",
+   "score": 8.62,
+   "nsrc": 1,
+   "published": "2026-12-30T16:34:00Z",
+   "source": "MarketWatch",
+   "title_en": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+   "summary_en": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home.",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+   "related": []
+  },
+  {
+   "id": "627ec68e2887",
+   "score": 8.6,
+   "nsrc": 1,
+   "published": "2026-12-30T16:29:00Z",
+   "source": "WSJ",
+   "title_en": "How the Democrats Plan to Level Their Sights on Wall Street",
+   "summary_en": "Democrats are preparing actions on credit cards, private equity and housing as they take control of Congress.",
+   "title_ja": "",
+   "cats": [
+    "stocks",
+    "private"
+   ],
+   "tickers": [],
+   "link": "https://www.wsj.com/finance/regulation/how-the-democrats-plan-to-level-their-sights-on-wall-street-7f47fce9?mod=rss_markets_main",
+   "related": []
+  },
+  {
    "id": "b4b3a8cc31ea",
-   "score": 8.36,
+   "score": 8.2,
    "nsrc": 1,
    "published": "2026-12-30T20:04:25Z",
    "source": "Cointelegraph",
@@ -1295,7 +1299,7 @@
   },
   {
    "id": "0a122e01e7cf",
-   "score": 8.29,
+   "score": 8.13,
    "nsrc": 1,
    "published": "2026-12-30T19:38:27Z",
    "source": "Cointelegraph",
@@ -1310,43 +1314,8 @@
    "related": []
   },
   {
-   "id": "d80ff7e891d8",
-   "score": 8.21,
-   "nsrc": 1,
-   "published": "2026-12-30T19:09:45Z",
-   "source": "Cointelegraph",
-   "title_en": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
-   "summary_en": "",
-   "title_ja": "イーサリアムの研究者が、暗号資産ウォレットのセキュリティを弱体化させる可能性のあるAI技術の進歩を指摘",
-   "cats": [
-    "crypto"
-   ],
-   "tickers": [
-    "BITSTAMP:ETHUSD"
-   ],
-   "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "related": []
-  },
-  {
-   "id": "627ec68e2887",
-   "score": 8.76,
-   "nsrc": 1,
-   "published": "2026-12-30T16:29:00Z",
-   "source": "WSJ",
-   "title_en": "How the Democrats Plan to Level Their Sights on Wall Street",
-   "summary_en": "Democrats are preparing actions on credit cards, private equity and housing as they take control of Congress.",
-   "title_ja": "",
-   "cats": [
-    "stocks",
-    "private"
-   ],
-   "tickers": [],
-   "link": "https://www.wsj.com/finance/regulation/how-the-democrats-plan-to-level-their-sights-on-wall-street-7f47fce9?mod=rss_markets_main",
-   "related": []
-  },
-  {
    "id": "61b4ce9ad02f",
-   "score": 8.47,
+   "score": 8.31,
    "nsrc": 3,
    "published": "2026-12-30T10:15:02Z",
    "source": "CNBC",
@@ -1374,7 +1343,7 @@
   },
   {
    "id": "ef1b5336e0f4",
-   "score": 8.2,
+   "score": 8.04,
    "nsrc": 2,
    "published": "2026-12-30T13:52:04Z",
    "source": "Seeking Alpha",
@@ -1395,7 +1364,7 @@
   },
   {
    "id": "8a5ef2afef52",
-   "score": 8.19,
+   "score": 8.03,
    "nsrc": 1,
    "published": "2026-12-30T19:01:00Z",
    "source": "MarketWatch",
@@ -1414,7 +1383,7 @@
   },
   {
    "id": "10e9d5549797",
-   "score": 7.25,
+   "score": 7.09,
    "nsrc": 1,
    "published": "2026-12-30T13:25:09Z",
    "source": "CNBC",
@@ -1434,7 +1403,7 @@
   },
   {
    "id": "b11ba2ae5da6",
-   "score": 6.76,
+   "score": 6.6,
    "nsrc": 1,
    "published": "2026-12-30T10:27:17Z",
    "source": "Bloomberg",
@@ -1449,33 +1418,14 @@
    "related": []
   },
   {
-   "id": "69d85b0b03b8",
-   "score": 8.5,
-   "nsrc": 1,
-   "published": "2026-12-30T20:54:13Z",
-   "source": "Nikkei Asia",
-   "title_en": "Berkshire-backed Mitsui bets on Asia healthcare and nutrition needs",
-   "summary_en": "",
-   "title_ja": "バークシャーの出資を受ける三井物産、アジアのヘルスケア・栄養分野に注力",
-   "cats": [
-    "world",
-    "sectors"
-   ],
-   "tickers": [
-    "NYSE:BRK.B"
-   ],
-   "link": "https://asia.nikkei.com/editor-s-picks/interview/berkshire-backed-mitsui-bets-on-asia-healthcare-and-nutrition-needs",
-   "related": []
-  },
-  {
    "id": "813fc0dff2f1",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-30T20:54:13Z",
+   "published": "2026-12-30T21:51:46Z",
    "source": "Nikkei Asia",
    "title_en": "Ito-Yokado to sell 90% stake in China business to local retailer",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "イトーヨーカドー、中国事業の株式90％を現地の小売業者に売却へ",
    "cats": [
     "world",
     "sectors"
@@ -1488,7 +1438,7 @@
    "id": "ed61588c299b",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-30T20:54:13Z",
+   "published": "2026-12-30T21:51:46Z",
    "source": "Nikkei Asia",
    "title_en": "Japanese paper industry fears steel sector's fate as China imports surge",
    "summary_en": "",
@@ -1503,7 +1453,7 @@
   },
   {
    "id": "9ca98287df13",
-   "score": 8.75,
+   "score": 8.59,
    "nsrc": 2,
    "published": "2026-12-30T17:10:19Z",
    "source": "Investing.com",
@@ -1534,50 +1484,14 @@
    ]
   },
   {
-   "id": "7c2a0b48be33",
-   "score": 8.5,
-   "nsrc": 1,
-   "published": "2026-12-30T20:54:13Z",
-   "source": "Nikkei Asia",
-   "title_en": "Thailand eyes temporary Ramadan truce with Malay-Muslim insurgents",
-   "summary_en": "",
-   "title_ja": "タイ、マレー系イスラム教徒の反政府勢力との間でラマダン期間中の一時的な停戦を検討",
-   "cats": [
-    "world"
-   ],
-   "tickers": [],
-   "link": "https://asia.nikkei.com/politics/thailand-eyes-temporary-ramadan-truce-with-malay-muslim-insurgents",
-   "related": []
-  },
-  {
-   "id": "8c8fe63fa4f3",
-   "score": 8.5,
-   "nsrc": 1,
-   "published": "2026-12-30T20:54:13Z",
-   "source": "Nikkei Asia",
-   "title_en": "China Vanke shares hit record low on $1.9bn debt restructuring plan",
-   "summary_en": "",
-   "title_ja": "中国万科の株価、19億ドルの債務再編計画を受けて過去最安値を更新",
-   "cats": [
-    "world",
-    "bonds",
-    "stocks"
-   ],
-   "tickers": [
-    "SZSE:000002"
-   ],
-   "link": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-vanke-shares-hit-record-low-on-1.9bn-debt-restructuring-plan",
-   "related": []
-  },
-  {
    "id": "5cb6ba448155",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-30T20:54:13Z",
+   "published": "2026-12-30T21:51:46Z",
    "source": "Nikkei Asia",
    "title_en": "Taiwan's Europe diplomacy faces test as Lithuania ties sour",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "リトアニアとの関係が悪化する中、台湾の欧州外交が試練に直面している",
    "cats": [
     "world"
    ],
@@ -1586,8 +1500,24 @@
    "related": []
   },
   {
+   "id": "11d41c1a1b90",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-30T21:51:46Z",
+   "source": "Nikkei Asia",
+   "title_en": "Spicy noodles, Chinese dramas, ube cross borders in India, SE Asia in 2026",
+   "summary_en": "",
+   "title_ja": "スパイシーな麺、中国ドラマ、ウベが国境を越えてインドや東南アジアに広がる（2026年）",
+   "cats": [
+    "world"
+   ],
+   "tickers": [],
+   "link": "https://asia.nikkei.com/business/business-trends/spicy-noodles-chinese-dramas-ube-cross-borders-in-india-se-asia-in-2026",
+   "related": []
+  },
+  {
    "id": "cb46fa7d3603",
-   "score": 8.3,
+   "score": 8.14,
    "nsrc": 1,
    "published": "2026-12-30T19:42:00Z",
    "source": "Yahoo Finance",
@@ -1605,7 +1535,7 @@
   },
   {
    "id": "a6a8aed60eae",
-   "score": 7.69,
+   "score": 7.53,
    "nsrc": 1,
    "published": "2026-12-30T16:01:00Z",
    "source": "Yahoo Finance",
@@ -1625,7 +1555,7 @@
   },
   {
    "id": "d41477a5b539",
-   "score": 7.41,
+   "score": 7.25,
    "nsrc": 1,
    "published": "2026-12-30T14:20:53Z",
    "source": "Yahoo Finance",
@@ -1642,7 +1572,7 @@
   },
   {
    "id": "5fb6cae3336c",
-   "score": 7.02,
+   "score": 6.86,
    "nsrc": 2,
    "published": "2026-12-30T06:48:10Z",
    "source": "Investing.com",
@@ -1673,7 +1603,7 @@
   },
   {
    "id": "bcb05cbf4239",
-   "score": 7.35,
+   "score": 7.19,
    "nsrc": 1,
    "published": "2026-12-30T14:00:00Z",
    "source": "MarketWatch",
@@ -1690,7 +1620,7 @@
   },
   {
    "id": "f5354abcc6e1",
-   "score": 7.24,
+   "score": 7.08,
    "nsrc": 2,
    "published": "2026-12-30T08:07:00Z",
    "source": "Yahoo Finance",
