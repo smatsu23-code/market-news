@@ -1,11 +1,212 @@
 {
- "updated": "2026-12-31T15:44:13Z",
+ "updated": "2026-12-31T19:47:30Z",
  "note": "CURATE.md の手順で Claude が digest.json を作るための素材",
  "topics": [
   {
+   "id": "55687644adf5",
+   "score": 18.72,
+   "nsrc": 6,
+   "published": "2026-12-31T19:38:25Z",
+   "source": "Financial Times",
+   "title_en": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+   "summary_en": "Wall Street stocks slide as traders fret over spectre of fresh flare-up of hostilities in the Middle East",
+   "title_ja": "トランプ大統領がイランへの新たな空爆を検討していることを受け、原油価格と米国債利回りが急騰した",
+   "cats": [
+    "bonds",
+    "commodities",
+    "stocks"
+   ],
+   "tickers": [
+    "TVC:USOIL",
+    "TVC:US10Y"
+   ],
+   "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+   "related": [
+    {
+     "source": "MishTalk",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMzNocWdOUVJERTZ3Q01UOGhaS1dicS1DczdTeThTWnplbGhjUVlzZzN2dHI4bWUyS2RJeHIyTHFwUk1MTjBXUW53eEdfdHlkSHF0NTYxNDdMU2hWd0tBckNFSHdGNHA5M05DbkxDa0xZWWhNekI1Tk16X2xkLXYwYmN4V1BLRlo5Y3czb0NGZmZ6S2FqUmo4?oc=5"
+    },
+    {
+     "source": "Fox Business",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JdElocFk5dTVsbVNLeWNrcko1WXZoNkFhWk9udWJXcWg2eVBoa0pwOFV6cVlBOXFhbFFlakxFX0k5VGdKWFBCZlREWWJ0YnNUNHE3MXBkMlFkOVU?oc=5"
+    },
+    {
+     "source": "WSJ",
+     "link": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main"
+    },
+    {
+     "source": "CEO Economy",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZlJFdU5vblluMElxdnlOLWF0Z2U1bURHZktGREU1cWRiZk5pbzBTT25fTDJtNTd1MGVFamU1dVFqQ3RDemxJUUVDaGlDSU8yenRmNnFnRGxtOHBIN295OEtPQy02aVZBSkEza2k0X3JIM0dmcVVkVnlQMkZCenZkZGRpanRGMkYzdEl5WXozWUU5bmV0dG9KUElVZ3V0WEJrQWJ3?oc=5"
+    },
+    {
+     "source": "CNBC",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZzY5N2tNcnBVdmRSRFJUekYzejR4V0picGlSWU1jdXkwQ2UwMUNMVXhkZ3VmSUFGTExVSlJtcFNHTWxKVjFxYm9Jelh1UFh2UndHMU9MRmF6NXl3ZXpfYzBIanZLRnNtOTVhNlIyQmtpZFZHQmd0S095cWlIRDg4LWt2MDhmU05WVHk0dHB2Ni1uU2t6QXBjYkFlQkNFbzhCT3A0?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "19593f65cad4",
+   "score": 14.35,
+   "nsrc": 3,
+   "published": "2026-12-31T18:54:20Z",
+   "source": "Investing.com",
+   "title_en": "Trump hits refined copper imports with 15% tariff",
+   "summary_en": "",
+   "title_ja": "トランプ氏、精製銅の輸入に15％の関税を課す",
+   "cats": [
+    "forex",
+    "commodities"
+   ],
+   "tickers": [
+    "COMEX:HG1!"
+   ],
+   "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+   "related": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5"
+    },
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "aa42acf21cb9",
+   "score": 13.77,
+   "nsrc": 5,
+   "published": "2026-12-31T10:54:53Z",
+   "source": "Investing.com",
+   "title_en": "Oil prices up 6% after report that US is weighing new Iran strikes",
+   "summary_en": "",
+   "title_ja": "米国がイランへの新たな攻撃を検討しているとの報道を受け、原油価格が6％上昇した",
+   "cats": [
+    "commodities"
+   ],
+   "tickers": [
+    "TVC:USOIL"
+   ],
+   "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
+   "related": [
+    {
+     "source": "The Guardian",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOEc1ZktESERwWUFIVy1PNVYxTzY5NVQ1eHd0VkJXbGZDcVQzUGkycC1teXN6MGo0M2RtV0hwR0ZyM3g5eTRTQ3c1THlXZEV3a2J1OEoyN19yTm1jaGphNHVPZ3hHRmJSOVNDT0N6dHZzVm05Zm5jRzNwRzdSN1NwQnRnc1lXeDI2OE9NRE1FS2JBcFZpd2d1U1pxeGhzNldzZy1YbQ?oc=5"
+    },
+    {
+     "source": "Investing.com",
+     "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417"
+    },
+    {
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdWpoTE80UlNnZXBhN0VTWV84dlY1aFhiQUxyc2d4cmEtdHlOX0NpN2djZHctOUhxSHJHSldodWcxb3V1SnQ2aGZBSU9HZjNMLUJJTExDZjA1cGk4RUxXdDR6ZTMxLWZNM1YwZkJpamdZZ202NE5VaFMyMWdtTVBQNE1jZ1JoMUViUFI5NmhoWQ?oc=5"
+    },
+    {
+     "source": "The Lufkin Daily News",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTFdGWF9QeWluR1FCOUVYX0ltdTRmZm5objkybHF6aVJjQUVmMXNNQy1nM1hVdHMtSmlwTkVfdmJPdzRwOVdwLTczUGk4c3pxRGQxTXYwQkJqNEFVUXFFdkZHMU9FbzBUbGJLOTlldG5kcnkwMlp3eDM1X1JvUC1KSUNtSWVMNEhKaWhjMTZBaFlVTTRwN2V2VE1walJHNnBjM083d2dPR0hmb1loSDM3RFNPa3NQcURwNVozMTF2SmcxaG1Fc1dnZjhvUFVwZWl1UnpidXJMazR6aG04U0h0bWx5NlJWVjV5OXdnX0YzN0FremhCZnQtdjhGUV9acWM?oc=5"
+    },
+    {
+     "source": "Anadolu Ajansı",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOE9fbnlNMjhEQi1EOFlWMHd0ZnJYdU1ldFN5a2JLVTR4VFRjZVpaRXFHM2FMTG54aDc4cjhIVU5uZTl6TnNvQkFnRC1JWHB3a3ctS3JPbzVaNk5HWTRJQ25vNlhOZmZXZ1VqSkljSlFHQVpoZGMzNkZiUkRZd1lhVnptaThUSFBpOVE5S08ybE5raU9TN1pVMVdkVVVUcXBQd01tNnhCN3FHZzZSbGZsR2tIeFdheW10SDFaeUp3VUZFSk50dm5Tbg?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "4c8da0833f70",
+   "score": 12.7,
+   "nsrc": 6,
+   "published": "2026-12-31T08:58:38Z",
+   "source": "Al Jazeera",
+   "title_en": "Oil prices spike after reports Trump considering new strikes on Iran",
+   "summary_en": "",
+   "title_ja": "トランプ大統領がイランへの新たな空爆を検討しているとの報道を受け、原油価格が急騰した",
+   "cats": [
+    "commodities",
+    "stocks",
+    "sectors"
+   ],
+   "tickers": [
+    "TVC:USOIL"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlVBTDZfUmlRdjZoNk1KajYzYURlTE55NUdpc0pSWUhTb0VBZnRRN0NiU0JJTGhKUnloNlBPeVF6N0p1X2RCb0hxdy1FcDRlWGt5Nkc1QjF0Z0VQc2RhNV9pUEpieXAzWThySkVNOS1pZ0tCdW9mZWhfMm1OemxoWG9IaTdHTkFldGMycmk4V3F5WUhPU0RYYjdyd2oxSWlZYzVHVU9BMWRneWo3NjY1OE93UdIBuAFBVV95cUxPeW1qOHdQVGtrQjZwbGZMd2dEYm1GRGl1V292OTdRbzZsWmI5SnJGUHBTV0FacmtHdGRxeGNudTFydWtkOGpsT1dud2ZwNUFOR20wdnp3U1pIQ09KOTI5VFNNMklKMXRIaDlXd3lFWmNiR0JpbG8tSUxpR0xvNHRFVUNOdGVIRG5EQkdGb0I5Vlc5ektNUzFhVFJuNlp4RFc5OVgwMXZheHkxR3dlMVRQS3pla2RkNXBk?oc=5",
+   "related": [
+    {
+     "source": "Crypto Briefing",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeGVWVjVKNi1mV3E1MGo2RTROaXpxOUZIYUtJbDNsSXc3ZHZ6N3RqNndpaFlGZ0VJNGVqdVJaNVRXYjUtVDNZQ3BpU3FuZjFQd2prNTB4ekxkWUFKX2VjbGJyd0xvYlR3NlU5R24yUUg5NXVTTUpVNjhKaHBpbWI3X1BFWmR6M1Fpd3g0a2w3M3E2cHFn?oc=5"
+    },
+    {
+     "source": "WSJ",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5"
+    },
+    {
+     "source": "The Lufkin Daily News",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPd2NLcFlXdHBQY25pX0FnaEREOWFnZFNrVFN0MXRyb1pTUjI4VXF2eEdEeHBFekVoeEs1UDJyMG5sZDNXYnJlR1Zwc2NKZThfakZPV29ybElLVzB4ZUZYYmdTREZHQWZ4ajhOV0pGRlVlakxpbHBsZnFoLTBqUGVTMGp4YWdSMVBRdl9XdU1JS08wZEM1UjJ3MThRVGE0aF9GalFVMmlyeHhfdHptanRsa1g3NHVnbGpmSTlzZDJMWHN5UER2UDBFT2ItZUdLX3dfX2FpY3lISEh0aVhhcTVMSjdidUlPNmVKOVZRMThQUmdDYnAyR19MSA?oc=5"
+    },
+    {
+     "source": "NewsCord",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYWpETC14MFdVWV9ydEFiai14a3UwNDZmUHNDR1Z2WkhhaEk5Y0pvVmJpTjIxSEgtS3M5eHR0dzVjTVdPUWhHNnNMb3RVYnZCcmdlNzM2dzUwa3AxaE81ZjQ5VXZnLW9vNFRKNUNIWlJhdk1Ncmt1ZXhZYVRWN05FNTJUN0hFY2NCaEZDSFNDUzFaMWhqWEs2cVJRSU4wVWxZd2JlX2ZhRDFlQ1BISEhqbWNXT0lIdVJRRjVROW5VUHFsaU9TYnp6cA?oc=5"
+    },
+    {
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV203TFRDTS02VUFvcDZ6UG5GZFJwdUFwZUd0Rjg4d3ZBSFZOZnJNVGoxcjZpbWM4XzZxSk03RDNwTjBQcDlDNFVnVWdtdm5GMzlyTGV1MGItTERsSW9MajhZZ1A0NGxCSjM0ZHp4NE51OXFBZmZNeFZrTkZ4aTlWdEdITGRFSmg0bjRxcFdVczJWWF90RnhNUWs1MGdKTThlck9OS2N0cWRPMEHSAbABQVVfeXFMTjdkUy10QnVOcDBQV1Q0MzNfSllnRkxuQmJ1MFg0Ylg5SDBOd1pvaG1LMGRlUkt5RV9wVUlhaXBxSVpEd1dQWkpBRnJFLVdBN3M5d2xCY3B6NC1HZm5iaVEwTGo4enAtZVlObVZhWG9GY1VmMmdOYWxmdkJCSTgtNHdKRVZBTnNBQURzUDI3VWx1RHFNWE5MUjNtWTFFbWw4SGR5QmprR2s5TzRJVVM4Nmw?oc=5"
+    },
+    {
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV203TFRDTS02VUFvcDZ6UG5GZFJwdUFwZUd0Rjg4d3ZBSFZOZnJNVGoxcjZpbWM4XzZxSk03RDNwTjBQcDlDNFVnVWdtdm5GMzlyTGV1MGItTERsSW9MajhZZ1A0NGxCSjM0ZHp4NE51OXFBZmZNeFZrTkZ4aTlWdEdITGRFSmg0bjRxcFdVczJWWF90RnhNUWs1MGdKTThlck9OS2N0cWRPMEHSAbABQVVfeXFMTjdkUy10QnVOcDBQV1Q0MzNfSllnRkxuQmJ1MFg0Ylg5SDBOd1pvaG1LMGRlUkt5RV9wVUlhaXBxSVpEd1dQWkpBRnJFLVdBN3M5d2xCY3B6NC1HZm5iaVEwTGo4enAtZVlObVZhWG9GY1VmMmdOYWxmdkJCSTgtNHdKRVZBTnNBQURzUDI3VWx1RHFNWE5MUjNtWTFFbWw4SGR5QmprR2s5TzRJVVM4Nmw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "5823b17de797",
+   "score": 11.97,
+   "nsrc": 3,
+   "published": "2026-12-31T14:22:00Z",
+   "source": "WSJ",
+   "title_en": "Oil Bounces Back as Trump Said Considering Iran Strikes",
+   "summary_en": "Oil futures recovered much of this week’s losses on reports that President Trump is weighing the possibility…",
+   "title_ja": "トランプ氏がイランへの攻撃を検討していると発言したことを受け、原油価格が反発した",
+   "cats": [
+    "stocks",
+    "commodities"
+   ],
+   "tickers": [
+    "TVC:USOIL"
+   ],
+   "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
+   "related": [
+    {
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZG5VWlVKMk5BWDJncjdDRVNLbXh2ZFZQd1BXMzBGcndQT2o3U1hjb0g5OWtqLTJNai1aVE5IVmI5bE9PdVU5ajh6TXVZYmZJQTRrV2wzVXl4dmtOV1NLcWM3WUFaekRhSXdNMkh5ZHpYNjhfLUNLR0Z1NlhrU0ZnNXZGOGl4WEZEMjNPNWJsTHpRYmd5R0J4cEo5b0oyeElP?oc=5"
+    },
+    {
+     "source": "Coinpedia",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaE5kUWhSZHktMEF6aUJ3VFl6QlBmeDRWNFhWLXF0alBRdjNpRmt0WVJjWHhWbS1FeU84QjBHRUNhSmFkck1KMmpJY1BHaVRZWF9pcFNNbUk0U2pMYURya2VTSkttWjhMUXlPVDJFVTdjTGN1MUg1X3hyTHNKTkc3RGpvT2d5LW5sVFVOWlI0VDNZM3FXWEV2N2Y1c0JDN0FqWHJCRjZaZ1J1S2l4cG16RHhla3BZU1Et0gG-AUFVX3lxTE1kcjJmUVVMMDZScTJzNFdzSWpzTGgxTTUwRllWazdNNlpfaFUyMUwyTlV0cWw5WVpxYVJUMTJXbWdrdVJzYnVjWTBhTzV2RXp6cF9Vc3pNdV84Qjl2SjVhdFpCdzlVTWZ5M1ZyWGxjOFlFWGw3WUpWOWUwWjFSR25BY3ZSM0t4V0tscFowdF8ta1I5UkZ4TjN0NHdHNWx4b2Nqb1FuRnhYNllMN1hvMU40TF9zWklqdXkweVZod2c?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "d647667ff4d9",
+   "score": 11.46,
+   "nsrc": 2,
+   "published": "2026-12-31T16:31:45Z",
+   "source": "Reuters",
+   "title_en": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+   "summary_en": "",
+   "title_ja": "Xcel Energy、ハイパースケーラーとAIデータセンター向け電力供給契約を締結、80億ドルを投資へ",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
+   "related": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWGw1WTdjOTJVRDRSbjdmRlhrSVZoUmVNZ2xMUkMzMFlHV0xjR1daU0h3NEZDcjhfdGVJSWRpd2p5V2Rtd2FPU1R2RFd3bHNnUGZiWUFkTXBCM2haLUE3Z3NmU1ZZQlZidHVtc19CVXZmOVVjT254UWQ5OEZkZGt0RjJxS20zM0hSbTY0aDdoYzFvd1hpdzdUN1pNM0dzUDdCVWFpbkplZ1VaQWVwVzljeU1xWQ?oc=5"
+    }
+   ]
+  },
+  {
    "id": "3558d18f9e4f",
-   "score": 18.67,
-   "nsrc": 8,
+   "score": 11.12,
+   "nsrc": 5,
    "published": "2026-12-31T14:30:20Z",
    "source": "Investing.com",
    "title_en": "Oil prices up over 5% after report that US is weighing new Iran strikes",
@@ -21,12 +222,8 @@
    "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
    "related": [
     {
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZG5VWlVKMk5BWDJncjdDRVNLbXh2ZFZQd1BXMzBGcndQT2o3U1hjb0g5OWtqLTJNai1aVE5IVmI5bE9PdVU5ajh6TXVZYmZJQTRrV2wzVXl4dmtOV1NLcWM3WUFaekRhSXdNMkh5ZHpYNjhfLUNLR0Z1NlhrU0ZnNXZGOGl4WEZEMjNPNWJsTHpRYmd5R0J4cEo5b0oyeElP?oc=5"
-    },
-    {
-     "source": "Coinpedia",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaE5kUWhSZHktMEF6aUJ3VFl6QlBmeDRWNFhWLXF0alBRdjNpRmt0WVJjWHhWbS1FeU84QjBHRUNhSmFkck1KMmpJY1BHaVRZWF9pcFNNbUk0U2pMYURya2VTSkttWjhMUXlPVDJFVTdjTGN1MUg1X3hyTHNKTkc3RGpvT2d5LW5sVFVOWlI0VDNZM3FXWEV2N2Y1c0JDN0FqWHJCRjZaZ1J1S2l4cG16RHhla3BZU1Et0gG-AUFVX3lxTE1kcjJmUVVMMDZScTJzNFdzSWpzTGgxTTUwRllWazdNNlpfaFUyMUwyTlV0cWw5WVpxYVJUMTJXbWdrdVJzYnVjWTBhTzV2RXp6cF9Vc3pNdV84Qjl2SjVhdFpCdzlVTWZ5M1ZyWGxjOFlFWGw3WUpWOWUwWjFSR25BY3ZSM0t4V0tscFowdF8ta1I5UkZ4TjN0NHdHNWx4b2Nqb1FuRnhYNllMN1hvMU40TF9zWklqdXkweVZod2c?oc=5"
+     "source": "China Labour Bulletin",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzlMZDREbWMxZWs1Z1QyNU50UWZ4cFVDY3d1bjdpZVFtaEthS0VqY2w2N1ZJRXd3czN0RHJGZ2g3aG5weDI0TEVHSkZXbGF3RzJpMXl5a3RuS3NHd1BnZXNaRGZlVkJkQUFsV1RiWGtEQW9LZXkwdUl3aWUtQ3hmbFVpdERRRXZBRkZhUjVmaFZSaWZNLVR1Uk1qLUw?oc=5"
     },
     {
      "source": "The Globe and Mail",
@@ -39,22 +236,18 @@
     {
      "source": "Invezz",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdERxaTA3d0VUR19TYkJuV1NGZ3hvMFJrS3hyOTFjUWR0QlAyT0YyYmlkXzJ0VGFpOVJkazV5LVVBOTZna1VFbzNGZFhhb0RiS3RHRjZZaUpwclQwN2R1WGJMdHJ4cTcwSWdqeVVNQUM0NFhHNktxZHdFTjVIY3RSNk9QYkRxUTBLOVlISXFhSXRSZEtET3M4TzZ4SkoybzZCTkcxbzFwV1hlZ0l2WHIzR2IwQnlyY3dlZkhURFFvX216enc?oc=5"
-    },
-    {
-     "source": "Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZFBhYm10dzREZTdoNFJ3UkU3OV8tQjdvUG1DOE42d0pWRlkyaG9PVXJpeFk1c09QVHVOMVZCbXhucWE4ZlBaUXY5NktfRTdHcFgxSHJfbXRsNy1Md3dCZGFEUnp0Vi1yX2VqUUFVTlByamdKVVpIMjVNNWt2RHlWOTIyTWJZYU5YZWJRbjhjRE1KSkc4ejUtdTBJbGNwa1EzekZXSGZMczR4OURXVUNYVmtQdS12TnV1UXlnREZVdDY3cVVSSzc4bDEtV0ZBbm8tNGEwZS1rcTdWY1Q1dTk3QmktOEJRUQ?oc=5"
     }
    ]
   },
   {
-   "id": "325b3e731ba6",
-   "score": 14.95,
-   "nsrc": 4,
-   "published": "2026-12-31T13:11:15Z",
-   "source": "CNBC",
-   "title_en": "Copper prices surge as Trump puts 15% tariff on refined product",
-   "summary_en": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1.",
-   "title_ja": "トランプ氏が精製製品に15％の関税を課したことを受け、銅価格が急騰",
+   "id": "4ea6516433e2",
+   "score": 10.74,
+   "nsrc": 3,
+   "published": "2026-12-31T03:13:39Z",
+   "source": "Investing.com",
+   "title_en": "Trump imposes 15% tariff on refined copper imports from January 1",
+   "summary_en": "",
+   "title_ja": "トランプ氏は1月1日から、精製銅の輸入に対し15％の関税を課す",
    "cats": [
     "commodities",
     "forex"
@@ -62,15 +255,11 @@
    "tickers": [
     "COMEX:HG1!"
    ],
-   "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
    "related": [
     {
-     "source": "Newser",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV3ZZeEtpdjNtUGpLY2F0TnhqOVVKLXBFX3ZRNkhwQmZxTmRNUU84STBpbFNmUGM4bVl5ZW1QQTVmY0paSlhSRHQ4UnNRdVdtRjA3NVJFZTd1TFJDT3lfSERUWmZXX3AzNHQ2UG5sdWhHQmRlaXVseWxwcXNMcnFVVExpNXJ1YWRGWHhFUkZMSno?oc=5"
-    },
-    {
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443"
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5"
     },
     {
      "source": "Reuters",
@@ -79,195 +268,8 @@
    ]
   },
   {
-   "id": "744890069bc6",
-   "score": 13.71,
-   "nsrc": 6,
-   "published": "2026-12-31T14:44:10Z",
-   "source": "Financial Times",
-   "title_en": "Oil rises as Trump considers new strikes on Iran",
-   "summary_en": "US president is weighing military action but has yet to make a final decision",
-   "title_ja": "トランプ大統領がイランへの新たな空爆を検討していることを受け、原油価格が上昇",
-   "cats": [
-    "commodities"
-   ],
-   "tickers": [
-    "TVC:USOIL"
-   ],
-   "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-   "related": [
-    {
-     "source": "Finimize",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcVVxbkpHRVlIdzkyTzNTQ1FhYmhLV3diT1U1VExNLVd6Y3BlSTVrOUN3NmdrQkFnVDVBRndlQ1hzZXhPM2ZBckt2UlRyR1drbjJiRk5nWWZfb054YjNNSkV3bzJFb3dkbGNVY2d1Qlh5Q1RuSXRqOExrV3ZlcXpLT0kzRkdVYThVZnEyTQ?oc=5"
-    },
-    {
-     "source": "marketscreener.com",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORFlJc0N0bnRXbkFVdDEzZ2kyYnAwOXFpTi1KZDU3NW1UY3E3VmtCeVJkc2kzalZNUk5NQUhYZ2hUOGFubWVFb2lySkRFems4Q1ZMeVNHSDlVYjk3bFUxUEY3MzBqWks2cTdPLVRCNk1GWGdBc2VJcUtqYUk5QXlEYUdjQi1lZUNoWUdYenVWSWZScW1WelUzSUh0OEJJQVd2WFlFeWNsZ2pJMllCellYZ1poVQ?oc=5"
-    },
-    {
-     "source": "The Arab Weekly",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcnE3Z3c4aXo3b1A2V05RbVI0YjZqX0VRM2UxUVR4ZFNVdUo4M0k0eERnM0tYTmVJQWNPRmd1TS1PWWcxekFURFNuNXFuZ0pUbnl0UF9EdDZ6Uy1qS2JtQ25ZbHVuWGpBc3YtLVFyYUtYbHZQSTUzc2VSaWpzbEdiSDN6eUZVZGo0Y3RMdVFqMC1XMEF6Z2NrTk5od2ViVlF3TW9z?oc=5"
-    },
-    {
-     "source": "International Business Times",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HZ1FJdWhZclQ5cktRdlFSVWsyQWV6ZHI4a2w2TU95M2pOS1dqQ1Fvdmd3M2JIMFFydnVYY0pLcTJZX0R6YnE3SGR6c3QwelZBQ0xkcktwWHRVNDg4NWJRU2RGMUVBQ2dwV1RYczU1WVRsVUwyTmxfUTktbi1GbkE?oc=5"
-    },
-    {
-     "source": "NewsCord",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYWpETC14MFdVWV9ydEFiai14a3UwNDZmUHNDR1Z2WkhhaEk5Y0pvVmJpTjIxSEgtS3M5eHR0dzVjTVdPUWhHNnNMb3RVYnZCcmdlNzM2dzUwa3AxaE81ZjQ5VXZnLW9vNFRKNUNIWlJhdk1Ncmt1ZXhZYVRWN05FNTJUN0hFY2NCaEZDSFNDUzFaMWhqWEs2cVJRSU4wVWxZd2JlX2ZhRDFlQ1BISEhqbWNXT0lIdVJRRjVROW5VUHFsaU9TYnp6cA?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "aa42acf21cb9",
-   "score": 12.07,
-   "nsrc": 6,
-   "published": "2026-12-31T10:54:53Z",
-   "source": "Investing.com",
-   "title_en": "Oil prices up 6% after report that US is weighing new Iran strikes",
-   "summary_en": "",
-   "title_ja": "米国がイランへの新たな攻撃を検討しているとの報道を受け、原油価格が6％上昇した",
-   "cats": [
-    "commodities"
-   ],
-   "tickers": [
-    "TVC:USOIL"
-   ],
-   "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
-   "related": [
-    {
-     "source": "Caspian Post",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUzlGRHZSTDZsYjJqUWhucXNDbTd5dnd1bzVVTXR6SEJIcTVxOThXT2t6dy00ZTE2UWU4RXFpZTk2V29fdWNWTF8yME55X0xCLVZLVi0taFlwU0REU0JrTlJqaW1BRlFHcER6OEVCMU1kenhzRlhIOGJaLWZoYXJmYzhkN1BKZkJLMFhlSjAycDQzTjM0?oc=5"
-    },
-    {
-     "source": "Jordan News",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVmV2bE9VMTktVEhiUndpbjZRanBFNnktaDVCeVRsbGNLb3RNejUzTUFDSndaMnNtV2ZtZ1VRbUpIWk1JRWFBOE1tUmtKU3hmSFo4a3loOEs4ekNsTWU2NXdJMWlkZk9YYjhuOVlFdGp2elZtYUxhUkNiV05jQV9ZY01YQkp3ejg5NUtxbVRrdl92c1pTcUctUGhZMXVBZGczWTRabXdfSTliMnVYT00weXhR?oc=5"
-    },
-    {
-     "source": "The Lufkin Daily News",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPd2NLcFlXdHBQY25pX0FnaEREOWFnZFNrVFN0MXRyb1pTUjI4VXF2eEdEeHBFekVoeEs1UDJyMG5sZDNXYnJlR1Zwc2NKZThfakZPV29ybElLVzB4ZUZYYmdTREZHQWZ4ajhOV0pGRlVlakxpbHBsZnFoLTBqUGVTMGp4YWdSMVBRdl9XdU1JS08wZEM1UjJ3MThRVGE0aF9GalFVMmlyeHhfdHptanRsa1g3NHVnbGpmSTlzZDJMWHN5UER2UDBFT2ItZUdLX3dfX2FpY3lISEh0aVhhcTVMSjdidUlPNmVKOVZRMThQUmdDYnAyR19MSA?oc=5"
-    },
-    {
-     "source": "investingLive",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeTNCc1VteWVmWkVhVjA1ZUlyeFk0RmtSQXFwSVNXRnI3N1dKeEFMWlpNTURKaTdZSzVZbDlPek84LXdUQW9Uc05oWWhLZEVhODFhLXZLQ3Z5TU9LQWt0ckxlSHdtMnhEMVlKaUU3MHphc3E3c1dFNVBKbEtTVVN5OXFTSzBOdFZlcXBYU0ZrOXU4YVQwYTZ1SjRDelRrWHV0bzZxRXpR?oc=5"
-    },
-    {
-     "source": "The Lufkin Daily News",
-     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTFdGWF9QeWluR1FCOUVYX0ltdTRmZm5objkybHF6aVJjQUVmMXNNQy1nM1hVdHMtSmlwTkVfdmJPdzRwOVdwLTczUGk4c3pxRGQxTXYwQkJqNEFVUXFFdkZHMU9FbzBUbGJLOTlldG5kcnkwMlp3eDM1X1JvUC1KSUNtSWVMNEhKaWhjMTZBaFlVTTRwN2V2VE1walJHNnBjM083d2dPR0hmb1loSDM3RFNPa3NQcURwNVozMTF2SmcxaG1Fc1dnZjhvUFVwZWl1UnpidXJMazR6aG04U0h0bWx5NlJWVjV5OXdnX0YzN0FremhCZnQtdjhGUV9acWM?oc=5"
-    },
-    {
-     "source": "Latest news from Azerbaijan",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUWNZR19KbzJST0c1N1NXVGJRMEpya1J1eEs0eUJ3TmZLdEVfcEYyRmw2Rnhmb3BSbEp3dkI4WVV4c3BVZXRWSGJOVG11LXgtNmQtd2xMNkRiMUZIQkFzYU9uOHNCV3ZGanBSZUdSempiQlhZTEZwUVNMWjhuaVZNZnl0Q3RXUlhMcjlyLWNjdnRjQQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "4bf63f6a9241",
-   "score": 11.89,
-   "nsrc": 2,
-   "published": "2026-12-31T15:05:22Z",
-   "source": "Reuters",
-   "title_en": "Trump removes South Africa, Rwanda from duty-free trade program",
-   "summary_en": "",
-   "title_ja": "トランプ大統領、南アフリカとルワンダを無関税貿易プログラムから除外",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWtEcWx4Q0k5XzJDNWM1UWdoZW9FTHh2VDNBd2hzblVIb2lXRWpzQ0M5X3RNWi1nS2RqRzcwUGRMSExqVU1oYjhKLWhzQjBMemF0Qmd3d1VEajhUckJBTGNyYkZGMVhiZzJlVG1Bbm9JVWRGVHplanFKaG0zUWNseVdCUTM0dEphUHhpaklLRHZWeXlOdFZOWXFmTmM0aS1vZjNrMV9icHZUYVFyMTNjLTZ1bzN5QQ?oc=5",
-   "related": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdU0tQWdoamg3aDVYcElZNGUzXzVoQjh3S29pei1rTjRJNHpzc2ozdnRTRWR4aXpIdXV0QUtxX3pIY3lmZDA0eUswek11dmFrYVJSVWNwSGthQXF2M0V0VXM1dFowRm1KakxHQXh1RnJSa1dENTFkbUdWN2VMYWRnZkV3QTUxV3lVNlFHYjhCeFI4VU9YT0hGM2JmTUU3RkM4UVZwXzdxaDJYbFk?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "c9ce55c778e0",
-   "score": 11.88,
-   "nsrc": 2,
-   "published": "2026-12-31T15:02:04Z",
-   "source": "Reuters",
-   "title_en": "Wall St headed for weakest year since 2022 as AI jitters, rate hikes dent appetite",
-   "summary_en": "",
-   "title_ja": "AIへの懸念や利上げが投資意欲を冷やす中、ウォール街は2022年以来の最悪の年となる見通し",
-   "cats": [
-    "bonds",
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-   "related": [
-    {
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/stock-market-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-sap-appetite-5108816"
-    }
-   ]
-  },
-  {
-   "id": "4c8da0833f70",
-   "score": 11.62,
-   "nsrc": 4,
-   "published": "2026-12-31T08:58:38Z",
-   "source": "Al Jazeera",
-   "title_en": "Oil prices spike after reports Trump considering new strikes on Iran",
-   "summary_en": "",
-   "title_ja": "トランプ大統領がイランへの新たな空爆を検討しているとの報道を受け、原油価格が急騰した",
-   "cats": [
-    "stocks",
-    "commodities",
-    "sectors"
-   ],
-   "tickers": [
-    "TVC:USOIL"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlVBTDZfUmlRdjZoNk1KajYzYURlTE55NUdpc0pSWUhTb0VBZnRRN0NiU0JJTGhKUnloNlBPeVF6N0p1X2RCb0hxdy1FcDRlWGt5Nkc1QjF0Z0VQc2RhNV9pUEpieXAzWThySkVNOS1pZ0tCdW9mZWhfMm1OemxoWG9IaTdHTkFldGMycmk4V3F5WUhPU0RYYjdyd2oxSWlZYzVHVU9BMWRneWo3NjY1OE93UdIBuAFBVV95cUxPeW1qOHdQVGtrQjZwbGZMd2dEYm1GRGl1V292OTdRbzZsWmI5SnJGUHBTV0FacmtHdGRxeGNudTFydWtkOGpsT1dud2ZwNUFOR20wdnp3U1pIQ09KOTI5VFNNMklKMXRIaDlXd3lFWmNiR0JpbG8tSUxpR0xvNHRFVUNOdGVIRG5EQkdGb0I5Vlc5ektNUzFhVFJuNlp4RFc5OVgwMXZheHkxR3dlMVRQS3pla2RkNXBk?oc=5",
-   "related": [
-    {
-     "source": "WSJ",
-     "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main"
-    },
-    {
-     "source": "WSJ",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5"
-    },
-    {
-     "source": "Crypto Briefing",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeGVWVjVKNi1mV3E1MGo2RTROaXpxOUZIYUtJbDNsSXc3ZHZ6N3RqNndpaFlGZ0VJNGVqdVJaNVRXYjUtVDNZQ3BpU3FuZjFQd2prNTB4ekxkWUFKX2VjbGJyd0xvYlR3NlU5R24yUUg5NXVTTUpVNjhKaHBpbWI3X1BFWmR6M1Fpd3g0a2w3M3E2cHFn?oc=5"
-    },
-    {
-     "source": "WSJ",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5"
-    },
-    {
-     "source": "WSJ",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5"
-    },
-    {
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV203TFRDTS02VUFvcDZ6UG5GZFJwdUFwZUd0Rjg4d3ZBSFZOZnJNVGoxcjZpbWM4XzZxSk03RDNwTjBQcDlDNFVnVWdtdm5GMzlyTGV1MGItTERsSW9MajhZZ1A0NGxCSjM0ZHp4NE51OXFBZmZNeFZrTkZ4aTlWdEdITGRFSmg0bjRxcFdVczJWWF90RnhNUWs1MGdKTThlck9OS2N0cWRPMEHSAbABQVVfeXFMTjdkUy10QnVOcDBQV1Q0MzNfSllnRkxuQmJ1MFg0Ylg5SDBOd1pvaG1LMGRlUkt5RV9wVUlhaXBxSVpEd1dQWkpBRnJFLVdBN3M5d2xCY3B6NC1HZm5iaVEwTGo4enAtZVlObVZhWG9GY1VmMmdOYWxmdkJCSTgtNHdKRVZBTnNBQURzUDI3VWx1RHFNWE5MUjNtWTFFbWw4SGR5QmprR2s5TzRJVVM4Nmw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "86b74692bcd4",
-   "score": 11.07,
-   "nsrc": 2,
-   "published": "2026-12-31T10:10:04Z",
-   "source": "Reuters",
-   "title_en": "Trump bans money transfers from US to Somalia, threatening vital lifeline",
-   "summary_en": "",
-   "title_ja": "トランプ大統領、米国からソマリアへの送金を禁止し、重要な生命線を脅かす",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
-   "related": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZTlsM2xPUDJqVEpsSF96S1F3UnY5c2FENlZPQTlLbDg2VnlxaWVQdW9BWXQ4NjA2NFlwZEdHbS1lelhuYlN3NG9sZU1EQkl2Vmw2dXVrdElaV2xDN19TUVJaaUdpaTRBLVhlakhSSl8wR3ZQdXQtRmFBUW45SURTRTM4WDFQOEcyempmQ2lNWFZLNGNiV1BjUGdjZlZ5RkVkcmNYQVg5STlNdFk?oc=5"
-    }
-   ]
-  },
-  {
    "id": "62c7c4515d0b",
-   "score": 10.97,
+   "score": 10.29,
    "nsrc": 3,
    "published": "2026-12-31T10:17:35Z",
    "source": "Investing.com",
@@ -293,41 +295,110 @@
    ]
   },
   {
-   "id": "3c3a79cfad16",
-   "score": 10.94,
-   "nsrc": 3,
-   "published": "2026-12-31T10:06:36Z",
-   "source": "WSJ",
-   "title_en": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
-   "summary_en": "Stocks set to dip on final session of year",
-   "title_ja": "本日の株式市場：トランプ氏の影響で原油・銅価格が急騰、市場を牽引",
+   "id": "744890069bc6",
+   "score": 10.28,
+   "nsrc": 4,
+   "published": "2026-12-31T14:44:10Z",
+   "source": "Financial Times",
+   "title_en": "Oil rises as Trump considers new strikes on Iran",
+   "summary_en": "US president is weighing military action but has yet to make a final decision",
+   "title_ja": "トランプ大統領がイランへの新たな空爆を検討していることを受け、原油価格が上昇",
    "cats": [
-    "stocks",
     "commodities"
    ],
    "tickers": [
-    "TVC:USOIL",
-    "COMEX:HG1!"
+    "TVC:USOIL"
    ],
-   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026?mod=rss_markets_main",
+   "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
    "related": [
     {
-     "source": "WSJ",
-     "link": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main"
+     "source": "Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52N3I2RzgxcXVQaW9vdkwwQWJUbnJSMmpzNmpGRXBvODlPaWFUanBtOWRCcTVzTXVRcldRN1lMNFItTDl4Y2FUSVQ4Q0tlWEUtYXl2OVlGOU9RVUtiNEV6bzRvbDhWMEYxSEhqaVNPbld2RlZ2YnotTFotWGxVSEk?oc=5"
     },
     {
-     "source": "dukagjini.com",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaDlreGJnY2FYU2xSUl9wTEllMi13a2xadkQ1NmU3VC0tMk5pUzJlcjV4bDJIWDNkZWFReE92dzFnQS1KZW1ISmpseTRPMFlRR3AxWF82RTRfSlZtN2FzQUROUTAxaTl5RGhyNmgzSXFMTy1jVDRlUV80aV9pbUIya3lFMXN6VTJncjRSdGRmdVd5VlZkT05TcnVzekU?oc=5"
+     "source": "Finimize",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcVVxbkpHRVlIdzkyTzNTQ1FhYmhLV3diT1U1VExNLVd6Y3BlSTVrOUN3NmdrQkFnVDVBRndlQ1hzZXhPM2ZBckt2UlRyR1drbjJiRk5nWWZfb054YjNNSkV3bzJFb3dkbGNVY2d1Qlh5Q1RuSXRqOExrV3ZlcXpLT0kzRkdVYThVZnEyTQ?oc=5"
     },
+    {
+     "source": "The Arab Weekly",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcnE3Z3c4aXo3b1A2V05RbVI0YjZqX0VRM2UxUVR4ZFNVdUo4M0k0eERnM0tYTmVJQWNPRmd1TS1PWWcxekFURFNuNXFuZ0pUbnl0UF9EdDZ6Uy1qS2JtQ25ZbHVuWGpBc3YtLVFyYUtYbHZQSTUzc2VSaWpzbEdiSDN6eUZVZGo0Y3RMdVFqMC1XMEF6Z2NrTk5od2ViVlF3TW9z?oc=5"
+    },
+    {
+     "source": "The Arab Weekly",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnVyRmppNTAwZHNoWU9JY19mWGd0VmxVZk54S3JvNXQtWElHekFKQmZENGFod2dtaU14U3d3ZndUa041My1OelRadHVzbnI2d1ZJcjhEOGNaeWNXOW52dG5HVGVXZUxObEtRRWhLREtac01TdW5kd1hqazZFMkZ6Nl9KN0c2R01JUXJnd2ZSZXFpWUN0dUVlWVNjcTdlbk1mdXhsalF3?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "4bf63f6a9241",
+   "score": 10.22,
+   "nsrc": 2,
+   "published": "2026-12-31T15:05:22Z",
+   "source": "Reuters",
+   "title_en": "Trump removes South Africa, Rwanda from duty-free trade program",
+   "summary_en": "",
+   "title_ja": "トランプ大統領、南アフリカとルワンダを無関税貿易プログラムから除外",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWtEcWx4Q0k5XzJDNWM1UWdoZW9FTHh2VDNBd2hzblVIb2lXRWpzQ0M5X3RNWi1nS2RqRzcwUGRMSExqVU1oYjhKLWhzQjBMemF0Qmd3d1VEajhUckJBTGNyYkZGMVhiZzJlVG1Bbm9JVWRGVHplanFKaG0zUWNseVdCUTM0dEphUHhpaklLRHZWeXlOdFZOWXFmTmM0aS1vZjNrMV9icHZUYVFyMTNjLTZ1bzN5QQ?oc=5",
+   "related": [
     {
      "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdU0tQWdoamg3aDVYcElZNGUzXzVoQjh3S29pei1rTjRJNHpzc2ozdnRTRWR4aXpIdXV0QUtxX3pIY3lmZDA0eUswek11dmFrYVJSVWNwSGthQXF2M0V0VXM1dFowRm1KakxHQXh1RnJSa1dENTFkbUdWN2VMYWRnZkV3QTUxV3lVNlFHYjhCeFI4VU9YT0hGM2JmTUU3RkM4UVZwXzdxaDJYbFk?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "c9ce55c778e0",
+   "score": 10.21,
+   "nsrc": 2,
+   "published": "2026-12-31T15:02:04Z",
+   "source": "Reuters",
+   "title_en": "Wall St headed for weakest year since 2022 as AI jitters, rate hikes dent appetite",
+   "summary_en": "",
+   "title_ja": "AIへの懸念や利上げが投資意欲を冷やす中、ウォール街は2022年以来の最悪の年となる見通し",
+   "cats": [
+    "bonds",
+    "stocks"
+   ],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+   "related": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5"
+    },
+    {
+     "source": "Investing.com",
+     "link": "https://www.investing.com/news/stock-market-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-sap-appetite-5108816"
+    }
+   ]
+  },
+  {
+   "id": "0cad403d6b1d",
+   "score": 10.11,
+   "nsrc": 2,
+   "published": "2026-12-31T14:27:00Z",
+   "source": "MarketWatch",
+   "title_en": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+   "summary_en": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
+   "title_ja": "大晦日と元日は株式市場は開いていますか？",
+   "cats": [
+    "stocks",
+    "sectors"
+   ],
+   "tickers": [],
+   "link": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+   "related": [
+    {
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOE9IWndVc2x0b3hXbFduM1pWLThZcXFnWlM1Yk1vTkFPSTdNTVJoT01qMlZ5aUw0OEJKYmFCdUVndVdYLXE1SXBlTklqOFBweWFoTE1yN0pYVUFQV0p4dU0wUVc4OVQ0MXhtbTBSLU1nZ05oSWNhd2pxZ2t5LWZ2MEZ5MWZWc205VzFWYWY2NFNqZUo0RE5WR2FOWWdIZw?oc=5"
     }
    ]
   },
   {
    "id": "e4898fbafdeb",
-   "score": 10.47,
+   "score": 9.8,
    "nsrc": 2,
    "published": "2026-12-31T12:35:00Z",
    "source": "Barron's",
@@ -352,50 +423,82 @@
    ]
   },
   {
-   "id": "ecb085f59249",
-   "score": 10.38,
+   "id": "7343d757f280",
+   "score": 9.75,
    "nsrc": 4,
-   "published": "2026-12-30T10:26:54Z",
-   "source": "Reuters",
-   "title_en": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms",
+   "published": "2026-12-31T11:34:00Z",
+   "source": "WSJ",
+   "title_en": "Oil Prices Rise More Than 6% as Trump Weighs Iran Strikes",
    "summary_en": "",
-   "title_ja": "ドルが上昇、FRB議事録発表を控え22カ月ぶりの高値付近で推移；円は堅調",
+   "title_ja": "トランプ大統領がイランへの攻撃を検討する中、原油価格が6％以上上昇",
    "cats": [
-    "stocks",
-    "bonds",
-    "forex"
+    "commodities"
    ],
    "tickers": [
-    "TVC:DXY",
-    "FX_IDC:USDJPY"
+    "TVC:USOIL"
    ],
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5",
    "related": [
     {
-     "source": "WSJ",
-     "link": "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main"
+     "source": "marketscreener.com",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQVhzY1FfNldxU09UVzhKZkZuVmY3X3VkekZkYnVmYXo1VmxETkNzZEpWemNYeGFldnZEeHY1NUk5bmFETUFaWHpOaFB6WnJ3ZmVpZGhpRkd3SDQ2STlvc1R0MGVCcFJJOENTd3A5UTg1NFVLcFVSWXhQTEZpRFAtOEpZMGM1LXk5WVVwTU9vTklNdVBmNjZsTXh4T3RMa3FycTF3MzNCOGw1VGIzTFJvNFlLMVliYXFPbTNz?oc=5"
     },
     {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5"
+     "source": "Nacionale",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSmo2ZlBENk9QSjdEX2Y2aHUyRkRhcGozN3draUtoNTRKdDVxRUdnWTZIOHVxWVpwdndWRkZkdmFtZl9BT1hEVmJRN2ZYMW1ZQmRHeGRhc3ZhOXZNbEpTN1Q0M2o2NUlLVGVDN0x6VmFlSW90dGItMHZWSmhrUENvQURSMFQ0R24xYmFrWGQ5Y3FmYUtscWU0Si1oWUhqVGt4aXJj?oc=5"
     },
     {
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083"
+     "source": "New York Post",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkg3V2F4WDdJc2RTR254TVpHMk5lY2libFlUbXo4WFBnM1J4aV9Fb0hkRFJkcExyd2NxelFTbG1OVWNmc2lYQmNMbC1vNkNXWXV0WEV5eE5oM1dKdEZ1LUZsNVVOLWNBRF9rc2ZLRl9hcUZwU3RFd3hVOGpCYUdUUEs0ektlNkFuTkFXem5RclZYWFMwT21Vd0d6eVlIdWwwLVB5TTU2QUJzbm9YZUpseGRhcmI?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "615401aefa5e",
+   "score": 9.69,
+   "nsrc": 7,
+   "published": "2026-12-31T17:11:17Z",
+   "source": "Economies.com",
+   "title_en": "Oil prices surge more than 6% amid prospects of renewed US military action against Iran",
+   "summary_en": "",
+   "title_ja": "米国によるイランへの新たな軍事行動の可能性を背景に、原油価格が6％以上急騰した",
+   "cats": [
+    "commodities"
+   ],
+   "tickers": [
+    "TVC:USOIL"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOUxueG9UU18zcmF6dHZYRFpUVFdiLTRHTXAwSUx6QVFNellmazFub1EzbGFDaGZ3X0VrWVY3SlpsWWhhS1lnZkd4UklwR09ZRHpTVlYwQjFFZnI3VmtFdlRVMTFvVGpTUUFxZjZFb01ZSmM0M080S3o1RDFNaURGVFZsQVZpQzhENkI0dTNrVWVsd3M4akxnMmpGRWNoc0FQdktVcHBKNDFhOWJYM0xEMmxkMVNpR1JYa0ZTdlI5WGVleHpMbzN3cEc2d0VrdmlBNzlWclV3?oc=5",
+   "related": [
+    {
+     "source": "The Hill",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWHZMVDQweHdtTXBwVHBoXzNBUjgtb1B6WXJXM2tCUlFQQ2NUZDFsRFl2TWNSQW5QdmFhWGpmblVJc2NvTjZwTXVtYkh0MTlBSnNtM0M4MFU2RTViU1ZUeFp3ME5EOXFLT2pORnlzdnQ4bUpQVGU4U0VuVFZWR0NwckRGRFo5dVhybm00TGcxSkQ0dGFMOU9EWURFVW9MM0pGUGxz0gGoAUFVX3lxTE14alpXOER0R0N2MVk0SklHZ3ZkTHRxNWZCQ1BZSmhTVXJQZGhsa2cxSFcxN01MSkdhMThQd3kyNmZrUmVaOXRSQWUyZy16SnZ0Ti1rejBiMXlkbV9Ibk1jcFIyNjR4NFU2R2c1b1k4MkNkQVBrLTBPRl8wR3pUU1FmMjl5Xy1CcDA2YU1ialFZQUMtcnRQdlluXzVOci1rdnZDRW1pMUdCQg?oc=5"
     },
     {
-     "source": "Devdiscourse",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYjA0d01zVm5CT2FhZXN1ME0zWnZoYUFZcjVkQW5uUkFXX0xxVGMwTWxFT2EwRXVaNkJDM29jNkV5ZGtOd1Y0RDc0djN0XzhzMk5qRGNKSGozS21iNTdGLWNhbUJwUDN1UHBRcFJ2X0l1VXhCY0Fhdzdrb1pIaksyQ3YySEtQQ1ZORTh1RFZaY281c05MSGR3REQ5UE5uY2tUX01Kckpkc1NXc242VmNycktGQW90OUsyNi1fOTI1bllESVhJWmFkd0dVa1l0d9IB0wFBVV95cUxNbEpya2ltNTNlaFJ2ZmF1MF9oVFdPRGc2R1ZGY2NYVWJBTWxvS3hUeVZCZldycUdBT3JYU0ExZ1h1Z0hobFBXckExRjFXR2ZTYjZrMVZ4b3dGYzVRWXR6NWlFYktjOEoyVzFIMVRwaTJpTkxKZTVOMGRfWEwwcnl5OS1jZEtRTnBvTHVXQUtKaXUxUm1qaXpIa0dlcFNiNEdhRjhtTmdadFl4N0w4QkpIYkZQLXNlSEUxX3c3c2h1cndxamN5ZXhqZHVoWGxod1lxWlAw?oc=5"
+     "source": "International Business Times",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HZ1FJdWhZclQ5cktRdlFSVWsyQWV6ZHI4a2w2TU95M2pOS1dqQ1Fvdmd3M2JIMFFydnVYY0pLcTJZX0R6YnE3SGR6c3QwelZBQ0xkcktwWHRVNDg4NWJRU2RGMUVBQ2dwV1RYczU1WVRsVUwyTmxfUTktbi1GbkE?oc=5"
     },
     {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5"
+     "source": "investingLive",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeTNCc1VteWVmWkVhVjA1ZUlyeFk0RmtSQXFwSVNXRnI3N1dKeEFMWlpNTURKaTdZSzVZbDlPek84LXdUQW9Uc05oWWhLZEVhODFhLXZLQ3Z5TU9LQWt0ckxlSHdtMnhEMVlKaUU3MHphc3E3c1dFNVBKbEtTVVN5OXFTSzBOdFZlcXBYU0ZrOXU4YVQwYTZ1SjRDelRrWHV0bzZxRXpR?oc=5"
+    },
+    {
+     "source": "Latest news from Azerbaijan",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUWNZR19KbzJST0c1N1NXVGJRMEpya1J1eEs0eUJ3TmZLdEVfcEYyRmw2Rnhmb3BSbEp3dkI4WVV4c3BVZXRWSGJOVG11LXgtNmQtd2xMNkRiMUZIQkFzYU9uOHNCV3ZGanBSZUdSempiQlhZTEZwUVNMWjhuaVZNZnl0Q3RXUlhMcjlyLWNjdnRjQQ?oc=5"
+    },
+    {
+     "source": "AASTOCKS.com",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZVZxS3hUaFdHX0dhQUFMQ004cF9TWUFTa1QxLUJQT3R4Um51Nk5fek9SejdjSjhFbWpIM3MtalJHVnUxek9hVWpxSzlYS3VrUGpHRFY1eF80ekp3QndkM0N0OFY3TFlROFNrbkFScUlnUjVFdzYyN1hwNHExTlgzY3JfYw?oc=5"
+    },
+    {
+     "source": "NewsBreak: Local News & Alerts",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSno4cFJjSWp5RXJBSFMtOW5oVEhBek45NHhrM2FFR0w4bW5NazJpZnRudHdsSjU4UnJpczdoWFYtc01ReHFISmxaQ2xfWnQzQUtaY2pGSkdOeGc4V0dCLW9PY0VQV3RQT2M0eEJsTjZtRTkxdU1Dak80bC1JSWVGN1F1ZkQ5Ym53OFh5amxJWF9YVEpUR3JVZG5jUDRkb0pyNG5HUm9HZ3RrQWNON0xaTEZnaGZURlBEdmZ3cW81R1lDTkxQUWpQVUhQT1Y4ZXZPSVE?oc=5"
     }
    ]
   },
   {
    "id": "690e11f408c7",
-   "score": 10.31,
+   "score": 9.64,
    "nsrc": 2,
    "published": "2026-12-31T11:36:20Z",
    "source": "Investing.com",
@@ -417,190 +520,6 @@
     {
      "source": "Investing.com",
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd2ZFV29WMzRpcVFGM05FYXd4VkJFamVtWXFDaHlsOTVqUkhWMmhOMnpuQ2c0RTZMTXloS0ZWRVVrZ0dfeFJMeDhHYjZRZ3lMQjZjSjRqbkpUQWl6bUk0T2JfVmlEQzZtcTZEVzdsLWJIME1iSm90NUFPV3NqdVU1cmktRTNaTjFQdDdZMmdjVXVwYWRkOGhMRkVYSU9RcmNJOFRyUENqSDhCaXZvekJTNGhRWEFmaG1pbkQwMG54aw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "ce85678551f3",
-   "score": 10.28,
-   "nsrc": 2,
-   "published": "2026-12-31T11:26:00Z",
-   "source": "WSJ",
-   "title_en": "Bitcoin Stages Year-End Rally on Quantum Consensus Hopes",
-   "summary_en": "The bellwether cryptocurrency was more than 5% higher after signs of increased consensus among developers on…",
-   "title_ja": "量子コンセンサスへの期待から、ビットコインが年末の反発を見せる",
-   "cats": [
-    "crypto",
-    "stocks"
-   ],
-   "tickers": [
-    "BITSTAMP:BTCUSD"
-   ],
-   "link": "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993?mod=rss_markets_main",
-   "related": [
-    {
-     "source": "MarketWatch",
-     "link": "https://www.marketwatch.com/story/quantum-of-solace-bitcoins-year-end-rally-bursts-through-50-000-on-cryptography-hopes-3ee7dc6a?mod=mw_rss_topstories"
-    }
-   ]
-  },
-  {
-   "id": "91255f0eb108",
-   "score": 9.94,
-   "nsrc": 2,
-   "published": "2026-12-31T09:21:33Z",
-   "source": "Reuters",
-   "title_en": "'Dune: Part Three' opens in China with contentious robe inspired by Dalai Lama intact",
-   "summary_en": "",
-   "title_ja": "『デューン：パート3』が中国で公開、ダライ・ラマをモチーフにした物議を醸したローブをそのままに",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ2pZTWlKUWFzeWQwVkp0aGlCUFV5OXRicDVTd3ZIQmdBR0RtbXBDWkpORFRISDJZSXYwQl9BbHBsWmpWQ2dnNEp1MHVYOEx1SEl3RHJKS3dUdnU2ZmJiUGdJaW1TSFpYOGNwdm53V3BTQnZOWXR5N3czNUFpMTF4QzNMRzFaeUdLc3dRcjBLWE1iaWJqaTROMV9fRGhnNHV4enNYZkV2X3VjcFVFYjlkNVhQcHd0VDNlOHVBMXRvNkZNNEk?oc=5",
-   "related": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLXFxeldqbkU3Q0g1MVBBS2dIUElDMldDd3d4RjllTmtSZ0NpMm1NUHpIeTZDMndnWC1vTEhfUkoyOEZWMGlYVUFoYTJuemh3b3otYTVMejFyYmtIVVBBTXhKRTE3U1Rkb0tUc0xvak9iREVEdlF2aVh4QzAwRUl6bGcxbU8zMkdxdVJfUGpvVjVPWG5MMWZuTkg4WXBLckJSMnBsS3Nad2pUeVdtMmRDWnJFdw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "09f175944c6c",
-   "score": 9.78,
-   "nsrc": 2,
-   "published": "2026-12-31T08:23:48Z",
-   "source": "Seeking Alpha",
-   "title_en": "Google, Meta and TikTok lose bid to block California's youth social media law (GOOG)",
-   "summary_en": "",
-   "title_ja": "Google、Meta、TikTok、カリフォルニア州の青少年向けソーシャルメディア規制法案の差し止め請求を退けられる（GOOG）",
-   "cats": [
-    "sectors",
-    "stocks"
-   ],
-   "tickers": [
-    "NASDAQ:GOOGL"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxON3paWndzREZBXzhjV3JVaVlYczdDdVJ5dGV5VlR3VXJobHVVMl9seml0cm13b0JvU0dnX2tNTk9fSG9BTXgtUmtiTnBCNW9RMGRLR0wzYjNlQjlVUS1Vek9VQ0p3c3MxUnNXRDNicFNwTi1JbHZoa0stV1RMUURaZDhqLTFxWDk2cjV6cnB4aUtRSDB0TTdvd0xORDQ3d3FaUHNwVEJQbHZfUjNYM2ZDVVVsVExvWFNOd2R5TXZTQncxN3Z2Si0tYzIwdEVGb2otX1ZQZXZiaThlUGxDcEFVMTQ5ZjZEMjFLZ1RpUUJMMWpGVm0zd2ZDYmFNeTQ5Qy1pdVpfU0tEUWdyQQ?oc=5",
-   "related": [
-    {
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249"
-    },
-    {
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/stock-market-news/us-judge-rejects-google-meta-tiktok-challenge-to-california-youth-law-5108419"
-    }
-   ]
-  },
-  {
-   "id": "ed7ed3ef8a82",
-   "score": 9.67,
-   "nsrc": 5,
-   "published": "2026-12-30T15:59:00Z",
-   "source": "Yahoo Finance",
-   "title_en": "South Korea Blocks Naver’s $11.3B Acquisition of Upbit Operator Dunamu",
-   "summary_en": "",
-   "title_ja": "韓国、NAVERによるUpbit運営会社Dunamuの113億ドルでの買収を阻止",
-   "cats": [
-    "private",
-    "crypto"
-   ],
-   "tickers": [
-    "KRX:035420"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVkwajVBS0RvYWFpTmdZZUNOYmlYMHdjemNOTlRDWG1UVTQwNlNSZ2JjZDlaTEVwQ1VMYmdUZGlEU1E2cE9vcTlsemZYN1lDN0JIQXNWU0NHMFNmWkFtR3FOeEoybS1LVWdXX3cxNWtUbTUzRUxKcmVzanp3OTBER2pOVVdqZVVfX1FDS0ZyWHJiRmU1bGh3?oc=5",
-   "related": [
-    {
-     "source": "upi",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTmFqdTVjaUZNcWFwbU90SHlOZ21MbnQyeFlvelgwZnZEblJkUlF5aTZwZkM4S3c3dWhFNnh2NjhYM2N4VXY1eVdTcDlaaGJSbjNJb0VUc2ZTaGh0SEI4OXlrbVk4YmRYQnZGSE5ZRUtuVjZvRnBFZmk0cDJXeUwxYmR5RE9iZC1IWjBjcmVXT2h4WFBqTjdaOVkwWk15b1pDc19hTlRB0gGrAUFVX3lxTFBBMTN2Sy12bk1rVjItamlsV2o0b0dZYmk4WTN6NXN6c1ZVS2NWcmNuS3d0Z2IzLXN4ZXZIY3puWXI3NHRwZDN0S25FVWRvR0RHZkZYblRuRzNzY2hvWXZQeTFGSjdEQVJjWXMtMGJuUUpQSThDdmZnR2gxTGdUUjM3d2VPUWw3b0trdGxka1VEM2VnSVFIcHRQak9OZWo0cHNIbWh5TDhDZWp0UQ?oc=5"
-    },
-    {
-     "source": "조선일보",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNFVPeDZMTXlta0p3YktMMmxHeUVYcHZuamZBQUthS1d3RTQzXzU3U2N0R051VzJ1Y2V2R3V6OU1RNTVqZ0hNdVdmNy1QRHJYY2NBQXFMZUpKbkx1bVVCUEp2QndaQ2JZY3JnWkpQRG80V05lWG5IakE0RnB4cVNEV3FTckwyblVu?oc=5"
-    },
-    {
-     "source": "Cointelegraph",
-     "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "source": "ForkLog",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdVFJMDRHMjFNZjJTME0zX1VYckF5TTFkaFpQQ1gxQW9LUkZwbUFmUy1melNSdV9qTHJtWmtlV2dGRDB3UnpvTUZlbi1nWnBwUk85NlZIaUVFM2ttT3ctTGJiSUxpZ3gxTFJ4NkI3bmVhSERQaF9aRHZpWUh2V3ZGR0RLcE5WS3ZYWE9yUGx0bzBPNlhrSUo4S1lPYzhvUQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "c43f7c86644c",
-   "score": 9.65,
-   "nsrc": 3,
-   "published": "2026-12-31T02:22:00Z",
-   "source": "Bloomberg",
-   "title_en": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
-   "summary_en": "",
-   "title_ja": "戦争と利上げの影響で、金価格は2013年以来の最悪の年となる見通し",
-   "cats": [
-    "commodities",
-    "bonds"
-   ],
-   "tickers": [
-    "TVC:GOLD"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSEJKZ2NwQ2Noem9aemlFOVN3M2ZlbkVXLVBYcU9Va3B2MDJnZXdHT0NmNHo4c2NnMkNTT2hiZkpGc0JPUTV6WlFlenlZNXF0UFVad2p1Wk9YLS1TUXNna2JsR1JfSUY1TjJSRGsxc2dhVUxwdXh6aE52SEw1WFQ4d2t4WTJ4TjRqVnRQa3VWaWR5elJielVvYUMtQ1RDdTNpYmFVeVUxWS1ZYUZDQ21SVXF3?oc=5",
-   "related": [
-    {
-     "source": "bfsi.economictimes.indiatimes.com",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYmtIeU9jeU4zcEhVUFhOTEZCWi1iZ0NnZVlvbDZUaFVqaXVMWkhpRC1zU0o5dEZqWXJmQ3czYklndDl6clN0RmlwZXFEM0REU2MwVWx2TWlZWFVRQk5QOUhpV1NWUUN2MjduYmhWckx3cl94YjRmTGNIcFZPYzFxRkprNHVsX0lhcnZSWGkxcmFMZ2NqY2k1alB0eHoxVTRNS0k5aHR1OTV4cEx1S0pKaEVxaW8wVDdqUHdfTU53?oc=5"
-    },
-    {
-     "source": "CNBC",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORTN5MUtrLTJqQnpfQjVSVXBwMVhSM29yLVFlc3VMR2dLZUhGMGJVUGhWRG9wSmxIcVNzQjJ1Yjk0OHBhUlJLSGVqLUJodFZqRUdaakNvek5mQUp4S3Z6ZlZ0eVlqRFc2cFc4ZGx1a0ZpSFFIUDdnb2g1bEJrazduYXlzX1BmMFB2TXNwX3NFNVMtRTAzTDJkQXExS2tsZ1RXMmw40gGoAUFVX3lxTE02dHFvZ0Z5dVpHTTFtdGl3T3BObEwzOUVIeVlOeUhNUzRmUTRNOVhNWE9YWnU1NmZvVHBqVHowMnV2aTlnUmQydGtnYXlHN2FkYlRRTDVSU3VWbFZQeW0xX0E4MUlHYWdsYkhYbzNyeFNJdWl1OG5HSmxCWlFrQm5YMVRON19ITXVJR3FpeXpLaHBmS3JLeU8xN2VzZ29VSUFPN2tiXzdFVw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "5aae678a6e5a",
-   "score": 9.6,
-   "nsrc": 3,
-   "published": "2026-12-31T02:06:21Z",
-   "source": "Investing.com",
-   "title_en": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
-   "summary_en": "",
-   "title_ja": "フーシ派によるリヤドへの新たな攻撃を受け、原油価格が2％以上上昇",
-   "cats": [
-    "commodities",
-    "stocks"
-   ],
-   "tickers": [
-    "TVC:USOIL"
-   ],
-   "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
-   "related": [
-    {
-     "source": "WSJ",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOGV0anEtWWtjM0llQjBVQmYzNHR2SXI5eURocU9OYThrbk01c01BVFRzaV9nN2d2ckZtd2p2QzNVNnJxNGVVR3ppUHpTeUFaRGpYcW5Cd09NRlh2X2dJc3g2WXYxaE5EZzd3RzZraEFxWklzNDdaTFJwak9zT2ctOUVWRDc3UlYycnEzYXQ1a2hvb2p5RlMzcmlKMWZuYmViT3Raenh2dnpnQTJuTzlVTDVoMV8?oc=5"
-    },
-    {
-     "source": "Nasdaq",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOajZtT09OVy1QQlZHcVFJZTBwZUlWQTlfbW1OZ0FKTEJWSEp6WTNPWHg1ZEs3T18zMzJ1TXBoTlQ4aEhlMFczc2J3amkzV1R6U2l4emt4S3dlbE9DWlV1R1B1YVAyOGg3Y21iY0FEVW1FRXFSU1AxdkpVc2stOHF6c041bDJidw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "bed797702d1c",
-   "score": 9.53,
-   "nsrc": 2,
-   "published": "2026-12-31T06:54:21Z",
-   "source": "Investing.com",
-   "title_en": "Trump signs legislation to ban Chinese cars through at least 2042",
-   "summary_en": "",
-   "title_ja": "トランプ大統領、少なくとも2042年まで中国製自動車の輸入を禁止する法案に署名した",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://www.investing.com/news/stock-market-news/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042-5108445",
-   "related": [
-    {
-     "source": "BBC",
-     "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
@@ -640,55 +559,760 @@
    ]
   },
   {
-   "id": "ba79ae45184b",
+   "id": "ecb085f59249",
    "score": 9.5,
    "nsrc": 3,
-   "published": "2026-12-30T07:06:23Z",
-   "source": "Investing.com",
-   "title_en": "South Korea blocks Naver’s $11 billion takeover of crypto exchange operator",
+   "published": "2026-12-30T10:26:54Z",
+   "source": "Reuters",
+   "title_en": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms",
    "summary_en": "",
-   "title_ja": "韓国、NAVERによる仮想通貨取引所運営会社への110億ドルの買収を阻止",
+   "title_ja": "ドルが上昇、FRB議事録発表を控え22カ月ぶりの高値付近で推移；円は堅調",
    "cats": [
-    "crypto",
     "stocks",
-    "private"
+    "bonds",
+    "forex"
    ],
    "tickers": [
-    "KRX:035420"
+    "TVC:DXY",
+    "FX_IDC:USDJPY"
    ],
-   "link": "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
    "related": [
     {
-     "source": "Seeking Alpha",
-     "link": "https://seekingalpha.com/news/4687388-south-korea-blocks-navers-1134b-takeover-of-crypto-exchange-upbits-parent-dunamu?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+     "source": "WSJ",
+     "link": "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main"
+    },
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5"
     },
     {
      "source": "Investing.com",
-     "link": "https://www.investing.com/news/stock-market-news/s-korea-blocks-navers-11-bln-takeover-of-top-crypto-exchange-operator-5107087"
-    },
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXQ5LWczVnpDQzMxMVFySXV6WUV1ZkRqeGo3cUtBRF9SN1kwWElqem5zb1pVMkV6X3hlOFRLTGNPRm5OaGJpby1zMUJsSTlFNDJTOVNoYk1fWVFTdnpicERPMlVKZU5yVUEzOVJYUzBobDd0b0lCakNNWW81bkxzYzZnbkh5S2FnaEV0R0YwbnZxcl9ZY3k2dU5VNUNIdmM1eFZvYS0zLVhTSHlQblE?oc=5"
+     "link": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083"
     }
    ]
   },
   {
-   "id": "b7443911552d",
-   "score": 9.48,
+   "id": "3e0f94a3dfe5",
+   "score": 9.45,
    "nsrc": 1,
-   "published": "2026-12-31T15:37:00Z",
-   "source": "MarketWatch",
-   "title_en": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news.",
-   "summary_en": "The last time jobless claims were this low was in 1969, when the U.S. population was much smaller.",
-   "title_ja": "ある指標によると、2026年の米国の解雇者数は57年ぶりの低水準となった。良いニュースもあれば、悪いニュースもある。",
-   "cats": [],
+   "published": "2026-12-31T19:29:07Z",
+   "source": "CNBC",
+   "title_en": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+   "summary_en": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for…",
+   "title_ja": "今年のトップ3銘柄とボトム3銘柄――そして、低迷している銘柄が巻き返すために必要なこと",
+   "cats": [
+    "stocks"
+   ],
    "tickers": [],
-   "link": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories",
+   "link": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
    "related": []
   },
   {
+   "id": "018a4eaae2b1",
+   "score": 9.43,
+   "nsrc": 1,
+   "published": "2026-12-31T19:21:00Z",
+   "source": "MarketWatch",
+   "title_en": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+   "summary_en": "2026 was supposed to be a reset for the housing market. It wasn’t.",
+   "title_ja": "住宅ローン金利が7％の上限を上回ったまま推移しており、住宅購入者にとっては厳しい1年となっている。2027年も状況はそれほど改善しないかもしれない。",
+   "cats": [],
+   "tickers": [],
+   "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+   "related": []
+  },
+  {
+   "id": "5c95e82a1c52",
+   "score": 9.42,
+   "nsrc": 1,
+   "published": "2026-12-31T19:20:00Z",
+   "source": "WSJ",
+   "title_en": "Gold and Silver Suffer Worst Years on Record",
+   "summary_en": "Gold and silver rose on the day, but suffered some of their worst years on record.",
+   "title_ja": "金と銀、過去最悪の年を記録",
+   "cats": [
+    "stocks",
+    "commodities"
+   ],
+   "tickers": [
+    "TVC:GOLD",
+    "TVC:SILVER"
+   ],
+   "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
+   "related": []
+  },
+  {
+   "id": "553eacce1665",
+   "score": 9.42,
+   "nsrc": 1,
+   "published": "2026-12-31T19:19:55Z",
+   "source": "Reuters",
+   "title_en": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+   "summary_en": "",
+   "title_ja": "情報筋によると、米国の情報機関は、トランプ氏が言及したミサイルをキューバが開発しているという証拠を把握していないという",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+   "related": []
+  },
+  {
+   "id": "86b74692bcd4",
+   "score": 9.4,
+   "nsrc": 2,
+   "published": "2026-12-31T10:10:04Z",
+   "source": "Reuters",
+   "title_en": "Trump bans money transfers from US to Somalia, threatening vital lifeline",
+   "summary_en": "",
+   "title_ja": "トランプ大統領、米国からソマリアへの送金を禁止し、重要な生命線を脅かす",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
+   "related": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZTlsM2xPUDJqVEpsSF96S1F3UnY5c2FENlZPQTlLbDg2VnlxaWVQdW9BWXQ4NjA2NFlwZEdHbS1lelhuYlN3NG9sZU1EQkl2Vmw2dXVrdElaV2xDN19TUVJaaUdpaTRBLVhlakhSSl8wR3ZQdXQtRmFBUW45SURTRTM4WDFQOEcyempmQ2lNWFZLNGNiV1BjUGdjZlZ5RkVkcmNYQVg5STlNdFk?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "3c3a79cfad16",
+   "score": 9.39,
+   "nsrc": 2,
+   "published": "2026-12-31T10:06:36Z",
+   "source": "WSJ",
+   "title_en": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
+   "summary_en": "Stocks set to dip on final session of year",
+   "title_ja": "本日の株式市場：トランプ氏の影響で原油・銅価格が急騰、市場を牽引",
+   "cats": [
+    "commodities",
+    "stocks"
+   ],
+   "tickers": [
+    "TVC:USOIL",
+    "COMEX:HG1!"
+   ],
+   "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026?mod=rss_markets_main",
+   "related": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5"
+    },
+    {
+     "source": "WSJ",
+     "link": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main"
+    },
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5"
+    },
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "a2919c544490",
+   "score": 9.38,
+   "nsrc": 1,
+   "published": "2026-12-31T19:03:45Z",
+   "source": "Reuters",
+   "title_en": "Precious metals market report will not be published on Friday, Jan 1",
+   "summary_en": "",
+   "title_ja": "1月1日（金）は貴金属市場レポートの発行はありません。",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+   "related": []
+  },
+  {
+   "id": "bb2f678a81bd",
+   "score": 9.37,
+   "nsrc": 1,
+   "published": "2026-12-31T19:01:55Z",
+   "source": "Reuters",
+   "title_en": "Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTNuQmZDUzRacjNlZEdZUkF5TEFGX3pkZVZVV2x0SjNXVktmTUYtWDZqaFFlX1NUZjRfQ3NHcFprcXl2WEFIQzNGRTZXMVhibk9IZXFmZG82Wnlmc2dGYVU3UkNNdTBwTkpnWld5SFFTZVBGMmlELTd0bkxacy1lbDZQVDNieTB5bEVOVjY4a0ZyckhMeUMzYzByb0xQZEh6OW1kSER5UDBVR19KUV8waUpfTjNub2M?oc=5",
+   "related": []
+  },
+  {
+   "id": "e377785556ed",
+   "score": 9.32,
+   "nsrc": 1,
+   "published": "2026-12-31T18:43:00Z",
+   "source": "MarketWatch",
+   "title_en": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+   "summary_en": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going…",
+   "title_ja": "債券市場は、2027年を控え、株式市場と経済に対して5％の警告を発している",
+   "cats": [
+    "bonds",
+    "stocks"
+   ],
+   "tickers": [],
+   "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+   "related": []
+  },
+  {
+   "id": "080e4e9878b6",
+   "score": 9.32,
+   "nsrc": 1,
+   "published": "2026-12-31T18:42:28Z",
+   "source": "Bloomberg",
+   "title_en": "Why Is Trump Threatening Iran’s Pickaxe Mountain Site?",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVEU2Z19DeFY4eFcyd1Z6ck95UWU5OWZDTzhOVWRmVkJKQzlpLWIzVXFGTHpPWENQbVBMTDRiZm04ZFNfazNNOWVJT0tuNDRFRnJLd0d6TUVxXy1tZjJvTk91SHBvMW9feVFHdjVnZmJWNklCX09VQ0NfUXk5UzNZRmZENWwwLXN1T0lndXdXeFRLcWh2UTEtN2lrZUdOWmJnT2FUZ2tNamZXQWRKSzVmZkdYbFFVX2VHVlE?oc=5",
+   "related": []
+  },
+  {
+   "id": "ee769762e71f",
+   "score": 9.29,
+   "nsrc": 1,
+   "published": "2026-12-31T18:32:35Z",
+   "source": "Reuters",
+   "title_en": "Hackers breached Datadog system and accessed sensitive data, The Information reports",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [
+    "NASDAQ:DDOG"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGl4SGxwNllSZWk1TENmSU1EVGNGbkR5WF9tQVlRalJzdi1ZUUI4SDctV1hKcS1KdnhwaEtuZVJNaGI5SndUYmZkTGdDZlZiRDhoT2dkSml6YVNEMDFJMGM5VmZ2X1gzR2h6eGtyZy0wVHFMYXBoU0VacGZVRElZOWVOSnNuSXBfRV93eHlXdFY5aUxoaDJ3S29CRUJ6SG04UzVlSzJmZ1Vpc2QwcFl3VzY1WTNyZGU4NFNKbA?oc=5",
+   "related": []
+  },
+  {
+   "id": "91255f0eb108",
+   "score": 9.26,
+   "nsrc": 2,
+   "published": "2026-12-31T09:21:33Z",
+   "source": "Reuters",
+   "title_en": "'Dune: Part Three' opens in China with contentious robe inspired by Dalai Lama intact",
+   "summary_en": "",
+   "title_ja": "『デューン：パート3』が中国で公開、ダライ・ラマをモチーフにした物議を醸したローブをそのままに",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ2pZTWlKUWFzeWQwVkp0aGlCUFV5OXRicDVTd3ZIQmdBR0RtbXBDWkpORFRISDJZSXYwQl9BbHBsWmpWQ2dnNEp1MHVYOEx1SEl3RHJKS3dUdnU2ZmJiUGdJaW1TSFpYOGNwdm53V3BTQnZOWXR5N3czNUFpMTF4QzNMRzFaeUdLc3dRcjBLWE1iaWJqaTROMV9fRGhnNHV4enNYZkV2X3VjcFVFYjlkNVhQcHd0VDNlOHVBMXRvNkZNNEk?oc=5",
+   "related": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLXFxeldqbkU3Q0g1MVBBS2dIUElDMldDd3d4RjllTmtSZ0NpMm1NUHpIeTZDMndnWC1vTEhfUkoyOEZWMGlYVUFoYTJuemh3b3otYTVMejFyYmtIVVBBTXhKRTE3U1Rkb0tUc0xvak9iREVEdlF2aVh4QzAwRUl6bGcxbU8zMkdxdVJfUGpvVjVPWG5MMWZuTkg4WXBLckJSMnBsS3Nad2pUeVdtMmRDWnJFdw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "9987c40cbfdd",
+   "score": 9.25,
+   "nsrc": 1,
+   "published": "2026-12-31T18:16:00Z",
+   "source": "MarketWatch",
+   "title_en": "How the stock market has been transformed heading into 2027",
+   "summary_en": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice…",
+   "title_ja": "2027年に向けて、株式市場はどのように変化してきたか",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [],
+   "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
+   "related": []
+  },
+  {
+   "id": "bb360b466fd6",
+   "score": 9.22,
+   "nsrc": 3,
+   "published": "2026-12-31T19:36:25Z",
+   "source": "Investing.com",
+   "title_en": "Wall Street slides on final day of 2026 as oil prices, yields surge",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "stocks",
+    "bonds",
+    "commodities"
+   ],
+   "tickers": [
+    "TVC:USOIL"
+   ],
+   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
+   "related": [
+    {
+     "source": "PrimeXBT",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZTczWWIwNUU0QUFSeDBUWWx4WnZtR2R3dTdxcXdiZ2syWFJzZVM5dzN5UTAwZ0pEQVhJN3VNc1V5enJIc2dGeVY2SEQtUFVscUZQeE5nVUIySEluMWh2bVdoRGNKVkFvT0dtSXhSQk82c2pNTFp5bDNGR3Z2VTJUU0JoY3VMTVcxNlU2Nm44WE1PcUpDNHZZSkliWGRZYm9M?oc=5"
+    },
+    {
+     "source": "TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaVJobnY1NlFJTl95OTlhQ3M4QVNnOEZiMVE4X0kySVVxMFMzVUJjV1I0ZXBCMC05dHRoeUpyeVU3RTY1SUJ1Z20zU2hkbHBhME8wM2NkNEZBXy02eWhLUGZZenNMV0xuaGFsb1J2MUlRbkd4M3F2ak9zOGFsS3FCOFUtb1QwVVdmU29yWUxGQkJGRVY3ZXdqUWpoWW5oQ3N0?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "6be4dd406477",
+   "score": 9.22,
+   "nsrc": 1,
+   "published": "2026-12-31T18:06:25Z",
+   "source": "Reuters",
+   "title_en": "Fed injects $20.5B in repo facility ahead of year-end",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVjBjLVhrX25acHhxdU0wRlNNNzIzNXh0elhtemFzZjVLQUIwaUw2NDVBZGo2YmVpQ1NINW13OWE0SnVfc1BKNzJWUWJkSmlSc1o2cnc2UVp5bk82Yk1nOTlMRlNIY3R3Y1NMNG1MQ0QyT01lN2RVTnNCZEFMYlVFdGpzVXAya1BFbWdtTTI4dTY5REVRRExJcnRQTWR2WnpZYTRN?oc=5",
+   "related": []
+  },
+  {
+   "id": "2c676a80eafc",
+   "score": 9.2,
+   "nsrc": 1,
+   "published": "2026-12-31T18:01:00Z",
+   "source": "MarketWatch",
+   "title_en": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+   "summary_en": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting…",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+   "related": []
+  },
+  {
+   "id": "2b6a8302dce9",
+   "score": 9.2,
+   "nsrc": 1,
+   "published": "2026-12-31T18:00:00Z",
+   "source": "MarketWatch",
+   "title_en": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "summary_en": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to…",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [
+    "NYSE:WMT"
+   ],
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "related": []
+  },
+  {
+   "id": "8076afb2d56e",
+   "score": 9.19,
+   "nsrc": 1,
+   "published": "2026-12-31T17:57:00Z",
+   "source": "MarketWatch",
+   "title_en": "Want to work less but not ready to retire? Here’s how to make the shift.",
+   "summary_en": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
+   "related": []
+  },
+  {
+   "id": "087e41516dd2",
+   "score": 9.19,
+   "nsrc": 1,
+   "published": "2026-12-31T17:56:53Z",
+   "source": "Reuters",
+   "title_en": "US women's cricket team miss out on home Olympics in LA",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOenN3dGF6UnNjellUWFZrLVpvTlFmU01veUdrTG5BZ1B1M1dWOFNvUHh2cF9seENXOUNWS3pQMzNFSGZlQXhoWm9jOU1WT1lOWEFlWjN1bVRGTjV0QWdWYXdjS0ZHNHVBemNHaTg3bmZKQ1l1cXRlc0ZJYWZlT1ZpbHBubGxiRlFTdmcwYzhZTlRldklOc1E?oc=5",
+   "related": []
+  },
+  {
+   "id": "c20df5ec706b",
+   "score": 9.18,
+   "nsrc": 1,
+   "published": "2026-12-31T17:51:33Z",
+   "source": "Reuters",
+   "title_en": "France suspends ID agency's online services until Monday after data breach",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS3J0MXJjSWF2OTZYaU5rdDlscU1iLU9lajh6dUZmbzlPbnd1cVFiNTVaR0NYYTZaOVp4aVRwOUliUTBvUDc2aG5NdGZubWdRREYzUGRsa1B3LWQxd0NZZ1pBVVB2VldGTElOUU1qS0VwYmdVR0RNM1RkYTRjVDc5RXpTWGptc2tuTFpYQnh3bDNZNDNDZGt4blR0NG9DamJQZUk1dGtQbEJ5UQ?oc=5",
+   "related": []
+  },
+  {
+   "id": "6b2441ab0bf4",
+   "score": 9.16,
+   "nsrc": 1,
+   "published": "2026-12-31T17:44:15Z",
+   "source": "Reuters",
+   "title_en": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM01jdXR0aXUxbGd2bVc2Z21sbG14RmZHM2dtNW9udFQxT1gyLUNYSm9PUUlob0NNS2ZkWTFhTGtFeGhxdXZDT0w3TVhHMzlPSkVqaHpfOTdZSkFCcWFCOVVxY3NQSVVSZ3V5eHdWd0FkR1VkRnlSWFY5blJfUl85UjJFeWRRQUpOZThvRk9GUlhXZG1sZm5uM2tPZzdBQTVIRm5iSzFrcVFSNHdBZzN4b3hMMmU2MURpZXlsTzBSemZsbnM?oc=5",
+   "related": []
+  },
+  {
+   "id": "f4c3c4551ccc",
+   "score": 9.15,
+   "nsrc": 1,
+   "published": "2026-12-31T17:43:03Z",
+   "source": "Reuters",
+   "title_en": "India's Yes Bank shares drop after $7.5 billion SMBC deal sparks dilution concerns",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [
+    "BSE:YESBANK"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQV9OTmQ5UFdPRm90TDIycHlWalNISnBUVC1ORFRBNWdwNDRWZl9DbDU5aHE0R2t6MGtZRjhiWG1LczNQRkt4QmRDVktLS0pBMldCbVdIZC15bkFLbDc1RktWcGhEMnVuNkRwUjBxVVZORUFKU0R5blZrb2otVlAtbTdpR0FXQy0zYXllWEg4VUhwUDVLZ3hUNE4xajhOREpuTGt1b3ZkaW1GdFpoSV9fd0M0eFZiOEFRNFZJRk8yeGJZQTlMMnc?oc=5",
+   "related": []
+  },
+  {
+   "id": "b8eec6fedff0",
+   "score": 9.14,
+   "nsrc": 1,
+   "published": "2026-12-31T17:37:44Z",
+   "source": "CNBC",
+   "title_en": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+   "summary_en": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director…",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+   "related": []
+  },
+  {
+   "id": "ce8c3e142c0b",
+   "score": 9.12,
+   "nsrc": 1,
+   "published": "2026-12-31T17:32:00Z",
+   "source": "WSJ",
+   "title_en": "Energy & Utilities Roundup: Market Talk",
+   "summary_en": "Gain insight on NRG, Pacific Gas and Electric and more in the latest Market Talks covering energy and…",
+   "title_ja": "",
+   "cats": [
+    "stocks",
+    "sectors",
+    "commodities"
+   ],
+   "tickers": [],
+   "link": "https://www.wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-bb4faaa9?mod=rss_markets_main",
+   "related": [
+    {
+     "source": "WSJ",
+     "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-cc25a70e?mod=rss_markets_main"
+    }
+   ]
+  },
+  {
+   "id": "09f175944c6c",
+   "score": 9.1,
+   "nsrc": 2,
+   "published": "2026-12-31T08:23:48Z",
+   "source": "Seeking Alpha",
+   "title_en": "Google, Meta and TikTok lose bid to block California's youth social media law (GOOG)",
+   "summary_en": "",
+   "title_ja": "Google、Meta、TikTok、カリフォルニア州の青少年向けソーシャルメディア規制法案の差し止め請求を退けられる（GOOG）",
+   "cats": [
+    "sectors",
+    "stocks"
+   ],
+   "tickers": [
+    "NASDAQ:GOOGL"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxON3paWndzREZBXzhjV3JVaVlYczdDdVJ5dGV5VlR3VXJobHVVMl9seml0cm13b0JvU0dnX2tNTk9fSG9BTXgtUmtiTnBCNW9RMGRLR0wzYjNlQjlVUS1Vek9VQ0p3c3MxUnNXRDNicFNwTi1JbHZoa0stV1RMUURaZDhqLTFxWDk2cjV6cnB4aUtRSDB0TTdvd0xORDQ3d3FaUHNwVEJQbHZfUjNYM2ZDVVVsVExvWFNOd2R5TXZTQncxN3Z2Si0tYzIwdEVGb2otX1ZQZXZiaThlUGxDcEFVMTQ5ZjZEMjFLZ1RpUUJMMWpGVm0zd2ZDYmFNeTQ5Qy1pdVpfU0tEUWdyQQ?oc=5",
+   "related": [
+    {
+     "source": "Investing.com",
+     "link": "https://www.investing.com/news/stock-market-news/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-5108249"
+    },
+    {
+     "source": "Investing.com",
+     "link": "https://www.investing.com/news/stock-market-news/us-judge-rejects-google-meta-tiktok-challenge-to-california-youth-law-5108419"
+    }
+   ]
+  },
+  {
+   "id": "930dc9d8b7ef",
+   "score": 9.09,
+   "nsrc": 1,
+   "published": "2026-12-31T17:18:28Z",
+   "source": "Reuters",
+   "title_en": "World welcomes 2027 with fireworks and hopes for peace",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
+   "related": [
+    {
+     "source": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "49d6f873c9a3",
+   "score": 9.06,
+   "nsrc": 2,
+   "published": "2026-12-31T17:54:24Z",
+   "source": "Fox Business",
+   "title_en": "OpenAI targets 2027 IPO as SpaceX, Anthropic set record listings",
+   "summary_en": "",
+   "title_ja": "SpaceXやAnthropicが上場記録を更新する中、OpenAIは2027年のIPOを目指す",
+   "cats": [
+    "private"
+   ],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05cTR1ZWRWN3ZfMHBhQnlzVm9SSUVfdWh3M1FSazZnTTV5MlJVcnI4ZjlpSlUtemMya1I4X0VsUldTSlpWc0taWXctX2RDU2xOanh1cXRvcEhpQ00?oc=5",
+   "related": [
+    {
+     "source": "The Defiant",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbml0MWVzcEhBUTJtSXExWllBU05mdnlhVGdiRzRuMkxKOVlGbjlLN21sQzVoRFF2UmYzX1lqOFo1RjNicUxVamxNaUxNOTQ5VV9XNUh2dkVwZllyNlJ1anc2REVrTl9lVEVVc1lfY1BuN0Y1bWxCdEVVYlpJYmd4M2wyRThaYTNmcW1pRU9Pb1l1QQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "82dc68f8407a",
+   "score": 9.04,
+   "nsrc": 1,
+   "published": "2026-12-31T17:02:05Z",
+   "source": "CNBC",
+   "title_en": "Energy investing outlook for 2027: Four themes to watch",
+   "summary_en": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027?",
+   "title_ja": "",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [],
+   "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+   "related": []
+  },
+  {
+   "id": "b9c65bbc86e1",
+   "score": 9.03,
+   "nsrc": 1,
+   "published": "2026-12-31T16:58:15Z",
+   "source": "Reuters",
+   "title_en": "Gucci-owner Kering discarded 157,000 bags, shoes worth tens of millions in 2025",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [
+    "EURONEXT:KER"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcW5uejZWYXFHcEhuaTZyaGZSQmxfeEVST0dtNjVJLTNxa0dSdW1JZUJMLW8yaEo4QWVnZ1lqMjNWdmducnhjYllzQXpwOWFzellVVVNnbGlMUmJKNzVod05Xa2tsczBCLXJOSzBIQWxsNks4MW12NEgtNm93dnFZOE1VZEZZYUowblBPekliQ253YzBsZ0RsdmIwTVlQbWxSRFAyYS05U0U3NEtKMTBtN2RmSlU3U2RDN3BCemFSOHN1amFxQmhCZDZIVlY?oc=5",
+   "related": []
+  },
+  {
+   "id": "ee37543d9abc",
+   "score": 9.02,
+   "nsrc": 1,
+   "published": "2026-12-31T16:56:00Z",
+   "source": "MarketWatch",
+   "title_en": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+   "summary_en": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+   "related": []
+  },
+  {
+   "id": "1feaf2d1b49a",
+   "score": 8.99,
+   "nsrc": 1,
+   "published": "2026-12-31T16:42:37Z",
+   "source": "Reuters",
+   "title_en": "US weekly jobless claims edge up from cyber-attack induced lows",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYU53bEF0TDYyOWdWUVl0a0hoU1A3VmhKbmI2bHRlT2xXV3RsSzg1SHlwbC1HT21XM01ldV93Wms1dHZzM29WR3J2MWtpMzNHUzVDUExKbDEyQ05hNmNacEFPMFpLSW8xbkFkN1N2YS1FNDAwRElKTTRZWEVBWUFNSE0xdVd3SFNBUlZReGJUekk2dw?oc=5",
+   "related": []
+  },
+  {
+   "id": "c43f7c86644c",
+   "score": 8.97,
+   "nsrc": 3,
+   "published": "2026-12-31T02:22:00Z",
+   "source": "Bloomberg",
+   "title_en": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
+   "summary_en": "",
+   "title_ja": "戦争と利上げの影響で、金価格は2013年以来の最悪の年となる見通し",
+   "cats": [
+    "commodities",
+    "bonds"
+   ],
+   "tickers": [
+    "TVC:GOLD"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSEJKZ2NwQ2Noem9aemlFOVN3M2ZlbkVXLVBYcU9Va3B2MDJnZXdHT0NmNHo4c2NnMkNTT2hiZkpGc0JPUTV6WlFlenlZNXF0UFVad2p1Wk9YLS1TUXNna2JsR1JfSUY1TjJSRGsxc2dhVUxwdXh6aE52SEw1WFQ4d2t4WTJ4TjRqVnRQa3VWaWR5elJielVvYUMtQ1RDdTNpYmFVeVUxWS1ZYUZDQ21SVXF3?oc=5",
+   "related": [
+    {
+     "source": "bfsi.economictimes.indiatimes.com",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYmtIeU9jeU4zcEhVUFhOTEZCWi1iZ0NnZVlvbDZUaFVqaXVMWkhpRC1zU0o5dEZqWXJmQ3czYklndDl6clN0RmlwZXFEM0REU2MwVWx2TWlZWFVRQk5QOUhpV1NWUUN2MjduYmhWckx3cl94YjRmTGNIcFZPYzFxRkprNHVsX0lhcnZSWGkxcmFMZ2NqY2k1alB0eHoxVTRNS0k5aHR1OTV4cEx1S0pKaEVxaW8wVDdqUHdfTU53?oc=5"
+    },
+    {
+     "source": "CNBC",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORTN5MUtrLTJqQnpfQjVSVXBwMVhSM29yLVFlc3VMR2dLZUhGMGJVUGhWRG9wSmxIcVNzQjJ1Yjk0OHBhUlJLSGVqLUJodFZqRUdaakNvek5mQUp4S3Z6ZlZ0eVlqRFc2cFc4ZGx1a0ZpSFFIUDdnb2g1bEJrazduYXlzX1BmMFB2TXNwX3NFNVMtRTAzTDJkQXExS2tsZ1RXMmw40gGoAUFVX3lxTE02dHFvZ0Z5dVpHTTFtdGl3T3BObEwzOUVIeVlOeUhNUzRmUTRNOVhNWE9YWnU1NmZvVHBqVHowMnV2aTlnUmQydGtnYXlHN2FkYlRRTDVSU3VWbFZQeW0xX0E4MUlHYWdsYkhYbzNyeFNJdWl1OG5HSmxCWlFrQm5YMVRON19ITXVJR3FpeXpLaHBmS3JLeU8xN2VzZ29VSUFPN2tiXzdFVw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "9290c7310871",
+   "score": 8.96,
+   "nsrc": 1,
+   "published": "2026-12-31T16:31:59Z",
+   "source": "Reuters",
+   "title_en": "Pakistan says 45 militants, 23 soldiers killed in two separate clashes",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3p3Y0wzY29XWTRCY1A5dWZTX19lNmw2WXhuUk5tN2hRNlB1R1lLVTExMlR5ZnhvTzhYNXNOMVhVdWxPbEN4WmdiU0NJZVJkbUE1RG5oN2drNkZhVjctcnYteVgyeVNQc1RNUUZyY3FKd29DeU1lbXB5bXJwZG5VanNiSXZWZDlEVnhQb0daVTZCOXB1Uy15R2ZzbUVUTnRHR2Fpd1gzcGRvRF9oVkJ1OVNZODJBRDlZQkVJd2hn?oc=5",
+   "related": []
+  },
+  {
+   "id": "5aae678a6e5a",
+   "score": 8.93,
+   "nsrc": 3,
+   "published": "2026-12-31T02:06:21Z",
+   "source": "Investing.com",
+   "title_en": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+   "summary_en": "",
+   "title_ja": "フーシ派によるリヤドへの新たな攻撃を受け、原油価格が2％以上上昇",
+   "cats": [
+    "commodities",
+    "stocks"
+   ],
+   "tickers": [
+    "TVC:USOIL"
+   ],
+   "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
+   "related": [
+    {
+     "source": "WSJ",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOGV0anEtWWtjM0llQjBVQmYzNHR2SXI5eURocU9OYThrbk01c01BVFRzaV9nN2d2ckZtd2p2QzNVNnJxNGVVR3ppUHpTeUFaRGpYcW5Cd09NRlh2X2dJc3g2WXYxaE5EZzd3RzZraEFxWklzNDdaTFJwak9zT2ctOUVWRDc3UlYycnEzYXQ1a2hvb2p5RlMzcmlKMWZuYmViT3Raenh2dnpnQTJuTzlVTDVoMV8?oc=5"
+    },
+    {
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOajZtT09OVy1QQlZHcVFJZTBwZUlWQTlfbW1OZ0FKTEJWSEp6WTNPWHg1ZEs3T18zMzJ1TXBoTlQ4aEhlMFczc2J3amkzV1R6U2l4emt4S3dlbE9DWlV1R1B1YVAyOGg3Y21iY0FEVW1FRXFSU1AxdkpVc2stOHF6c041bDJidw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "0f433629e97d",
+   "score": 8.93,
+   "nsrc": 1,
+   "published": "2026-12-31T16:20:58Z",
+   "source": "CNBC",
+   "title_en": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+   "summary_en": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put…",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
+   "related": []
+  },
+  {
+   "id": "976dc4f3abbe",
+   "score": 8.86,
+   "nsrc": 1,
+   "published": "2026-12-31T15:57:08Z",
+   "source": "Bloomberg",
+   "title_en": "El Niño Storms Batter California, Upending New Year’s Plans",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQME1jOTdDeFRVb2F3VXI5SmdwWmlDRTBNdlFuaE52cmNzU2lueWpKck9kSy1EZ0d6YTZtaEN6TWtNQU1GTlhRcXlCWnhvU1c3bTFmY1pnOFRFSHJ0cndNYWFTT1pXSlJtRmd1dU9yWWpmYUMwcGo3NWtpSW5SUi1JMFJnU2FFQ21Eamg5ZWpnMGhodklpb2dRQ2prcllRVmwxZ3lnVU5RUWMyeFRGZEE?oc=5",
+   "related": []
+  },
+  {
+   "id": "3dc289e1e240",
+   "score": 8.86,
+   "nsrc": 1,
+   "published": "2026-12-31T15:57:01Z",
+   "source": "Bloomberg",
+   "title_en": "S&P 500 Sinks Toward Key Options Level as Expiration Approaches",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [
+    "SP:SPX"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZTE5OEpQWWZLVjNObmdiN3JYWDBsYjNqX1l1TENSSFRLTVRZMVVGQUh3RUxCYmVOMWJUR0pCN2VzYjRlS21WdXBHN0VXamRpdWQ4Z0M3SGdhMThTYUd6OWFiWlNZNlh3ZkRTTTJiZ29qQ1doNmJTeDlITV9mQ24xdTNDbERWVVhWV3BQdGRKT0lLRHI5Ml9yWGNQQVdabGhScktNUE16b1BsWnYtVGFnaXNYdjk?oc=5",
+   "related": []
+  },
+  {
+   "id": "bed797702d1c",
+   "score": 8.85,
+   "nsrc": 2,
+   "published": "2026-12-31T06:54:21Z",
+   "source": "Investing.com",
+   "title_en": "Trump signs legislation to ban Chinese cars through at least 2042",
+   "summary_en": "",
+   "title_ja": "トランプ大統領、少なくとも2042年まで中国製自動車の輸入を禁止する法案に署名した",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [],
+   "link": "https://www.investing.com/news/stock-market-news/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042-5108445",
+   "related": [
+    {
+     "source": "BBC",
+     "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "id": "ae9824db1438",
+   "score": 8.85,
+   "nsrc": 1,
+   "published": "2026-12-31T15:54:05Z",
+   "source": "Bloomberg",
+   "title_en": "The AI Story Is Getting Weird",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUUtlcmFGd1pjMHBiVzhTOExoS05lVmpKTV9oZkVweW1iNUVwZXNBdldWVkRGeXlBdm5sU0dESlUxeWpsVGRGelNVQ09RWmNmX255SGVVZnBKVjFNUFhsVll1LVRYNEIxY0JFaTdKaFRjOU9ZRHNzdThEQUlzaXdaT3FTSmdGOXJTQ1Bn?oc=5",
+   "related": []
+  },
+  {
+   "id": "a11c89a26e37",
+   "score": 8.83,
+   "nsrc": 2,
+   "published": "2026-12-31T16:30:23Z",
+   "source": "Seeking Alpha",
+   "title_en": "Midday Need to Know: Oil prices spike, copper surges & more (SPY)",
+   "summary_en": "",
+   "title_ja": "【正午の注目情報】原油価格が急騰、銅価格も高騰など（SPY）",
+   "cats": [
+    "commodities"
+   ],
+   "tickers": [
+    "AMEX:SPY",
+    "TVC:USOIL",
+    "COMEX:HG1!"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSnJHbGowNDZMcXppSV9oTE5nVndTdTRZREU1MHE2c0VTajM0MVVKdWZ1M2NiM01uU3VoMzUyRjEzVG0wZDM1eHptajR5NlBESzZ4bGprNnlYanBVVGlOQVJjUGQ2bGdHbHhaS3NmY0hQclgwVk90NUhFU3hwc1hCMHBuOWJ3eDcyS2wxZHRqWGt3YWJHX3laeQ?oc=5",
+   "related": [
+    {
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVFFqdUdkNEJjS1kzTGRDOGxEbXJmTnlpYkJrNF94QTN4RWQycjZyX25mVF9GV0U4ZUhCcmRDNXlzQzJjZVM1REFjVUNSWjNaTU90WjctblFsNlNOeHpPTlFpR3RNNWh3LTVuVGxObmFBMFROT3d0a092UG1yQnBYV0QzbVVtTnhXSTZuU1NYWUg2RVB3Nkt0OGNGRzZFeVZLS1JwRjROdFpfRmlFY05qRXBUcjZJdVVXYkE?oc=5"
+    }
+   ]
+  },
+  {
    "id": "8903ebe94cf9",
-   "score": 9.45,
+   "score": 8.77,
    "nsrc": 2,
    "published": "2026-12-31T06:25:00Z",
    "source": "Bloomberg",
@@ -709,521 +1333,103 @@
    ]
   },
   {
-   "id": "b90de6e89457",
-   "score": 9.45,
+   "id": "933400995a8a",
+   "score": 8.45,
    "nsrc": 1,
-   "published": "2026-12-31T15:27:24Z",
-   "source": "CNBC",
-   "title_en": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-   "summary_en": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could…",
-   "title_ja": "2027年の住宅市場予測：住宅ローン金利、住宅価格、そしてAIという不確定要素",
-   "cats": [
-    "sectors"
-   ],
-   "tickers": [],
-   "link": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
-   "related": []
-  },
-  {
-   "id": "9d73841ec188",
-   "score": 9.44,
-   "nsrc": 1,
-   "published": "2026-12-31T15:23:57Z",
-   "source": "CNBC",
-   "title_en": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
-   "summary_en": "Your boss could put up to $5,400 toward your student loans in 2027.",
-   "title_ja": "2027年には、上司があなたの学生ローンの返済に5,400ドルを充てることができます。知っておくべきことは以下の通りです。",
-   "cats": [
-    "funds"
-   ],
-   "tickers": [],
-   "link": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
-   "related": []
-  },
-  {
-   "id": "97274045ba66",
-   "score": 9.43,
-   "nsrc": 2,
-   "published": "2026-12-31T06:18:57Z",
-   "source": "Reuters",
-   "title_en": "Asian financial firms sacrifice speed, efficiency as cyber threats mount",
+   "published": "2026-12-31T19:31:02Z",
+   "source": "The Block",
+   "title_en": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
    "summary_en": "",
-   "title_ja": "サイバー脅威の高まりに伴い、アジアの金融企業はスピードと効率性を犠牲にしている",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZk9HYVVTbENXMU9qaWl3amg2NUdQeGxSTFpnU0lULVluNjYwc2hCMEdSTFhiVHI5QzM2STJPeUJmUVVTLVJfWTlycF96OVk1S2d1MldmeHZiSUd2cjZuQmNyQVE4VjZ3Y3dHOXptLXgwc2QzMElINVlMNkpUenE1THIwZXI2SFhPcHhNLXpxVVUzRktnbDNTeG50dTRCTk1CaS1tZnRUYXVyRF9UeWY4N2VTWWtkbTdUdVRqM1lR?oc=5",
-   "related": [
-    {
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/stock-market-news/analysisasian-financial-firms-sacrifice-speed-efficiency-as-cyber-threats-mount-5108468"
-    }
-   ]
-  },
-  {
-   "id": "b8ad829ca414",
-   "score": 9.42,
-   "nsrc": 2,
-   "published": "2026-12-31T06:15:06Z",
-   "source": "Financial Times",
-   "title_en": "Copper jumps after Trump imposes new tariff",
-   "summary_en": "15% levy on refined metal to take effect in January",
-   "title_ja": "トランプ氏が新たな関税を課したことを受け、銅価格が急騰",
-   "cats": [
-    "stocks",
-    "commodities"
-   ],
-   "tickers": [
-    "COMEX:HG1!"
-   ],
-   "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
-   "related": [
-    {
-     "source": "WSJ",
-     "link": "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50?mod=rss_markets_main"
-    },
-    {
-     "source": "Financial Times",
-     "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1"
-    }
-   ]
-  },
-  {
-   "id": "a3ae381dd16e",
-   "score": 9.39,
-   "nsrc": 1,
-   "published": "2026-12-31T15:03:00Z",
-   "source": "MarketWatch",
-   "title_en": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations",
-   "summary_en": "Critics are raising concerns about denials of care and lack of information about appeals.",
-   "title_ja": "メディケアは、AIを活用した事前承認制度により、無駄、不正、濫用を「根絶」していると述べている",
-   "cats": [],
-   "tickers": [],
-   "link": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
-   "id": "50b93a210dfc",
-   "score": 9.38,
-   "nsrc": 1,
-   "published": "2026-12-31T15:02:00Z",
-   "source": "WSJ",
-   "title_en": "Inside the $19 Billion Overhaul of New York’s JFK International",
-   "summary_en": "Watch WSJ’s exclusive look inside how New York is overhauling America’s busiest international gateway with…",
-   "title_ja": "190億ドル規模のニューヨーク・JFK国際空港大改修の内幕",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://www.wsj.com/business/logistics/inside-the-19-billion-overhaul-of-new-yorks-jfk-international-f009c5c0?mod=rss_markets_main",
-   "related": []
-  },
-  {
-   "id": "ac0592de2ead",
-   "score": 9.38,
-   "nsrc": 1,
-   "published": "2026-12-31T14:59:44Z",
-   "source": "Bloomberg",
-   "title_en": "US Initial Jobless Claims Muted at 188,000 in Christmas Week",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRnRLLUNrWkNuNE0yaFh4dlNRYldPd2lSYlZ3T0NSMFh2MjNCWEhzWXJtaGpIVFNKS09XeENKX1NqY0UyWWxkeXgtUEtwWjNDRVEzQTdxUzV4VHZQTEFMLWhwZ1o0ZUVMaDg2cWhOTTV6MUI3RVpPaW1jUUpueHVnYXhXR0JNSmFOOW80Y3Bab1pOY0kxYmJrLWp5Rm92TnJiSDhfUE4tVkRISnRUczFfQQ?oc=5",
-   "related": []
-  },
-  {
-   "id": "8b5c8aed7440",
-   "score": 9.36,
-   "nsrc": 1,
-   "published": "2026-12-31T14:55:00Z",
-   "source": "WSJ",
-   "title_en": "Gold Futures Rise As Middle East Risk Lifts Oil",
-   "summary_en": "Gold futures were higher after reports that the U.S. is weighing renewed attacks on Iran lifted oil prices.",
-   "title_ja": "中東情勢のリスクが高まり原油価格が上昇、金先物も上昇",
-   "cats": [
-    "stocks",
-    "commodities"
-   ],
-   "tickers": [
-    "TVC:GOLD",
-    "TVC:USOIL"
-   ],
-   "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
-   "related": []
-  },
-  {
-   "id": "9cff24507a4f",
-   "score": 9.33,
-   "nsrc": 1,
-   "published": "2026-12-31T14:43:00Z",
-   "source": "MarketWatch",
-   "title_en": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-   "summary_en": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home.",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
-   "id": "aca039ef1942",
-   "score": 9.32,
-   "nsrc": 1,
-   "published": "2026-12-31T14:39:00Z",
-   "source": "WSJ",
-   "title_en": "U.S. Natural Gas Futures Fall Ahead of Storage Data",
-   "summary_en": "U.S. natural gas futures continued their slide as the weather outlook remained warmer than usual for well…",
-   "title_ja": "米国の天然ガス先物、貯蔵量統計の発表を控え下落",
-   "cats": [
-    "stocks",
-    "commodities"
-   ],
-   "tickers": [
-    "NYMEX:NG1!"
-   ],
-   "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8?mod=rss_markets_main",
-   "related": [
-    {
-     "source": "WSJ",
-     "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-steady-with-february-as-front-month-b9890fc1?mod=rss_markets_main"
-    }
-   ]
-  },
-  {
-   "id": "926614af2fd8",
-   "score": 9.3,
-   "nsrc": 1,
-   "published": "2026-12-31T14:31:27Z",
-   "source": "Reuters",
-   "title_en": "World to welcome 2027 with fireworks and hopes for peace",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
-   "related": []
-  },
-  {
-   "id": "0cad403d6b1d",
-   "score": 9.29,
-   "nsrc": 1,
-   "published": "2026-12-31T14:27:00Z",
-   "source": "MarketWatch",
-   "title_en": "Is the stock market open on New Year’s Eve and New Year’s Day?",
-   "summary_en": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
-   "title_ja": "大晦日と元日は株式市場は開いていますか？",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
-   "id": "eefb2236aa29",
-   "score": 9.29,
-   "nsrc": 1,
-   "published": "2026-12-31T14:30:00Z",
-   "source": "MarketWatch",
-   "title_en": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-   "summary_en": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
-   "id": "9f46e8c6c04a",
-   "score": 9.29,
-   "nsrc": 1,
-   "published": "2026-12-31T14:28:00Z",
-   "source": "MarketWatch",
-   "title_en": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-   "summary_en": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
-   "id": "d647667ff4d9",
-   "score": 9.26,
-   "nsrc": 1,
-   "published": "2026-12-31T14:17:05Z",
-   "source": "Reuters",
-   "title_en": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
-   "related": []
-  },
-  {
-   "id": "795c00156214",
-   "score": 9.25,
-   "nsrc": 1,
-   "published": "2026-12-31T14:14:00Z",
-   "source": "MarketWatch",
-   "title_en": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
-   "summary_en": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-   "related": []
-  },
-  {
-   "id": "c4c8809cc8db",
-   "score": 9.24,
-   "nsrc": 1,
-   "published": "2026-12-31T14:09:59Z",
-   "source": "Reuters",
-   "title_en": "Saudi-led coalition says Yemen's Houthis have begun laying naval mines in southern Red Sea",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc2laV3RrdUxkcExybGF0c2tKQ2dISUxyY1hrNVZqemhOcm1lUDdTUXVKeER3RFByY3ktVXNwcjh6azlZYUNLVlROQTl6N1E2MXFjdUtoZXh3WmFrN251UTZRQi1iWGhreFd5TnBTQm1HN0M5Q1dtdXUzbXFpOXczdXoxMVB2cjM0RVZYLWJqV3I0SExENjZyWGV5TEJsYmZpYndlaGJJSWNlR0VVeDh6cnIzZm5kYVlaemVrX0Q4aHI2eER5bkh3YU5oX1I?oc=5",
-   "related": []
-  },
-  {
-   "id": "bb95d6a5888b",
-   "score": 9.21,
-   "nsrc": 2,
-   "published": "2026-12-31T05:00:45Z",
-   "source": "Seeking Alpha",
-   "title_en": "Thursday's Economic Calendar",
-   "summary_en": "",
-   "title_ja": "木曜日の経済カレンダー",
+   "title_ja": "2026年の暗号資産関連銘柄のトップと最下位：コインベースやストラテジーなどが下落する中、ライオット・プラットフォームズは逆行高",
    "cats": [
     "sectors",
+    "crypto",
     "stocks"
    ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNOHJRV0hsVGozVFUxdENCZFY5RzF1NkJtRi04OFY0anFiUUVBcy1aa0djRXMwY2M0emlNaHYyRnBnLUZQRWZaME56eEFrbFllZzVPeG5tTFpXLU02NGV2VTNaVk9SbG9IU25HNXBVRHZwZEk?oc=5",
-   "related": [
-    {
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/stock-market-news/initial-jobless-claims-headline-thursdays-economic-calendar-on-new-years-eve-93CH-5107724"
-    }
-   ]
+   "tickers": [
+    "NASDAQ:COIN"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMEgyQ3lzSkxaWmFucjJzTURWNF9MN1pZT1pRbHFKSlh6MTRBTzF0bUJ2WG92ZW1yTU9hVkY5TXVob1ByMUppWG4wejcxUi1YRFlMa2hndXloUGNtUHlFZlRqd3FQaVRwc2JpUFBoYXpRZnFJZTAzYmE5ZnRfRk11ZEt0eWtQRWhXdy1VUTA3RTZrVGs0UnVEOEZvRDRKYmFlQ0taX1dNRVhSOXM?oc=5",
+   "related": []
   },
   {
-   "id": "431abed57ead",
-   "score": 9.19,
-   "nsrc": 2,
-   "published": "2026-12-31T14:37:11Z",
-   "source": "Seeking Alpha",
-   "title_en": "My Top Three Tech Stocks For 2027",
+   "id": "21d3e86c7057",
+   "score": 8.2,
+   "nsrc": 1,
+   "published": "2026-12-31T18:00:00Z",
+   "source": "Cointelegraph",
+   "title_en": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
    "summary_en": "",
-   "title_ja": "2027年に注目すべき私のテック株トップ3",
+   "title_ja": "暗号資産業界の新年の抱負：業界のリーダーたちが2027年に期待すること",
    "cats": [
-    "sectors",
+    "crypto"
+   ],
+   "tickers": [],
+   "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "related": []
+  },
+  {
+   "id": "4b175f0372ae",
+   "score": 8.12,
+   "nsrc": 1,
+   "published": "2026-12-31T17:32:01Z",
+   "source": "Cointelegraph",
+   "title_en": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+   "summary_en": "",
+   "title_ja": "2026年の最終取引日、米国株が下落する中、ビットコインは5万ドルの大台維持を懸けて苦戦している",
+   "cats": [
+    "crypto",
     "stocks"
    ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BdkVGSEVZeTJya0FmQklWdG16ZjBSZktjMzlPclRGS19Pdm1KckZlOFFaTlNWM0l0d3BiaGJrcTR1ZVF5MWhIellneWxTZUlXdWJkVlFuSFJMWFA1VVZjaTdRZmxnR1FHM192ZjhTWmRzYW9JQWxhbF9TUFlwVlU?oc=5",
-   "related": [
-    {
-     "source": "Nasdaq",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fRWgtTUFhNkM2ekpSRVZLQnF1eXBxN2FDcGVQNGZsZkhzUWVHMDNKaUp0SnFxWWJfRDBUbm9vWVJ5Wk1SM0Y3UldCTEhZMXFjUTl2emtCdmtEeGJ1bjYyMzNkZW8xdWs?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "397e210d8402",
-   "score": 9.12,
-   "nsrc": 1,
-   "published": "2026-12-31T13:28:05Z",
-   "source": "CNBC",
-   "title_en": "Nike: Just buy it — for less, says Mike Khouw",
-   "summary_en": "Mike Khouw thinks the worst might be over for Nike. Here's how he's playing it.",
-   "title_ja": "",
-   "cats": [],
    "tickers": [
-    "NYSE:NKE"
+    "BITSTAMP:BTCUSD"
    ],
-   "link": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
+   "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "related": []
   },
   {
-   "id": "2f4b1f10a5f9",
-   "score": 9.11,
-   "nsrc": 2,
-   "published": "2026-12-31T14:07:07Z",
-   "source": "Investing.com",
-   "title_en": "U.S. 10-year yield heads for 1st year-end above 5% since 2001 on Fed pivots",
-   "summary_en": "",
-   "title_ja": "FRBの政策転換を受け、米10年物国債利回りは2001年以来初めて年末時点で5％を上回る見通し",
-   "cats": [
-    "forex",
-    "bonds"
-   ],
-   "tickers": [
-    "TVC:US10Y"
-   ],
-   "link": "https://www.investing.com/news/forex-news/us-10year-yield-heads-for-1st-yearend-above-5-since-2001-on-fed-pivots-5108771",
-   "related": [
-    {
-     "source": "JournalArta",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeDI2WWZQOERyX2U1M1JnazlFdk5yV1hpMGdEQWFlQWc5cGgwaDRyQ3EydEpLS1hfWVhMTk5UNFlzUFZOSUw3YTVFaUtBTWQyUElYSXBLQVo4QTZsS3Q1TFJrLXBNVXNPd2NjcUh1c3c4bVZ2WTR0NlRUanI2UE5FX0pZOXZDN0kzVEptR2pMUXRGQTZSaG1MWkpzazl6UVdyQU1hRDVHeXUxX0x3ZTJJVVZ3MGFOM3c?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "a5e50b2c1e8b",
-   "score": 9.1,
-   "nsrc": 3,
-   "published": "2026-12-31T08:51:40Z",
-   "source": "CNBC",
-   "title_en": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-   "summary_en": "",
-   "title_ja": "イランに関する報道を受けて原油価格が急騰し、10年物国債利回りが5.1％を上回った",
-   "cats": [
-    "bonds",
-    "commodities"
-   ],
-   "tickers": [
-    "TVC:USOIL",
-    "TVC:US10Y"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13S21aQjdUSnRfQm9pVlBicER6QVBJX0N0TEJhZll5aERlMS04ZkdVUmJ2NzlBM0w2eHZhaVp1YVo3cVdCc3ZRSThTLUU0MVdXNkVxRVVfbWxmT2hUbzJqc2tHWWZjMnNFYVZDbW530gFzQVVfeXFMT3Jhd0Z0UElWM2pPTFo0OUwzQlZBaVpCZzBfOHA4bDZrQnlOQ3lSaWhsazZCT1dBMGNvOWtHczdKRENKUDM3eWw3dzZPV2lBenllcnY5ekRiTjF2UFNuVzVDSzlGbFZRekhheUdMSjFoZ1FKTQ?oc=5",
-   "related": [
-    {
-     "source": "Crypto Briefing",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWTB4NDl2U3BZbFpMSGQ0ZVRGNG9rZXY4V05Fa3BPRG5wQVJsdjNROUppQ0NKMnZzSFFrR3pPaE1XazA2dWFLaE1GNjB6MGoyc0U5MTBMYng3aFJqS2JFOVdjSUZDZnl1ZUk5aGxkcEJGRl9wSF84aG01LUFqb084VXRUZHFnX0t0R2lYNmJXeEV5TTU5N01NZV9OZVVvUQ?oc=5"
-    },
-    {
-     "source": "TOKENPOST",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HdUNNaHR5Y3EyOGtLdDViTnR4RHVuU1lyZjlCWnh2eTBkVU8wa0NKWHN3NWNVYzI5anU1UXRzUm5wSTYyVkltSkhUdkd3T1VRdVlTY0RnT1dvZw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "afcfab8f8681",
-   "score": 9.06,
+   "id": "82cc4e63a1d6",
+   "score": 8.11,
    "nsrc": 1,
-   "published": "2026-12-31T13:05:00Z",
-   "source": "WSJ",
-   "title_en": "Yen Weakness Keeps Expectations of Possible BOJ Intervention Alive",
-   "summary_en": "The dollar was flat versus the yen at 162.47. The Japanese currency remained subdued, and XM said it was…",
-   "title_ja": "",
+   "published": "2026-12-31T11:28:00Z",
+   "source": "MarketWatch",
+   "title_en": "Quantum of solace? Bitcoin’s year-end rally bursts through $50,000 on cryptography hopes",
+   "summary_en": "An agreement by developers on a combined approach to tackling fears that bitcoin’s cryptography could be…",
+   "title_ja": "「慰めのひととき」？　暗号資産への期待から、ビットコインの年末の急騰で5万ドルを突破",
    "cats": [
-    "stocks",
-    "bonds",
-    "forex"
+    "crypto",
+    "stocks"
    ],
    "tickers": [
-    "FX_IDC:USDJPY",
-    "TVC:DXY"
+    "BITSTAMP:BTCUSD"
    ],
-   "link": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
+   "link": "https://www.marketwatch.com/story/quantum-of-solace-bitcoins-year-end-rally-bursts-through-50-000-on-cryptography-hopes-3ee7dc6a?mod=mw_rss_topstories",
    "related": []
   },
   {
-   "id": "86f380d26651",
-   "score": 9.05,
-   "nsrc": 2,
-   "published": "2026-12-31T13:46:49Z",
-   "source": "Reuters",
-   "title_en": "London's FTSE 100 ends 2026 over 10% up, setting longest win streak in 37 years",
+   "id": "68f0a0acb581",
+   "score": 8.04,
+   "nsrc": 1,
+   "published": "2026-12-31T17:00:09Z",
+   "source": "Benzinga",
+   "title_en": "XRP, Solana Down Over 60% Since ETF Debuts but Bitcoin Holds Up",
    "summary_en": "",
-   "title_ja": "ロンドンのFTSE 100指数は2026年を10％超の上昇で終え、37年ぶりの最長連騰記録を更新した",
+   "title_ja": "ETF上場以来、XRPとソラナは60％以上下落したが、ビットコインは堅調を維持している",
    "cats": [
-    "world"
+    "etf",
+    "crypto"
    ],
    "tickers": [
-    "TVC:UKX"
+    "BITSTAMP:XRPUSD",
+    "BINANCE:SOLUSDT",
+    "BITSTAMP:BTCUSD"
    ],
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGJQT1gwNHV4b1g4MzllbGlQUVlmb3VsZ0tHam1CVjFxOGhLR2d3UFVKN0pRWExrdnJnUW1KOWp4amhvNktMbmhVdUxvaGFad3dfX0FCZXFBazlLV3AzUUVYSmVGQlczaUg1cmhnVDNBTXJ5U1V5YjZRdmV4ZUtYUmktMlNNSHA3S0s1MTRaY1k0Rzl5ZjltVGZnajZQM1RrZmJyS2dadWRsZnVlZGZwN0lQZWhvcV9jY1N3?oc=5",
-   "related": [
-    {
-     "source": "Global Banking & Finance Review",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSUJlVHJsUktiQzh2WE1HcUVqVkNDZ1FZZTF3SW1lOGJQRlpSZFpRdHNOVFZLV1oyUG1Wa043T1pEREx3Y1RaUlJ2ZDNDYUMyaTR4RjNtZ2wxdHdnN0dhWWtiTV9JY1VLTTFNekJtMWtRbk1PVHN4WDEtUUZmUlRvcnBFMlVzWVNZenZFcTNLR0NhWHY2M3VfWktqNA?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "ddffbbb1edaf",
-   "score": 9.04,
-   "nsrc": 2,
-   "published": "2026-12-31T03:59:00Z",
-   "source": "Bloomberg",
-   "title_en": "Trump Signs Bill Banning Chinese Cars From US, Reuters Says",
-   "summary_en": "",
-   "title_ja": "ロイター通信によると、トランプ大統領が中国製自動車の米国への輸入を禁止する法案に署名した",
-   "cats": [
-    "stocks",
-    "sectors"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMnZzSDJmYnRTdldseC1DTU5wOXh5RjJ1OXVWUi1YR0w1eXBjeGtnYk8zbThUN1pSZ0pZTTJ2dGFxc3JlVXp3TFNVeTJEWGhxQUtSMURYOXhJMlBLTXdJMUliU3l6MUNmZHdOWU00MXdkNGtvcDlXMVlnd3pIR2VaY0Y5c3RINGtJQXBDOExpb3VCcDg5N0l3aVZhdXZRYjVDeE95ak1yMy05TmpuYnc?oc=5",
-   "related": [
-    {
-     "source": "Seeking Alpha",
-     "link": "https://seekingalpha.com/news/4687774-trump-signs-law-banning-chinese-cars-from-us-through-at-least-2042---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-    },
-    {
-     "source": "Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPckxCWHVnazV3VkFzVWF6aXhqUFQ2Z3NEMXZsR3UtZ0NJcUhkVEx1ZHh1b19tbTA4cWhxVkxDSXhqYXFobUZQRzNQMXFsaGFXWkFmbEl0MFNLX2M4azVzREJvQUZacnJzT2k3Q1Y0YWlMWGpOWHhLbWUwcndrVnBLVEdOeG0xSVZSdGtwSDROMjRUalJEdzhkX2dFcWtkRkxsS0NHR1lzTlBrTFBwUHQ3aEY4TQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "df72dc6a047b",
-   "score": 9.02,
-   "nsrc": 1,
-   "published": "2026-12-31T12:52:18Z",
-   "source": "Reuters",
-   "title_en": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
-   "related": []
-  },
-  {
-   "id": "ea50747ddf8a",
-   "score": 9.0,
-   "nsrc": 1,
-   "published": "2026-12-31T12:44:18Z",
-   "source": "Bloomberg",
-   "title_en": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
-   "summary_en": "",
-   "title_ja": "銅や原油価格の高騰がインフレ懸念を再燃させ、米国先物相場が急落",
-   "cats": [
-    "commodities"
-   ],
-   "tickers": [
-    "COMEX:HG1!",
-    "TVC:USOIL"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5",
-   "related": []
-  },
-  {
-   "id": "06ef2cd240a2",
-   "score": 9.0,
-   "nsrc": 1,
-   "published": "2026-12-31T12:43:33Z",
-   "source": "Bloomberg",
-   "title_en": "China Finds Signs of Possible MERS Coronavirus Spread Between People",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdml2cHVPcl9LUE9HQUh2WVk1X3RnNDJ5dllTNFVUZmhZbjdDQ1QtVHA2b3otSXBSTHNOZ3A2clh2SnZxQWxFQVhDZ1NPcnZBVEFGbjctZUJ2VDZzemJXVlVyeDBTdzQ2enNXd0xDcU5BdzBidW16RXJ6NnpLbW9VVGNzQVVwbDFMa3RmWDFGTG5OWEhOSzhEWk5senJhUzJ1aFdZOHE0dDNsUmlNblVBbGpCS1Y5WlBZV21R?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPblNrM0h0M3hrbS1VM290R21sYVFZQXBBVHl4c1JWVlV5T051SF9ydHBRb0xjUGNkWl9BV2I2ckRQU1dGZC1vZDA0Tkt5ajNzYmVyNDlQLTBFMkUxcmRSVVlfLU9fZjREaXpDcnhLRzFhRUoxWk5TS05jUzJCMk43d1lnRWpOUkZGenR1TVdBRjRMR09pQXBBZTdpYkVPaVJSZGFFdXJuNWtmbUFaUmU1NXo3T3BaX1psM0ZkQkhtTHc?oc=5",
    "related": []
   },
   {
    "id": "fd6a5e4a9ba7",
-   "score": 9.0,
+   "score": 8.33,
    "nsrc": 2,
    "published": "2026-12-31T13:30:00Z",
    "source": "Yahoo Finance",
@@ -1243,218 +1449,75 @@
    ]
   },
   {
-   "id": "8d9fc8ad48af",
-   "score": 8.98,
-   "nsrc": 2,
-   "published": "2026-12-31T03:38:42Z",
-   "source": "Reuters",
-   "title_en": "China's consumer subsidy boom fades, leaving demand problem unsolved",
+   "id": "f95db0fd0715",
+   "score": 8.3,
+   "nsrc": 1,
+   "published": "2026-12-31T18:35:53Z",
+   "source": "Benzinga",
+   "title_en": "Shield AI's Big 2026: A $5.3B Acquisition, New Funding and Major Military Milestones",
    "summary_en": "",
-   "title_ja": "中国の消費者向け補助金ブームが下火となり、需要の問題は未解決のまま",
+   "title_ja": "Shield AIの2026年の大きな出来事：53億ドルの買収、新たな資金調達、そして軍事分野における重要なマイルストーン",
    "cats": [
-    "stocks"
+    "private"
    ],
    "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX05WeXVYZTdhTk9Kdm1tTFhhMEVJcXlMWnpHOUVlSHFDempEaDcyX0RCMWhNcnY0TVBWVmNJeC1DVV9sMWdjcWZFbkpMZklBcmpKUWlwU3hNUDJGNXlCT0dMMFVkZ0xYYUg4VGpyUDU1M3RXS09RS0EtLThLdXNLTUxBU1dXR1NNTHNwVG9sRzJ4MFlrRVlVdjRCdlV4Qm5GeUZPOTJvekU1NkVhUVE3Z2stTi13b3N6aEE1c3dhbk9YZWhHSjRIVk1PeWw?oc=5",
-   "related": [
-    {
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/stock-market-news/analysischinas-consumer-subsidy-boom-fades-leaving-demand-problem-unsolved-5108450"
-    }
-   ]
-  },
-  {
-   "id": "3f93a9d000eb",
-   "score": 8.98,
-   "nsrc": 1,
-   "published": "2026-12-31T12:37:44Z",
-   "source": "Reuters",
-   "title_en": "PODCAST: Luxury gaffes, copper tariffs, Epstein and Dune III",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "commodities"
-   ],
-   "tickers": [
-    "COMEX:HG1!"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYVlLLTgtYlpCMDhHdUUwUmJuTElDcnM2NXhaTlpfbnlmQU01NnZFMWd5b3J6YV9FSm14UzlwMnJWNTJKMUFaRVJwcW1VZ0tFcjd1M3dQRFlqSGh1cXZvdHVHbThkV083UUNrTVQyekNqQ2tzR0lYdUxqd0xrMTZXaEtSMTNXc01DZ3ZIbFV5aVJ5RFpV?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTEM1THFpNEtuV3Aya2JvNXN5NWhFYWlmYnpuQW03SFVEeEJPcFBvV1ZZU0tJNGlfNGUzQVhXTklqOEFTWDZJc0lSdExyTDh0d1l2dXZINmtMQ0VlRFFoUVlfcVh1UFF1ZGlrZnRUOWVnMWlOR1Vxdm9OMTlYbXE3T1hUUkE3X2VrSmh2MVNFRUsxSmFUem5RdW1BcW5jbXNOVVJCZ282LWkwQjZYY0RTNUxycnZIeENUTDgwUWtQS19vaW1uempZV3dyejEwS0VlcGZYR2xFVndIVTZv?oc=5",
    "related": []
   },
   {
-   "id": "f28ca146cab6",
-   "score": 8.96,
+   "id": "52b172314f07",
+   "score": 8.06,
    "nsrc": 1,
-   "published": "2026-12-31T12:30:00Z",
-   "source": "Bloomberg",
-   "title_en": "Tesla Is Expected to Snap a Two-Year Slump in Vehicle Sales",
+   "published": "2026-12-31T17:08:41Z",
+   "source": "Yahoo Finance",
+   "title_en": "Anthropic stock is off to the best start of any giant US IPO since 1999",
    "summary_en": "",
-   "title_ja": "",
-   "cats": [],
-   "tickers": [
-    "NASDAQ:TSLA"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX3pDYUJocUFDODV3U2N5YlVZRk92bDJjZ2E5bHdiMlA4Y0pkdFFpWUJaRDc2R0ZuSVp6UXJiY3JWVkxDYUN0aGhmVUwwQ20zT0hzaTg3RzRURUM5OUNUOWF0MjBtTllSVnd1aGQ0bjd1WDlSUE5aWmlwRi1WNTFUcFV3S0loaXByRFZRbFNpeTlLZjl1SWJBbk9GRWZhSTY0dTJvM0prR25mWFF6NWlN?oc=5",
-   "related": []
-  },
-  {
-   "id": "5b4d8eab2b47",
-   "score": 8.93,
-   "nsrc": 2,
-   "published": "2026-12-31T13:05:17Z",
-   "source": "Seeking Alpha",
-   "title_en": "These 10 energy stocks posted the biggest gains in December 2026 (XLE)",
-   "summary_en": "",
-   "title_ja": "2026年12月、これらの10銘柄のエネルギー株が（XLE）で最大の上昇を記録した",
-   "cats": [
-    "sectors",
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRkJVV01GLWtIV1lXdncxM2otVEUwN3pyNklVbHp3R01XYVFJSF9UX0w3VUU2dzJpdlF3MjJ3enhjcWtvTXhIcng1OUtWZ1pwY1FYMmtKS09zbndmUHBlYkZGUFVWdE5pNGNkcDB0aFJ3RmJzOXNJNFpzU2VJVDNCeHlxQjJ2XzlVcVFtUGVpbG5pRDZjMGcyX2syYW5YVzlvWlhyYQ?oc=5",
-   "related": [
-    {
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUEI1YXgtWEstVzhTVDFRdXRJR3UzMEhqZ3FiOXVvOFZHVHFOVWltcng5Mjl1VkNVSTZoa0h3VUdvdW8xbmtqNVRVQnJSR2s0VG9sbHgtcjM5VjVYLVJIaWxaR0JmUDdOZGlHcjRGS3M4YnhtZmFGYkJzT0E3NG5Yb2Rwa3psWG8yTWgyc3FibXk2eVgyMFpiaF9tNFFEYkFWanpPSGNLdjNNdTlleXgzRzFsbU1hbU91MFRKMWFIaW03SFg5Nmc?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "4ea6516433e2",
-   "score": 8.92,
-   "nsrc": 2,
-   "published": "2026-12-31T03:13:39Z",
-   "source": "Investing.com",
-   "title_en": "Trump imposes 15% tariff on refined copper imports from January 1",
-   "summary_en": "",
-   "title_ja": "トランプ氏は1月1日から、精製銅の輸入に対し15％の関税を課す",
-   "cats": [
-    "commodities",
-    "forex"
-   ],
-   "tickers": [
-    "COMEX:HG1!"
-   ],
-   "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
-   "related": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "58951c30ce4a",
-   "score": 8.9,
-   "nsrc": 2,
-   "published": "2026-12-31T03:10:00Z",
-   "source": "Bloomberg",
-   "title_en": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
-   "summary_en": "",
-   "title_ja": "米国が銅の輸入関税を発表したことを受け、銅価格が急騰した",
-   "cats": [
-    "commodities",
-    "stocks"
-   ],
-   "tickers": [
-    "COMEX:HG1!"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZDBESm80ZFRNWFc0N0hhLXI0ck5IeHV0OXBnQzYtSnVDNGQ2UDgyYXRGYm1TRko4M2Y4N3EzNHZmNkkxeVIzblRNUWhmVm10eXpGYXh0OTJGMzlVaHVwV2RlaGJHaUh2SnZJZHlvVHVCcTh4TTZDU05sMGJBTEZraHZDcXZyaWJUZlZoS05NVVRkYl80S3pYUThRRnl1U3ZPZmk2dWViMWczOXhEREpUTDNIVkU0dw?oc=5",
-   "related": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "50aaf90a990d",
-   "score": 8.88,
-   "nsrc": 3,
-   "published": "2026-12-30T06:28:00Z",
-   "source": "Bloomberg",
-   "title_en": "Top India State Refiners Shift All Dollar Buying to Open Market",
-   "summary_en": "",
-   "title_ja": "インドの大手州営精製会社が、ドル購入をすべて公開市場に移行",
-   "cats": [
-    "forex",
-    "commodities",
-    "stocks"
-   ],
-   "tickers": [
-    "TVC:DXY"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQck5SZUhXdzEzZjRSd1RLZmNpWUR3Z0dCYWJqVDFMbTVBRzhaNVJmRi1Ycm40WWRTdWpHM2VzWW5HU3pMcktmUlBHaHJ2aFBBTjJmZnhQaXprb3dvQlB5bGY1ZnpmY2JhS0lhelR5NEFidnkxZUh2Y2x0NWNDRVpyREdhU0ViTE4wZjNyLXBJdl9nVFRBaU5lZWNFUm1rdVIzeTJhaTBURmVKVVZRV0ZkQi1EcnI?oc=5",
-   "related": [
-    {
-     "source": "Unique Times Magazine",
-     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4ybjJxQi1hOEN1YXF1bk9IMmV3a1ZCMjc0ODRUeDJVM0FtbzBlYU00eWNCNm1kVEctM3ZXZWpHV2RkQUZxaUtr?oc=5"
-    },
-    {
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/stock-market-news/indias-top-state-refiners-shift-all-dollar-buying-to-open-market--bloomberg-5107113"
-    }
-   ]
-  },
-  {
-   "id": "3f9331228196",
-   "score": 8.43,
-   "nsrc": 1,
-   "published": "2026-12-31T15:18:24Z",
-   "source": "Seeking Alpha",
-   "title_en": "Odds of a quantum-resistant bitcoin upgrade rise after early draft proposals (BTC-USD)",
-   "summary_en": "",
-   "title_ja": "",
-   "cats": [
-    "stocks",
-    "crypto",
-    "sectors"
-   ],
-   "tickers": [
-    "BITSTAMP:BTCUSD"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOS0lPcS1NM0hobTNQdHN4S3d6am9ZYWdGUTNSaG9sOWxGX0VnY3ZJenBGa1NlbnhKQnBuTVhkTV9xVjBxSFFDdmNNS0t0bE1xQi1Lb1ZGU1ZGYjVDeEJEN0ZjNVBhbERmOVh1b0h2bkFiWTBMc3AydWpVcXpDSmRyRjBhNDU4V1FxRnNSZHU1U2ZaU24xRzVoX1JLQ2hDNEhmUElLdjl2Tzk0MmpFd21iTWd4YlN0VDVBSDliUzhIdjFHLUl3THlTb1ZSV1VfeUs2UDYwUWl3N0FHQUpfS3hOc3duZ2xsRW5yU0JDS3V6dC1lU3kzaGlYcGVsZ2ViQVRqWGladUxkczRsaTQ?oc=5",
-   "related": [
-    {
-     "source": "Seeking Alpha",
-     "link": "https://seekingalpha.com/news/4687835-odds-of-a-quantum-resistant-bitcoin-upgrade-rise-after-early-draft-proposals?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-    }
-   ]
-  },
-  {
-   "id": "19bbe782f9e4",
-   "score": 7.99,
-   "nsrc": 1,
-   "published": "2026-12-31T12:40:29Z",
-   "source": "Cointelegraph",
-   "title_en": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
-   "summary_en": "",
-   "title_ja": "連続ハッカーか？　Bittensorへの攻撃者のウォレットが19件の事件と関連付けられている",
-   "cats": [
-    "crypto"
-   ],
-   "tickers": [],
-   "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "related": []
-  },
-  {
-   "id": "b08b3adf31d6",
-   "score": 8.23,
-   "nsrc": 1,
-   "published": "2026-12-31T14:05:15Z",
-   "source": "Bloomberg",
-   "title_en": "Goldman Chief Offers Tough Love to Private Equity Managers",
-   "summary_en": "",
-   "title_ja": "ゴールドマンのトップ、プライベート・エクイティ運用会社に対し「厳しい愛」を示す",
+   "title_ja": "Anthropicの株価は、1999年以来の米国における大型IPOの中で最高のスタートを切った。",
    "cats": [
     "private",
     "stocks"
    ],
-   "tickers": [
-    "NYSE:GS"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN1RJTU9XQ05xTXlsQ2hrZEE2TVQ0cVhuU0xCSDdEQUxFNG9sMEMtZmFfS0ZBSHRqZ0pNR01YWUl1ZU5wSmVhVHJvVVkwR3lnczR4NXJmMUVkUGItNlJkeUo2cGtZbURfNnRzeHdEV3R3Z3ZSdng3cGlWWFFibXZnU2VPSWFKcjJORm9vLVJUQ290S2d4TlRZbVFSb05UNEk1N0U0czVSdUY3M2dTMjhTS09yV1ZMQ2dRQjlVQ0F2SEtsR2kwTFdIbHFuS28?oc=5",
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUJsWmNTbENnUDQ0cjFIamxlM0ZydG1BbXNkR1pIRk5ObDBXNFY4Z3FXZG8zMDFJeXpUU0hQSmFIcHlXVUwzc2QtZndxVU1RV3NSR29DcVNuYzNjcklVaG9Gc1hxSGsxd0N5N3lXa3R4SkVyb3JFQzRQWERPWlN5d3lIaVZNUzNMSU1hUUQwWTZRQ1N5N0hVazNOaGVLdk1yYzIwaVpOV3BUZkdmWWdCNmR2SE9qcTV4SHA0TXFyMjB6YlV1eEFB?oc=5",
    "related": []
+  },
+  {
+   "id": "f245396f80bb",
+   "score": 7.65,
+   "nsrc": 5,
+   "published": "2026-12-31T15:27:32Z",
+   "source": "CTV News",
+   "title_en": "Markets dip, oil prices soar and U.S. Treasury yields rise to close out a turbulent 2026",
+   "summary_en": "",
+   "title_ja": "市場は下落、原油価格は急騰、米国債利回りは上昇し、激動の2026年が幕を閉じた",
+   "cats": [
+    "bonds",
+    "commodities",
+    "options"
+   ],
+   "tickers": [
+    "TVC:USOIL",
+    "TVC:US10Y"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObTNUbDgwUlUyczQ3dTZ1R3JEbWktbmJ5Q0FRRm15OEpmTnpSUGVuaWw0dU82bDlBdlJZZU1HSXpRV1JLa0NyUXRDWnhMaVBIRXd0a1dqeUtuUWZhVmxYNTVtcUVHczBxQXoxUjBlWlVDX0ZhQkdURVFwLTlWN1drMGJ4X3BXWHYyVmozQy1uVGkxNWhiU0drMWxJQzJXUHB5Y1RVakpFd09jaDNkU1dNLUZYV1c1LUNsc0NLQTl3aENza2VT?oc=5",
+   "related": [
+    {
+     "source": "Idaho State Journal",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxORi00XzNsR1RDdGxGelJUUUNNUVlLUXkzbjBiVk1UaThiME1GbDVtYlp1bXl5MUZPWHhRMklHWEdFbk5Oa3JtN3RuWkJrZk1SeW1tcXpuLTNzYk9KSmE0Y3dRVlhFVzhld3lodm93VlVScTNLTzFGRWpMLW9KSzJQbXAyeWFMZzltOFhVZ0lHUHBYYnM2WXhFUno1MGtxeEtqa1BSZ254aUt0Q1Fkei12M3pRYU1Iek1uSjVEb2NxLVM1c1NYQkZSWmFlM18wMVE0RDRiMmcyaEo2NUlLZ0c4c040Tlp2N2M2WUs2cVhfUl9fXzdqRFliVXA2SFFoUjVNVjVnNDNn?oc=5"
+    },
+    {
+     "source": "Enidnews.com",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZUgwZFNjclVXLXNJOEcxRU50OXd4RHk4WGR4cTZtbEI3ODhxZ0ttcEJCWVR0Xzh2NUZMOHB1M3B6eEt6cHdNVHZuOW55WU5MTVJCZnVQd3hocjdiWHFVVnhkYXU0U0Utc3pTM2QwenZPVVBNUTNDSXlWZVNMREIxVmhBZ09QUkIwU2swc091YVNjOVhzYUhYclVwS3lmbTE0aEZGeGwxSnhNOEVwcVM0cF9ydVR5WTkzNTRHMGxTZkJfVkJDU0VaYWpyWmhEdEdNd2pFUFJUWFlSUVVaN3l2SG5GajRTVUZIdmxtakhPaU05cTVCOVhJ?oc=5"
+    },
+    {
+     "source": "Boston Herald",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tNEVmV1JjODZ3cHh6VUVXUlB4dWJUN2RBZGFPSzhvYVdsV2d1QTV6RklrcEVOUEVGcmxTdGJuRXJTUkttSHBvX0FuSi0zUDYwVEJTVHBMM1hxaWl0V1AxeEFOTi1OdVo5VDJmLVczbXpKVkt0RG55ZkRmV2tuQQ?oc=5"
+    },
+    {
+     "source": "thetimestribune.com",
+     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOMm1TSHBTUTRkU29nQzdYMFpaODlpNGRPMVFoWjdPbU9aMThKemUwbkR2UkEwekxBM01NeU1HVlJzUUR5Vk54emJpRDBvN3prR2ZFWHNPUFdtcmY4RVFYLXBNbTgxMFktY0hHVXJQTUZ4TXRUSzlqcUxLWmFuVUgtOXhSNmFyalZfSW0yMVRXYk1EQ2RzcU5yZF9VeV9DM2RtM3JxNXNzZGJ5aTNVd3VRRGV3Qko4M05IZUVlZTF1dTdBU0FScUNGdVBfLU9BRXZMMk1CRUVSa21ES05xWUNvaWFIQXpIVE5YcVhCa1paUUxldU5aQ25NUDRpMF9MTXFsSUR3czE4ak9MUzhjN0tCRXdYNA?oc=5"
+    }
+   ]
   },
   {
    "id": "61b4ce9ad02f",
@@ -1486,7 +1549,7 @@
   },
   {
    "id": "8a5ef2afef52",
-   "score": 5.92,
+   "score": 5.38,
    "nsrc": 2,
    "published": "2026-12-30T19:01:00Z",
    "source": "MarketWatch",
@@ -1531,110 +1594,127 @@
    ]
   },
   {
-   "id": "4248da959bf8",
-   "score": 5.38,
-   "nsrc": 2,
-   "published": "2026-12-31T13:30:00Z",
-   "source": "Orlando Sentinel",
-   "title_en": "US markets point to more losses with the S&P 500 on track for its longest losing streak since 2011",
-   "summary_en": "",
-   "title_ja": "米国市場はさらなる下落を示唆しており、S&P 500種指数は2011年以来最長の下落連続記録を更新する見通しだ",
-   "cats": [
-    "options",
-    "stocks",
-    "sectors",
-    "commodities"
-   ],
-   "tickers": [
-    "SP:SPX"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU0pxbWhiNGM3R2daY3BKTUlteU1OUHJ6ZTEtbVJNRnkxcURWT0tsMTYyUXY1QnhjYlQ1cmMwOVJRNGdsanJIRHRrVmo4MGE2cTkwTjVXaHFhMGVCeHQxM1JKTW1ubzRRR3ZBMEFqV0JiSHVhNjduMjE5b2hBOGRvU0dB?oc=5",
-   "related": [
-    {
-     "source": "BNN Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS25rNXVfNy1YU3ltT1BfUkd3SWtUQXNORFpxZU1kQU1IVzM1azlmLWJnd1J0T0hUMEt6bklkZUM3LVM2a0d3dDNQZURpVWJ1ME1mbHNRQzh0a2M4eVVCT2FoTEU2aHBxXzVQUHBwSHNsZnFYUkFpenVpRXgzUnJJb2FNbjlXdktOa1NPVnhQMjBmeV9RdmZBNXNFR1U0TlBqZGg0Z3BxcWUzcXQwV1ZxZzJ3?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "7062c7fb51c6",
-   "score": 4.88,
-   "nsrc": 2,
-   "published": "2026-12-31T10:31:12Z",
-   "source": "HDFC Sky",
-   "title_en": "India VIX Falls 0.37% on Final Trading Day of 2026",
-   "summary_en": "",
-   "title_ja": "2026年の最終取引日、インドのVIXは0.37％下落した",
-   "cats": [
-    "options",
-    "world"
-   ],
-   "tickers": [
-    "TVC:VIX"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVHpleTZFOXFHZjBHUHpySXRLc0RfQk15MXFfcmduekhsLUJjd1ZZYWZ1MFU4cXRDM2k0aWNlTjJVLXVQTHBtQkp3SnhWMkxCVTBiZ1o5YnNCaGtIcEFlT0xKaWdHeXhpZGhIbVNUQ1g5ZWdZTVJPX2k4MHBpOEJTaFctdEoyY3dPRk9QMVVHUWNNZzFGNkVfWHRfaVNTaGhBb01zU1k2dTJ6Rm83ZmVZY1hkS1ZZazY4d1kyLUhPY2VZUEcw?oc=5",
-   "related": [
-    {
-     "source": "Chosunbiz",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORUVVYTV0c3hZRVVCNW9Hak5UT2N3NlVTR25BeXcxYUo1dWRxYTEtd25NTFY3YTN5Ukt5Ujg3WmdVVXh3ekZvQ3lJUVp3WXo5akMzSGxGdmdBblFpNUFJRldUQ3Y5Y2RyVkNWSUQwb1ZLU1IyT2ZiNnhodG9mczM1cdIBlAFBVV95cUxNQldNT0FUVUJ4RHhKcXFORHdrc0dRSnIyWE52OURUV0JvbkcyYlM1WUtfM25nYzVtZUpFaV9rN2hTMGNTNU1xWnAtcXhCbTl4Qm5DbGhlWlZmWmcyYjJBODktNm41VHZ0ZHNDa081NjlxMi1GSW9HMmd2aHFoaGZybkwtdlo0eVFxSUo4VVJiYmFYbmdZ?oc=5"
-    },
-    {
-     "source": "Chosunbiz",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORUVVYTV0c3hZRVVCNW9Hak5UT2N3NlVTR25BeXcxYUo1dWRxYTEtd25NTFY3YTN5Ukt5Ujg3WmdVVXh3ekZvQ3lJUVp3WXo5akMzSGxGdmdBblFpNUFJRldUQ3Y5Y2RyVkNWSUQwb1ZLU1IyT2ZiNnhodG9mczM1cdIBlAFBVV95cUxNQldNT0FUVUJ4RHhKcXFORHdrc0dRSnIyWE52OURUV0JvbkcyYlM1WUtfM25nYzVtZUpFaV9rN2hTMGNTNU1xWnAtcXhCbTl4Qm5DbGhlWlZmWmcyYjJBODktNm41VHZ0ZHNDa081NjlxMi1GSW9HMmd2aHFoaGZybkwtdlo0eVFxSUo4VVJiYmFYbmdZ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "9caf9c568ccb",
-   "score": 8.5,
+   "id": "e0f86d55e1e6",
+   "score": 4.82,
    "nsrc": 1,
-   "published": "2026-12-31T15:44:13Z",
-   "source": "Nikkei Asia",
-   "title_en": "South Korean investors strap in for AI's wild ride",
+   "published": "2026-12-31T19:26:45Z",
+   "source": "GuruFocus",
+   "title_en": "WMT Stock Dips 55 Cents as Options Traders Stay Cautious",
    "summary_en": "",
-   "title_ja": "韓国の投資家たち、AIの激しい変動に備える",
+   "title_ja": "オプション取引者が慎重な姿勢を維持する中、WMT株は55セント下落した",
    "cats": [
-    "world"
+    "options",
+    "stocks"
    ],
    "tickers": [],
-   "link": "https://asia.nikkei.com/opinion/south-korean-investors-strap-in-for-ai-s-wild-ride",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdjZUb25IMng5WFhtVzhISXFnd1U0MUlLRFR2VUx1cHFWRDJsU052akowZTBIYnhYUFhkbWFjNzNGaFRTQTdGSnlsRHBIZEJwQkNRM0pmbjV0QzNXVU15MWMweHN1R0s2bHUwUGZCbDJ1elc4b2tUSFhxbWVIcnlrR2E0cnlyaW1uaVM1aml3LXBCLTlkYlg4eTNLTQ?oc=5",
    "related": []
   },
   {
-   "id": "a24d34c235e6",
-   "score": 8.5,
+   "id": "81e965b12eac",
+   "score": 8.64,
    "nsrc": 1,
-   "published": "2026-12-31T15:44:13Z",
-   "source": "Nikkei Asia",
-   "title_en": "Labubu challenger Yuy gains ground in fierce China character goods market",
+   "published": "2026-12-31T14:36:22Z",
+   "source": "Reuters",
+   "title_en": "Dollar heads for best year since 2015",
    "summary_en": "",
-   "title_ja": "『ラブブ』のライバル「Yuy」が、熾烈な中国のキャラクターグッズ市場で存在感を高めている",
+   "title_ja": "ドル、2015年以来の最高水準を目指す",
    "cats": [
-    "world"
+    "forex"
    ],
-   "tickers": [],
-   "link": "https://asia.nikkei.com/business/media-entertainment/labubu-challenger-yuy-gains-ground-in-fierce-china-character-goods-market",
+   "tickers": [
+    "TVC:DXY"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5",
    "related": []
   },
   {
-   "id": "035974dbce6c",
+   "id": "162be347a56f",
    "score": 8.5,
    "nsrc": 1,
-   "published": "2026-12-31T15:44:13Z",
+   "published": "2026-12-31T19:47:30Z",
    "source": "Nikkei Asia",
-   "title_en": "AI's massive funding needs test Japan's penchant for bank deposits",
+   "title_en": "Yen ends 2026 at 40-year-end low against dollar, but not weakest major currency",
    "summary_en": "",
-   "title_ja": "AIに必要な巨額の資金が、日本の銀行預金への傾倒を試すことになる",
+   "title_ja": "",
+   "cats": [
+    "world",
+    "forex"
+   ],
+   "tickers": [
+    "FX_IDC:USDJPY",
+    "TVC:DXY"
+   ],
+   "link": "https://asia.nikkei.com/business/markets/currencies/yen-ends-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency",
+   "related": []
+  },
+  {
+   "id": "2c7e68e20a7e",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-31T19:47:30Z",
+   "source": "Nikkei Asia",
+   "title_en": "Indonesia imposes new mining levies and export controls: 5 things to know",
+   "summary_en": "",
+   "title_ja": "インドネシアが新たな鉱業税と輸出規制を導入：知っておくべき5つのポイント",
    "cats": [
     "world"
    ],
    "tickers": [],
-   "link": "https://asia.nikkei.com/business/markets/ai-s-massive-funding-needs-test-japan-s-penchant-for-bank-deposits",
+   "link": "https://asia.nikkei.com/business/markets/commodities/indonesia-imposes-new-mining-levies-and-export-controls-5-things-to-know",
+   "related": []
+  },
+  {
+   "id": "dc074100c233",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-31T19:47:30Z",
+   "source": "Nikkei Asia",
+   "title_en": "Japan job experience game app developer seeks growth in Southeast Asia",
+   "summary_en": "",
+   "title_ja": "日本の職務経験シミュレーションゲームアプリ開発会社が、東南アジアでの事業拡大を目指す",
+   "cats": [
+    "world"
+   ],
+   "tickers": [],
+   "link": "https://asia.nikkei.com/business/education/japan-job-experience-game-app-developer-seeks-growth-in-southeast-asia",
+   "related": []
+  },
+  {
+   "id": "1d8a4a90c4fa",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-31T19:47:30Z",
+   "source": "Nikkei Asia",
+   "title_en": "Pakistan-China economic links falter as strategic ties flourish in 2026",
+   "summary_en": "",
+   "title_ja": "2026年、戦略的関係が深まる一方で、パキスタンと中国の経済的結びつきは鈍化している",
+   "cats": [
+    "world"
+   ],
+   "tickers": [],
+   "link": "https://asia.nikkei.com/spotlight/belt-and-road/pakistan-china-economic-links-falter-as-strategic-ties-flourish-in-2026",
+   "related": []
+  },
+  {
+   "id": "8eddb3a914bc",
+   "score": 8.5,
+   "nsrc": 1,
+   "published": "2026-12-31T19:47:30Z",
+   "source": "Nikkei Asia",
+   "title_en": "Kora Systems bets on AI-native OS for programmers, content creators",
+   "summary_en": "",
+   "title_ja": "",
+   "cats": [
+    "world"
+   ],
+   "tickers": [],
+   "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/kora-systems-bets-on-ai-native-os-for-programmers-content-creators",
    "related": []
   },
   {
    "id": "a76117cb98f9",
-   "score": 8.0,
+   "score": 7.33,
    "nsrc": 1,
    "published": "2026-12-31T12:45:45Z",
    "source": "Seeking Alpha",
@@ -1647,27 +1727,12 @@
    ],
    "tickers": [],
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeExOV2EyVUhHdnhER1V3OFhwdU5MOUFrRkp1ZXQzeTlObVZZWERQbHlObDRlR0NlT0JZa3E2QzQ3cjcta2xsMjNocGlpbjVKYVhHZFRyYTFUT3BnUWZId05OTkFwTlBaUnNTRTFzVWxpR1l2NXV2c2JlRk5BRFdmWWtBVUdYVG9rdDdtOWp2Q212ZHlTNnNwMXB4UlVZN3VJZlJHZlBMQQ?oc=5",
-   "related": []
-  },
-  {
-   "id": "73a735591271",
-   "score": 7.32,
-   "nsrc": 1,
-   "published": "2026-12-31T08:38:29Z",
-   "source": "Cointelegraph",
-   "title_en": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-   "summary_en": "",
-   "title_ja": "2026年の取引最終日の前日、ビットコインETFに5,300万ドルの資金流入",
-   "cats": [
-    "crypto",
-    "etf",
-    "funds"
-   ],
-   "tickers": [
-    "BITSTAMP:BTCUSD"
-   ],
-   "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "related": []
+   "related": [
+    {
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbXVvcXdndjkwSUZXaTQ3WC1lRkhSdFNQdDk2QXFibW5GRHB6Yi1TSl9BRDBxVW5rTUZrY1Z6VGRCcklhUUdZYWpjSG9fRFdLSDdQZjF5VEdEVkxybFFidlUtZ1l0TC1nTzBoMkUzcWw0cFFyZ0dLYy1aMkZDcjRUTw?oc=5"
+    }
+   ]
   },
   {
    "id": "d41477a5b539",
@@ -1695,8 +1760,28 @@
    ]
   },
   {
+   "id": "73a735591271",
+   "score": 6.64,
+   "nsrc": 1,
+   "published": "2026-12-31T08:38:29Z",
+   "source": "Cointelegraph",
+   "title_en": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+   "summary_en": "",
+   "title_ja": "2026年の取引最終日の前日、ビットコインETFに5,300万ドルの資金流入",
+   "cats": [
+    "crypto",
+    "etf",
+    "funds"
+   ],
+   "tickers": [
+    "BITSTAMP:BTCUSD"
+   ],
+   "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "related": []
+  },
+  {
    "id": "f88d01c01dec",
-   "score": 6.63,
+   "score": 5.95,
    "nsrc": 2,
    "published": "2026-12-30T23:15:36Z",
    "source": "Yahoo Finance",
@@ -1719,41 +1804,43 @@
    ]
   },
   {
-   "id": "5653b6ef2711",
-   "score": 6.41,
-   "nsrc": 4,
-   "published": "2026-12-31T09:11:13Z",
-   "source": "Coinpaper",
-   "title_en": "Bitcoin ETFs Return to Inflows, Fidelity Leads $53 Million Rebound",
+   "id": "c8c1a80b5c64",
+   "score": 8.03,
+   "nsrc": 1,
+   "published": "2026-12-31T10:56:44Z",
+   "source": "Reuters",
+   "title_en": "Outflows, Iran war end Indian shares' 11-year winning streak; earnings brighten 2027 outlook",
    "summary_en": "",
-   "title_ja": "ビットコインETFに資金流入が回復、フィデリティが5,300万ドルの反発を牽引",
+   "title_ja": "資金流出とイラン戦争により、インド株式の11年連続上昇記録が途切れる；企業業績の好調により2027年の見通しが明るくなる",
    "cats": [
-    "etf",
-    "crypto",
-    "funds"
+    "funds",
+    "stocks"
    ],
    "tickers": [
-    "BITSTAMP:BTCUSD"
+    "BSE:SENSEX"
    ],
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORlp5akF5Z0pKbUlsemhTOTY5eUlpRDRqUTItakJ3U2k2cVJMYllxRml4MVdoTDRySDRGTGdKV3BDLWZqM0FFOHB2UHRVTTFZWVI1dHNaZGltVmZocVdTNGtoNHBfVGluOWJ5akNveHlldHBWUk00RUtGTDEyTmM1bVRsZ2FDTW15TXYxcWpjQU9iNXhiM1pVNw?oc=5",
-   "related": [
-    {
-     "source": "NewsCord",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUDRZQU1GNW9TVURDSXE0TGhxZmhFdjV3aHMzOFBWcEkxekpnSHZKS3JpRjFzNVJJVmlDY3UzNnlhSGk0djljOEpmcmlLbjk2cE8yUnNKMTJrRjNfNHYzZW9lMFlaZmNodm1Qcks1MDdmakI5Tk5HTy1yOUowa0dieml3QlpCcmk2VERnTWRGdmY5Zy05ZGR4SzZxckQxUTYzRVd4UjRLYk8zV3dpWk1VZW9HYnI2em4yWXdEcENESEZfUE83QmpWdlVQdGN4M19LbXAyT3BXOW5TdDhHTDlzc3lXdld0TXM?oc=5"
-    },
-    {
-     "source": "BigGo Finance",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0VXg2SS1lUEFZdDdveVBVUDFWS1dxQVdRTFlvcGRXQ2ltQ29IRVZCMzJENkVXZmZYZ0g1cFlDOU5SRU5PaVd2QTk1d2ZMeVdpV0VJSGlTMEM1OENoSjctNElwLVVfMnJpX2JUTmx5TzdCbjVMY3c?oc=5"
-    },
-    {
-     "source": "bloomingbit",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1RGhURHFySENJbWFGSE1CSGNUd01qaHA3UVNhbUJWdFR3dk5sYWVKcGJXMjU3T3I4UTVmMnlseEhYUUw2ZFZ3bG9tZGwtNmNXa0doMQ?oc=5"
-    }
-   ]
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNjkwVjR1WlJ1UHBoMVhwRldHbjRaY1hSbDNRMFZ3TlZUSk1xa29QVUd0ZUZ6UVhZNURsbFJIVmMzUDhCc2dxQlp2SnFyMFd1Tnh3VkYySWtRZjNSM2JaV3pabFRfSTVxTUR2bFR2US05WWZxcVVlektGcTJSdGFWLWhGYkRfdHA3SW1PSTQ3UFJZQVdCaVBzUG1TZ0gtWkZrN3czM0RFQlREUEVPMEZfUS1xWk84VlFOSEFQZDZnT3Vwdw?oc=5",
+   "related": []
+  },
+  {
+   "id": "9d73841ec188",
+   "score": 7.77,
+   "nsrc": 1,
+   "published": "2026-12-31T15:23:57Z",
+   "source": "CNBC",
+   "title_en": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
+   "summary_en": "Your boss could put up to $5,400 toward your student loans in 2027.",
+   "title_ja": "2027年には、上司があなたの学生ローンの返済に5,400ドルを充てることができます。知っておくべきことは以下の通りです。",
+   "cats": [
+    "funds"
+   ],
+   "tickers": [],
+   "link": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
+   "related": []
   },
   {
    "id": "93836b37025f",
-   "score": 8.2,
+   "score": 7.53,
    "nsrc": 2,
    "published": "2026-12-31T08:43:00Z",
    "source": "Yahoo Finance",
@@ -1776,7 +1863,7 @@
   },
   {
    "id": "c812f44eb60f",
-   "score": 7.88,
+   "score": 7.2,
    "nsrc": 1,
    "published": "2026-12-31T12:00:01Z",
    "source": "CNBC",
@@ -1792,7 +1879,7 @@
   },
   {
    "id": "7077ddf1d28e",
-   "score": 7.85,
+   "score": 7.17,
    "nsrc": 1,
    "published": "2026-12-31T11:50:00Z",
    "source": "Seeking Alpha",
@@ -1804,23 +1891,6 @@
    ],
    "tickers": [],
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON19ITTBfRWM1SnpKTnh2VDc1eldEN2NwbUhuOFRRNU1qWnVZbUZvY0wwdHJvdXJtNmM0ZW9PVlZJZFBILWRmX3R5Q0FfLXdFM1VwNUE4WHg2NGxGZ3phNnhFX296N1I4TmQ3MVhfWHVlb3dFUmxKbXp3Y3Q4UnU5U3UtOXk2ZGhuS2VVT05JdlNsalZpZWc5enlDQ2V2aHpJMGRnaW53bmVqbnBTSUd0R1QzcTQ0cTQyTEJ3X2hyelNxUQ?oc=5",
-   "related": []
-  },
-  {
-   "id": "caa1bf77487a",
-   "score": 7.71,
-   "nsrc": 1,
-   "published": "2026-12-31T11:00:00Z",
-   "source": "Morningstar",
-   "title_en": "8 Canadian Stocks the Best Fund Managers Have Been Buying",
-   "summary_en": "",
-   "title_ja": "一流のファンドマネージャーが買い増し続けているカナダ株8銘柄",
-   "cats": [
-    "funds",
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRE1wdXhTY3BYbW9XZVgzb3BtQUNKV3BTbWdSNTdMclhQRWIyaHUycUw0OTRtNW5kWDNSa0ZJdlFHUklMc1ZsN1d4dWFySnVqSlUtVVZmYzctVllXbW84ZUhLQ2JJTlhWV1JsNXpHd1FTUkpUX0Y1SkotQ2cwazhwNGZyUUtiT1d1NlliZU1hLUhvV0VOTU4wSWV4VFhSUQ?oc=5",
    "related": []
   }
  ]
