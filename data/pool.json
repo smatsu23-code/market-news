@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T10:55:23Z",
+ "updated": "2027-01-01T11:51:00Z",
  "note": "CURATE.md の手順で Claude が digest.json を作るための素材",
  "topics": [
   {
    "id": "55687644adf5",
-   "score": 15.2,
+   "score": 15.05,
    "nsrc": 6,
    "published": "2026-12-31T19:38:25Z",
    "source": "Financial Times",
@@ -45,8 +45,36 @@
    ]
   },
   {
+   "id": "ac8d8508cf18",
+   "score": 12.01,
+   "nsrc": 3,
+   "published": "2027-01-01T02:55:23Z",
+   "source": "Financial Times",
+   "title_en": "Trump says ‘nothing imminent’ on Iran",
+   "summary_en": "Oil prices rose on Thursday on speculation that the US is planning fresh strikes",
+   "title_ja": "トランプ氏、イラン問題について「差し迫った事態はない」と述べる",
+   "cats": [
+    "stocks",
+    "commodities"
+   ],
+   "tickers": [
+    "TVC:USOIL"
+   ],
+   "link": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+   "related": [
+    {
+     "source": "Seeking Alpha",
+     "link": "https://seekingalpha.com/news/4687945-trump-says-nothing-imminent-on-iran-amid-fears-of-renewed-fighting?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+    },
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSnZGa29RQ3VlT2llQ2RrWUZ4Nk5jbW1Fcnhzckt2cUdERDl3cndQMk9JOUJmQ280TmV5UHlBWGxkdlYwN3d0dkNsd3dveUJuTldkWDNWdjZKZkk0SWxNRHYwTDRaZmxrYXdPcWU5b09DbVM3M1FnUVFaMmFGd2JTS2p0cEhKQ0ctU2Jva0puV2ZPRERWUENkTk8xLXlEWUs1a24tY1hsSFFycHlhcGdORV9QRVFldw?oc=5"
+    }
+   ]
+  },
+  {
    "id": "bd93f5fe37d1",
-   "score": 12.03,
+   "score": 11.88,
    "nsrc": 6,
    "published": "2026-12-31T20:07:56Z",
    "source": "CNBC",
@@ -87,7 +115,7 @@
   },
   {
    "id": "38ca0ef6d2d3",
-   "score": 11.52,
+   "score": 11.37,
    "nsrc": 6,
    "published": "2026-12-31T17:04:00Z",
    "source": "The Guardian",
@@ -126,7 +154,7 @@
   },
   {
    "id": "1d54ee5234ad",
-   "score": 11.23,
+   "score": 11.08,
    "nsrc": 3,
    "published": "2026-12-31T21:18:13Z",
    "source": "CNBC",
@@ -155,29 +183,8 @@
    ]
   },
   {
-   "id": "549c16869b22",
-   "score": 11.23,
-   "nsrc": 2,
-   "published": "2027-01-01T06:19:00Z",
-   "source": "Reuters",
-   "title_en": "TotalEnergies to invest another $166 million in JV with India's Adani Green",
-   "summary_en": "",
-   "title_ja": "トタルエナジーズ、インドのアドアニ・グリーンとの合弁事業にさらに1億6600万ドルを投資へ",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQlZ2SDRRMEo3OHo4dFV2N0N4MFZqLW0tUnhKclNPZ0w4bmMzT25MY0Jwd0xONTEtREJrTEhyM1J5bG1acmZHNTZnbzIyVUk4OTRNQXVYMk1aV2RRLTg2OU1NV2NiMVV3UnFFMHpYaHZ3c3owd0xmX0xkOE9KNFVrbEt6d0RLeHVjV1pyV0pCYUt4czBhMmN2aW9OdUV3TVR2d3BwTlFtS2JKaTNLa2xfSW1ZWHIxOFh4Y09n?oc=5",
-   "related": [
-    {
-     "source": "Investing.com",
-     "link": "https://www.investing.com/news/stock-market-news/totalenergies-to-invest-166-mln-more-in-adani-green-jv-93CH-5109644"
-    }
-   ]
-  },
-  {
    "id": "19593f65cad4",
-   "score": 10.83,
+   "score": 10.68,
    "nsrc": 3,
    "published": "2026-12-31T18:54:20Z",
    "source": "Investing.com",
@@ -205,7 +212,7 @@
   },
   {
    "id": "205382aeec9b",
-   "score": 10.55,
+   "score": 10.4,
    "nsrc": 5,
    "published": "2026-12-31T16:29:56Z",
    "source": "Yahoo Finance",
@@ -240,7 +247,7 @@
   },
   {
    "id": "fc9a1bf08f82",
-   "score": 10.43,
+   "score": 10.28,
    "nsrc": 4,
    "published": "2026-12-31T21:01:53Z",
    "source": "Reuters",
@@ -275,7 +282,7 @@
   },
   {
    "id": "0ecc813ae9a7",
-   "score": 10.42,
+   "score": 10.27,
    "nsrc": 4,
    "published": "2026-12-31T20:58:00Z",
    "source": "WSJ",
@@ -306,25 +313,23 @@
    ]
   },
   {
-   "id": "ac8d8508cf18",
-   "score": 9.67,
+   "id": "549c16869b22",
+   "score": 10.08,
    "nsrc": 2,
-   "published": "2027-01-01T02:55:23Z",
-   "source": "Financial Times",
-   "title_en": "Trump says ‘nothing imminent’ on Iran",
-   "summary_en": "Oil prices rose on Thursday on speculation that the US is planning fresh strikes",
-   "title_ja": "トランプ氏、イラン問題について「差し迫った事態はない」と述べる",
+   "published": "2027-01-01T06:19:00Z",
+   "source": "Reuters",
+   "title_en": "TotalEnergies to invest another $166 million in JV with India's Adani Green",
+   "summary_en": "",
+   "title_ja": "トタルエナジーズ、インドのアドアニ・グリーンとの合弁事業にさらに1億6600万ドルを投資へ",
    "cats": [
-    "commodities"
+    "stocks"
    ],
-   "tickers": [
-    "TVC:USOIL"
-   ],
-   "link": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQlZ2SDRRMEo3OHo4dFV2N0N4MFZqLW0tUnhKclNPZ0w4bmMzT25MY0Jwd0xONTEtREJrTEhyM1J5bG1acmZHNTZnbzIyVUk4OTRNQXVYMk1aV2RRLTg2OU1NV2NiMVV3UnFFMHpYaHZ3c3owd0xmX0xkOE9KNFVrbEt6d0RLeHVjV1pyV0pCYUt4czBhMmN2aW9OdUV3TVR2d3BwTlFtS2JKaTNLa2xfSW1ZWHIxOFh4Y09n?oc=5",
    "related": [
     {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSnZGa29RQ3VlT2llQ2RrWUZ4Nk5jbW1Fcnhzckt2cUdERDl3cndQMk9JOUJmQ280TmV5UHlBWGxkdlYwN3d0dkNsd3dveUJuTldkWDNWdjZKZkk0SWxNRHYwTDRaZmxrYXdPcWU5b09DbVM3M1FnUVFaMmFGd2JTS2p0cEhKQ0ctU2Jva0puV2ZPRERWUENkTk8xLXlEWUs1a24tY1hsSFFycHlhcGdORV9QRVFldw?oc=5"
+     "source": "Investing.com",
+     "link": "https://www.investing.com/news/stock-market-news/totalenergies-to-invest-166-mln-more-in-adani-green-jv-93CH-5109644"
     }
    ]
   },
@@ -367,73 +372,6 @@
     {
      "source": "CNBC",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSRGg3TklYaXdsWU51U0lkMTlkTWlOdWNZejNsWVdpcExjWGgtMEFNY0tfRlJlcENTTm9CWWpndGZkNXFVVk9oeU1zNXpBbTVnRkJraHVZODhRYWFWZGZnSF9WdFRQc3ByZV9QVW1qUVY3REhL0gF6QVVfeXFMT0RrckJKcS1ycGE3eGx4NnpTeDVlSlVOSUY4czJIaFh1R0VxZVdINnFVS0FmcWt2UXBQalVXTG5LYkhTRFVzbUhuRm1hMEhrRlZuSEw0LXFfNmlfZzRxSS1xREdrbTVTbzZZeGFBNUo4bUd0SDJ3bS0zUWc?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "96dae9c8f4fc",
-   "score": 9.56,
-   "nsrc": 2,
-   "published": "2027-01-01T02:18:25Z",
-   "source": "Investing.com",
-   "title_en": "China court declares Evergrande’s main property unit bankrupt",
-   "summary_en": "",
-   "title_ja": "中国の裁判所、エバーグランデの主要不動産部門を破産と宣告",
-   "cats": [
-    "stocks"
-   ],
-   "tickers": [],
-   "link": "https://www.investing.com/news/stock-market-news/china-court-declares-evergrandes-main-property-unit-bankrupt-5109618",
-   "related": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1lHaV80VTRCd2hIaHNkVTQ1Q0RfbGZTbWw4WkFuTl9ueGVMQWVTd3BTRTNyNWxGampxWjFMNV92anBiWjcyNkNNeE5XRG82cmZBRHB4TVpIU3JQUFAyUTNHcnVDVThhTHBzRHRVbGZYSzFIeDMxT1ZmM2I0aldYNmRld0xIaHMzQWpZb3ZoRFByZTNSX1QwOVZfb0FoRUZncTNuUEE3dTZ6RzZ6Q1ppN3dpYw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "f245396f80bb",
-   "score": 9.51,
-   "nsrc": 10,
-   "published": "2026-12-31T15:27:32Z",
-   "source": "CTV News",
-   "title_en": "Markets dip, oil prices soar and U.S. Treasury yields rise to close out a turbulent 2026",
-   "summary_en": "",
-   "title_ja": "市場は下落、原油価格は急騰、米国債利回りは上昇し、激動の2026年が幕を閉じた",
-   "cats": [
-    "commodities",
-    "options",
-    "bonds"
-   ],
-   "tickers": [
-    "TVC:USOIL",
-    "TVC:US10Y"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObTNUbDgwUlUyczQ3dTZ1R3JEbWktbmJ5Q0FRRm15OEpmTnpSUGVuaWw0dU82bDlBdlJZZU1HSXpRV1JLa0NyUXRDWnhMaVBIRXd0a1dqeUtuUWZhVmxYNTVtcUVHczBxQXoxUjBlWlVDX0ZhQkdURVFwLTlWN1drMGJ4X3BXWHYyVmozQy1uVGkxNWhiU0drMWxJQzJXUHB5Y1RVakpFd09jaDNkU1dNLUZYV1c1LUNsc0NLQTl3aENza2VT?oc=5",
-   "related": [
-    {
-     "source": "timesdaily.com",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVTZaN1JObDl6YlVrendZQS1tWHlKQ3dPZlhUQkE0NVBYaUs4TFhPNUx1aVZtUlNxR204RVo5NnBocGNtX2FwbElhOEotR3hpWTBPYUJuRUJ5aWtDYXRmaTJycUlmZGlyLVpxSnUtQW5SN2JSUkstTG5lREpBNTdsajRWNFVzeUhiVGVrbU8zVV92ZmFweFVyVXU0UndlcHFNV3JDV0dHZGlreTdBbEpJMUQ3VGJrdUJtcXk3UmhXTUUtZkxjVWNCdFFtQQ?oc=5"
-    },
-    {
-     "source": "Boston Herald",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tNEVmV1JjODZ3cHh6VUVXUlB4dWJUN2RBZGFPSzhvYVdsV2d1QTV6RklrcEVOUEVGcmxTdGJuRXJTUkttSHBvX0FuSi0zUDYwVEJTVHBMM1hxaWl0V1AxeEFOTi1OdVo5VDJmLVczbXpKVkt0RG55ZkRmV2tuQQ?oc=5"
-    },
-    {
-     "source": "The Journal Gazette",
-     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNM0ZJUWE0aE1yeV9JbHNsbkZIdUpnZ2ZDemp6c1F2ZkJ5VEc1d043VEthT0ptenFLMlNOaWJXTVpDVDNJY0xaX2lFczR2RzlHWlIyazl3a2pMZHFWX1E2S040cVFnSGJBUjI0YVlocVBrZVNERnB3MFpQWmkzb3Z3RjdfeUlWZFZWbThMSFNZb3ZqeWxVNDJpM2FHU3JwVTcxMkNfWllCT3A5bnpLUlhzek1TZk9tOWVVV3pTNDZReWRTRTZteUx2X2ttamhnYzhGVUxOeXlHd1dCdy05R2JkUVlUYWlFQWRWbFE3WXFXT3paNEJHRXlycG9NaHo4NGF0VmZQdUE3Snk?oc=5"
-    },
-    {
-     "source": "Los Angeles Times",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORjhLRmtRSEUzM1VnWW1kOVdWMFhPNWY3T0pBOFdmSXFhUzRVa1RidmtkVUVYblBNTmViMWZnT3lhLTAzN2dXeVBYOWRhNGR2T3hERTZqT1JuV0pYSTQ2QU95enV5QnAzaXNKc1FsSDZDemowQU80ZjhaZnVVR2dlX09fVW9WeWwzVEFGQVJHYzAyaWc2eGNuNlQzYS0yVHMtSEFFbDVWVmpjWHdxLXBKSnJDeWFhQTVIZEhLajVFNnJ2Q0l2Q082R1R2Y0tOWFIwS3c?oc=5"
-    },
-    {
-     "source": "WPTF",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyVXNLMGIydkVSLXo4RW9ObERFZk0ySXBBRDhFTHl0cEZwQVpMM0o5WDk1Z2d5MEZLOHVFTDVrdVNTbTZCLXVPR3B3Ykl0Zms?oc=5"
-    },
-    {
-     "source": "Indianapolis Business Journal",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPU1F3WTFSamxhRVlpSzRkSkVvX3N2T1NhX2hzMTU5MU4yVmxseWY3blY1UjQ1ZTlnZVUtcktwYW5lNEJ4R21VS3ZtMjkwZ2U2Yi1JNE9YY1d6b2JNUzNHcGZmWmhmVnFMMFdoMUVvd1hyZ0tFd1UzOG1HcDJGbWlyS19xSDVnMUJjRTBXUzE4M05HNklsbDNTdHNNRWI2VnhaV2tCNmZFNmIyVWpvX3VCTU9JRUNfOXE2RFpUN3NYLXloekU0MC1CampkLXlJVGRSOUI0dGZMamY0dTBIRzg5WUFSTUNFV29YVHNZUVZrc2tSUDVw?oc=5"
     }
    ]
   },
@@ -527,71 +465,75 @@
    ]
   },
   {
-   "id": "7ddf49157c43",
-   "score": 9.44,
-   "nsrc": 1,
-   "published": "2027-01-01T10:33:17Z",
-   "source": "Bloomberg",
-   "title_en": "Meta Pushes Muse Out Front as Promise of AI’s Next Big Thing",
+   "id": "96dae9c8f4fc",
+   "score": 9.41,
+   "nsrc": 2,
+   "published": "2027-01-01T02:18:25Z",
+   "source": "Investing.com",
+   "title_en": "China court declares Evergrande’s main property unit bankrupt",
    "summary_en": "",
-   "title_ja": "Metaは、AIの次なる大きな潮流として「Muse」を前面に押し出している",
-   "cats": [],
-   "tickers": [
-    "NASDAQ:META"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWFaclh5emdWa3A0eFZxcVBqQU1KM2JOeHYzWFhsaThETjVXS2JPZHNHOXp0YkEya1hRcW1PZzFLS2tzcVZndGxQMUlBZUo1c0xSLXlwUlkzeE13MlhMV0xYRFBpa0RPVTBBZmh1dV93emZGV0R0eUZTUVVkbHpkbS1ka0x4NHgxNTVLTU1xSnFURnNJdVMyNGtCRW1pS3MtWE1ZR2ZB?oc=5",
-   "related": []
-  },
-  {
-   "id": "b00b7f032681",
-   "score": 9.43,
-   "nsrc": 1,
-   "published": "2027-01-01T10:30:00Z",
-   "source": "WSJ",
-   "title_en": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
-   "summary_en": "Once coveted for its celebrity-like status, the top job at many regional and community banks is losing…",
-   "title_ja": "全米各地の地方銀行は、次期CEOの選定に苦慮している",
+   "title_ja": "中国の裁判所、エバーグランデの主要不動産部門を破産と宣告",
    "cats": [
-    "stocks",
-    "sectors"
+    "stocks"
    ],
    "tickers": [],
-   "link": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main",
-   "related": []
+   "link": "https://www.investing.com/news/stock-market-news/china-court-declares-evergrandes-main-property-unit-bankrupt-5109618",
+   "related": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1lHaV80VTRCd2hIaHNkVTQ1Q0RfbGZTbWw4WkFuTl9ueGVMQWVTd3BTRTNyNWxGampxWjFMNV92anBiWjcyNkNNeE5XRG82cmZBRHB4TVpIU3JQUFAyUTNHcnVDVThhTHBzRHRVbGZYSzFIeDMxT1ZmM2I0aldYNmRld0xIaHMzQWpZb3ZoRFByZTNSX1QwOVZfb0FoRUZncTNuUEE3dTZ6RzZ6Q1ppN3dpYw?oc=5"
+    }
+   ]
   },
   {
-   "id": "f740dbc4beed",
-   "score": 9.37,
-   "nsrc": 1,
-   "published": "2027-01-01T10:08:15Z",
-   "source": "Bloomberg",
-   "title_en": "BERYLI:IND | Bloomberg Enhanced Roll Yield Livestock ER Index | Indices | Bloomberg Professional Services",
+   "id": "f245396f80bb",
+   "score": 9.35,
+   "nsrc": 10,
+   "published": "2026-12-31T15:27:32Z",
+   "source": "CTV News",
+   "title_en": "Markets dip, oil prices soar and U.S. Treasury yields rise to close out a turbulent 2026",
    "summary_en": "",
-   "title_ja": "BERYLI:IND | ブルームバーグ・エンハンスト・ロール・イールド・家畜 ER 指数 | 指数 | ブルームバーグ・プロフェッショナル・サービス",
+   "title_ja": "市場は下落、原油価格は急騰、米国債利回りは上昇し、激動の2026年が幕を閉じた",
    "cats": [
+    "commodities",
+    "options",
     "bonds"
    ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tV2p4Yi1IWjBjZDM5aHh3MFpobUlvWVpFWVpjY2NfYml4ZFpKaFJ5Ulg0dWJLQkxEMkFhVzQtdlVUcjAxX01nX0RBNnJnRS1WOG4wd3lhRG5OSFhDa3dkaVVma2NGMnh2SEZCaVNTclExWXZEd29kMENBNDU?oc=5",
-   "related": []
-  },
-  {
-   "id": "45bfbd01bb04",
-   "score": 9.37,
-   "nsrc": 1,
-   "published": "2027-01-01T10:06:54Z",
-   "source": "Bloomberg",
-   "title_en": "Indonesia Launches New Export System to Boost Trade Oversight",
-   "summary_en": "",
-   "title_ja": "インドネシア、貿易監視を強化するため新たな輸出制度を導入",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd2dibHhMbDY5bzlXaFREVHVnUlZNajFZNlNpSG1Cd1dzX2lnRU5FR3plUDdINHhlTWgxN3V6dEZ2UVduR0s5ME10NFhYclZGb0RYV1k5VHBKc1dpM3o4ZXB4c3c4ZmhoMVcxcFd6LWg3TW50RHFfSE5UNXVURmg5d0g2Z0cyWkdJN2h5b2o3R3NrV2drWkVmcGlkSHd4bWdMSURhbnhqSW5naWFnZUpKZ3h3?oc=5",
-   "related": []
+   "tickers": [
+    "TVC:USOIL",
+    "TVC:US10Y"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObTNUbDgwUlUyczQ3dTZ1R3JEbWktbmJ5Q0FRRm15OEpmTnpSUGVuaWw0dU82bDlBdlJZZU1HSXpRV1JLa0NyUXRDWnhMaVBIRXd0a1dqeUtuUWZhVmxYNTVtcUVHczBxQXoxUjBlWlVDX0ZhQkdURVFwLTlWN1drMGJ4X3BXWHYyVmozQy1uVGkxNWhiU0drMWxJQzJXUHB5Y1RVakpFd09jaDNkU1dNLUZYV1c1LUNsc0NLQTl3aENza2VT?oc=5",
+   "related": [
+    {
+     "source": "timesdaily.com",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVTZaN1JObDl6YlVrendZQS1tWHlKQ3dPZlhUQkE0NVBYaUs4TFhPNUx1aVZtUlNxR204RVo5NnBocGNtX2FwbElhOEotR3hpWTBPYUJuRUJ5aWtDYXRmaTJycUlmZGlyLVpxSnUtQW5SN2JSUkstTG5lREpBNTdsajRWNFVzeUhiVGVrbU8zVV92ZmFweFVyVXU0UndlcHFNV3JDV0dHZGlreTdBbEpJMUQ3VGJrdUJtcXk3UmhXTUUtZkxjVWNCdFFtQQ?oc=5"
+    },
+    {
+     "source": "Boston Herald",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tNEVmV1JjODZ3cHh6VUVXUlB4dWJUN2RBZGFPSzhvYVdsV2d1QTV6RklrcEVOUEVGcmxTdGJuRXJTUkttSHBvX0FuSi0zUDYwVEJTVHBMM1hxaWl0V1AxeEFOTi1OdVo5VDJmLVczbXpKVkt0RG55ZkRmV2tuQQ?oc=5"
+    },
+    {
+     "source": "The Journal Gazette",
+     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNM0ZJUWE0aE1yeV9JbHNsbkZIdUpnZ2ZDemp6c1F2ZkJ5VEc1d043VEthT0ptenFLMlNOaWJXTVpDVDNJY0xaX2lFczR2RzlHWlIyazl3a2pMZHFWX1E2S040cVFnSGJBUjI0YVlocVBrZVNERnB3MFpQWmkzb3Z3RjdfeUlWZFZWbThMSFNZb3ZqeWxVNDJpM2FHU3JwVTcxMkNfWllCT3A5bnpLUlhzek1TZk9tOWVVV3pTNDZReWRTRTZteUx2X2ttamhnYzhGVUxOeXlHd1dCdy05R2JkUVlUYWlFQWRWbFE3WXFXT3paNEJHRXlycG9NaHo4NGF0VmZQdUE3Snk?oc=5"
+    },
+    {
+     "source": "Los Angeles Times",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORjhLRmtRSEUzM1VnWW1kOVdWMFhPNWY3T0pBOFdmSXFhUzRVa1RidmtkVUVYblBNTmViMWZnT3lhLTAzN2dXeVBYOWRhNGR2T3hERTZqT1JuV0pYSTQ2QU95enV5QnAzaXNKc1FsSDZDemowQU80ZjhaZnVVR2dlX09fVW9WeWwzVEFGQVJHYzAyaWc2eGNuNlQzYS0yVHMtSEFFbDVWVmpjWHdxLXBKSnJDeWFhQTVIZEhLajVFNnJ2Q0l2Q082R1R2Y0tOWFIwS3c?oc=5"
+    },
+    {
+     "source": "WPTF",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyVXNLMGIydkVSLXo4RW9ObERFZk0ySXBBRDhFTHl0cEZwQVpMM0o5WDk1Z2d5MEZLOHVFTDVrdVNTbTZCLXVPR3B3Ykl0Zms?oc=5"
+    },
+    {
+     "source": "Indianapolis Business Journal",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPU1F3WTFSamxhRVlpSzRkSkVvX3N2T1NhX2hzMTU5MU4yVmxseWY3blY1UjQ1ZTlnZVUtcktwYW5lNEJ4R21VS3ZtMjkwZ2U2Yi1JNE9YY1d6b2JNUzNHcGZmWmhmVnFMMFdoMUVvd1hyZ0tFd1UzOG1HcDJGbWlyS19xSDVnMUJjRTBXUzE4M05HNklsbDNTdHNNRWI2VnhaV2tCNmZFNmIyVWpvX3VCTU9JRUNfOXE2RFpUN3NYLXloekU0MC1CampkLXlJVGRSOUI0dGZMamY0dTBIRzg5WUFSTUNFV29YVHNZUVZrc2tSUDVw?oc=5"
+    }
+   ]
   },
   {
    "id": "f3928c24acd8",
-   "score": 9.35,
+   "score": 9.2,
    "nsrc": 4,
    "published": "2027-01-01T00:18:09Z",
    "source": "Investing.com",
@@ -623,36 +565,8 @@
    ]
   },
   {
-   "id": "1c4d43c2ffa4",
-   "score": 9.35,
-   "nsrc": 1,
-   "published": "2027-01-01T10:01:24Z",
-   "source": "Reuters",
-   "title_en": "Britain becomes first in Europe to enforce generational tobacco sales ban",
-   "summary_en": "",
-   "title_ja": "英国、欧州で初めて世代別のタバコ販売禁止措置を実施",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
-   "related": []
-  },
-  {
-   "id": "ccfaff435937",
-   "score": 9.29,
-   "nsrc": 1,
-   "published": "2027-01-01T09:38:02Z",
-   "source": "Reuters",
-   "title_en": "Russia kills six in violation of ceasefire, Ukraine says",
-   "summary_en": "",
-   "title_ja": "ウクライナによると、ロシアが停戦協定に違反して6人を殺害した",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
-   "related": []
-  },
-  {
    "id": "a467a09242e5",
-   "score": 9.24,
+   "score": 9.08,
    "nsrc": 2,
    "published": "2027-01-01T10:05:23Z",
    "source": "Reuters",
@@ -677,38 +591,8 @@
    ]
   },
   {
-   "id": "cfdf11877c86",
-   "score": 9.21,
-   "nsrc": 1,
-   "published": "2027-01-01T09:09:43Z",
-   "source": "Reuters",
-   "title_en": "Israeli strikes kill 12 people in Gaza, Palestinian officials say",
-   "summary_en": "",
-   "title_ja": "パレスチナ当局者によると、イスラエルによる空爆でガザで12人が死亡した",
-   "cats": [],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5",
-   "related": []
-  },
-  {
-   "id": "3fbec05b4933",
-   "score": 9.16,
-   "nsrc": 1,
-   "published": "2027-01-01T08:54:33Z",
-   "source": "Bloomberg",
-   "title_en": "BCOMSM:IND | Bloomberg Soybean Meal Subindex | Indices | Bloomberg Professional Services",
-   "summary_en": "",
-   "title_ja": "BCOMSM:IND | ブルームバーグ大豆粕サブインデックス | インデックス | ブルームバーグ・プロフェッショナル・サービス",
-   "cats": [
-    "commodities"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04UjJIQXpEbWpManlUc2ktYW00TWlhbzZLanZzV0liWDhyRGRHQW11cXhFeENGU0VmOGYzSTVDd2dZWThMLXk5QWFmSXQ2Y3lITmt6YS1na0M3WFNFcjJMQ3ZmRW1leXhBZ0dnMm5WLVBpcmZ5RUlVN0w2MGM?oc=5",
-   "related": []
-  },
-  {
    "id": "8f3dd3d10431",
-   "score": 9.15,
+   "score": 8.99,
    "nsrc": 2,
    "published": "2026-12-31T23:47:38Z",
    "source": "Reuters",
@@ -731,7 +615,7 @@
   },
   {
    "id": "8af102c5f251",
-   "score": 9.12,
+   "score": 8.97,
    "nsrc": 2,
    "published": "2026-12-31T23:39:24Z",
    "source": "Bloomberg",
@@ -752,7 +636,7 @@
   },
   {
    "id": "f101ddbfb6db",
-   "score": 9.07,
+   "score": 8.92,
    "nsrc": 2,
    "published": "2026-12-31T23:22:08Z",
    "source": "CNBC",
@@ -773,13 +657,13 @@
   },
   {
    "id": "3bd6b254d9b6",
-   "score": 9.03,
+   "score": 8.87,
    "nsrc": 1,
    "published": "2027-01-01T08:05:30Z",
    "source": "CNBC",
    "title_en": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
    "summary_en": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ…",
-   "title_ja": "",
+   "title_ja": "イラン戦争は2027年に終結するのか？ 専門家が長期化する膠着状態を予測する理由",
    "cats": [],
    "tickers": [],
    "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
@@ -787,13 +671,13 @@
   },
   {
    "id": "3bbc02871be1",
-   "score": 8.98,
+   "score": 8.82,
    "nsrc": 1,
    "published": "2027-01-01T07:47:00Z",
    "source": "Bloomberg",
    "title_en": "China Stresses Safety, Vows to Counter Foreign Curbs in AI Bill",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "中国は安全性を重視し、AI法案における外国による規制に対抗すると表明",
    "cats": [],
    "tickers": [],
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFBscll1TzJqanVPRVdNTWE4ZkMtRHhRWFc2U0hUQ0d4R2tjcWo3NEthQm1xRmRyU0stNUtwY3R6TnBNeHlmTk40R3daUjdwWG03dENEZDlCWmQzOWZoQVZfRXgwTHkzUEFJWXVTTzFZUWtNbjNVeC1xR2dxaXhCZ2p5cDhjemFLVzRGVDdrRVVpMVdnYVJ4S29QZjl5akhBRk84SHNiOVNTWnZ5X1hJdGxYOXRkLVJn?oc=5",
@@ -801,37 +685,21 @@
   },
   {
    "id": "5b56d6f64701",
-   "score": 8.96,
+   "score": 8.81,
    "nsrc": 1,
    "published": "2027-01-01T07:41:43Z",
    "source": "Reuters",
    "title_en": "Zelenskiy tells Ukrainians to take pride in wartime accomplishments",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "ゼレンスキー大統領、ウクライナ国民に戦時中の成果を誇りに思うよう呼びかける",
    "cats": [],
    "tickers": [],
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0RRNmV6RWszaUNodTR2QnBHR0ItWVV6aHZBWjJzYVIyYW5zSkI4Sk1Dd1pkdzEtcGxLNlg2SmhTVzZkNGxJYzJHMkRCc1N2NFB3Mi1qVDYzeENRNzNGeERVbUZHN2xvdWJyLWxQTVNLdjFtanVYVlVSWWIxX3VwWnAyZGYycWhIaHRNSE9PanlUZ2FJRjZMR2YzUDZVamlvSlpFUm5n?oc=5",
    "related": []
   },
   {
-   "id": "bab04eb82767",
-   "score": 8.68,
-   "nsrc": 1,
-   "published": "2027-01-01T06:00:00Z",
-   "source": "Bloomberg",
-   "title_en": "Lagarde Enters 2027 With Inflation Still Far From ECB’s 2% Goal",
-   "summary_en": "",
-   "title_ja": "ラガルド氏、インフレ率が依然としてECBの2％目標から程遠い状況で2027年を迎える",
-   "cats": [
-    "bonds"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWS1uX3dSM2RtMVowdkxaYVVNRGttV2ttUTNkcmtDbVFDMEp3VnRzTlkzeFpkWW16YVdFVVB3T1k2aVBlRlBLOXV2MmhfT2dON1E2ckFGVTlnMVlBUHQ1MlNBc1BIVzFreFViWGV6WnpFTFkwVGVWZlZTaTRZNEM0VTZIVFJBa25xRi11MTdmV3Q5NnNSR281Q1BwdWhwVjJ6M0kzaXhRNA?oc=5",
-   "related": []
-  },
-  {
    "id": "572c1ab8d0f4",
-   "score": 8.65,
+   "score": 8.49,
    "nsrc": 2,
    "published": "2026-12-31T20:48:20Z",
    "source": "Investing.com",
@@ -853,14 +721,30 @@
    ]
   },
   {
+   "id": "67e7e9800ec9",
+   "score": 8.48,
+   "nsrc": 1,
+   "published": "2027-01-01T11:43:13Z",
+   "source": "Cointelegraph",
+   "title_en": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+   "summary_en": "",
+   "title_ja": "2027年の幕開けとともに、1,100万ドル相当の不正利用の疑いが浮上し、リレーがサービスを停止",
+   "cats": [
+    "crypto"
+   ],
+   "tickers": [],
+   "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "related": []
+  },
+  {
    "id": "114e857380a6",
-   "score": 8.52,
+   "score": 8.36,
    "nsrc": 1,
    "published": "2027-01-01T05:01:01Z",
    "source": "CNBC",
    "title_en": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
    "summary_en": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop…",
-   "title_ja": "",
+   "title_ja": "ここ数十年で最も強いエルニーニョ現象により、2027年には海運費や食料価格が上昇する見通しだ",
    "cats": [],
    "tickers": [],
    "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
@@ -868,7 +752,7 @@
   },
   {
    "id": "9524cf42adb9",
-   "score": 8.5,
+   "score": 8.35,
    "nsrc": 1,
    "published": "2027-01-01T10:55:23Z",
    "source": "Nikkei Asia",
@@ -886,7 +770,7 @@
   },
   {
    "id": "69230aa271fd",
-   "score": 8.5,
+   "score": 8.35,
    "nsrc": 1,
    "published": "2027-01-01T10:55:23Z",
    "source": "Nikkei Asia",
@@ -903,8 +787,59 @@
    "related": []
   },
   {
+   "id": "2c6c9f8d3014",
+   "score": 8.33,
+   "nsrc": 1,
+   "published": "2027-01-01T10:48:19Z",
+   "source": "Investing.com",
+   "title_en": "BYD posts weakest sales growth in six years as competition intensifies",
+   "summary_en": "",
+   "title_ja": "競争激化を受け、BYDの販売伸び率が6年ぶりの低水準を記録",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [
+    "OTC:BYDDY"
+   ],
+   "link": "https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669",
+   "related": []
+  },
+  {
+   "id": "7ddf49157c43",
+   "score": 8.28,
+   "nsrc": 1,
+   "published": "2027-01-01T10:33:17Z",
+   "source": "Bloomberg",
+   "title_en": "Meta Pushes Muse Out Front as Promise of AI’s Next Big Thing",
+   "summary_en": "",
+   "title_ja": "Metaは、AIの次なる大きな潮流として「Muse」を前面に押し出している",
+   "cats": [],
+   "tickers": [
+    "NASDAQ:META"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWFaclh5emdWa3A0eFZxcVBqQU1KM2JOeHYzWFhsaThETjVXS2JPZHNHOXp0YkEya1hRcW1PZzFLS2tzcVZndGxQMUlBZUo1c0xSLXlwUlkzeE13MlhMV0xYRFBpa0RPVTBBZmh1dV93emZGV0R0eUZTUVVkbHpkbS1ka0x4NHgxNTVLTU1xSnFURnNJdVMyNGtCRW1pS3MtWE1ZR2ZB?oc=5",
+   "related": []
+  },
+  {
+   "id": "b00b7f032681",
+   "score": 8.27,
+   "nsrc": 1,
+   "published": "2027-01-01T10:30:00Z",
+   "source": "WSJ",
+   "title_en": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
+   "summary_en": "Once coveted for its celebrity-like status, the top job at many regional and community banks is losing…",
+   "title_ja": "全米各地の地方銀行は、次期CEOの選定に苦慮している",
+   "cats": [
+    "stocks",
+    "sectors"
+   ],
+   "tickers": [],
+   "link": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main",
+   "related": []
+  },
+  {
    "id": "d39eeb0a8284",
-   "score": 8.39,
+   "score": 8.24,
    "nsrc": 2,
    "published": "2026-12-31T19:17:04Z",
    "source": "Bloomberg",
@@ -927,31 +862,113 @@
    ]
   },
   {
-   "id": "d04752b6d347",
+   "id": "f740dbc4beed",
    "score": 8.21,
-   "nsrc": 2,
-   "published": "2026-12-31T12:12:12Z",
+   "nsrc": 1,
+   "published": "2027-01-01T10:08:15Z",
    "source": "Bloomberg",
-   "title_en": "Petronet Renews Force Majeure as Qatar LNG Supplies Uncertain",
+   "title_en": "BERYLI:IND | Bloomberg Enhanced Roll Yield Livestock ER Index | Indices | Bloomberg Professional Services",
    "summary_en": "",
-   "title_ja": "カタール産LNGの供給が不透明となる中、ペトロネットが不可抗力条項を更新",
+   "title_ja": "BERYLI:IND | ブルームバーグ・エンハンスト・ロール・イールド・家畜 ER 指数 | 指数 | ブルームバーグ・プロフェッショナル・サービス",
+   "cats": [
+    "bonds"
+   ],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tV2p4Yi1IWjBjZDM5aHh3MFpobUlvWVpFWVpjY2NfYml4ZFpKaFJ5Ulg0dWJLQkxEMkFhVzQtdlVUcjAxX01nX0RBNnJnRS1WOG4wd3lhRG5OSFhDa3dkaVVma2NGMnh2SEZCaVNTclExWXZEd29kMENBNDU?oc=5",
+   "related": []
+  },
+  {
+   "id": "45bfbd01bb04",
+   "score": 8.21,
+   "nsrc": 1,
+   "published": "2027-01-01T10:06:54Z",
+   "source": "Bloomberg",
+   "title_en": "Indonesia Launches New Export System to Boost Trade Oversight",
+   "summary_en": "",
+   "title_ja": "インドネシア、貿易監視を強化するため新たな輸出制度を導入",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd2dibHhMbDY5bzlXaFREVHVnUlZNajFZNlNpSG1Cd1dzX2lnRU5FR3plUDdINHhlTWgxN3V6dEZ2UVduR0s5ME10NFhYclZGb0RYV1k5VHBKc1dpM3o4ZXB4c3c4ZmhoMVcxcFd6LWg3TW50RHFfSE5UNXVURmg5d0g2Z0cyWkdJN2h5b2o3R3NrV2drWkVmcGlkSHd4bWdMSURhbnhqSW5naWFnZUpKZ3h3?oc=5",
+   "related": []
+  },
+  {
+   "id": "1c4d43c2ffa4",
+   "score": 8.2,
+   "nsrc": 1,
+   "published": "2027-01-01T10:01:24Z",
+   "source": "Reuters",
+   "title_en": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+   "summary_en": "",
+   "title_ja": "英国、欧州で初めて世代別のタバコ販売禁止措置を実施",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
+   "related": []
+  },
+  {
+   "id": "ccfaff435937",
+   "score": 8.13,
+   "nsrc": 1,
+   "published": "2027-01-01T09:38:02Z",
+   "source": "Reuters",
+   "title_en": "Russia kills six in violation of ceasefire, Ukraine says",
+   "summary_en": "",
+   "title_ja": "ウクライナによると、ロシアが停戦協定に違反して6人を殺害した",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
+   "related": []
+  },
+  {
+   "id": "cfdf11877c86",
+   "score": 8.05,
+   "nsrc": 1,
+   "published": "2027-01-01T09:09:43Z",
+   "source": "Reuters",
+   "title_en": "Israeli strikes kill 12 people in Gaza, Palestinian officials say",
+   "summary_en": "",
+   "title_ja": "パレスチナ当局者によると、イスラエルによる空爆でガザで12人が死亡した",
+   "cats": [],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5",
+   "related": []
+  },
+  {
+   "id": "f20b7621e4c2",
+   "score": 8.02,
+   "nsrc": 1,
+   "published": "2027-01-01T08:58:26Z",
+   "source": "Seeking Alpha",
+   "title_en": "SmartStop Self Storage REIT declares $0.1333 dividend",
+   "summary_en": "",
+   "title_ja": "SmartStop Self Storage REITが1株あたり0.1333ドルの配当を発表",
+   "cats": [
+    "stocks",
+    "sectors"
+   ],
+   "tickers": [],
+   "link": "https://seekingalpha.com/news/4687942-smartstop-self-storage-reit-declares-01333-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "related": []
+  },
+  {
+   "id": "3fbec05b4933",
+   "score": 8.01,
+   "nsrc": 1,
+   "published": "2027-01-01T08:54:33Z",
+   "source": "Bloomberg",
+   "title_en": "BCOMSM:IND | Bloomberg Soybean Meal Subindex | Indices | Bloomberg Professional Services",
+   "summary_en": "",
+   "title_ja": "BCOMSM:IND | ブルームバーグ大豆粕サブインデックス | インデックス | ブルームバーグ・プロフェッショナル・サービス",
    "cats": [
     "commodities"
    ],
-   "tickers": [
-    "NYMEX:NG1!"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVg5eFlOR1FiT3MzVzdVN0U3Q0ZuMlpxdERSZmt3Wng3S01FVkJPck5SSlFHMWdIeE90X21FcjlWRkgxMDdzbXBWSGZvWE5sT1R6MmlGY2JzTXQ3ZVh6OTRPdUtJVTFWWFVvUHZXLUN0blU4U1dpVDZrcnl1aHdycGYyWm9RYkFwcWN2R2hYbEkzNEFnSlp2SDN1TTVQYm0ta09FZk00bDYta1E2UVNHYWd3?oc=5",
-   "related": [
-    {
-     "source": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcS1weFlmWTA2eEFDVC1XRUl3WE9vLVZQd0MtVnR1a2ZneWZ2elQ5ZlRmTEZZcmgyZFRSa0k2SFdmY2NnREFSREt2M0tGZUlybVhXTFdUVFpLMXktLTI5Z09XdlFpbFRPWmUzRW9pMFNyUkQ1V3owN2dvcUViVWFzODFBRlBnd2o5RTZGQmpHbHhyZFFGNG9uT1MyWUF3OXFoUGNLbVQ5WEV6NmdQYW1zZ3RsNDBGTUNJQWpJbFdKRTJsbmxIT3c?oc=5"
-    }
-   ]
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04UjJIQXpEbWpManlUc2ktYW00TWlhbzZLanZzV0liWDhyRGRHQW11cXhFeENGU0VmOGYzSTVDd2dZWThMLXk5QWFmSXQ2Y3lITmt6YS1na0M3WFNFcjJMQ3ZmRW1leXhBZ0dnMm5WLVBpcmZ5RUlVN0w2MGM?oc=5",
+   "related": []
   },
   {
    "id": "5a93e09cac87",
-   "score": 8.14,
+   "score": 7.98,
    "nsrc": 2,
    "published": "2026-12-31T17:45:33Z",
    "source": "CNBC",
@@ -974,7 +991,7 @@
   },
   {
    "id": "89e4a122e1c7",
-   "score": 8.06,
+   "score": 7.91,
    "nsrc": 3,
    "published": "2026-12-31T21:47:16Z",
    "source": "Investing.com",
@@ -994,53 +1011,6 @@
     {
      "source": "Investing.com Nigeria",
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ0tFcTJwSkZlUVd3am5VOHNtZVBIRGtNUWpobnpVVklPcS1sX3VTeVg2VnV0RnE2eVFRTEtRMEpkWEhwUkdIV1Y1aHFucWd5NWlWZGEyNExuSlJIOVhDc0J6dkZfTXZBQ1RsVlBDeHBVNzRpaDdzWW5vYXZFby1qSTVrazVRT1BDQ2JiekdBYWdFUFo2VFpOY1c0d0tvZl83U1pGNlVDZS1yWXJEMDVHSmpCTm4xcnFoNjB1QQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "79e3f7ed29ac",
-   "score": 7.97,
-   "nsrc": 3,
-   "published": "2026-12-31T21:15:00Z",
-   "source": "Morningstar",
-   "title_en": "American Water and Essential Utilities Proposed Merger Progresses with Approval from the North Carolina Utilities Commission",
-   "summary_en": "",
-   "title_ja": "ノースカロライナ州公益事業委員会の承認を受け、アメリカン・ウォーターとエッセンシャル・ユーティリティーズの合併案が前進",
-   "cats": [
-    "private",
-    "sectors"
-   ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNNExiSzFFNkF4OTUxVFVEMm5QU1Jnb1Qwa19palF0eVFTaWc0bURQV1Q3M3RPdXFiUEphQ1pkZ0s5ZDFROGtJUnRWSXBnNVFIR1dWOHF0M2stcmlxWnBORzRKU0sxbUNXc2p2ak5mREUtUC1nN010T0ZKeUptS0xqTUVETzg4VnZSUjVkR0g2b1hOV1JCbF9XRXlqeDFnUDJSb1ROSnlzcDRNRjR4YW1wN3E5TktnRDV3UEhzMF80UC1XMGczQTNlQVplWFBaZEVKSC1SUUk5dXNCaUt6RTFNVWVOdDVLS3lUeUlqaGcyRTU4UmhOQ2VzMF9EQzY5cWs1dEF2VDFyT3U3TURscmNUaXRyVQ?oc=5",
-   "related": [
-    {
-     "source": "StreetInsider",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMzBhcjQ4SlR2U09hSTEtMG00c2wwLVBoZ1NpNnV0LTl3YW03MFhyNGxUenpFaUR5M2lGU18tN2dWY3FObGRyT1YzUHFrU0k1bk9hajkwajh2X29oWUZ4RTdWZXdydlZYUWtNSVhKYXdCbnRRRXZsY1ByRWlnSGRCaW9mTXVNRk9oT1VzbWpsUHYybEZqaXRBY0djZmE1V1RTWG1IZXdKZU9PVmhKeVNVX2U1U3VQNWNuckcxRGZnbFF0NXE0emhN?oc=5"
-    },
-    {
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUHZFOV9mUnpsNnBtTVN4NndzM0U4SUpEaC14dnFYVVpsTkhwdUU2VnFiZmtqTl9kdzNrYkJSTW5PS1hmWTJJeFFkTmhKWXQxQlFuUmRZQTc4OTcyUC1QNmdsTTVTRHRySVZQa1F1cU5pTWZudWtXbG80NFc1Yy1sZlA5M3lKMWF4RG5wMVk0RjNrc3hxTWY2aGxSY0lPa0hnRkI2cmRKVjUyeS15Tko4NEVENFF6Tzd3WHZzWnEtVG5fa2xLT3JwVlg3OEF2cTNvR09rQXI1N1ZpdVVZRTU5XzRoYlVrMzVrcE93?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "d647667ff4d9",
-   "score": 7.93,
-   "nsrc": 2,
-   "published": "2026-12-31T16:31:45Z",
-   "source": "Reuters",
-   "title_en": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
-   "summary_en": "",
-   "title_ja": "Xcel Energy、ハイパースケーラーとAIデータセンター向け電力供給契約を締結、80億ドルを投資へ",
-   "cats": [],
-   "tickers": [
-    "NASDAQ:XEL"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
-   "related": [
-    {
-     "source": "Bloomberg",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWGw1WTdjOTJVRDRSbjdmRlhrSVZoUmVNZ2xMUkMzMFlHV0xjR1daU0h3NEZDcjhfdGVJSWRpd2p5V2Rtd2FPU1R2RFd3bHNnUGZiWUFkTXBCM2haLUE3Z3NmU1ZZQlZidHVtc19CVXZmOVVjT254UWQ5OEZkZGt0RjJxS20zM0hSbTY0aDdoYzFvd1hpdzdUN1pNM0dzUDdCVWFpbkplZ1VaQWVwVzljeU1xWQ?oc=5"
     }
    ]
   },
@@ -1131,8 +1101,55 @@
    ]
   },
   {
+   "id": "79e3f7ed29ac",
+   "score": 7.82,
+   "nsrc": 3,
+   "published": "2026-12-31T21:15:00Z",
+   "source": "Morningstar",
+   "title_en": "American Water and Essential Utilities Proposed Merger Progresses with Approval from the North Carolina Utilities Commission",
+   "summary_en": "",
+   "title_ja": "ノースカロライナ州公益事業委員会の承認を受け、アメリカン・ウォーターとエッセンシャル・ユーティリティーズの合併案が前進",
+   "cats": [
+    "private",
+    "sectors"
+   ],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNNExiSzFFNkF4OTUxVFVEMm5QU1Jnb1Qwa19palF0eVFTaWc0bURQV1Q3M3RPdXFiUEphQ1pkZ0s5ZDFROGtJUnRWSXBnNVFIR1dWOHF0M2stcmlxWnBORzRKU0sxbUNXc2p2ak5mREUtUC1nN010T0ZKeUptS0xqTUVETzg4VnZSUjVkR0g2b1hOV1JCbF9XRXlqeDFnUDJSb1ROSnlzcDRNRjR4YW1wN3E5TktnRDV3UEhzMF80UC1XMGczQTNlQVplWFBaZEVKSC1SUUk5dXNCaUt6RTFNVWVOdDVLS3lUeUlqaGcyRTU4UmhOQ2VzMF9EQzY5cWs1dEF2VDFyT3U3TURscmNUaXRyVQ?oc=5",
+   "related": [
+    {
+     "source": "StreetInsider",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMzBhcjQ4SlR2U09hSTEtMG00c2wwLVBoZ1NpNnV0LTl3YW03MFhyNGxUenpFaUR5M2lGU18tN2dWY3FObGRyT1YzUHFrU0k1bk9hajkwajh2X29oWUZ4RTdWZXdydlZYUWtNSVhKYXdCbnRRRXZsY1ByRWlnSGRCaW9mTXVNRk9oT1VzbWpsUHYybEZqaXRBY0djZmE1V1RTWG1IZXdKZU9PVmhKeVNVX2U1U3VQNWNuckcxRGZnbFF0NXE0emhN?oc=5"
+    },
+    {
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUHZFOV9mUnpsNnBtTVN4NndzM0U4SUpEaC14dnFYVVpsTkhwdUU2VnFiZmtqTl9kdzNrYkJSTW5PS1hmWTJJeFFkTmhKWXQxQlFuUmRZQTc4OTcyUC1QNmdsTTVTRHRySVZQa1F1cU5pTWZudWtXbG80NFc1Yy1sZlA5M3lKMWF4RG5wMVk0RjNrc3hxTWY2aGxSY0lPa0hnRkI2cmRKVjUyeS15Tko4NEVENFF6Tzd3WHZzWnEtVG5fa2xLT3JwVlg3OEF2cTNvR09rQXI1N1ZpdVVZRTU5XzRoYlVrMzVrcE93?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "d647667ff4d9",
+   "score": 7.78,
+   "nsrc": 2,
+   "published": "2026-12-31T16:31:45Z",
+   "source": "Reuters",
+   "title_en": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+   "summary_en": "",
+   "title_ja": "Xcel Energy、ハイパースケーラーとAIデータセンター向け電力供給契約を締結、80億ドルを投資へ",
+   "cats": [],
+   "tickers": [
+    "NASDAQ:XEL"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
+   "related": [
+    {
+     "source": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWGw1WTdjOTJVRDRSbjdmRlhrSVZoUmVNZ2xMUkMzMFlHV0xjR1daU0h3NEZDcjhfdGVJSWRpd2p5V2Rtd2FPU1R2RFd3bHNnUGZiWUFkTXBCM2haLUE3Z3NmU1ZZQlZidHVtc19CVXZmOVVjT254UWQ5OEZkZGt0RjJxS20zM0hSbTY0aDdoYzFvd1hpdzdUN1pNM0dzUDdCVWFpbkplZ1VaQWVwVzljeU1xWQ?oc=5"
+    }
+   ]
+  },
+  {
    "id": "f252f952f4ab",
-   "score": 7.87,
+   "score": 7.72,
    "nsrc": 1,
    "published": "2027-01-01T07:09:41Z",
    "source": "Seeking Alpha",
@@ -1148,7 +1165,7 @@
   },
   {
    "id": "afa6be2c1a9e",
-   "score": 7.86,
+   "score": 7.7,
    "nsrc": 1,
    "published": "2027-01-01T07:04:39Z",
    "source": "Seeking Alpha",
@@ -1164,7 +1181,7 @@
   },
   {
    "id": "8f74fac315d9",
-   "score": 7.72,
+   "score": 7.57,
    "nsrc": 1,
    "published": "2027-01-01T06:15:00Z",
    "source": "Bloomberg",
@@ -1181,7 +1198,7 @@
   },
   {
    "id": "255fa62c9e2e",
-   "score": 7.72,
+   "score": 7.56,
    "nsrc": 1,
    "published": "2027-01-01T06:14:01Z",
    "source": "Reuters",
@@ -1202,7 +1219,7 @@
   },
   {
    "id": "d3ea93d4fc55",
-   "score": 7.72,
+   "score": 7.56,
    "nsrc": 2,
    "published": "2026-12-31T15:14:04Z",
    "source": "Yahoo Finance",
@@ -1226,7 +1243,7 @@
   },
   {
    "id": "bb360b466fd6",
-   "score": 7.7,
+   "score": 7.54,
    "nsrc": 3,
    "published": "2026-12-31T19:36:25Z",
    "source": "Investing.com",
@@ -1255,7 +1272,7 @@
   },
   {
    "id": "4bf63f6a9241",
-   "score": 7.69,
+   "score": 7.54,
    "nsrc": 2,
    "published": "2026-12-31T15:05:22Z",
    "source": "Reuters",
@@ -1274,7 +1291,7 @@
   },
   {
    "id": "c9ce55c778e0",
-   "score": 7.69,
+   "score": 7.53,
    "nsrc": 2,
    "published": "2026-12-31T15:02:04Z",
    "source": "Reuters",
@@ -1299,41 +1316,54 @@
    ]
   },
   {
-   "id": "0399ad5f293a",
-   "score": 7.69,
-   "nsrc": 1,
-   "published": "2027-01-01T00:05:00Z",
-   "source": "WSJ",
-   "title_en": "WSJ Dollar Index Rises 5.50% This Year to 101.20",
-   "summary_en": "The WSJ Dollar Index rose 0.3%, up for four consecutive trading days.",
-   "title_ja": "WSJドル指数、今年に入って5.50％上昇し101.20に",
-   "cats": [
-    "stocks",
-    "forex"
-   ],
-   "tickers": [
-    "TVC:DXY"
-   ],
-   "link": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
-   "related": []
-  },
-  {
    "id": "cd5d7a0a3cb2",
-   "score": 7.68,
+   "score": 7.53,
    "nsrc": 1,
    "published": "2027-01-01T00:01:00Z",
    "source": "Bloomberg",
    "title_en": "Burnham Pledges ‘Year of Doing’ for UK Amid Spending Crunch",
    "summary_en": "",
-   "title_ja": "",
+   "title_ja": "バーナム氏、財政難の英国で「実行の年」を掲げる",
    "cats": [],
    "tickers": [],
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQXy1GMjVBdUV3YnUydm1sYjdacmtHcllKbWdMbHp0dGV6b19nZTBEakpVU29CYmg1UGNiQzk3SW1PLTV1bC1uYXIxdjJxZzRmYThzTWJ0Z053eGlNaHhUcTBMVzMtQkhBYnN5OVU1eWZXQ3p4dzZKcV83N3NmWTZGTERRMGlGbmxMUnhZWlZmbnBDcmVfUEwzQTgzY1VRSzY1U0pxWE9ic2VJREhU?oc=5",
    "related": []
   },
   {
+   "id": "bab04eb82767",
+   "score": 7.52,
+   "nsrc": 1,
+   "published": "2027-01-01T06:00:00Z",
+   "source": "Bloomberg",
+   "title_en": "Lagarde Enters 2027 With Inflation Still Far From ECB’s 2% Goal",
+   "summary_en": "",
+   "title_ja": "ラガルド氏、インフレ率が依然としてECBの2％目標から程遠い状況で2027年を迎える",
+   "cats": [
+    "bonds"
+   ],
+   "tickers": [],
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWS1uX3dSM2RtMVowdkxaYVVNRGttV2ttUTNkcmtDbVFDMEp3VnRzTlkzeFpkWW16YVdFVVB3T1k2aVBlRlBLOXV2MmhfT2dON1E2ckFGVTlnMVlBUHQ1MlNBc1BIVzFreFViWGV6WnpFTFkwVGVWZlZTaTRZNEM0VTZIVFJBa25xRi11MTdmV3Q5NnNSR281Q1BwdWhwVjJ6M0kzaXhRNA?oc=5",
+   "related": []
+  },
+  {
+   "id": "f8fa5ee6c621",
+   "score": 7.45,
+   "nsrc": 1,
+   "published": "2027-01-01T11:31:13Z",
+   "source": "Seeking Alpha",
+   "title_en": "Leaders and laggards: 5 charts to understand the market in 2026",
+   "summary_en": "",
+   "title_ja": "先頭グループと後れを取るグループ：2026年の市場を理解するための5つのチャート",
+   "cats": [
+    "stocks"
+   ],
+   "tickers": [],
+   "link": "https://seekingalpha.com/news/4687944-leaders-and-laggards-5-charts-to-understand-the-market-in-2026?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "related": []
+  },
+  {
    "id": "aea9469ae405",
-   "score": 7.6,
+   "score": 7.44,
    "nsrc": 1,
    "published": "2027-01-01T05:30:00Z",
    "source": "Fortune",
@@ -1348,71 +1378,24 @@
    "related": []
   },
   {
-   "id": "0cad403d6b1d",
-   "score": 7.59,
-   "nsrc": 2,
-   "published": "2026-12-31T14:27:00Z",
-   "source": "MarketWatch",
-   "title_en": "Is the stock market open on New Year’s Eve and New Year’s Day?",
-   "summary_en": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
-   "title_ja": "大晦日と元日は株式市場は開いていますか？",
-   "cats": [
-    "stocks",
-    "sectors"
-   ],
-   "tickers": [],
-   "link": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
-   "related": [
-    {
-     "source": "Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOE9IWndVc2x0b3hXbFduM1pWLThZcXFnWlM1Yk1vTkFPSTdNTVJoT01qMlZ5aUw0OEJKYmFCdUVndVdYLXE1SXBlTklqOFBweWFoTE1yN0pYVUFQV0p4dU0wUVc4OVQ0MXhtbTBSLU1nZ05oSWNhd2pxZ2t5LWZ2MEZ5MWZWc205VzFWYWY2NFNqZUo0RE5WR2FOWWdIZw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "5823b17de797",
-   "score": 7.57,
-   "nsrc": 2,
-   "published": "2026-12-31T14:22:00Z",
-   "source": "WSJ",
-   "title_en": "Oil Bounces Back as Trump Said Considering Iran Strikes",
-   "summary_en": "Oil futures recovered much of this week’s losses on reports that President Trump is weighing the possibility…",
-   "title_ja": "トランプ氏がイランへの攻撃を検討していると発言したことを受け、原油価格が反発した",
-   "cats": [
-    "stocks",
-    "commodities",
-    "sectors"
-   ],
-   "tickers": [
-    "TVC:USOIL"
-   ],
-   "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main",
-   "related": [
-    {
-     "source": "Al Jazeera",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlVBTDZfUmlRdjZoNk1KajYzYURlTE55NUdpc0pSWUhTb0VBZnRRN0NiU0JJTGhKUnloNlBPeVF6N0p1X2RCb0hxdy1FcDRlWGt5Nkc1QjF0Z0VQc2RhNV9pUEpieXAzWThySkVNOS1pZ0tCdW9mZWhfMm1OemxoWG9IaTdHTkFldGMycmk4V3F5WUhPU0RYYjdyd2oxSWlZYzVHVU9BMWRneWo3NjY1OE93UdIBuAFBVV95cUxPeW1qOHdQVGtrQjZwbGZMd2dEYm1GRGl1V292OTdRbzZsWmI5SnJGUHBTV0FacmtHdGRxeGNudTFydWtkOGpsT1dud2ZwNUFOR20wdnp3U1pIQ09KOTI5VFNNMklKMXRIaDlXd3lFWmNiR0JpbG8tSUxpR0xvNHRFVUNOdGVIRG5EQkdGb0I5Vlc5ektNUzFhVFJuNlp4RFc5OVgwMXZheHkxR3dlMVRQS3pla2RkNXBk?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "63d7bd2e69de",
-   "score": 7.55,
+   "id": "8f639796985c",
+   "score": 7.44,
    "nsrc": 1,
-   "published": "2027-01-01T05:12:19Z",
+   "published": "2027-01-01T11:30:21Z",
    "source": "Investing.com",
-   "title_en": "China vows countermeasures over US law banning Chinese cars",
+   "title_en": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
    "summary_en": "",
-   "title_ja": "中国、中国製自動車を禁止する米国の法律に対し、対抗措置を講じることを表明",
+   "title_ja": "ニューヨーク州のAI安全法が施行され、開発者に対し重大なインシデントを72時間以内に報告することが義務付けられた",
    "cats": [
     "stocks"
    ],
    "tickers": [],
-   "link": "https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638",
+   "link": "https://www.investing.com/news/stock-market-news/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-5109675",
    "related": []
   },
   {
    "id": "cdb711660cad",
-   "score": 6.18,
+   "score": 6.03,
    "nsrc": 1,
    "published": "2026-12-31T21:01:00Z",
    "source": "Business Insider",
@@ -1436,7 +1419,7 @@
   },
   {
    "id": "933400995a8a",
-   "score": 5.93,
+   "score": 5.78,
    "nsrc": 1,
    "published": "2026-12-31T19:31:02Z",
    "source": "The Block",
@@ -1456,8 +1439,28 @@
    "related": []
   },
   {
+   "id": "10e9d5549797",
+   "score": 5.6,
+   "nsrc": 1,
+   "published": "2026-12-31T12:27:24Z",
+   "source": "CNBC",
+   "title_en": "Bombshell court ruling takes down one of crypto’s hottest trades",
+   "summary_en": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives…",
+   "title_ja": "衝撃的な裁判所の判決により、仮想通貨界で最も注目を集めていた取引の一つが打ち切られた",
+   "cats": [
+    "crypto",
+    "options",
+    "stocks"
+   ],
+   "tickers": [
+    "NASDAQ:COIN"
+   ],
+   "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+   "related": []
+  },
+  {
    "id": "21d3e86c7057",
-   "score": 5.68,
+   "score": 5.52,
    "nsrc": 1,
    "published": "2026-12-31T18:00:00Z",
    "source": "Cointelegraph",
@@ -1472,48 +1475,8 @@
    "related": []
   },
   {
-   "id": "4b175f0372ae",
-   "score": 5.6,
-   "nsrc": 1,
-   "published": "2026-12-31T17:32:01Z",
-   "source": "Cointelegraph",
-   "title_en": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-   "summary_en": "",
-   "title_ja": "2026年の最終取引日、米国株が下落する中、ビットコインは5万ドルの大台維持を懸けて苦戦している",
-   "cats": [
-    "crypto",
-    "stocks"
-   ],
-   "tickers": [
-    "BITSTAMP:BTCUSD"
-   ],
-   "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "related": []
-  },
-  {
-   "id": "68f0a0acb581",
-   "score": 5.51,
-   "nsrc": 1,
-   "published": "2026-12-31T17:00:09Z",
-   "source": "Benzinga",
-   "title_en": "XRP, Solana Down Over 60% Since ETF Debuts but Bitcoin Holds Up",
-   "summary_en": "",
-   "title_ja": "ETF上場以来、XRPとソラナは60％以上下落したが、ビットコインは堅調を維持している",
-   "cats": [
-    "etf",
-    "crypto"
-   ],
-   "tickers": [
-    "BITSTAMP:XRPUSD",
-    "BINANCE:SOLUSDT",
-    "BITSTAMP:BTCUSD"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPblNrM0h0M3hrbS1VM290R21sYVFZQXBBVHl4c1JWVlV5T051SF9ydHBRb0xjUGNkWl9BV2I2ckRQU1dGZC1vZDA0Tkt5ajNzYmVyNDlQLTBFMkUxcmRSVVlfLU9fZjREaXpDcnhLRzFhRUoxWk5TS05jUzJCMk43d1lnRWpOUkZGenR1TVdBRjRMR09pQXBBZTdpYkVPaVJSZGFFdXJuNWtmbUFaUmU1NXo3T3BaX1psM0ZkQkhtTHc?oc=5",
-   "related": []
-  },
-  {
    "id": "6253c84e5694",
-   "score": 4.5,
+   "score": 4.34,
    "nsrc": 1,
    "published": "2027-01-01T08:39:01Z",
    "source": "Zee Business",
@@ -1531,7 +1494,7 @@
   },
   {
    "id": "e5adfd4f576d",
-   "score": 3.25,
+   "score": 3.1,
    "nsrc": 2,
    "published": "2026-12-31T19:56:00Z",
    "source": "Yahoo Finance Australia",
@@ -1559,7 +1522,7 @@
   },
   {
    "id": "e63728123345",
-   "score": 3.06,
+   "score": 2.91,
    "nsrc": 1,
    "published": "2027-01-01T00:02:35Z",
    "source": "Seymour Tribune",
@@ -1574,25 +1537,35 @@
    "related": []
   },
   {
-   "id": "f76266b84d3c",
-   "score": 2.82,
-   "nsrc": 1,
-   "published": "2026-12-31T22:35:26Z",
-   "source": "GuruFocus",
-   "title_en": "LAES Stock Rises 4.4% as Options Traders Turn Bullish",
+   "id": "90179b832377",
+   "score": 7.08,
+   "nsrc": 3,
+   "published": "2026-12-31T16:51:35Z",
+   "source": "Reuters",
+   "title_en": "Dollar may wrong-foot bears again in 2027, investors say",
    "summary_en": "",
-   "title_ja": "オプション取引者が強気姿勢に転じたことを受け、LAESの株価が4.4％上昇",
+   "title_ja": "投資家らは、2027年にドルが再び弱気筋を翻弄する可能性があるとしている",
    "cats": [
-    "options",
-    "stocks"
+    "forex"
    ],
-   "tickers": [],
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVEZnbzZoTmtzMTNjc1gtalUxUzZxVUtfMkpqR0VUOUZzVk5nQzhrZkZRcDNBa3VKT3BWU3dsZE54TFItbkROSjZqMDJkcTlFZlIyZWpXV0p4SVZDVUM5aE1IWDR5cUVyVDRLWl91UHYzUVpscnhYTHRPQzJKSTZiWmpsYTd2UXZpZ2Q5NzNzeU0yUWt5?oc=5",
-   "related": []
+   "tickers": [
+    "TVC:DXY"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR0I3LUk4SE5nVlZ0SmdUQjExQjh6LTZpdnl0c0tldzIyRkFMNE5fQnR2SGg0bXN3LXdaeTFFSG5WZWl4SzhPZ0lGOF9GU1B5UHYta3NPRHRiRjZNeU1oblJNeTEwRGcwdzV0UDJXbHNjUjVOMU94VHZuZ290bXNVMzhkMHNFRVhmY1FzdTRvU1BoTnFhWUZZN0NIb21UZw?oc=5",
+   "related": [
+    {
+     "source": "Forex Factory",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVzVhdHMySk5mSm9uNVhvakwwTkpFa3V4eC10NG1CN1Q1QV9PY1JheGI5TC1NOXVaSGppeGNDNS1BWDRiVkQ1TEY1NWx2T1RlSG1ZdGtIY1ZNVWNUTkRDS3pvSGlrRW43NU5Ydno4M0EyWlVMREdBOUNyRThGWTM1OWZLcHZZb29WZVBDbnVFNNIBlAFBVV95cUxQUlQtTmhzUFFMcU5HeXVRT2VBRUlPME5vOFNPS3pjTHNEWUlablp2djU4Y3d6RGlhdjRnUFhaSHh5dlNRVmx1N0xpY1FCN2RXZkdEekhEWG9SR2JMcXdSa1A3UUkwSDVfcnkwRWZyU0tJRFN1RkFWZC14aHJFSDU2Nnp1RWRQcTJtSlgxdFlJRGdTY0VE?oc=5"
+    },
+    {
+     "source": "The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMVVwbWxpWWZDdkU4S3BTdDB3NHB2YjBsTl9pWEdnekZWXzBkTWQ3LUlpUEZ3Q0UzclNEcFNLdmE0bHp4N3Q1b1BzTjM0MUJaY3dJNzE5ZXFDZzE1ZjQ5cHo2V29qQmFrcWJHejR2cUJhay1lWHg5WXMxSG5uRW5mUGdJTEtUSV83bkhMUnFHbEdHci0wRjc5RnpSbzltdUpoYU9YY21jVmFIZl9ZbEx3RXpSanhKdG8tU1JQVWNkZWtJeHAwRnV3QXdmM3nSAdIBQVVfeXFMTnh1MzhCWlZEcnR1VlhmOVRSU20tTDh6SmdhLVBjeW9qUnZ4dWFySm8wQUhjXzJZMlFBbF9ueldQZHhmTTJleTNDblpwOTlrZXAzU1pJeEFnTnVpSlRzcUVEOXVhU3ZhYy1jOHVUYzZSVUtEdFZ6ZFZ2c1ZJYnNYUGV1Uno1eE9GWl9UMVFiYVdveWhoUkw0TjNheVVqV0Q1emU0cThVX3dlMmhEZThTazBmTFBVaHNndEtTeTJfVG9uY1VPd1p5eXEzX1djcFFyODVB?oc=5"
+    }
+   ]
   },
   {
    "id": "14b5f28282ec",
-   "score": 6.08,
+   "score": 5.93,
    "nsrc": 1,
    "published": "2026-12-31T20:24:04Z",
    "source": "Benzinga",
@@ -1611,8 +1584,29 @@
    "related": []
   },
   {
+   "id": "68f0a0acb581",
+   "score": 5.36,
+   "nsrc": 1,
+   "published": "2026-12-31T17:00:09Z",
+   "source": "Benzinga",
+   "title_en": "XRP, Solana Down Over 60% Since ETF Debuts but Bitcoin Holds Up",
+   "summary_en": "",
+   "title_ja": "ETF上場以来、XRPとソラナは60％以上下落したが、ビットコインは堅調を維持している",
+   "cats": [
+    "etf",
+    "crypto"
+   ],
+   "tickers": [
+    "BITSTAMP:XRPUSD",
+    "BINANCE:SOLUSDT",
+    "BITSTAMP:BTCUSD"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPblNrM0h0M3hrbS1VM290R21sYVFZQXBBVHl4c1JWVlV5T051SF9ydHBRb0xjUGNkWl9BV2I2ckRQU1dGZC1vZDA0Tkt5ajNzYmVyNDlQLTBFMkUxcmRSVVlfLU9fZjREaXpDcnhLRzFhRUoxWk5TS05jUzJCMk43d1lnRWpOUkZGenR1TVdBRjRMR09pQXBBZTdpYkVPaVJSZGFFdXJuNWtmbUFaUmU1NXo3T3BaX1psM0ZkQkhtTHc?oc=5",
+   "related": []
+  },
+  {
    "id": "8c1dcc196577",
-   "score": 5.4,
+   "score": 5.25,
    "nsrc": 1,
    "published": "2026-12-31T16:20:01Z",
    "source": "Business Insider",
@@ -1630,32 +1624,8 @@
    "related": []
   },
   {
-   "id": "f88d01c01dec",
-   "score": 5.38,
-   "nsrc": 2,
-   "published": "2026-12-30T23:15:36Z",
-   "source": "Yahoo Finance",
-   "title_en": "Daily ETF Flows: QQQ On Top",
-   "summary_en": "",
-   "title_ja": "ETFの1日当たりの資金動向：QQQが首位",
-   "cats": [
-    "etf",
-    "crypto"
-   ],
-   "tickers": [
-    "NASDAQ:QQQ"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaHdnNnB2d0tGTlF0RDNUVlhEQnpnRUZLV1VtcDJja0NnVE1MQlBaeTF5cVpxZTNYbXhVenFHeS1qYkNrTHFDNTRiZkhSV29veTRfR3l3T2ZZUTJWOUI2Q0FGN3BwRVJTVXNZYXJNeGlSNWFab3hmXzJzd1dvTjFlMy1FZS1UVEMyZEgyWmtPWU1tc2c?oc=5",
-   "related": [
-    {
-     "source": "Howl.Link",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5nWGVqQVVobkxqQzNySGVDbU8ySnlTMGt6U2QwaWgwa2lNWUF4TDRwQ3hReWxPcUY5ZHdr?oc=5"
-    }
-   ]
-  },
-  {
    "id": "0638b5987b2c",
-   "score": 5.06,
+   "score": 4.9,
    "nsrc": 1,
    "published": "2026-12-31T14:16:43Z",
    "source": "Bloomberg",
@@ -1673,8 +1643,32 @@
    "related": []
   },
   {
+   "id": "a76117cb98f9",
+   "score": 4.65,
+   "nsrc": 1,
+   "published": "2026-12-31T12:45:45Z",
+   "source": "Seeking Alpha",
+   "title_en": "BIZD ETF: The Sector Remains Under Pressure (NYSEARCA:BIZD)",
+   "summary_en": "",
+   "title_ja": "BIZD ETF：同セクターは依然として圧力にさらされている（NYSEARCA:BIZD）",
+   "cats": [
+    "sectors",
+    "etf"
+   ],
+   "tickers": [
+    "AMEX:BIZD"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeExOV2EyVUhHdnhER1V3OFhwdU5MOUFrRkp1ZXQzeTlObVZZWERQbHlObDRlR0NlT0JZa3E2QzQ3cjcta2xsMjNocGlpbjVKYVhHZFRyYTFUT3BnUWZId05OTkFwTlBaUnNTRTFzVWxpR1l2NXV2c2JlRk5BRFdmWWtBVUdYVG9rdDdtOWp2Q212ZHlTNnNwMXB4UlVZN3VJZlJHZlBMQQ?oc=5",
+   "related": [
+    {
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbXVvcXdndjkwSUZXaTQ3WC1lRkhSdFNQdDk2QXFibW5GRHB6Yi1TSl9BRDBxVW5rTUZrY1Z6VGRCcklhUUdZYWpjSG9fRFdLSDdQZjF5VEdEVkxybFFidlUtZ1l0TC1nTzBoMkUzcWw0cFFyZ0dLYy1aMkZDcjRUTw?oc=5"
+    }
+   ]
+  },
+  {
    "id": "6f2d16fd8bff",
-   "score": 5.86,
+   "score": 5.71,
    "nsrc": 1,
    "published": "2026-12-31T19:06:38Z",
    "source": "Bloomberg",
@@ -1690,7 +1684,7 @@
   },
   {
    "id": "502e38512d30",
-   "score": 5.65,
+   "score": 5.49,
    "nsrc": 1,
    "published": "2026-12-31T17:49:00Z",
    "source": "Bloomberg",
@@ -1706,7 +1700,7 @@
   },
   {
    "id": "0ec0811f1623",
-   "score": 5.39,
+   "score": 5.38,
    "nsrc": 2,
    "published": "2026-12-31T11:00:01Z",
    "source": "Yahoo Finance",
@@ -1754,7 +1748,7 @@
   },
   {
    "id": "9d73841ec188",
-   "score": 5.25,
+   "score": 5.09,
    "nsrc": 1,
    "published": "2026-12-31T15:23:57Z",
    "source": "CNBC",
